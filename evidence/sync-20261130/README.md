@@ -43,3 +43,24 @@ Salinan sumber Inggris tetap revisi 9620cc73, dasar terjemahan ini. Koreksi dua 
 dibuat selama pekerjaan ini (sama untuk kedua belas teks).
 
 Teks asli adalah karya Open Logic Project dan para kontributornya (CC BY 4.0); nama penulis setiap bab ada di dalam buku.
+
+## Rilis kedua 30 November 2026: kesalahan lama teks Inggris
+
+Dari sepuluh catatan dalam [`ENGLISH_ERRATA_NEW.tsv`](ENGLISH_ERRATA_NEW.tsv), enam (EN-002, EN-003, EN-007, EN-008,
+EN-009, EN-010) adalah kesalahan teks Inggris yang sudah ada sebelum koreksi kami; di Open Logic Project kesalahan itu
+dibetulkan dalam permintaan tarik [456](https://github.com/OpenLogicProject/OpenLogic/pull/456) dan [460](https://github.com/OpenLogicProject/OpenLogic/pull/460). Teks Indonesia mengikuti lima di
+antaranya, dan rilis `id-olp-0722-english-errata-20261130` membetulkannya seperti dalam bahasa Inggris:
+
+- “Contoh Pembuktian”: aksioma identitas G3c berbentuk A, Γ ⇒ Δ, A; aksioma lainnya berbentuk ⊥, Γ ⇒ Δ (EN-002);
+- “Lema Maehara dan Teorema Interpolasi Craig”: kesimpulan pembuktiannya adalah tentang Γ₂, yaitu Γ₂ ⊭ ¬A (EN-003);
+- “Menerjemahkan antara Pembuktian Normal N2i dan G2i”: setiap S_i di cabang utama, kecuali sekuen terakhirnya
+  (sekuen akhir), adalah premis utama aturan eliminasi, dan pembuktian hanya memerlukan ini untuk sekuen pertamanya
+  (EN-007); dalam kasus konjungsi, formula konteks x : D ∧ E tetap tidak berubah di sepanjang cabang utama (EN-008);
+- “Himpunan Lengkap dan Σ-Konsisten”: ditambahkan langkah bahwa A dan B tidak keduanya berada di luar Γ, dengan
+  kelengkapan Γ dan instansiasi tautologis ¬(A ↔ B) → (¬A → B) (EN-009).
+
+EN-010 sudah benar dalam teks Indonesia. Empat berkas berubah (tiga di bagian pelengkap, satu di bagian utama);
+rinciannya ada di [`ENGLISH_ERRATA_CARRIED.tsv`](ENGLISH_ERRATA_CARRIED.tsv). Karena teks bagian utama berubah, enam
+label di bab 52 berpindah satu halaman; salinan label bagian utama yang dibaca bagian pelengkap
+(`canonical-main-labels.aux`) dibuat ulang dari kompilasi baru, dan tautan bagian pelengkap ke PDF utama menunjuk rilis
+baru. Dibetulkan oleh Claude Opus 5.5 (Anthropic), effort max, 30 November 2026.

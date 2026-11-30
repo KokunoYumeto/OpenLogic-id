@@ -142,8 +142,9 @@ beberapa kasus:
   atas~$S_1$ pada cabang utama, maka $x:!C \in \Gamma$.
   \end{enumerate}
   Sekarang kita membedakan kasus menurut bentuk~$!C$. Karena setiap $S_i$
-  pada cabang utama merupakan premis utama !!a{elimination}, hal ini juga
-  berlaku bagi $x:!C \Sequent !C$.
+  pada cabang utama, kecuali sekuen terakhirnya (sekuen akhir), merupakan premis
+  utama !!a{elimination}, hal ini berlaku khususnya bagi sekuen pertamanya
+  $x:!C \Sequent !C$.
 
   \item $!C \ident !D \land !E$. Maka $\delta$ berbentuk
   \[
@@ -155,8 +156,8 @@ beberapa kasus:
   \]
   Cabang utama yang memuat $x:!D \land !E \Sequent !D$ tidak melewati
   \Intro{\lif} atau \Intro{\lnot}, dan tidak satu pun sekuennya merupakan
-  premis minor \Elim{\lor} atau \Elim{\lexists}; karena itu, !!{formula}s
-  konteks dalam $x:!D \land !E$ tetap tidak berubah di sepanjang cabang
+  premis minor \Elim{\lor} atau \Elim{\lexists}; karena itu, !!{formula}
+  konteks~$x:!D \land !E$ tetap tidak berubah di sepanjang cabang
   utama. Hal ini menjelaskan mengapa konteks sekuen akhir harus
   memuat~$x:!D \land !E$. Selain itu, kita dapat mengubah !!{proof}~$\delta$
   menjadi !!{proof}~$\delta_1$ dengan mengganti sub-!!{proof} yang berakhir

@@ -6,10 +6,10 @@ utama berisi 642 unit dan bagian pelengkap berisi 80 unit; keduanya tersedia
 dalam **satu PDF**, sehingga tidak perlu mengunduh dua buku untuk membaca
 seluruh cakupan tersebut.
 
-[Baca atau unduh PDF lengkap 722 unit](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-sync-20261130/08_OPENLOGIC_id_STANDALONE_READER_ALL_722_20261130.pdf)
+[Baca atau unduh PDF lengkap 722 unit](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-english-errata-20261130/08_OPENLOGIC_id_STANDALONE_READER_ALL_722_20261130.pdf)
 
-[Unduh LaTeX lengkap 722 unit](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-sync-20261130/08a_OPENLOGIC_id_ALL_722_CUMULATIVE_SOURCE.tex)
-· [Unduh paket sumber lengkap dan perangkat reproduksi](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-sync-20261130/08b_OPENLOGIC_id_ALL_722_EDITABLE_SOURCE_TREE_20261130.zip).
+[Unduh LaTeX lengkap 722 unit](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-english-errata-20261130/08a_OPENLOGIC_id_ALL_722_CUMULATIVE_SOURCE.tex)
+· [Unduh paket sumber lengkap dan perangkat reproduksi](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-english-errata-20261130/08b_OPENLOGIC_id_ALL_722_EDITABLE_SOURCE_TREE_20261130.zip).
 
 Paket sumber memuat seluruh 722 unit, gaya, bibliografi, enam aset biner,
 perangkat pembangunan, pilihan font historis, dan resep penggabungan, termasuk
@@ -79,7 +79,7 @@ mencakup dua penggantian, bukan sertifikasi ulang seluruh terjemahan.
 
 ## Rilis, lisensi, dan asal sumber
 
-- [Berkas rilis pembaruan 30 November 2026](https://github.com/KokunoYumeto/OpenLogic-id/releases/tag/id-olp-0722-sync-20261130);
+- [Berkas rilis pembaruan 30 November 2026](https://github.com/KokunoYumeto/OpenLogic-id/releases/tag/id-olp-0722-english-errata-20261130);
   [rilis sebelumnya](https://github.com/KokunoYumeto/OpenLogic-id/releases/tag/id-olp-0722-20260814).
 - [Sumber terjemahan yang dapat disunting](source/locale/id/).
 - [Proyek sumber Open Logic](https://openlogicproject.org/).
@@ -95,7 +95,7 @@ pengesahan dari Open Logic Project.
 
 Sumber beku: Open Logic Project, revisi
 [`9620cc73f9c8e0ad003c514a5d3748f29611c4c0`](https://github.com/OpenLogicProject/OpenLogic/commit/9620cc73f9c8e0ad003c514a5d3748f29611c4c0).
-Tag rilis GitHub: `id-olp-0722-sync-20261130` (sebelumnya `id-olp-0722-20260814`).
+Tag rilis GitHub: `id-olp-0722-english-errata-20261130` (sebelumnya `id-olp-0722-sync-20261130` dan `id-olp-0722-20260814`). Rilis kedua 30 November 2026 membetulkan lima kesalahan lama teks Inggris yang diikuti teks Indonesia ([rincian](evidence/sync-20261130/ENGLISH_ERRATA_CARRIED.tsv)).
 
 Pembaca mandiri: `08_OPENLOGIC_id_STANDALONE_READER_ALL_722_20261130.pdf`,
 6.378.889 bita, SHA-256
@@ -155,8 +155,8 @@ Pembaca mandiri di atas mempertahankan isi bagian utama dan pelengkap.
 Kedua komponen tetap tersedia untuk keperluan
 perbandingan dan asal-usul terbitan:
 
-- [PDF bagian utama, 642 unit](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-sync-20261130/00_OPENLOGIC_id_COMPLETE_LINKED_READER_OLP-0722.pdf) · [LaTeX lengkap bagian utama](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-sync-20261130/00a_OPENLOGIC_id_MAIN_642_CUMULATIVE_SOURCE.tex).
-- [PDF bagian pelengkap, 80 unit](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-sync-20261130/04_OPENLOGIC_id_READER_SUPPLEMENT_80_20261130.pdf) · [LaTeX lengkap pelengkap](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-sync-20261130/04a_OPENLOGIC_id_SUPPLEMENT_80_CUMULATIVE_SOURCE.tex).
+- [PDF bagian utama, 642 unit](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-english-errata-20261130/00_OPENLOGIC_id_COMPLETE_LINKED_READER_OLP-0722.pdf) · [LaTeX lengkap bagian utama](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-english-errata-20261130/00a_OPENLOGIC_id_MAIN_642_CUMULATIVE_SOURCE.tex).
+- [PDF bagian pelengkap, 80 unit](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-english-errata-20261130/04_OPENLOGIC_id_READER_SUPPLEMENT_80_20261130.pdf) · [LaTeX lengkap pelengkap](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-english-errata-20261130/04a_OPENLOGIC_id_SUPPLEMENT_80_CUMULATIVE_SOURCE.tex).
 
 Tidak ada berkas rilis lama yang dihapus atau diganti dalam pembaruan ini.
 
