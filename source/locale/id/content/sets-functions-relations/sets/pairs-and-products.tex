@@ -131,12 +131,13 @@ barisan !!{element}s dari~$A$. Sebuah barisan dapat dipandang sebagai
 tupel-$n$ dari !!{element}s dalam~$A$. Sebagai contoh, jika
 $A = \{a, b, c\}$, maka barisan ``$bac$'' dapat dipandang sebagai
 tripel~$\tuple{b, a, c}$. Kata, yaitu barisan simbol, sangat penting
-dalam ilmu komputer. Berdasarkan konvensi, kita menghitung
-!!{element}s dari~$A$ sebagai barisan dengan panjang~$1$, dan
-$\emptyset$ sebagai barisan dengan panjang~$0$. Himpunan \emph{semua}
+dalam ilmu komputer. Untuk membedakan kata-kata dengan panjang yang berbeda, wakili kata
+sepanjang~$n$ dengan $\tuple{n,w}$, dengan $w \in A^n$, dan tetapkan
+$A^0 = \{\emptyset\}$. Jadi, $\tuple{0,\emptyset}$ mewakili kata kosong,
+dan $\tuple{1,a}$ mewakili kata satu huruf~$a$. Himpunan \emph{semua}
 kata atas~$A$ kemudian adalah
 \[
-A^* = \{\emptyset\} \cup A \cup A^2 \cup A^3 \cup \dots
+A^* = \bigcup_{n \in \Nat} (\{n\} \times A^n)
 \]
 \end{ex}
 

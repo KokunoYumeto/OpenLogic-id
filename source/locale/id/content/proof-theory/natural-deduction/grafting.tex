@@ -52,15 +52,18 @@ dalam~$\delta_1$ dengan~$\delta_2$.
 \end{defn}
 
 Asalkan $\delta_1$ dan $\delta_2$ tidak memiliki !!{formula} asumsi yang berbeda
-tetapi diberi label yang sama, dan tidak ada asumsi terbuka
+tetapi diberi label yang sama, tidak ada label asumsi terbuka
+dari~$\delta_2$ yang dilepas dalam~$\delta_1$, dan tidak ada asumsi terbuka
 dalam~$\delta_2$ yang memuat variabel eigen dari~$\delta_1$, hasil
 $\Subst{\delta_1}{\delta_2}{!B^x}$ merupakan !!{proof} yang benar, dan
-asumsi-asumsi terbukanya ialah asumsi-asumsi terbuka $\delta_1$ bersama
-dengan asumsi-asumsi terbuka~$\delta_2$. Ketika mencangkokkan !!{proof},
-syarat-syarat ini biasanya terpenuhi. Syarat pertama terpenuhi setiap kali
+asumsi-asumsi terbukanya ialah asumsi-asumsi terbuka $\delta_1$ selain
+kemunculan~$!B^x$ yang diganti, bersama dengan asumsi-asumsi terbuka~$\delta_2$. Ketika mencangkokkan !!{proof},
+syarat-syarat ini biasanya terpenuhi. Kecocokan label berlaku setiap kali
 $\delta_1$ dan $\delta_2$ merupakan subbukti dari !!{proof} yang lebih
-besar. Jika syarat kedua tidak terpenuhi, kita dapat mengganti nama
-variabel-variabel eigen dalam~$\delta_1$ agar syarat itu terpenuhi.
+besar. Syarat-syarat lainnya dapat dipenuhi dengan mengganti nama label
+asumsi yang dilepas dan variabel eigen dari~$\delta_1$ secara konsisten.
+Bila perlu, ganti label internal yang dilepas dalam salinan yang
+disisipkan dengan label baru, sambil mempertahankan label terbukanya.
 
 Definisi yang bersesuaian berlaku bagi \Log{N2c} dan~\Log{N2i}.
 
@@ -70,21 +73,31 @@ Jika $\delta_1$ adalah \Log{N2c}-!!{proof} (atau
 $\delta_2$ adalah \Log{N2c}-!!{proof} (\Log{N2i}-!!{proof})
 atas~$\Gamma_2 \Sequent !B$, maka
 $\Subst{\delta_1}{\delta_2}{x:!B}$ adalah hasil penggantian setiap
-aksioma $x:!B \Sequent !B$ dalam~$\delta_1$ dengan~$\delta_2$, serta
-penambahan $\Gamma_2$ pada konteks setiap sekuen di bawah aksioma-aksioma
-tersebut.
+aksioma $x:!B \Sequent !B$ yang bersesuaian dengan asumsi terbuka
+yang ditentukan dengan~$\delta_2$, serta penggantian $x:!B$ dengan
+$\Gamma_2$ dalam konteks setiap sekuen di bawah aksioma yang diganti.
+Label asumsi yang dilepas terlebih dahulu diganti namanya bila perlu,
+agar kemunculan yang sudah dilepas tidak dikira sebagai asumsi terbuka
+yang ditentukan.
 \end{defn}
 
 \begin{prop}
 Jika $\delta_1 \Proves x:!B, \Gamma_1 \Sequent
 !A$ dan $\delta_2 \Proves \Gamma_2 \Sequent !B$, maka
 $\Subst{\delta_1}{\delta_2}{x:!B} \Proves \Gamma_1, \Gamma_2 \Sequent
-!A$, asalkan tidak ada variabel eigen dari~$\delta_1$ yang muncul
-dalam~$\Gamma_2$.
+!A$, asalkan label-labelnya cocok, tidak ada label dalam~$\Gamma_2$
+yang dilepas dalam~$\delta_1$, dan tidak ada variabel eigen dari~$\delta_1$
+yang muncul dalam~$\Gamma_2$.
 \end{prop}
 
 \begin{proof}
-  Melalui induksi pada $\pheight{\delta_1}$.
+  Melalui induksi pada $\pheight{\delta_1}$. Pada aksioma yang
+  ditentukan, gunakan $\delta_2$; aksioma lain tetap. Pada suatu
+  inferensi, terapkan hipotesis induksi pada sub-!!{proof} langsungnya,
+  lalu ulangi inferensi itu dengan konteks yang diperbarui. Syarat label
+  mencegah pelepasan yang tidak dimaksudkan, dan syarat variabel eigen
+  tetap terpenuhi karena asumsi terbuka yang baru tidak memuat
+  variabel eigen dari~$\delta_1$.
 \end{proof}
 
 \end{document}

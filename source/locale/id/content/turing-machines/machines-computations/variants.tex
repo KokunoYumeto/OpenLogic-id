@@ -47,8 +47,8 @@ satu arah, terdapat kasus ketika mesin Turing tidak dapat menjalankan
 instruksi dengan semestinya: ketika mesin membaca petak paling kiri dan harus
 bergerak ke kiri. Menurut definisi kita, mesin hanya tetap di tempat alih-alih
 ``jatuh dari pita'', tetapi kita juga dapat mendefinisikan bahwa mesin berhenti
-ketika hal itu terjadi. Definisi ini pun ekuivalen: perilaku mesin Turing yang
-berhenti ketika mencoba bergerak ke kiri dari petak~$0$ dapat kita simulasikan
+ketika hal itu terjadi. Definisi ini pun ekuivalen: perilaku mesin Turing yang mempertahankan penanda ujung pita yang hanya
+ada pada petak~$0$ dan berhenti ketika mencoba bergerak ke kiri dari petak~$0$ dapat kita simulasikan
 dengan menghapus setiap transisi $\delta(q,\TMendtape) =
 \tuple{q',\sigma,\TMleft}$---dengan demikian, alih-alih mencoba bergerak ke
 kiri ketika membaca~$\TMendtape$, mesin berhenti.\footnote{Cara ini tidak

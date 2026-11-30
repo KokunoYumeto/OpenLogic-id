@@ -29,7 +29,7 @@ pernah digunakan kembali. Mari kita perkenalkan definisi berikut.
 
 \begin{lem}\ollabel{lem:subst-regular} Jika $\pi$ reguler dan berakhir pada
 $\Gamma \Sequent \Delta$, $c$ adalah !!a{constant} yang tidak digunakan
-sebagai variabel eigen dalam~$\pi$, dan $t$~adalah term yang tidak memuat
+sebagai variabel eigen dalam~$\pi$, dan $t$~adalah term tertutup yang tidak memuat
 variabel eigen apa pun dari~$\pi$, maka $\Subst{\pi}{t}{c}$ yang dihasilkan
 dari~$\pi$ dengan mengganti setiap kemunculan~$c$ oleh~$t$ merupakan
 !!a{proof} reguler. Sekuen akhir $\Subst{\pi}{t}{c}$ ialah
@@ -121,7 +121,7 @@ dalam~$\pi$ \emph{bersih} jika variabel eigennya bukan variabel eigen bagi
 inferensi lain dan tidak muncul di mana pun dalam~$\pi$ kecuali dalam
 sub-!!{proof} langsung dari inferensi tersebut; jika tidak, sebut inferensi
 itu \emph{kotor}. Misalkan $n$ adalah banyaknya inferensi kotor dengan variabel
-eigen dalam~$\pi$. Kita menunjukkan, dengan induksi pada~$n$, bahwa
+eigen dalam~$\pi$. Kita menunjukkan, dengan induksi kuat pada~$n$, bahwa
 $\pi$~dapat diubah menjadi !!{proof} reguler~$\pi'$ yang diperlukan. Jika
 $n=0$, semua inferensi dengan variabel eigen dalam~$\pi$ bersih, sehingga $\pi$
 reguler dan tidak ada lagi yang harus dibuktikan. Jika tidak, pilih suatu
@@ -154,7 +154,7 @@ bukti $\pi_1'$,
     \]
 kita telah mengganti satu inferensi kotor yang menggunakan variabel eigen dengan inferensi
 bersih, dan satu-satunya perbedaan ialah penggantian variabel eigen $c$
-dengan~$a$. Bukti yang dihasilkan mempunyai $n-1$ inferensi kotor dengan
+dengan~$a$. Bukti yang dihasilkan mempunyai paling banyak $n-1$ inferensi kotor dengan
 variabel eigen, dan hasilnya mengikuti dari hipotesis induksi.
 \end{proof}
 

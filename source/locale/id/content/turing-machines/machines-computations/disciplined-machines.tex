@@ -40,8 +40,8 @@ hanyalah dengan menambahkan keadaan baru~$h$, lalu menambahkan instruksi
 $\delta(q, \sigma) = \tuple{h, \sigma, N}$ untuk setiap pasangan
 $\tuple{q,\sigma}$ tempat $\delta$ semula tidak terdefinisi. Meskipun
 pembuktiannya menjemukan, benar bahwa setiap mesin Turing~$M$ dapat diubah
-menjadi mesin Turing disiplin~$M'$ yang berhenti pada masukan yang sama dan
-menghasilkan keluaran yang sama. Misalnya, jika mesin Turing berhenti tetapi
+menjadi mesin Turing disiplin~$M'$ yang menghasilkan keluaran yang sama setiap kali $M$ memiliki keluaran,
+dan tidak berhenti jika $M$ tidak berhenti. Misalnya, jika mesin Turing berhenti tetapi
 tidak berada di petak~$1$, kita dapat menambahkan beberapa instruksi agar
 kepalanya bergerak ke kiri sampai menemukan penanda ujung pita, lalu bergerak
 satu petak ke kanan, kemudian berhenti. Kita serahkan kepada Anda untuk
@@ -50,7 +50,7 @@ memikirkan cara menangani syarat-syarat yang lain.
 
 \begin{ex}
     Dalam \olref{fig:adder-disc}, mesin penjumlahan dari
-    \olref[una]{ex:adder} kita ubah menjadi mesin disiplin.
+    \olref[una]{ex:adder} kita ubah menjadi mesin yang disiplin pada masukan numerik yang ditentukan.
     \begin{figure}\[
 \begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
                     semithick]
@@ -70,7 +70,7 @@ memikirkan cara menangani syarat-syarat yang lain.
         (D) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMleft}} (D)
         edge node {\TMtrans{\TMendtape}{\TMendtape}{\TMright}} (H);
 \end{tikzpicture}
-\]\caption{Mesin penjumlahan disiplin}
+\]\caption{Mesin penjumlahan yang disiplin pada masukan numerik}
 \ollabel{fig:adder-disc}
 \end{figure}
 \end{ex}
@@ -89,7 +89,7 @@ Berikan suatu mesin disiplin yang menghitung $f(x) = x+1$.
 
 \begin{prob}\label{tur:mac:dis:prob:copier}
 Carilah mesin disiplin yang, ketika dijalankan pada masukan $\TMstroke^n$,
-menghasilkan keluaran $\TMstroke^n \concat \TMblank \concat \TMstroke^n$.
+menghasilkan keluaran $\TMstroke^n \concat \TMblank \concat \TMstroke^n$ untuk $n>0$, dan keluaran kosong untuk $n=0$.
 \end{prob}
 
 \end{document}

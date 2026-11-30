@@ -21,18 +21,19 @@ kebenaran ($\True$ atau $\False$) dan !!a{sentence}
 \]
 !!^a{tableau} terdiri atas !!{signed formula}s yang disusun dalam
 pohon bercabang ke bawah. Tableau itu berawal dengan sejumlah
-\emph{asumsi} dan dilanjutkan dengan !!{signed formula}s yang diperoleh
-dari salah satu !!{signed formula}s di atasnya melalui penerapan salah
-satu aturan inferensi. Setiap aturan memungkinkan kita menambahkan
+\emph{asumsi} dan dilanjutkan dengan penerapan lengkap aturan inferensi
+pada suatu cabang, menggunakan !!{signed formula}s yang diperlukan dan
+sudah terdapat pada cabang itu (tidak ada untuk \Cut{}\iftag{FOL}{ atau
+refleksivitas identitas, dan dua untuk substitusi identitas}{}). Setiap aturan memungkinkan kita menambahkan
 satu atau lebih !!{signed formula}s pada ujung suatu cabang, atau dua
 !!{signed formula}s secara berdampingan---dalam hal ini sebuah cabang
 terbelah menjadi dua, dengan dua !!{signed
   formula}s yang ditambahkan membentuk ujung kedua cabang tersebut.
 
-Aturan penghubung yang diterapkan pada !!{signed formula} kompleks
-menghasilkan penambahan !!{signed formula}s yang merupakan
-sub-!!{formula}s langsung; aturan kuantor dapat menghasilkan instans
-substitusi dari suatu subformula. Aturan-aturan itu muncul berpasangan,
+Aturan penghubung proposisional menambahkan versi bertanda dari
+sub-!!{formula}s langsung formula prinsipalnya.
+\iftag{FOL}{Aturan kuantor menambahkan instans substitusi yang sesuai dari
+matriks berkuantornya. }{} Aturan-aturan itu muncul berpasangan,
 satu aturan untuk masing-masing dari kedua tanda. Sebagai contoh, aturan
 $\TRule{\True}{\land}$ diterapkan pada $\sFmla{\True}{!A \land !B}$,
 dan memungkinkan penambahan kedua !!{signed formula}s, yaitu
@@ -82,10 +83,10 @@ diimplementasikan dengan komputer. Namun, !!a{tableau} sering kali
 sulit dibaca dan kaitannya dengan pembuktian kadang-kadang tidak mudah
 dilihat. Pendekatan ini juga cukup umum, dan banyak logika berbeda yang
 memiliki sistem !!{tableau}. !!^{tableau}s juga membantu kita
-menemukan !!{structure}s yang memenuhi (himpunan) !!{sentence}s
+menemukan \iftag{FOL}{!!{structure}s}{!!{valuation}s} yang memenuhi (himpunan) !!{sentence}s
 tertentu: jika himpunan itu dapat dipenuhi, himpunan itu tidak akan
 memiliki !!{tableau} tertutup, yaitu setiap !!{tableau} akan memiliki
-cabang terbuka. Adapun !!{structure} yang memenuhi dapat ``dibaca'' dari
+cabang terbuka. Adapun \iftag{FOL}{!!{structure}}{!!{valuation}} yang memenuhi dapat ``dibaca'' dari
 cabang terbuka, asalkan setiap aturan yang mungkin diterapkan pada
 cabang itu telah diterapkan. Terdapat pula kaitan yang sangat erat
 dengan kalkulus sekuen: pada dasarnya, suatu !!{tableau} tertutup merupakan

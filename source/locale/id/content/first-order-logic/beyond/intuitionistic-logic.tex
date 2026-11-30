@@ -134,6 +134,8 @@ induktif sebagai berikut (pandanglah $!A^N$ sebagai terjemahan
 (!A \land !B)^N & \ident (!A^N \land !B^N) \\
 (!A \lor !B)^N & \ident  \lnot\lnot (!A^N \lor !B^N) \\
 (!A \lif !B)^N & \ident (!A^N \lif !B^N) \\
+(\lnot !A)^N & \ident \lnot !A^N \\
+(!A \liff !B)^N & \ident ((!A^N \lif !B^N) \land (!B^N \lif !A^N)) \\
 (\lforall[x][!A])^N & \ident \lforall[x][!A^N] \\
 (\lexists[x][!A])^N & \ident \lnot\lnot\lexists[x][!A^N]
 \end{align*}
@@ -197,6 +199,10 @@ kepada !!{element}s dari~$W$. Intuisinya ialah bahwa !!{element}s dari $W$
 mewakili ``dunia'', atau ``keadaan pengetahuan''; elemen $v \geq u$ mewakili
 ``keadaan masa depan yang mungkin'' dari~$u$; dan variabel proposisi yang
 ditetapkan kepada~$u$ adalah proposisi yang diketahui benar dalam keadaan~$u$.
+Untuk klausa pemaksaan di bawah, baca $\lnot !A$ sebagai
+$!A\lif\lfalse$, $!A\liff !B$ sebagai
+$(!A\lif !B)\land(!B\lif !A)$, dan $\ltrue$ sebagai
+$\lfalse\lif\lfalse$.
 Relasi pemaksaan $\mSat{M}{!A}[w]$ kemudian memperluas hubungan ini ke
 !!{formula}s sebarang dalam bahasa tersebut; bacalah $\mSat{M}{!A}[w]$
 sebagai ``$!A$ benar dalam keadaan~$w$.'' Hubungan itu didefinisikan secara

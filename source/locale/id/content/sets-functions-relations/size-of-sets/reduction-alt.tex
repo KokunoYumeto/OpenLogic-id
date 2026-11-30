@@ -35,7 +35,8 @@ Untuk mereduksi masalah mengenumerasi suatu himpunan~$B$ ke masalah
 mengenumerasi suatu himpunan~$A$, kita memberikan cara untuk mengubah suatu
 enumerasi~$A$ menjadi enumerasi~$B$. Cara termudah ialah mendefinisikan
 !!a{surjection} $f\colon A \to B$. Jika $x_1$, $x_2$, \dots{} mengenumerasi
-~$A$, maka $f(x_1)$, $f(x_2)$, \dots{} akan mengenumerasi~$B$. Dalam kasus
+~$A$, maka $f(x_1)$, $f(x_2)$, \dots{}, setelah pengulangannya dihapus,
+akan mengenumerasi~$B$. Dalam kasus
 kita, kita mencari !!a{surjection} $f\colon \Pow{\Nat} \to \Bin^\omega$.
 
 \begin{prob}
@@ -87,15 +88,15 @@ Dengan demikian, jika $\Pow{\Nat}$ !!{enumerable}, maka $\Bin^\omega$ juga
 %Sebagai contoh, fungsi !!a{surjective} $g \colon \Bin^\omega \to X$
 %\emph{tidak} membuktikan bahwa $X$ !!{nonenumerable}. (Perhatikan $g
 %\colon \Bin^\omega \to \Bin$ yang didefinisikan oleh $g(s) = s(1)$, yaitu
-%fungsi yang memetakan untai $0$ dan $1$ ke !!{element} pertamanya. Fungsi itu
-%surjektif karena beberapa untai dimulai dengan $0$ dan beberapa lainnya
-%dengan $1$. Namun, $\Bin$ hingga.) Perhatikan pula bahwa fungsi $f$ harus
+%fungsi yang memetakan untai $0$ dan $1$ ke !!{element} keduanya. Fungsi itu
+%surjektif karena beberapa untai mempunyai $0$ sebagai entri kedua dan
+%beberapa lainnya mempunyai $1$. Namun, $\Bin$ hingga.) Perhatikan pula bahwa fungsi $f$ harus
 %surjektif; jika tidak, argumennya tidak berlaku:
-%$f(x_1)$, $f(x_2)$, \dots{} tidak dijamin memuat semua !!{element}s dari~$Y$.
+%$f(x_1)$, $f(x_2)$, \dots{} tidak dijamin memuat semua !!{element}s dari~$B$.
 %Sebagai contoh, $h\colon \Nat \to
 %\Bin^\omega$ yang didefinisikan oleh
 %\[
-%h(n) = \underbrace{000\dots0}_{\text{$n$ buah $0$}}
+%h(n) = \underbrace{000\dots0}_{\text{$n$ buah $0$}}111\dots
 %\]
 %adalah suatu fungsi, tetapi $\Nat$ adalah !!{enumerable}.
 %\end{explain}

@@ -35,7 +35,7 @@
   membangun model berhingga~$\Struct M'$ dengan cara serupa. Andaikan $M$ yang
   dijalankan pada masukan~$w$ berhenti setelah~$k$ langkah. Ambil sebagai
   domain~$\Domain{M'}$ himpunan $\{0, \dots, n\}$, dengan
-  $n = \max(k+1,\len{w})$, lalu tetapkan
+  $n = \max(k+1,\len{w}) + 1$, lalu tetapkan
   \[
     \Assign{\prime}{M'}(x) =
     \begin{cases}
@@ -186,7 +186,7 @@ Turing~$M$ dan masukan~$w$.
     \tuple{x,y} \in \Assign{<}{M'} &\text{ jika dan hanya jika
       $x < y$ atau $x = y = n$,}
   \end{align*}
-  dengan $n = \max(k+1,\len{w})$ dan $k$ adalah bilangan terkecil sedemikian
+  dengan $n = \max(k+1,\len{w}) + 1$ dan $k$ adalah bilangan terkecil sedemikian
   sehingga $M$ yang dijalankan pada masukan~$w$ telah berhenti setelah~$k$
   langkah. Verifikasi bahwa $\Sat{M'}{!T'(M,w) \land !E(M,w)}$ kita serahkan
   sebagai latihan.
@@ -212,10 +212,11 @@ Turing~$M$ dan masukan~$w$.
   Kita dapat membuktikan, sama seperti dalam \olref[ver]{lem:config}, bahwa
   jika~$M$, ketika dijalankan pada masukan~$w$, belum berhenti setelah~$n$
   langkah, maka
-  $!T'(M,w) \Entails !C(M, w, n) \land !B(\num{n})$. Karena $M$ yang
+  $!T'(M,w) \Entails !C(M, w, n)$, dan juga
+  $!T'(M,w) \Entails !B(\num{n})$ jika $n > 0$. Karena $M$ yang
   dijalankan pada masukan~$w$ tidak berhenti,
   $!T'(M,w) \Entails !C(M, w, n) \land !B(\num{n})$ untuk semua
-  $n \in \Nat$. Perhatikan bahwa menurut \olref[rep]{prop:mlessk},
+  $n > 0$. Perhatikan bahwa menurut \olref[rep]{prop:mlessk},
   $!T'(M,w) \Entails \num{k} < \num{n}$ untuk semua~$k < n$. Selain itu,
   $!B(\num{n}) \Entails \num{k} < \num{n} \lif
   \eq/[\num{k}][\num{n}]$. Jadi,
@@ -229,7 +230,7 @@ Turing~$M$ dan masukan~$w$.
 \begin{prob}
   Lengkapilah bukti \olref[tur][und][tra]{lem:sat-halts} dengan membuktikan
   bahwa jika~$M$, ketika dijalankan pada masukan~$w$, belum berhenti setelah
-  $n$ langkah, maka $!T'(M,w) \Entails !B(\num{n})$.
+  $n$ langkah dan $n > 0$, maka $!T'(M,w) \Entails !B(\num{n})$.
 \end{prob}
 
 \begin{thm}[Teorema Trakhtenbrot]

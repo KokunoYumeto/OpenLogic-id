@@ -85,8 +85,9 @@ dari $\Pow{X}$ tepat merupakan himpunan-himpunan bagian dari~$X$. Namun, hal
 ini tidak memungkinkan kita menggunakan $x \cup y$ atau $\Pow{x}$ seolah-olah
 keduanya merupakan suku: kita hanya dapat menggunakan keseluruhan !!{formula}s
 yang mendefinisikan relasi $X \cup Y = Z$ dan $\Pow{X} = Y$. Bahkan, kita
-belum mengetahui bahwa relasi-relasi ini pernah terpenuhi, yakni kita belum
-mengetahui bahwa gabungan dan himpunan kuasa selalu ada. Misalnya,
+belum mengetahui dari definisi-definisi ini saja bahwa relasi-relasi ini
+mempunyai keluaran yang memenuhinya bagi setiap masukan, yakni bahwa
+gabungan dan himpunan kuasa selalu ada. Misalnya,
 !!{sentence} $\lforall[x][\lexists[y][\Pow{x} = y]]$ merupakan aksioma lain
 dari~$\Log{ZFC}$ (aksioma himpunan kuasa).
 
@@ -153,8 +154,9 @@ teori himpunan: tidak ada fungsi !!{injective} dari $\Pow{X}$ ke $X$:
 
 Orang mungkin menduga bahwa teori himpunan memerlukan aksioma lain yang
 menjamin keberadaan suatu himpunan bagi setiap sifat pendefinisi. Jika $!A(x)$
-merupakan formula teori himpunan dengan variabel~$x$ bebas, kita dapat
-meninjau !!{sentence}
+merupakan formula teori himpunan dengan variabel~$x$ bebas, pilih $y$ yang
+tidak muncul dalam $!A(x)$. Kita dapat meninjau penutupan universal, atas
+semua parameter bebas yang tersisa, dari !!{formula} berikut
 \[
 \lexists[y][\lforall[x][(x \in y \liff !A(x))]].
 \]
@@ -169,7 +171,9 @@ komprehensi menyatakan
 yakni prinsip itu menyatakan adanya himpunan semua himpunan yang bukan
 !!{element}s dari dirinya sendiri. Himpunan seperti itu tidak mungkin
 ada---inilah Paradoks Russell. $\Log{ZFC}$ sebenarnya memuat versi terbatas
----dan konsisten---dari prinsip ini, yakni prinsip separasi:
+---dan konsisten---dari prinsip ini, yakni prinsip separasi
+(sekali lagi dengan mengambil penutupan universal atas semua parameter
+bebas yang tersisa):
 \[
 \lforall[z][\lexists[y][\lforall[x][(x \in y \liff (x \in z \land
       !A(x)))]]].

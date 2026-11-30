@@ -47,7 +47,7 @@ dengan reduksi-$\beta\eta$.
   sebagai berikut:
   \begin{align}
     \becd{x} &= x \ollabel{defn:becd1} \\
-    \becd{(\lambd[x][N])} &= \lambd[x][\becd{N}] \ollabel{defn:becd2}\\
+    \becd{(\lambd[x][N])} &= \lambd[x][\becd{N}] &&\text{jika $\lambd[x][N]$ bukan redex-$\eta$} \ollabel{defn:becd2}\\
     \becd{(PQ)} &= \becd{P}\becd{Q} && \text{jika $P$ bukan abstrak-$\lambd$}
     \ollabel{defn:becd3} \\
     \becd{((\lambd[x][N])Q)} &= \Subst{\becd{N}}{\becd{Q}}{x}
@@ -80,14 +80,51 @@ dengan reduksi-$\beta\eta$.
 \end{lem}
 
 \begin{proof}
-  Dengan induksi pada !!{derivation} $M\beredpar M'$.
+  Gunakan induksi kuat pada ukuran $M$, dengan memilih wakil yang segar
+  setiap kali diperlukan. Induksi pada derivasi reduksi paralel mula-mula
+  memberikan $\FV{A'}\subseteq\FV{A}$ apabila $A\beredpar A'$.
+  Selain itu, $A\beredpar\becd{A}$ mengikuti dari klausa pengembangan
+  melalui induksi struktural. Fakta-fakta ini mempertahankan setiap syarat
+  kesegaran yang digunakan di bawah.
 
-  Empat kasus pertama sama dengan kasus-kasus dalam \olref[pb]{lem:cont}. Jika
-  aturan terakhir adalah \olref{defn:beredpar5}, maka
-  $M=\lambd[x][Nx]$ dan $M'=N'$ untuk suatu $x$, $N$, dan~$N'$ dengan
-  $x\notin\FV{N}$ serta $N\beredpar N'$. Kita ingin menunjukkan
-  $N'\beredpar\becd{(\lambd[x][Nx])}$, yaitu $N'\beredpar\becd{N}$, yang
-  langsung mengikuti hipotesis induksi.
+  Kasus variabel langsung. Andaikan $M=\lambd[x][N]$ bukan redex-$\eta$.
+  Hasil reduksi paralelnya ialah $\lambd[x][N']$, dengan $N\beredpar N'$.
+  Hipotesis induksi dan aturan abstraksi memberikan
+  $\lambd[x][N']\beredpar\lambd[x][\becd{N}]=\becd{M}$.
+
+  Sekarang andaikan $M=\lambd[x][Px]$ dengan $x\notin\FV{P}$, sehingga
+  $\becd{M}=\becd{P}$. Langkah $\eta$ luar memberikan suatu hasil
+  reduksi $P'$ dari $P$, dan induksi memberikan $P'\beredpar\becd{P}$.
+  Langkah abstraksi memberikan $\lambd[x][N']$ dengan $Px\beredpar N'$.
+  Jika langkah pada badan ini menggunakan aturan aplikasi, maka $N'=P'x$,
+  dan induksi yang diikuti aturan $\eta$ memberikan
+  $\lambd[x][P'x]\beredpar\becd{P}$. Jika langkah itu menggunakan
+  aturan $\beta$, tulis $P=\lambd[y][T]$ dan $N'=\Subst{T'}{x}{y}$,
+  dengan $T\beredpar T'$. Karena $x$ segar,
+  $\lambd[x][\Subst{T'}{x}{y}]\aeq\lambd[y][T']$. Suku terakhir ini
+  merupakan hasil reduksi paralel dari suku $P$ yang lebih kecil, sehingga
+  induksi kembali memberikan reduksi paralel ke $\becd{P}$.
+
+  Selanjutnya andaikan $M=PQ$ dan $P$ bukan abstraksi. Hanya aturan
+  aplikasi yang dapat menjadi aturan terakhir, dan induksi memberikan
+  $P'Q'\beredpar\becd{P}\becd{Q}=\becd{M}$.
+
+  Akhirnya, misalkan $M=(\lambd[x][N])Q$. Jika aturan terakhir ialah
+  aturan $\beta$, induksi dan \olref{lem:comp} memberikan
+  $\Subst{N'}{Q'}{x}\beredpar\Subst{\becd{N}}{\becd{Q}}{x}
+  =\becd{M}$. Jika aturan terakhir ialah aplikasi, hasil reduksinya
+  $P'Q'$, dengan $\lambd[x][N]\beredpar P'$ dan $Q\beredpar Q'$.
+  Apabila reduksi fungsi menggunakan abstraksi, $P'=\lambd[x][N']$;
+  induksi dan aturan $\beta$ memberikan sasaran yang sama. Reduksi fungsi
+  yang tersisa menggunakan $\eta$: saat itu $N=Sx$, $x\notin\FV{S}$,
+  dan $S\beredpar P'$. Jika $S$ bukan abstraksi, sasarannya adalah
+  $\becd{S}\becd{Q}$, yang dicapai dari $P'Q'$ melalui induksi dan
+  aplikasi. Jika $S=\lambd[y][T]$, sasarannya adalah
+  $\Subst{\becd{T}}{\becd{Q}}{y}$, berdasarkan identitas substitusi
+  bebas tangkapan dan kesegaran $x$. Namun, $P'Q'$ merupakan hasil reduksi
+  paralel dari $SQ$, suku yang ukurannya lebih kecil daripada suku semula
+  $(\lambd[x][Sx])Q$. Hipotesis induksi kuat bagi $SQ$ memberikan tepat
+  sasaran itu. Ini mencakup kedua tumpang tindih antara $\beta$ dan $\eta$.
 \end{proof}
 
 \begin{thm}\ollabel{thm:cr}

@@ -11,7 +11,8 @@
 \olsection{Interpretasi Aturan}
 
 Ingat kembali interpretasi sekuen: sekuen $\Gamma\Sequent\Delta$ benar
-dalam !!a{structure}~$\Struct{M}$ jika sekurang-kurangnya satu
+dalam !!a{structure}~$\Struct{M}$ relatif terhadap penugasan variabel
+yang tetap jika sekurang-kurangnya satu
 $!A\in\Gamma$ salah atau sekurang-kurangnya satu $!A\in\Delta$ benar. Kita
 dapat membaca aturan-aturan logis \Log{G3c} sebagai pengodean syarat
 kebenaran !!{formula}s utamanya. Tinjau \RightR{\lif}. !!^{formula} utamanya
@@ -24,9 +25,11 @@ tersebut, kita memperoleh tepat kesimpulan dan premis aturan
 $!A\lif !B$ salah jika $!A$ benar dan $!B$ salah. Jadi,
 $!A\lif !B\Sequent\ $ benar jika dan hanya jika baik $\ \Sequent !A$
 maupun $!B\Sequent\ $ benar. Kesimpulan \LeftR{\lif} ekuivalen dengan
-konjungsi premis-premisnya. Pola ini memastikan bahwa aturan \Log{G3c}
-sahih (jika semua premis benar, kesimpulannya benar). Pola itu juga
-memastikan kelengkapan.
+konjungsi premis-premisnya. Pola ini menunjukkan bahwa aturan proposisional \Log{G3c}
+mempertahankan kebenaran di bawah interpretasi yang tetap, sehingga sahih.
+Aturan kuantor mempertahankan validitas apabila syarat variabel eigennya
+terpenuhi. Sifat penguraian aturan-aturan tersebut digunakan dalam
+pembuktian kelengkapan.
 
 Bahkan, syarat kebenaran setiap perangkai fungsional-kebenaran dapat
 dideskripsikan dengan cara ini sebagai himpunan sekuen. Hal ini mengikuti
@@ -40,16 +43,17 @@ $(\lnot !A\lor !B)\land(!A\lor\lnot !B)$ benar. Karena itu, kita dapat
 memperkenalkan aturan kalkulus sekuen bagi $\oplus$ sebagai
 \begin{align*}
 &
+\Axiom$!A, \Gamma \fCenter \Delta, !B$
+\Axiom$!B, \Gamma \fCenter \Delta, !A$
+\RightLabel{\LeftR{\oplus}}
+\BinaryInf$!A \oplus !B, \Gamma \fCenter \Delta$
+\DisplayProof
+\\
+&
 \Axiom$\Gamma \fCenter \Delta, !A, !B$
 \Axiom$!A, !B, \Gamma \fCenter \Delta$
 \RightLabel{\RightR{\oplus}}
 \BinaryInf$\Gamma \fCenter \Delta, !A \oplus !B$
-\DisplayProof
-\\
-& \Axiom$!A, \Gamma \fCenter \Delta, !B$
-\Axiom$!B, \Gamma \fCenter \Delta, !A$
-\RightLabel{\LeftR{\oplus}}
-\BinaryInf$!A \oplus !B, \Gamma \fCenter \Delta$
 \DisplayProof
 \end{align*}
 dan aturan-aturan ini juga sahih dan lengkap. Kesimpulan setiap aturan benar
@@ -64,8 +68,9 @@ Kemudian temukan satu sekuen yang benar jika dan hanya jika
 $!A\downarrow !B$ salah. Hal itu memberikan aturan \LeftR{\downarrow}.)
 \end{prob}
 
-Dalam \Log{G3c}, setiap perangkai dan kuantor mempunyai tepat dua aturan:
-aturan kiri dan aturan kanan. Namun, dalam \Log{G1c} terdapat dua aturan
+Dalam \Log{G3c}, setiap perangkai primitif yang bukan konstanta dan
+setiap kuantor mempunyai tepat dua aturan: aturan kiri dan aturan kanan.
+Kepalsuan diatur oleh aksiomanya. Namun, dalam \Log{G1c} terdapat dua aturan
 \LeftR{\land} dan dua aturan \RightR{\lor}. Alasannya, sistem asal Gentzen
 \Log{LK}, yang menjadi model bagi \Log{G1c}, mempunyai varian~\Log{LJ} bagi
 suatu logika nonklasik yang penting, yaitu logika intuisionistik. Untuk
@@ -75,8 +80,9 @@ sukseden setiap sekuen dalam~\Log{LJ} dibatasi agar memuat paling banyak satu
 digunakan, karena premisnya memuat baik $!A$ maupun $!B$ dalam sukseden.
 Karena itu, Gentzen menggunakan sepasang aturan \RightR{\lor} bagi
 \Log{LJ}, dan menggunakan aturan yang sama bagi~\Log{LK}. Versi
-intuisionistik~\Log{G1i} juga hanya merupakan~\Log{G1c} dengan semua sukseden
-dibatasi agar memuat paling banyak satu !!{formula}. (\Log{G3c} juga
+intuisionistik~\Log{G1i} juga membatasi semua sukseden agar memuat paling
+banyak satu !!{formula}, dan mengubah premis pertama \LeftR{\lif}
+menjadi $\Gamma \Sequent !A$, tanpa sukseden samping. (\Log{G3c} juga
 mempunyai versi intuisionistik, tetapi beberapa aturannya berbeda dari aturan
 yang bersesuaian dalam~\Log{G3c}. Misalnya, versi itu juga menggunakan
 sepasang aturan \RightR{\lor}.)
@@ -89,7 +95,7 @@ premis \RightR{\Weakening} benar, kesimpulannya juga benar. Perhatikan bahwa
 konversnya tidak benar. Kesimpulan mungkin benar karena $!A$ benar, sedangkan
 premisnya tidak dijamin benar.
 
-Mengapa aturan struktural diperlukan? Kontraksi
+Mengapa aturan struktural diperlukan? Bagi atom predikat~$!A$, kontraksi
 (\RightR{\Contraction}, \LeftR{\Contraction}), misalnya, diperlukan untuk
 !!{prove} $\ \Sequent !A\lor\lnot !A$. Jika kita mulai dengan
 $!A\Sequent !A$, mula-mula kita memperoleh $\Sequent !A,\lnot !A$ melalui
@@ -113,12 +119,12 @@ $\Sequent !A\lor\lnot !A$ dalam~\Log{G1c}, kita harus dapat
 \DisplayProof
 \]
 Memang terdapat sekuen valid yang tidak dapat kita !!{prove} dalam~\Log{G1c}
-tanpa pelemahan atau kontraksi. Misalnya, !!a{proof} bagi sekuen
-$!A\Sequent !B\lif !A$ dalam~\Log{G1c} harus berakhir dengan
-\RightR{\lif} (karena hanya $!B\lif !A$ yang dapat menjadi formula utama),
-dan aturan itu memerlukan $!B,!A\Sequent !A$ sebagai premis. Premis tersebut
-pada gilirannya memerlukan \LeftR{\Weakening} agar dapat diperoleh dari
-aksioma $!A\Sequent !A$:
+tanpa pelemahan atau kontraksi. Misalnya, ambil $!A$ dan~$!B$ sebagai formula atomik yang berbeda.
+Bukti $!A\Sequent !B\lif !A$ yang hanya menggunakan aksioma dan
+aturan logis harus berakhir dengan \RightR{\lif}, dengan
+$!B,!A\Sequent !A$ sebagai premis. Premis ini bukan aksioma dan
+bukan kesimpulan aturan logis. Dengan \LeftR{\Weakening}, kita
+memperoleh bukti berikut:
 \[
 \Axiom$!A \fCenter !A$
 \RightLabel{\LeftR{\Weakening}}

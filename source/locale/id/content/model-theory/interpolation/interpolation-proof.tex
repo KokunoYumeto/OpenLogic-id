@@ -12,7 +12,7 @@
 
 \begin{thm}[Teorema Interpolasi Craig]
 \ollabel{thm:interpol}
-Jika $\Entails !A \lif !B$, maka terdapat !!a{sentence} $!C$ sedemikian
+Jika $!A$ dan $!B$ adalah !!{sentence}s dan $\Entails !A \lif !B$, maka terdapat !!a{sentence} $!C$ sedemikian
 sehingga $\Entails !A \lif !C$ dan $\Entails !C \lif !B$, dan setiap
 !!{constant}, !!{function}, serta !!{predicate} (selain $\eq$) dalam $!C$
 terdapat dalam $!A$ maupun~$!B$. !!^{sentence} $!C$ disebut
@@ -90,13 +90,13 @@ Dasar bagi \olref{part-a} diberikan oleh \olref[sep]{lem:sep1}. Untuk bagian
 \end{enumerate}
 Ini menyelesaikan dasar induksi bagi \olref{part-a} dan \olref{part-b} di
 atas. Sekarang tinjau langkah induksi. Untuk \olref{part-a}, jika
-$\Delta_{n+1} = \Delta_n \cup \{ !B_n \}$, maka $\Gamma_{n+1}$ dan
+$\Gamma_{n+1}$ dan $\Delta_n \cup \{!B_n\}$ tidak terpisahkan, maka $\Gamma_{n+1}$ dan
 $\Delta_{n+1}$ tidak terpisahkan berdasarkan konstruksi (bahkan ketika
 $!B_n$ eksistensial, menurut \olref[sep]{lem:sep2}); jika $\Delta_{n+1} =
 \Delta_n$ (karena $\Gamma_{n+1}$ dan $\Delta_n \cup \{!B_n\}$
 terpisahkan), kita menggunakan hipotesis induksi pada \olref{part-b}. Untuk
-langkah induksi bagi \olref{part-b}, jika $\Gamma_{n+2} = \Gamma_{n+1}
-\cup \{!A_{n+1} \}$, maka $\Gamma_{n+2}$ dan $\Delta_{n+1}$ tidak
+langkah induksi bagi \olref{part-b}, jika $\Gamma_{n+1} \cup \{!A_{n+1} \}$ dan $\Delta_{n+1}$
+tidak terpisahkan, maka $\Gamma_{n+2}$ dan $\Delta_{n+1}$ tidak
 terpisahkan berdasarkan konstruksi (bahkan ketika $!A_{n+1}$ eksistensial,
 menurut \olref[sep]{lem:sep2}); jika $\Gamma_{n+2} = \Gamma_{n+1}$, kita
 menggunakan kasus induksi bagi \olref{part-a} yang baru saja dibuktikan. Ini
@@ -182,7 +182,7 @@ $\Lang{L}'_1 \cup \Lang{L}'_2$ sebagai berikut:
 \item Jika !!a{predicate} $P$ berada dalam $\Lang{L}'_0$, maka
   $\Assign{P}{M} = \Assign{P}{M'_2} = h(\Assign{P}{M'_1})$.
 \item !!^{function}s dari $\Lang{L}'_1 \cup \Lang{L}'_2$, termasuk
-  !!{constant}s, ditangani dengan cara serupa.
+  !!{constant}s, ditangani dengan cara serupa; konstanta-konstanta baru bersama mempertahankan interpretasinya dalam~$\Struct{M'_2}$.
 \end{enumerate}
 
 Terakhir, dengan induksi pada !!{formula}s ditunjukkan bahwa $\Struct{M}$

@@ -14,10 +14,10 @@ Konversi reduksi dan permutasi yang telah dibahas juga dapat didefinisikan
 langsung bagi sistem \Log{tN2i} dan \Log{tN3i}. Sistem \Log{tN3i}
 mendefinisikan tipe suatu term-$\lambd$~$N$ relatif terhadap konteks~$\Gamma$
 sebagai !!{formula}~$!A$ sedemikian sehingga $\Gamma \Sequent N:!A$
-mempunyai !!a{proof} dalam \Log{tN3i}. Fakta bahwa aturan reduksi-$\beta$
-bagi term-$\lambd$ mencerminkan secara tepat konversi reduksi dan permutasi
-pada !!{proof}s mempunyai akibat penting: tipe suatu term-$\lambd$ relatif
-terhadap konteks~$\Gamma$ tetap sama sesudah konversi-$\beta$. Sifat ini
+mempunyai !!a{proof} dalam \Log{tN3i}. Relasi konversi term yang dinyatakan mencerminkan konversi bukti yang
+bersesuaian. Karena itu, tipe suatu term relatif terhadap~$\Gamma$
+dipertahankan oleh konversi-konversi tersebut, khususnya oleh subrelasi
+reduksi betanya. Sifat ini
 disebut \emph{preservasi tipe}.
 
 \begin{prop}
@@ -89,10 +89,12 @@ $N'$ bertipe~$!A$ relatif terhadap~$\Gamma$.
   Sekali lagi, term bukti dari !!{proof} di sebelah kanan tepat merupakan
   hasil reduksi-$\beta$ atas term bukti dari !!{proof} di sebelah kiri.
   Tentu saja, kita harus memverifikasi dengan cermat (melalui induksi pada
-  tinggi~$\delta_2$) bahwa mengganti semua aksioma berbentuk
-  $\Gamma' \Sequent x:!B_1$ dalam~$\delta_2$ dengan
-  !!{proof}~$\delta_3$ bagi $\Gamma \Sequent M:!B_1$ benar-benar
-  menghasilkan !!a{proof} $\Subst{\delta_2}{\delta_3}{x:!B_1}$ bagi
+  tinggi~$\delta_2$) bahwa, setelah mengganti nama variabel terikat~$x$
+  dari abstraksi dan pengikat di antaranya sehingga baru terhadap~$\Gamma$
+  dan~$M$, mengganti setiap aksioma $\Gamma'\Sequent x:!B_1$ dengan
+  salinan~$\delta_3$ yang dilemahkan dari~$\Gamma$ ke
+  $\Gamma'\setminus\{x:!B_1\}$, serta menghapus $x:!B_1$ dari setiap
+  konteks yang terpengaruh, menghasilkan !!a{proof} $\Subst{\delta_2}{\delta_3}{x:!B_1}$ bagi
   $\Gamma \Sequent \Subst{N}{M}{x}:!B_2$.
 \end{proof}
 
@@ -105,11 +107,10 @@ $\Gamma' \Sequent M:!B$) tempat suatu konversi dapat diterapkan. Jika
 $N \redone N'$ dengan mengganti $M$ oleh kontraktumnya, hasil yang
 bersesuaian dari penerapan reduksi pada~$\delta$ adalah !!a{proof} bagi
 $\Gamma \Sequent N':!A$. Jadi, setiap term-$\lambd$ yang tidak berada dalam
-bentuk normal tereduksi-$\beta$ menjadi term lain. Sifat ini disebut
+bentuk normal mempunyai suatu langkah konversi term. Sifat ini disebut
 \emph{kemajuan}.
 
-Kemajuan bersama preservasi tipe memastikan bahwa reduksi-$\beta$ atas
-term-$\lambd$ tidak pernah ``macet'': jika suatu term bertipe baik dan tidak
+Kemajuan bersama preservasi tipe memastikan bahwa konversi term-$\lambd$ yang dinyatakan tidak pernah ``macet'': jika suatu term bertipe baik dan tidak
 berada dalam bentuk normal, term itu tereduksi menjadi term bertipe baik lain
 (dan term tersebut bertipe sama).
 

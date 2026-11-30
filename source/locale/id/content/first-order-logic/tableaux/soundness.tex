@@ -74,9 +74,11 @@ dapat dipenuhi. Hal ini akan membuktikan teorema tersebut: setiap
 pada !!{tableau} yang hanya terdiri atas asumsi-asumsi dari~$\Gamma$.
 Jadi, jika $\Gamma$ dapat dipenuhi, setiap !!{tableau} untuknya juga
 dapat dipenuhi. Namun, !!a{tableau} tertutup jelas tidak dapat dipenuhi:
-setiap cabang memuat $\sFmla{\True}{!A}$ dan $\sFmla{\False}{!A}$
-sekaligus, sedangkan tidak ada objek semantik yang dapat memenuhi
-sekaligus tidak memenuhi~$!A$.
+tidak ada \iftag{FOL}{!!{structure}}{!!{valuation}} yang dapat memenuhi
+$\sFmla{\True}{!A}$ dan $\sFmla{\False}{!A}$ sekaligus.
+\iftag{prvTrue}{Objek itu juga tidak dapat memenuhi $\sFmla{\False}{\ltrue}$.}{}
+\iftag{prvFalse}{Objek itu juga tidak dapat memenuhi $\sFmla{\True}{\lfalse}$.}{}
+Jadi, setiap cabang tertutup tidak dapat dipenuhi.
 
 Andaikan kita memiliki !!a{tableau} yang dapat dipenuhi, yakni
 !!a{tableau} dengan sekurang-kurangnya satu cabang yang dapat dipenuhi.
@@ -90,7 +92,7 @@ itu, kita hanya perlu membahas kasus ketika suatu aturan diterapkan pada
 cabang yang dapat dipenuhi.
 
 Misalkan $\Gamma$ adalah himpunan !!{signed formula} pada cabang tersebut,
-dan misalkan $\sFmla{S}{!A} \in \Gamma$ adalah !!{signed formula} yang
+dan, kecuali untuk \Cut{}, misalkan $\sFmla{S}{!A} \in \Gamma$ adalah !!{signed formula} yang
 dikenai aturan. Jika aturan tersebut tidak membelah cabang, kita harus
 menunjukkan bahwa cabang yang telah diperluas, yakni $\Gamma$ bersama
 kesimpulan-kesimpulan aturan tersebut, masih dapat dipenuhi. Jika aturan

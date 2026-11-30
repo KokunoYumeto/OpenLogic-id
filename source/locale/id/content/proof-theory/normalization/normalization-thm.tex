@@ -31,7 +31,10 @@ $\delta$ dapat dinormalisasi, yakni dapat diubah menjadi
 
   Jika panjang potongannya~$0$, tidak ada potongan dan $\delta$ sudah
   normal. Jadi, andaikan peringkat dan panjang potongan~$\delta$ keduanya
-  $>0$. Pilih segmen potongan maksimal yang paling atas dan paling kanan.
+  $>0$. Pilih segmen potongan maksimal yang kemunculan pertamanya paling awal
+  dalam penelusuran postorder yang ditetapkan untuk konversi permutasi,
+  dengan semua premis minor dikunjungi sebelum premis mayor pada setiap
+  eliminasi.
   Jika panjang segmen potongan itu $>1$, terapkan konversi permutasi. Jika
   panjangnya~$1$, terapkan konversi reduksi yang bersesuaian. Hasilnya adalah
   !!a{proof} baru yang mempunyai peringkat potongan sama tetapi panjang
@@ -40,7 +43,8 @@ $\delta$ dapat dinormalisasi, yakni dapat diubah menjadi
 \end{proof}
 
 Strategi yang digunakan dalam bukti di atas (selalu menangani potongan
-maksimal yang paling atas dan paling kanan) menyarankan suatu urutan khusus
+maksimal yang kemunculan pertamanya paling awal dalam penelusuran
+postorder yang ditetapkan) menyarankan suatu urutan khusus
 bagi penerapan konversi pada !!a{proof} agar menghasilkan !!{proof} normal.
 Yang cukup mengejutkan, urutannya ternyata tidak penting. Penerapan konversi
 permutasi dan reduksi dalam urutan apa pun pada akhirnya menghasilkan bukti

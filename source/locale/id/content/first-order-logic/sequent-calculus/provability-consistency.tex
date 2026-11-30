@@ -51,24 +51,28 @@ tak konsisten.
 \end{prop}
 
 \begin{proof}
-Pertama, andaikan $\Gamma \Proves !A$, yakni terdapat
-!!a{derivation}~$\pi_0$ untuk $\Gamma \Sequent !A$. Dengan menambahkan
+Pertama, andaikan $\Gamma \Proves !A$. Pilih himpunan bagian hingga
+$\Gamma_0 \subseteq \Gamma$ dan !!a{derivation}~$\pi_0$ untuk
+$\Gamma_0 \Sequent !A$. Dengan menambahkan
 aturan $\LeftR{\lnot}$, kita memperoleh !!a{derivation} untuk
-$\lnot !A, \Gamma \Sequent \quad$, yakni $\Gamma \cup \{\lnot !A\}$
+$\lnot !A, \Gamma_0 \Sequent \quad$, sehingga $\Gamma \cup \{\lnot !A\}$
 tak konsisten.
 
-Jika $\Gamma \cup \{\lnot !A\}$ tak konsisten, terdapat
-!!a{derivation}~$\pi_1$ untuk $\lnot !A, \Gamma \Sequent \quad$.
-Berikut ini adalah !!a{derivation} untuk $\Gamma \Sequent !A$:
+Jika $\Gamma \cup \{\lnot !A\}$ tak konsisten, pilih saksi hingga
+untuknya. Dengan pelemahan dan pertukaran bila perlu, terdapat
+!!a{derivation}~$\pi_1$ untuk $\lnot !A, \Gamma_0 \Sequent \quad$
+dengan $\Gamma_0 \subseteq \Gamma$ hingga. Berikut ini adalah
+!!a{derivation} untuk $\Gamma_0 \Sequent !A$, sehingga menjadi saksi
+bagi $\Gamma \Proves !A$:
 \begin{prooftree}
   \Axiom$!A \fCenter !A$
   \RightLabel{\RightR{\lnot}}
   \UnaryInf$\fCenter !A, \lnot !A$
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$\lnot !A, \Gamma \fCenter$
+  \Deduce$\lnot !A, \Gamma_0 \fCenter$
   \RightLabel{\Cut}
-  \BinaryInf$\Gamma \fCenter !A$
+  \BinaryInf$\Gamma_0 \fCenter !A$
 \end{prooftree}
 \end{proof}
 

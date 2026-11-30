@@ -143,12 +143,26 @@ berhingga\iftag{FOL}{, serta $\Gamma^*$ tetap jenuh}{}. Konstruksikan
 \olref[mod]{defn:termmodel}.\iftag{FOL}{ Perhatikan bahwa
 \olref[mod]{prop:quant-termmodel} tidak bergantung pada fakta bahwa
 $\Gamma^*$ konsisten (atau !!{complete} ataupun jenuh), melainkan hanya
-pada fakta bahwa $\Struct{M(\Gamma^*)}$ tercakup.}{} Pembuktian Lema
+pada fakta bahwa $\Struct{M(\Gamma^*)}$ tercakup.}{}
+\iftag{FOL}{Jika identitas muncul, gunakan konstruksi pemfaktoran
+\olref[ide]{defn:term-model-factor}, dengan $t \approx t'$ jika dan hanya
+jika $\eq[t][t'] \in \Gamma^*$ untuk suku-suku tertutup. Kelengkapan dan
+keterpenuhan berhingga $\Gamma^*$ menjamin refleksivitas, simetri,
+transitivitas, serta kesesuaian dengan fungsi dan predikat: kegagalan
+salah satunya akan menempatkan sejumlah berhingga identitas terkait dan
+negasi konsekuensi semantiknya dalam $\Gamma^*$, yakni suatu himpunan
+bagian berhingga yang tak dapat dipenuhi. Jadi, interpretasi hasil
+pemfaktoran terdefinisi dengan baik. Model ini tercakup oleh suku-suku
+tertutup, dan kasus identitas atomiknya tepat
+$\equivrep{t}{\approx} = \equivrep{t'}{\approx}$ jika dan hanya jika
+$\eq[t][t'] \in \Gamma^*$. Lema kebenaran dalam \olref[ide]{lem:truth}
+lalu menggunakan penggantian berdasarkan keterpenuhan berhingga yang
+sama seperti di bawah.}{} Pembuktian Lema
 Kebenaran (\olref[mod]{lem:truth}) tetap berlaku jika rujukan pada
 \olref[ccs]{prop:ccs} diganti dengan rujukan pada
 \olref{prop:fsat-ccs}\iftag{FOL}{, dan rujukan pada
 \olref[hen]{prop:saturated-instances} diganti dengan rujukan pada
-\olref{prop:fsat-instances}}.
+\olref{prop:fsat-instances}}{}.
 \end{proof}
 
 \tagprob{FOL}

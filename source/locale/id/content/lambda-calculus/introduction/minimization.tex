@@ -19,6 +19,10 @@ Maka $g$ bersifat !!{lambda definable}.
 \end{lem}
 
 \begin{proof}
+Pertama andaikan $f$ total; kasus parsial sebarang dibuktikan pada akhir.
+Pilih representasinya berupa suku tertutup, dengan mengganti setiap variabel
+bebas dengan suku tertutup. Karena setiap masukan numerik tereduksi menjadi
+numeral tertutup, penggantian ini mempertahankan semua nilai yang diperlukan.
 Gagasannya kira-kira sebagai berikut. Jika $x$ diberikan, kita akan
 menggunakan suku lambda titik-tetap $Y$ untuk mendefinisikan fungsi $h_x(n)$
 yang mencari suatu~$y$ mulai dari~$n$; kemudian $g(x)$ hanyalah $h_x(0)$.
@@ -38,12 +42,13 @@ $D(M,N,\bar{1}) \red N$. Dengan menetapkan $x$ untuk sementara, untuk
 !!{lambda define} $h_x$ kita ingin menemukan suatu suku~$H$ (yang bergantung
 pada~$x$) yang memenuhi
 \[
-H(\num{n}) \equiv D(\num{n}, H(S(\num{n})), F(x, \num{n})).
+H(\num{n}) \equiv D(\num{n}, H(\fn{Succ}(\num{n})), F(x, \num{n})).
 \]
-Kita dapat melakukannya dengan menggunakan suku titik-tetap~$Y$. Pertama,
+Gunakan suku titik-tetap Turing~$Y$ dari \olref[fix]{sec}, sehingga
+$YU\red U(YU)$. Pertama,
 misalkan $U$ adalah suku
 \[
-\lambd[h][\lambd[z][D(z,(h(Sz)),F(x,z))]],
+\lambd[h][\lambd[z][D(z,(h(\fn{Succ}(z))),F(x,z))]],
 \]
 kemudian misalkan $H$ adalah suku~$YU$. Perhatikan bahwa satu-satunya variabel
 bebas dalam~$H$ adalah~$x$. Mari kita tunjukkan bahwa $H$ memenuhi persamaan
@@ -56,18 +61,52 @@ H = YU \equiv U(YU) = U(H).
 Khususnya, untuk setiap bilangan asli~$n$, kita mempunyai
 \begin{align*}
 H(\num{n}) & \equiv U(H, \num{n}) \\
-& \red D(\num{n}, H(S(\num{n})), F(x, \num{n})),
+& \red D(\num{n}, H(\fn{Succ}(\num{n})), F(x, \num{n})),
 \end{align*}
 seperti yang diperlukan. Perhatikan bahwa jika numeral $\num{m}$
 disubstitusikan sebagai pengganti~$x$ pada baris terakhir, ekspresi itu
 tereduksi menjadi $\num{n}$ jika $F(\num{m},\num{n})$ tereduksi menjadi
-$\num{0}$, dan tereduksi menjadi $H(S(\num{n}))$ jika
+$\num{0}$, dan tereduksi menjadi $H(\fn{Succ}(\num{n}))$ jika
 $F(\num{m},\num{n})$ tereduksi menjadi numeral lainnya.
 
-Untuk menyelesaikan pembuktian, misalkan $G$ adalah
-$\lambd[x][H(\num 0)]$. Maka $G$ !!{lambda define}s~$g$; dengan kata lain,
-untuk setiap~$m$, $G(\num m)$ tereduksi menjadi~$\overline{g(m)}$ jika $g(m)$
-terdefinisi, dan tidak memiliki bentuk normal dalam kasus lainnya.
+Untuk menyelesaikan kasus masukan total, misalkan $G$ adalah
+$\lambd[x][H(\num 0)]$. Jika pencarian pertama kali berhasil pada $n$,
+sejumlah berhingga langkah pengembangan memberikan $G(\num m)\red\num n$.
+Jika tidak ada calon yang berhasil, reduksi paling kiri terus mengevaluasi
+tes berikutnya dan kembali ke pemanggilan rekursif pada posisi kepala.
+Reduksi itu tidak pernah mencapai bentuk normal. Di sini kita menggunakan
+teorema normalisasi: reduksi paling kiri mencapai bentuk normal-$\beta$
+apabila bentuk normal itu ada.\footnote{Untuk pembuktiannya, lihat Andrew D.
+Ker, \emph{Lambda Calculus and Types} (2009), Teorema 3.2.3, hlm.~35--36.}
+Jadi pencarian yang tidak berhasil tidak memiliki bentuk normal. Sekadar
+menunjukkan suatu barisan reduksi tak hingga tidak cukup.
+
+Sekarang kita dapat menyelesaikan \olref[lrp]{thm:computable-lambda} tanpa
+menggunakan ketertutupan terhadap komposisi parsial sebarang. Misalkan fungsi
+rekursif primitif total $r$ dan $u$ seperti dalam kerangka pembuktiannya, dan
+suku tertutup $R$ dan $U_0$ merepresentasikan keduanya. Dengan variabel segar,
+tetapkan
+\[
+ Q=\lambd[h][\lambd[n][\lambd[\vec x][
+ D(U_0(n),h(\fn{Succ}(n),\vec x),R(\vec x,n))]]],
+ \qquad L=YQ.
+\]
+Maka $\lambd[\vec x][L(\num 0,\vec x)]$ merepresentasikan $f$. Jika tes
+pertama yang berhasil terjadi pada $n$, pencarian memilih $U_0(\num n)$,
+yang tereduksi menjadi numeral bagi $u(n)$. Jika tidak ada tes yang berhasil,
+argumen reduksi paling kiri yang sama menunjukkan bahwa tidak ada bentuk
+normal. Suku yang mendekodekan berada di dalam cabang yang berhasil, sehingga
+tidak dapat menghapus pencarian yang gagal.
+
+Akhirnya, untuk fungsi komponen parsial sebarang yang dapat didefinisikan
+dengan lambda, \olref[cmp]{thm:lambda-computable} menunjukkan bahwa fungsi
+tersebut dapat dihitung secara parsial. Komposisi ketat menghitung setiap
+nilai dalam sebelum menerapkan fungsi luar; rekursi primitif ketat menghitung
+nilai awal dan semua nilai sebelumnya; minimisasi ketat menguji calon secara
+berurutan dan tidak terdefinisi jika suatu tes yang diperlukan tidak
+terdefinisi. Prosedur-prosedur ini dapat dihitung secara parsial, sehingga
+teorema yang baru diselesaikan menyediakan representasi lambdanya. Ini
+membuktikan versi parsial umum dari ketiga lema ketertutupan.
 \end{proof}
 
 \end{document}

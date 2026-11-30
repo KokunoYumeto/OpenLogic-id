@@ -10,24 +10,25 @@
 \olsection{Fungsi yang \usetoken{S}{lambda definable} Tertutup terhadap Rekursi Primitif}
 
 Untuk rekursi primitif, akhirnya kita perlu melakukan pekerjaan yang lebih
-substantif. Kita harus melangkah secara bertahap. Seperti sebelumnya, dengan
-mengandaikan bahwa kita telah mempunyai suku $G$ dan $H$ yang masing-masing
-!!{lambda define} fungsi $g$ dan~$h$, kita ingin memperoleh suku $F$ yang
+substantif. Pertama kita buktikan konstruksi langsung untuk fungsi komponen
+total; kasus parsial umum mengikuti pada akhir \olref[min]{sec}. Kita
+melangkah secara bertahap. Seperti sebelumnya, dengan
+mengandaikan bahwa kita telah mempunyai suku $G'$ dan $H'$ yang masing-masing
+!!{lambda define} fungsi $g$ dan~$h$, kita ingin memperoleh suku $F'$ yang
 !!{lambda define}s fungsi~$f$ yang didefinisikan oleh
 \begin{align*}
 f(0, \vec z) & = g(\vec z) \\
 f(x+1, \vec z) & = h(x, f(x,\vec z), \vec z).
 \end{align*}
-Jadi, secara umum, jika diberikan suku lambda $G'$ dan~$H'$, cukup ditemukan
-suatu suku~$F$ sedemikian sehingga
+Jika diberikan suku lambda $G'$ dan~$H'$, kita mencari
+suatu suku~$F'$ sedemikian sehingga
 \begin{align*}
-F(\num{0}, \vec z) & \equiv G(\vec z) \\
-F(\overline{n+1}, \vec z) & \equiv H(\num{n}, F(\num{n}, \vec z), \vec z)
+F'(\num{0}, \vec z) & \equiv G'(\vec z) \\
+F'(\overline{n+1}, \vec z) & \equiv H'(\num{n}, F'(\num{n}, \vec z), \vec z).
 \end{align*}
-untuk setiap bilangan asli~$n$; fakta bahwa $G'$ dan~$H'$ !!{lambda define}
-$g$ dan~$h$ berarti bahwa setiap kali kita memasukkan numeral
-$\num{\vec m}$ sebagai pengganti $\vec z$, $F(\num{n+1}, \num{\vec m})$
-akan ternormalisasi ke jawaban yang benar.
+Untuk $g$ dan $h$ total, induksi pada $n$ menunjukkan bahwa substitusi
+numeral $\num{\vec m}$ sebagai pengganti $\vec z$ membuat
+$F'(\num{n},\num{\vec m})$ ternormalisasi ke jawaban yang benar.
 
 Untuk tujuan tersebut, cukup ditemukan suatu suku~$F$ yang memenuhi
 \begin{align*}
@@ -37,7 +38,7 @@ F(\overline {n+1}) & \equiv H(\num{n},F(\num{n}))
 G & = \lambd[\vec z][G'(\vec z)] \text{ dan}\\
 H(u,v) & = \lambd[\vec z][H'(u,v(\vec z),\vec z)].
 \end{align*}
-Dengan kata lain, melalui kiat lambda kita tidak perlu lagi menangani parameter
+Tetapkan $F'(u,\vec z)=F(u)(\vec z)$. Dengan kata lain, melalui kiat lambda kita tidak perlu lagi menangani parameter
 tambahan $\vec z$ secara terpisah---parameter itu terserap ke dalam notasi
 lambda.
 
@@ -77,8 +78,11 @@ Fungsi-fungsi yang !!{lambda definable} tertutup terhadap rekursi primitif.
 \end{lem}
 
 \begin{proof}
-Kita perlu menunjukkan bahwa, jika diberikan sebarang suku $G$ dan $H$, kita
-dapat menemukan suatu suku $F$ sedemikian sehingga
+Untuk fungsi komponen total yang sedang dibahas, cukup dibangun iterator
+berikut. Persamaannya berlaku untuk sebarang suku $G$ dan $H$, tetapi
+persamaan itu sendiri tidak memastikan ketakterdefinisian yang ketat: suatu
+langkah yang mengabaikan nilai sebelumnya dapat menghapus nilai awal yang
+tidak terdefinisi. Kita dapat menemukan suatu suku $F$ sedemikian sehingga
 \begin{align*}
 F(\num{0}) & \equiv G \\
 F(\num{n+1}) & \equiv H(\num{n}, F(\num{n}))
@@ -97,7 +101,7 @@ lambda~$T$ yang menjalankan transisi satu-langkah ini.
 
 Perinciannya sebagai berikut. Definisikan $T(u)$ dengan
 \[
-T(u) = \tuple{S((u)_0), H((u)_0,(u)_1)}.
+T(u) = \tuple{\fn{Succ}((u)_0), H((u)_0,(u)_1)}.
 \]
 Sekarang mudah diperiksa bahwa untuk setiap bilangan~$n$,
 \[
@@ -129,7 +133,7 @@ F(\num{n+1}) & \red (\num{n+1}(T, \tuple{\num 0, G}))_1 \\
 & \equiv (\tuple{\num{n+1}, H(\num{n}, F(\num{n}))})_1 \\
 & \equiv H(\num{n}, F(\num{n})).
 \end{align*}
-Di sini kita telah menggunakan hipotesis induksi pada baris kedua dari bawah.
+Di sini kita telah menggunakan hipotesis induksi pada peralihan ke baris ketiga.
 Untuk klausa pertama, kita mempunyai
 \begin{align*}
 \num{n+1} (T, \tuple{\num 0, G}) &

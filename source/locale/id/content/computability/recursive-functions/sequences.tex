@@ -116,6 +116,15 @@ singkatan bagi
 Perhatikan bahwa jika $s$ mempunyai panjang~$k$, elemen-elemen $s$ ialah
 $(s)_0$, \dots,~$(s)_{k-1}$.
 
+Tidak setiap bilangan asli merupakan kode barisan. Predikat rekursif primitif
+$\fn{Seq}(s)$ mengujinya:
+\[
+\fn{Seq}(s) \defiff s=0 \lor s=\prod_{i<\len{s}} p_i^{(s)_i+1}.
+\]
+Hasil kali kosong ialah $1$, sehingga kedua kode barisan kosong tercakup.
+Persamaan ini menyingkirkan faktor prima tambahan dan celah dalam barisan
+awal bilangan prima.
+
 \begin{prop}
 Fungsi $\fn{concat}(s,t)$, yang menggabungkan dua barisan, bersifat rekursif
 primitif.
@@ -160,13 +169,14 @@ fungsi-fungsi baru menggunakan pencarian berbatas. Sebagai contoh, kita dapat
 mendefinisikan $\fn{concat}$ menggunakan pencarian berbatas. Kita hanya perlu
 menuliskan \emph{spesifikasi} rekursif primitif bagi objek (bilangan yang
 mengodekan barisan gabungan) yang kita cari, serta batas sejauh mana kita
-harus mencari. Rumus berikut berfungsi:
+harus mencari. Jika $\len{t}=0$, tetapkan $\fn{concat}(s,t)=s$. Untuk $\len{t}>0$, rumus berikut berfungsi:
 \begin{align*}
   \fn{concat}(s,t) = {} & \bmin{v < \fn{sequenceBound}(s+t,\len{s} +
     \len{t})}{} \\
   & \quad(\len{v} = \len{s} + \len{t} \land {}\\
-    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i) \land {} \\
-      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})}.
+    & \qquad \bforall{i < \len{v}}{(p_i \mid v)} \land {} \\
+    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i)} \land {} \\
+      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)}).
 \end{align*}
 
 \begin{prob}
@@ -189,7 +199,7 @@ dengan sifat
 \begin{prop}
   \ollabel{prop:subseq}
   Fungsi $\fn{subseq}(s,i,n)$, yang mengembalikan subbarisan dari~$s$ dengan
-  panjang~$n$ yang dimulai pada elemen ke-$i$, bersifat rekursif primitif.
+  panjang~$n$ yang dimulai pada elemen ke-$i$ ketika $i+n\leq\len{s}$, dan mengembalikan $0$ jika tidak, bersifat rekursif primitif.
 \end{prop}
 
 \begin{proof}

@@ -1,4 +1,4 @@
-% Part: applied-modal-logics
+% Part: applied-modal-logic
 % Chapter: temporal-logic
 % Section: possible-histories
 
@@ -42,13 +42,17 @@ merepresentasikan perubahan pengetahuan agen dari waktu ke waktu.
   $t\in V(p)$, kita mengatakan bahwa $p$ \emph{benar pada}~$t$.
 \end{defn}
 
+Untuk semantik berikut, andaikan bahwa tidak ada riwayat dalam~$C$
+yang memuat keadaan yang sama lebih dari sekali.
+
 Satu perubahan yang relevan ialah bahwa ketika kita mengevaluasi kebenaran
 !!a{formula} pada titik waktu~$t$ dalam model~$\mModel M$, kita melakukannya
 relatif terhadap suatu riwayat~$\sigma$ yang memuat $t$ sebagai keadaan.
-Namun, kita tidak perlu mengubah semantik !!{propositional variable}s atau
-konektif fungsional-kebenaran. Semuanya tetap persis seperti dalam
-\olref[sem]{defn:tmodels}, sebab tidak satu pun di antaranya mengacu
-pada~$\sigma$. Akan tetapi, sekarang kita mendefinisikan ulang operator masa
+Namun, kita tidak perlu mengubah semantik !!{propositional variable}s,
+yang tetap tidak bergantung pada~$\sigma$. Klausa fungsional-kebenaran
+dalam \olref[sem]{defn:tmodels} mempertahankan fungsi kebenaran yang
+sama, dengan setiap subformula dievaluasi pada pasangan~$t, \sigma$
+yang sama. Akan tetapi, sekarang kita mendefinisikan ulang operator masa
 depan~$\Ftemp$ dan menambahkan operator~$\Diamond$ berkenaan dengan
 riwayat-riwayat tersebut.
 
@@ -69,7 +73,8 @@ riwayat-riwayat tersebut.
 Operator temporal dan modal lainnya dapat didefinisikan dengan cara serupa.
 Namun, sekarang kita dapat merepresentasikan pernyataan yang menggabungkan
 kala dan modalitas. Sebagai contoh, kita dapat menyimbolkan ``$p$ tidak akan
-terjadi, tetapi mungkin saja terjadi'' dengan formula
+terjadi pada riwayat ini, tetapi dapat terjadi pada riwayat mungkin
+lainnya'' dengan formula
 $\lnot\Ftemp p\land\Diamond\Ftemp p$. Formula ini berlaku pada suatu titik
 dan riwayat tempat $p$ tidak menjadi benar pada keadaan penerus, tetapi
 terdapat riwayat alternatif tempat $p$ akan menjadi benar.

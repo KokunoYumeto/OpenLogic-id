@@ -28,7 +28,7 @@ rekursif primitif), dan setiap himpunan yang dapat ditulis dalam bentuk di
 atas bersifat c.e.
 
 Pernyataan bahwa teori itu merupakan himpunan c.e. lengkap ekuivalen dengan
-pernyataan bahwa $K \leq_m Q$, dengan $K = \Setabs{x}{!A_x(x) \downarrow}$.
+pernyataan bahwa $K \leq_m Q$, dengan $K = \Setabs{x}{\cfind{x}(x) \fdefined}$.
 Jadi, mari kita tunjukkan bahwa $K$ tereduksi ke~$\Th{Q}$. Karena predikat
 Kleene~$T(e,x,s)$ bersifat rekursif primitif, predikat itu dapat
 direpresentasikan dalam~$\Th{Q}$, misalnya oleh~$!A_T$. Maka untuk setiap~$x$,
@@ -45,11 +45,15 @@ maka sesungguhnya, untuk suatu bilangan asli~$n$, formula $!A_T(\num x,
 akan membuktikan $\lnot !A_T(\num x, \num x, \num n)$, sebab $!A_T$
 merepresentasikan~$T$. Namun, dengan demikian $\Th{Q}$ membuktikan suatu
 formula yang salah, dan ini merupakan kontradiksi. Jadi $T(x,x,n)$ harus
-benar, yang mengimplikasikan $!A_x(x) \downarrow$.
+benar, yang mengimplikasikan $\cfind{x}(x) \fdefined$.
 
 Ringkasnya, untuk setiap~$x$, $x$ berada dalam~$K$ jika dan hanya jika
-$\Th{Q}$ membuktikan $\lexists[s][T(\num x,\num x,s)]$. Jadi fungsi~$f$
-yang memetakan~$x$ ke (kode) kalimat $\lexists[s][T(\num x,
+$\Th{Q}$ membuktikan
+\[
+\lexists[s][!A_T(\num x,\num x,s)].
+\]
+Jadi fungsi~$f$
+yang memetakan~$x$ ke (kode) kalimat $\lexists[s][!A_T(\num x,
   \num x, s)]$ merupakan reduksi dari~$K$ ke~$\Th{Q}$.
 \end{proof}
 

@@ -15,6 +15,23 @@
 
 \olsection{Sifat-Sifat \usetoken{S}{derivability}}
 
+\begin{editorial}
+Bagian ini menggunakan penyajian aksioma klasik yang terpisah. Ax0
+terdiri atas semua instans tautologi proposisional. Ax1 terdiri atas
+$\lforall[x][!A] \lif \Subst{!A}{t}{x}$, dengan $t$ !!{free for} $x$;
+Ax2 adalah $\lforall[x][(!A \lif !B)] \lif (\lforall[x][!A] \lif \lforall[x][!B])$;
+dan Ax3 adalah $!A \lif \lforall[x][!A]$ apabila $x$ tidak bebas dalam
+$!A$. Semua penutupan universal berhingga dari aksioma-aksioma ini juga
+merupakan aksioma. Jika kuantor eksistensial primitif, sertakan pula
+semua penutupan universal berhingga dari
+$\lexists[x][!A] \liff \lnot\lforall[x][\lnot !A]$. Satu-satunya aturan
+inferensi adalah modus ponens. Di sini $\mathsf{Thm}_\Gamma$ adalah
+himpunan yang diperoleh dari aksioma-aksioma dan $\Gamma$ melalui aturan
+itu, sehingga setiap !!{derivation} hanya menggunakan sejumlah berhingga
+premis. Nama Ax0--Ax3 dan pembuktian-pembuktian berikut mengacu pada
+penyajian ini, bukan pada aturan kuantor dalam \olref[qua]{sec}.
+\end{editorial}
+
 \begin{prop}[Monotonisitas] Jika $\Gamma \subseteq \Delta$ dan
 $\Gamma \Proves !A$, maka $\Delta \Proves !A$ juga.
 \end{prop}
@@ -28,7 +45,7 @@ $\Gamma_0 \Proves !A$ juga menunjukkan $\Delta \Proves !A$.
 jika $\Gamma\cup \{\lnot!A \}$ tak konsisten.
 \end{prop}
 
-\begin{prop} \begin{enumerate}
+\begin{prop}\ollabel{prop:provability-properties} \begin{enumerate}
 \item \ollabel{prop:provability-contr} Jika $\Gamma \Proves !A$ dan
 $\Gamma \cup \{ !A\} \Proves \lfalse$, maka $\Gamma$ tak konsisten.
 
@@ -137,7 +154,8 @@ $\Gamma \Proves !B$.}}
 
 % prop:provability-mp
 \tagitem{defIf}{}{ \iftag{probIf}{Latihan.}{
-Andaikan $\Gamma_0 \Proves !A$ dan $\Gamma_1 \Proves !A \lif !B$.
+Pilih himpunan bagian berhingga $\Gamma_0,\Gamma_1 \subseteq \Gamma$
+sedemikian sehingga $\Gamma_0 \Proves !A$ dan $\Gamma_1 \Proves !A \lif !B$.
 
 \begin{derivation}
 1. & $\Gamma_0 \Proves !A$ & hip. \\
@@ -170,7 +188,7 @@ Pembuktian untuk $\Gamma \Proves !B$ serupa:
 \end{proof}
 
 \begin{probtag}{probOr,probAnd,probIf} Lengkapi pembuktian
-\olref[fol][axd][prv]{prop:provability}.
+\olref[fol][axd][prv]{prop:provability-properties}.
 \end{probtag}
 
 \begin{thm}[Generalisasi] \ollabel{thm:Generalization} Jika
@@ -264,7 +282,7 @@ dalam $!A$, maka $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 Dari hipotesis, $y$ !!{free for} $c$ dalam $!A$ dan $x$ tidak bebas dalam
 $!A$; jadi, menurut \olref{lem:free-for} sebelumnya, $y$ !!{free for} $x$
 dalam $\Subst{!A}{x}{c}$. Akibatnya,
-$\lforall[x][\Subst{!A}{x}{c} \lif \Subst{!A}{x}{c} \Subst{}{y}{x}]$
+$\lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{x}{c} \Subst{}{y}{x}$
 merupakan aksioma (\textbf{Ax1}). Karena $x$ tidak bebas dalam $!A$, kita
 mempunyai
 $\Subst{!A}{x}{c} \Subst{}{y}{x} = \Subst{!A}{y}{c}$, sehingga

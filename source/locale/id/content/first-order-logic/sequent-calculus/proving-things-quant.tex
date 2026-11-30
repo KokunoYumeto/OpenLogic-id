@@ -22,7 +22,7 @@ eigen (aturan-aturan tersebut akan berada lebih bawah dalam pembuktian
 akhir). Sebaiknya kita juga melihat beberapa langkah ke depan dan mencoba
 menebak bentuk sekuen awalnya. Dalam kasus kita, bentuknya harus menyerupai
 $!A(a) \Sequent !A(a)$. Artinya, ketika ``membalik'' aturan kuantor, kita
-harus memilih suku yang sama---yang akan kita sebut $a$---untuk aturan
+harus memilih suku yang sama---konstanta $a$ yang dipilih tidak muncul dalam $!A(x)$---untuk aturan
 $\lforall$ maupun $\lexists$. Jika kita memilih suku yang berbeda untuk
 setiap aturan, kita akan berakhir dengan bentuk seperti $!A(a) \Sequent
 !A(b)$, yang tentu saja tidak dapat diturunkan.
@@ -103,7 +103,7 @@ Berikan !!{derivation}s untuk sekuen-sekuen berikut:
 \item $(\lforall[x][!A(x)] \lif !B) \Sequent \lexists[y][(!A(y) \lif !B)]$.
 \item $\Sequent \lexists[x][(!A(x) \lif \lforall[y][!A(y)])]$.
 \end{enumerate}
-(Semua sekuen ini memerlukan aturan~$\RightR{\Contraction}$.)
+(Aturan~$\RightR{\Contraction}$ berguna untuk sekuen-sekuen ini.)
 \end{prob}
 
 \end{document}

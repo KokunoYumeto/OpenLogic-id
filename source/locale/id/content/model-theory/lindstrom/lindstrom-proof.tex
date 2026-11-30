@@ -1,4 +1,4 @@
-% Bagian: first-order-logic
+% Bagian: model-theory
 % Bab: lindstrom
 % Subbagian: lindstrom-proof
 
@@ -17,7 +17,7 @@ terdapat $n \in \Nat$ sedemikian sehingga bagi sembarang dua !!{structure}
 $\Struct{M}$ dan~$\Struct{N}$, jika $\Struct{M} \elemequiv[n] \Struct{N}$
 dan $\Struct{M} \models_L !E$, maka $\Struct{N} \models_L !E$. Maka $!E$
 ekuivalen dengan !!a{sentence} orde pertama; yaitu, terdapat !!a{sentence}
-orde pertama $!D$ sedemikian sehingga $\Mod(L){!E} = \Mod(L){!D}$.
+orde pertama $!D$ sedemikian sehingga $\Mod(L){!E} = \Mod(F){!D}$.
 \end{lem}
 
 \begin{proof}
@@ -36,7 +36,7 @@ $!D = \textstyle\bigvee \Setabs{!D_{\Struct{M}}}{\Struct{M} \models_L !E}$,
 dengan hanya satu wakil dipertahankan dari setiap kelas ekuivalensi logis
 yang muncul dalam himpunan pada ruas kanan; jadi disjungsi ini juga berhingga.
 
-Kesimpulan $\Mod(L){!E} = \Mod(L){!D}$ kini langsung diperoleh. Memang, jika
+Kesimpulan $\Mod(L){!E} = \Mod(F){!D}$ kini langsung diperoleh. Memang, jika
 $\Struct{N} \models !D$, maka untuk suatu $\Struct{M} \models_L !E$ kita
 mempunyai $\Struct{N} \models !D_{\Struct{M}}$, sehingga $\Struct{N}
 \models_L !E$ menurut hipotesis lemma. Sebaliknya, jika $\Struct{N}
@@ -81,11 +81,15 @@ $\Struct{M}_n$ sebagai substruktur. Seperti dalam bukti
 $\Struct{M}$ dengan !!{domain} $\Domain{M} \cup \Domain{M}^{<\omega}$ dalam
 !!{language} diperluas yang memuat predikat-predikat konkatenasi $P$ dan~$Q$.
 
-Dengan cara yang sama, definisikan $\Struct{N}_n$, $\Struct{N}$, dan
-$\Struct{N^*}$. Sekarang, biarkan $\Struct{U}$ menjadi !!{structure} yang
+Dengan cara yang sama, menggunakan barisan bagian berpasangan yang sama, definisikan $\Struct{N}_n$, $\Struct{N}$, dan
+$\Struct{N^*}$. Seperti dalam bukti sebelumnya, gunakan salinan bertanda
+yang saling asing untuk jenis unsur, barisan, dan indeks; komponen adalah
+substruktur dari reduk ke bahasa yang bersesuaian, dengan nama-nama
+dikembalikan saat dibandingkan. Sekarang, biarkan $\Struct{U}$ menjadi !!{structure} yang
 !!{domain}nya mencakup !!{domain}s dari $\Struct{M^*}$ dan $\Struct{N^*}$,
 serta bilangan-bilangan asli~$\Nat$ bersama urutan alaminya~$\le$, dalam
-!!{language} dengan predikat-predikat tambahan yang merepresentasikan
+!!{language} yang dibentuk dari dua salinan $\Lang{L}$ yang saling asing
+dan dinamai ulang pada kedua sisi, dengan predikat-predikat tambahan yang merepresentasikan
 !!{domain}s $\Domain{M}$, $\Domain{N}$, $\Domain{M}^{<\omega}$, dan
 $\Domain{N}^{<\omega}$, serta predikat-predikat yang menyandikan domain dari
 $\Struct{M}_n$ dan $\Struct{N}_n$ dalam arti bahwa:
@@ -95,27 +99,33 @@ $\Struct{M}_n$ dan $\Struct{N}_n$ dalam arti bahwa:
   \Domain{M}^{<\omega}_n & = \Setabs{a \in \Domain{M}^{<\omega}}{R(a,n)}; &
   \Domain{N}^{<\omega}_n & = \Setabs{a \in \Domain{N}^{<\omega}}{S(a,n)}.
 \end{align*}
-!!{structure}~$\Struct{U}$ juga mempunyai relasi terner $J$ sedemikian
-sehingga $J(n, \mathbf{a}, \mathbf{b})$ berlaku jika dan hanya jika
-$I_n(\mathbf{a}, \mathbf{b})$.
+!!{structure}~$\Struct{U}$ juga mempunyai relasi $4$ tempat $J$ sedemikian
+sehingga $J(m, n, \mathbf{a}, \mathbf{b})$ berlaku jika dan hanya jika
+$\mathbf{a}$ dan $\mathbf{b}$ merupakan barisan unsur dari $\Domain{M_m}$
+dan $\Domain{N_m}$, berturut-turut, dan $I_n(\mathbf{a}, \mathbf{b})$
+berlaku untuk $\Struct{M}_m$ dan $\Struct{N}_m$.
 
 Sekarang terdapat !!a{sentence}~$!D$ dalam !!{language}~$\Lang{L}$ yang
 diperluas dengan $R$, $S$, $J$, dan seterusnya, yang menyatakan bahwa $\le$
 merupakan urutan linear diskret dengan unsur pertama tetapi tanpa unsur
-terakhir, bahwa $\Struct{M}_n \models_L !E$ dan $\Struct{N}_n \not\models_L !E$,
-serta bahwa bagi setiap $n$ dalam urutan tersebut, $J(n, \mathbf{a},
-\mathbf{b})$ berlaku jika dan hanya jika $I_n(\mathbf{a}, \mathbf{b})$.
+terakhir, dengan $J(m,m,\emptyseq,\emptyseq)$ untuk setiap indeks~$m$,
+serta bahwa $\Struct{M}_n \models_L !E$ dan $\Struct{N}_n \not\models_L !E$.
+Bagi setiap $n$ dalam urutan itu dan setiap $m$,
+$J(m,n,\mathbf{a},\mathbf{b})$ menyandikan klausa pada peringkat pertama dan
+peringkat penerus untuk pasangan tetap $\Struct{M}_m$ dan~$\Struct{N}_m$.
+Syaratkan agar tupel-tupelnya memenuhi !!{formula}s atomik yang sama dalam
+pasangan itu pada setiap peringkat.
 
 Dengan menggunakan Sifat Kekompakan, kita dapat menemukan model
 $\Struct{U^*}$ dari $!D$ yang urutannya memuat suatu unsur nonstandar~$n^*$.
-Secara khusus, $\Struct{U^*}$ memuat sub!!{structure}s
+Secara khusus, $\Struct{U^*}$ memuat reduk komponen
 $\Struct{M_{n^*}}$ dan
 $\Struct{N_{n^*}}$ sedemikian sehingga $\Struct{M_{n^*}} \models_L !E$ dan
 $\Struct{N_{n^*}} \not\models_L !E$. Namun, sekarang kita dapat mendefinisikan
 suatu himpunan $\mathcal{I}$ yang terdiri atas pasangan tupel-$k$ dari
 $\Domain{M_{n^*}}$ dan $\Domain{N_{n^*}}$ dengan menetapkan
 $\tuple{\mathbf{a}, \mathbf{b}} \in \mathcal{I}$ jika dan hanya jika
-$J(n^*-k, \mathbf{a}, \mathbf{b})$, dengan $k$ panjang $\mathbf{a}$ dan
+$J(n^*, n^*-k, \mathbf{a}, \mathbf{b})$, dengan $k$ panjang $\mathbf{a}$ dan
 $\mathbf{b}$. Karena $n^*$ nonstandar, bagi setiap $k$ standar kita mempunyai
 $n^* - k > 0$, dan himpunan $\mathcal{I}$ menjadi saksi bahwa
 $\Struct{M_{n^*}} \simeq_p \Struct{N_{n^*}}$. Akan tetapi, menurut

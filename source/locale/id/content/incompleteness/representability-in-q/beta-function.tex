@@ -54,14 +54,14 @@ memiliki pembagi bersama lain.
 \end{defn}
 
 \begin{defn}
-Bilangan asli $a$ dan $b$ disebut \emph{kongruen modulo~$c$},
+Untuk $c>0$, bilangan asli $a$ dan $b$ disebut \emph{kongruen modulo~$c$},
 $a \equiv b \mod c$, jika dan hanya jika $c \mid (a-b)$, yakni $a$ dan $b$
 memiliki sisa yang sama ketika dibagi dengan~$c$.
 \end{defn}
 
 Berikut Teorema Sunzi:
 \begin{thm}
-Andaikan $x_0$, \dots,~$x_n$ relatif prima sepasang-sepasang. Misalkan
+Andaikan $x_0$, \dots,~$x_n$ positif dan relatif prima sepasang-sepasang. Misalkan
 $y_0$, \dots,~$y_n$ sebarang bilangan. Maka terdapat bilangan $z$ sedemikian
 sehingga
 \begin{align*}
@@ -144,7 +144,7 @@ L(z) & = \bmin{y \leq z}{\bexists{x \leq z}{z = J(x,y)}};
 % \bforall{y \leq x}{(y \mid x \lif y = 1 \lor y = x)}.
 % \]
 \item fungsi $\fn{rem}(x,y)$ yang mengembalikan sisa ketika $y$ dibagi
-  dengan~$x$.
+  dengan~$x>0$, dan bernilai $\fn{rem}(0,y)=0$.
 \end{enumerate}
 Sekarang definisikan
 \begin{align*}

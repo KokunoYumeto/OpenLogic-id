@@ -21,14 +21,18 @@ untuk sebarang suku tertutup~$t$.
 \end{defn}
 
 \begin{defn}[Aturan untuk kuantor]
+\begin{enumerate}
 \item Jika $!B \lif !A(a)$ sudah muncul dalam !!{derivation} dan $a$
-  tidak muncul dalam~$\Gamma$, $!B$, ataupun~$!A(x)$, maka $!B \lif
+  adalah konstanta yang tidak muncul dalam~$\Gamma$, $!B$, ataupun~$!A(x)$, maka $!B \lif
   \lforall[x][!A(x)]$ merupakan langkah inferensi yang benar.
 \item Jika $!A(a) \lif !B$ sudah muncul dalam !!{derivation} dan $a$
-  tidak muncul dalam~$\Gamma$, $!B$, ataupun~$!A(x)$, maka
+  adalah konstanta yang tidak muncul dalam~$\Gamma$, $!B$, ataupun~$!A(x)$, maka
   $\lexists[x][!A(x)] \lif !B$ merupakan langkah inferensi yang benar.
+\end{enumerate}
 \end{defn}
 
 Kita menyingkat masing-masing aturan ini dengan ``\QR.''
+
+Di sini $\Gamma$ adalah himpunan premis berhingga yang dipilih untuk menjadi saksi keterderivasian.
 
 \end{document}

@@ -67,7 +67,7 @@ $\sigma.n$ sudah digunakan pada cabang tersebut.
 
 \begin{prop}\ollabel{prop:complete-tableau}
   Setiap $\Gamma$ berhingga mempunyai !!a{tableau} yang setiap cabangnya
-  lengkap.
+  tertutup atau lengkap.
 \end{prop}
 
 \begin{proof}
@@ -83,8 +83,14 @@ $\sigma.n$ sudah digunakan pada cabang tersebut.
   cabang itu juga berhingga, prosedur ini akhirnya menghasilkan (mungkin
   banyak) cabang yang memperluas cabang semula. Terapkan prosedur tersebut
   pada masing-masing cabang dan ulangi. Berdasarkan konstruksi, setiap cabang
-  lengkap.
+  yang tetap terbuka adalah lengkap.
 \end{proof}
+
+Seperti dalam \olref[rul]{sec}, semua asumsi awal mempunyai prefiks $1$.
+Untuk sebarang himpunan $\Gamma$ dari asumsi demikian, tableau tertutup
+berarti tableau berhingga yang tertutup dari suatu himpunan bagian
+berhingga dari $\Gamma$; syarat prefiks baru diperiksa pada cabang
+berhingga yang benar-benar digunakan.
 
 \begin{thm}[Kelengkapan]
   \ollabel{thm:tableau-completeness}
@@ -93,10 +99,12 @@ $\sigma.n$ sudah digunakan pada cabang tersebut.
 \end{thm}
 
 \begin{proof}
-Menurut proposisi tersebut, $\Gamma$ mempunyai !!a{tableau} yang setiap
-cabangnya lengkap. Karena himpunan tersebut tidak mempunyai !!{tableau}
-tertutup, himpunan itu mempunyai !!a{tableau} dengan sekurang-kurangnya satu
-cabang yang terbuka dan lengkap. Misalkan $\Delta$ adalah himpunan
+Mula-mula andaikan $\Gamma$ berhingga. Jika himpunan itu kosong,
+sebarang model berdunia tunggal, dengan interpretasi prefiks kosong,
+memenuhinya. Jika tidak, menurut proposisi tersebut, $\Gamma$ mempunyai
+!!a{tableau} yang setiap cabangnya tertutup atau lengkap. Karena tidak
+ada !!{tableau} tertutup, sekurang-kurangnya satu cabangnya terbuka
+dan lengkap. Misalkan $\Delta$ adalah himpunan
 !!{formula} berprefiks pada cabang
 itu, dan $P(\Delta)$ adalah himpunan prefiks yang muncul di dalamnya.
 
@@ -222,6 +230,15 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
 \end{enumerate}
 Karena $\Gamma \subseteq \Delta$, berlaku $\mSat{M(\Delta)}{\Gamma}$.
+Untuk sebarang $\Gamma$, setiap himpunan bagiannya yang berhingga dapat
+dipenuhi menurut kasus berhingga. Ganti setiap formula awal bertanda
+benar dengan formulanya dan setiap formula bertanda salah dengan
+negasinya. Teori biasa yang dihasilkan konsisten terhadap $\Log{K}$
+menurut kesahihan dan definisi keterderivasian dengan berhingga banyak
+premis. Menurut \olref[com][lin]{thm:lindenbaum} dan
+\olref[com][tru]{prop:truthlemma}, teori itu dipenuhi pada suatu dunia
+kanonis; menafsirkan prefiks awal bersama $1$ sebagai dunia tersebut
+memenuhi seluruh $\Gamma$.
 \end{proof}
 
 \begin{prob}

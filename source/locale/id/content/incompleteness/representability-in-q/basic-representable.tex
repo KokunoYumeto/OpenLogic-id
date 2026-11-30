@@ -116,16 +116,16 @@ induksi, induksi itu dilakukan \emph{di luar} $\Th{Q}$.
 Jika $n = m$, maka $\num{n}$ dan $\num{m}$ merupakan suku yang sama, dan
 $\Char{=}(n, m) = 1$. Namun, $\Th{Q} \Proves
 (\eq[\num{n}][\num{m}] \land \eq[\num{1}][\num{1}])$, sehingga teori itu
-membuktikan $!A_=(\num{n}, \num{m}, \num{1})$. Jika $n \neq m$, maka
+membuktikan $!A_{\Char{=}}(\num{n}, \num{m}, \num{1})$. Jika $n \neq m$, maka
 $\Char=(n, m) = 0$. Menurut \olref{lem:q-proves-neq},
 $\Th{Q} \Proves \eq/[\num{n}][\num{m}]$ dan dengan demikian juga
 $(\eq/[\num{n}][\num{m}] \land \Obj 0 = \Obj 0)$. Jadi,
-$\Th{Q} \Proves !A_=(\num{n}, \num{m}, \num{0})$.
+$\Th{Q} \Proves !A_{\Char{=}}(\num{n}, \num{m}, \num{0})$.
 
 Untuk bagian kedua, kita juga mempunyai dua kasus. Jika $n = m$, kita harus
-menunjukkan bahwa $\Th{Q} \Proves \lforall[y][(!A_=(\num{n}, \num{m}, y)
+menunjukkan bahwa $\Th{Q} \Proves \lforall[y][(!A_{\Char{=}}(\num{n}, \num{m}, y)
   \lif \eq[y][\num{1}])]$. Dengan berargumen secara informal, andaikan
-$!A_=(\num{n}, \num{m}, y)$, yakni
+$!A_{\Char{=}}(\num{n}, \num{m}, y)$, yakni
 \[
 (\eq[\num{n}][\num{n}] \land \eq[y][\num{1}]) \lor
 (\eq/[\num{n}][\num{n}] \land \eq[y][\num{0}])
@@ -134,7 +134,7 @@ Disjungsi kiri menyiratkan $\eq[y][\num{1}]$ berdasarkan logika; disjungsi
 kanan bertentangan dengan $\eq[\num{n}][\num{n}]$, yang dapat dibuktikan
 berdasarkan logika.
 
-Sebaliknya, andaikan $n \neq m$. Maka $!A_=(\num{n}, \num{m}, y)$ ialah
+Sebaliknya, andaikan $n \neq m$. Maka $!A_{\Char{=}}(\num{n}, \num{m}, y)$ ialah
 \[
 (\eq[\num{n}][\num{m}] \land \eq[y][\num{1}]) \lor
 (\eq/[\num{n}][\num{m}] \land \eq[y][\num{0}])

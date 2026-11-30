@@ -30,7 +30,13 @@ $\Gamma_1 =\{!C_1, \dots, !C_m\} \subseteq \Gamma$ sedemikian sehingga
     \{\sFmla{\True}{!A}, &
     \sFmla{\True}{!C_1}, \dots, \sFmla{\True}{!C_m}\}
   \end{align*}
-  memiliki !!{tableau} tertutup. Dengan menggunakan aturan \Cut{} pada
+  memiliki !!{tableau} tertutup.
+\iftag{FOL}{Sebelum menempelkan salah satu tableau, ganti secara seragam
+konstanta eigennya dengan konstanta baru yang tidak muncul dalam gabungan
+asumsi maupun formula potong. Asumsi-asumsi awal tidak memuat konstanta
+eigen tersebut, sehingga tetap; semua penerapan aturan dan penutupan
+cabang terpelihara.}{}
+  Dengan menggunakan aturan \Cut{} pada
   $!A$, kita dapat menggabungkannya menjadi satu !!{tableau} tertutup
   yang menunjukkan bahwa $\Gamma_0 \cup \Gamma_1$ tak konsisten. Karena
   $\Gamma_0 \subseteq \Gamma$ dan $\Gamma_1 \subseteq \Gamma$, maka
@@ -58,21 +64,16 @@ menjadi !!{tableau} tertutup untuk
 \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}.
 \]
 
-Sebaliknya, jika terdapat !!{tableau} tertutup untuk himpunan kedua,
-kita dapat mengubahnya menjadi !!{tableau} tertutup untuk himpunan
-pertama dengan menghapus setiap formula yang dihasilkan dari penerapan
-\TRule{\True}{\lnot} pada asumsi pertama
-$\sFmla{\True}{\lnot !A}$ beserta asumsi tersebut, lalu menambahkan
-asumsi $\sFmla{\False}{!A}$. Jika sebelumnya suatu cabang tertutup karena
-memuat kesimpulan penerapan \TRule{\True}{\lnot} pada
-$\sFmla{\True}{\lnot !A}$, yakni $\sFmla{\False}{!A}$, cabang yang
-bersesuaian dalam !!{tableau} baru juga tertutup. Jika suatu cabang dalam
-tableau lama tertutup karena memuat asumsi
-$\sFmla{\True}{\lnot !A}$ serta $\sFmla{\False}{\lnot !A}$, kita dapat
-mengubahnya menjadi cabang tertutup dengan menerapkan
-$\TRule{\False}{\lnot}$ pada $\sFmla{\False}{\lnot !A}$ untuk memperoleh
-$\sFmla{\True}{!A}$. Cabang tersebut tertutup karena kita telah
-menambahkan $\sFmla{\False}{!A}$ sebagai asumsi.
+Sebaliknya, andaikan terdapat !!{tableau} tertutup untuk himpunan kedua.
+Mulailah dengan asumsi-asumsi pertama dan terapkan \Cut{} pada $\lnot !A$.
+Pada cabang yang memuat $\sFmla{\True}{\lnot !A}$, semua asumsi tableau
+tertutup tersebut tersedia; tempelkan bagiannya di bawah asumsi-asumsi
+itu, dengan mempertahankan semua !!{signed formula}s dan penerapan
+aturannya. Setiap cabang yang dihasilkan tertutup. Pada cabang yang
+memuat $\sFmla{\False}{\lnot !A}$, terapkan $\TRule{\False}{\lnot}$
+untuk memperoleh $\sFmla{\True}{!A}$. Cabang ini tertutup terhadap asumsi
+awal $\sFmla{\False}{!A}$. Jadi, himpunan pertama juga memiliki
+!!{tableau} tertutup.
 \end{proof}
 
 \begin{prob}
@@ -125,32 +126,27 @@ $\Gamma \cup \{!A\}$ tak konsisten.
   yang satu dimulai dengan $\sFmla{\True}{!A}$, sedangkan yang lain
   dengan $\sFmla{\False}{!A}$.
 
+\iftag{FOL}{Sebelum menempelkan salah satu tableau, ganti secara seragam
+konstanta eigennya dengan konstanta baru yang tidak muncul dalam gabungan
+asumsi maupun formula potong. Asumsi-asumsi awal tidak memuat konstanta
+eigen tersebut, sehingga tetap; semua penerapan aturan dan penutupan
+cabang terpelihara.}{}
+
   Pada sisi kiri, tambahkan bagian !!{tableau} pertama yang berada di
   bawah asumsi-asumsinya. Di sini, setiap penerapan aturan tetap benar
   karena semua asumsi !!{tableau} pertama, termasuk
   $\sFmla{\True}{!A}$, tersedia. Jadi, setiap cabang di bawah
   $\sFmla{\True}{!A}$ tertutup.
 
-  Pada sisi kanan, tambahkan bagian !!{tableau} kedua yang berada di
-  bawah asumsi-asumsinya, dengan menghapus hasil setiap penerapan
-  $\TRule{\True}{\lnot}$ pada $\sFmla{\True}{\lnot !A}$. Kesimpulan
-  penerapan $\TRule{\True}{\lnot}$ pada $\sFmla{\True}{\lnot !A}$ ialah
-  $\sFmla{\False}{!A}$, yang tetap tersedia sebagai kesimpulan aturan
-  \Cut{} pada sisi kanan !!{tableau} gabungan.
-
-  Jika suatu cabang dalam tableau kedua tertutup karena memuat asumsi
-  $\sFmla{\True}{\lnot !A}$ (yang tidak lagi muncul sebagai asumsi dalam
-  !!{tableau} gabungan) serta $\sFmla{\False}{\lnot !A}$, kita dapat
-  menerapkan $\TRule{\False}{\lnot}$ pada
-  $\sFmla{\False}{\lnot !A}$ untuk memperoleh $\sFmla{\True}{!A}$.
-  Sekarang cabang yang bersesuaian dalam !!{tableau} gabungan juga
-  tertutup karena memuat kesimpulan sisi kanan aturan \Cut{}, yakni
-  $\sFmla{\False}{!A}$. Jika suatu cabang dalam !!{tableau} kedua
-  tertutup karena alasan lain, cabang yang bersesuaian dalam !!{tableau}
-  gabungan juga tertutup, sebab setiap !!{signed formula} selain
-  $\sFmla{\True}{\lnot !A}$ yang muncul pada cabang dalam !!{tableau}
-  kedua yang lama juga muncul pada cabang yang bersesuaian dalam
-  !!{tableau} gabungan.
-\end{proof}
+  Pada sisi kanan, dengan $\sFmla{\False}{!A}$ tersedia, terapkan
+  \Cut{} pada $\lnot !A$. Pada cabang $\sFmla{\True}{\lnot !A}$,
+  semua asumsi !!{tableau} kedua tersedia. Tempelkan bagiannya di bawah
+  asumsi-asumsi tersebut, dengan mempertahankan semua !!{signed formula}s
+  dan penerapan aturannya; setiap cabang yang dihasilkan tertutup.
+  Pada cabang $\sFmla{\False}{\lnot !A}$, terapkan
+  $\TRule{\False}{\lnot}$ untuk memperoleh $\sFmla{\True}{!A}$,
+  yang tertutup terhadap $\sFmla{\False}{!A}$. Jadi, kedua sisi
+  \Cut{} semula tertutup, sehingga $\Gamma$ tak konsisten.
+  \end{proof}
 
 \end{document}

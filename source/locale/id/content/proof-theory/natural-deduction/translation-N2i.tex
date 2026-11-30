@@ -54,8 +54,10 @@ beberapa kasus:
   \DisplayProof
   \]
   Hipotesis induksi menghasilkan !!a{proof}~$\pi_1$ bagi
-  $\Gamma' \Sequent !C$. Dari sini kita memperoleh $\pi$ dengan menerapkan
-  \LeftR{\Weakening} dengan~$!B$, lalu~\RightR{\lif}.
+  $\Gamma' \Sequent !C$, atau atas $\Gamma'\Sequent\ $ jika
+  $!C\ident\lfalse$. Dalam kasus terakhir, mula-mula terapkan
+  \RightR{\Weakening} dengan~$!C$. Lalu terapkan
+  \LeftR{\Weakening} dengan~$!B$ dan \RightR{\lif} untuk memperoleh~$\pi$.
   \item Jika $R$ adalah \Elim{\lif}, maka $\delta$ berakhir dengan
   \[
   \AxiomC{}
@@ -70,8 +72,10 @@ beberapa kasus:
   \]
   dengan $\Gamma = \Gamma_1 \cup \Gamma_2$. Hipotesis induksi menghasilkan
   !!{proof}s $\pi_1$ bagi $\Gamma_1' \Sequent !B \lif !A$ dan
-  $\pi_2$ bagi $\Gamma_2' \Sequent !B$. Kita memperoleh !!{proof}~$\pi$
-  sebagai
+  $\pi_2$ bagi $\Gamma_2' \Sequent !B$, kecuali bahwa bukti terakhir
+  memiliki sukseden kosong bila $!B\ident\lfalse$. Dalam kasus itu,
+  tambahkan dahulu \RightR{\Weakening} dengan~$!B$ pada~$\pi_2$.
+  Jika $!A\not\ident\lfalse$, kita memperoleh !!{proof}~$\pi$ sebagai
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -102,6 +106,15 @@ beberapa kasus:
   $\Gamma_1',\Gamma_2' \Sequent \ $, sebagaimana disyaratkan; inferensi
   \LeftR{\Contraction} yang sesuai kembali mengubah konteksnya menjadi
   $\Gamma'$.
+\item Untuk aturan-aturan yang tersisa, terjemahkan introduksi dengan
+aturan kanan yang bersesuaian, dan eliminasi dengan aturan kiri yang
+bersesuaian diikuti \Cut. Seperti dalam kasus implikasi, gunakan
+sukseden kosong untuk kesimpulan falsitas, pulihkan formula falsitas
+antara dengan pelemahan kanan bila diperlukan, dan gunakan pelemahan
+kiri untuk pelepasan kosong. Terjemahkan \FalseInt{} dengan pelemahan
+kanan. Kontraksikan konteks yang berulang dan, dalam \Log{G2c}, sukseden
+bersama yang berulang dari \LeftR{\lor}, bila perlu. Syarat variabel
+eigen semula tetap berlaku setelah label dihapus.
 \item Jika $R$ adalah \FalseCl, maka $\delta$ berakhir dengan
   \[
   \AxiomC{}
@@ -124,11 +137,18 @@ beberapa kasus:
   \BinaryInf$\Gamma' \fCenter !A$
   \DisplayProof
   \]
+Jika $!A\ident\lfalse$, tambahkan potongan dengan aksioma
+$\lfalse\Sequent\ $ untuk memperoleh sukseden kosong yang diperlukan.
+Jika inferensi $\FalseCl$ tidak melepaskan asumsi apa pun, premisnya tidak
+memuat $x:\lnot !A$. Hipotesis induksi kemudian sudah memberikan
+$\Gamma'\Sequent\ $; pertahankan bukti itu bila $!A\ident\lfalse$,
+dan jika tidak, terapkan \RightR{\Weakening} dengan~$!A$.
 \end{enumerate}
-Perhatikan bahwa hanya terjemahan \FalseCl{} yang menghasilkan
-!!a{proof}~$\pi$ yang memuat sekuen dengan lebih dari satu !!{formula} di
-sebelah kanan. Artinya, terjemahan suatu !!{proof}~\Log{N2i} merupakan
-!!{proof}~\Log{G2i}.
+Semua kasus nonklasik dapat dilakukan langsung dalam $\Log{G2i}+\Cut$,
+dengan memakai aturan \LeftR{\lor}-nya yang memiliki sukseden sama.
+Konstruksi \FalseCl menggunakan sekuen klasik dengan dua formula di
+sebelah kanan. Jadi !!{proof}~\Log{N2i} diterjemahkan menjadi
+!!{proof} dalam $\Log{G2i}+\Cut$.
 \end{proof}
 
 \end{document}

@@ -10,7 +10,8 @@
 
 \olsection{Algoritma Pencarian untuk \Log{G3c}}
 
-Kita mendeskripsikan sebuah algoritma pencarian untuk \Log{G3c}.
+Kita mendeskripsikan sebuah algoritma pencarian untuk \Log{G3c} pada sekuen
+berhingga dari kalimat-kalimat orde pertama tanpa identitas.
 Algoritma ini bukan satu-satunya algoritma yang mungkin, bahkan bukan
 yang paling efisien. Namun, algoritma ini benar: jika suatu sekuen
 $\Gamma \Sequent \Delta$ memiliki !!a{proof}, algoritma ini pada akhirnya
@@ -19,8 +20,8 @@ jika ia berhenti tanpa menemukan !!a{proof}, atau tidak pernah berhenti,
 maka sejak awal $\Gamma \Sequent \Delta$ memang tidak sahih.
 
 Salah satu ciri pokok yang diperlukan algoritma ini ialah jaminan bahwa
-setiap !!{formula} dalam $\Gamma \Sequent \Delta$, atau dalam sekuen yang
-dihasilkan selama pencarian bukti, ``direduksi,'' yakni diperlakukan
+setiap kemunculan formula nonatomik yang dapat dipilih pada cabang
+pencarian terbuka yang terus berlanjut akhirnya ``direduksi,'' yakni diperlakukan
 sebagai formula utama dari suatu aturan inferensi yang diterapkan secara
 mundur, dan bahwa hal ini dilakukan sesering yang diperlukan. Ciri ini
 kita sebut \emph{keadilan}.
@@ -58,7 +59,7 @@ Andaikan algoritma telah menghasilkan sebuah pohon sekuen berindeks,
 beserta himpunan !!{constant}s yang terkait, pada tahap~$n$. Pada
 tahap~$n+1$, kita melakukan hal berikut untuk setiap sekuen paling atas.
 
-Jika ada !!a{formula}~$!A$ yang muncul baik di sisi kiri maupun kanan
+Jika ada !!a{formula} atomik~$!A$ yang muncul baik di sisi kiri maupun kanan
 sekuen, atau sisi kirinya memuat~$\lfalse$, kita tidak melakukan apa pun:
 sekuen-sekuen demikian memiliki !!{proof}s dalam~\Log{G3c}, dan untuk
 sekuen paling atas tersebut tidak ada lagi yang perlu dilakukan.
@@ -125,7 +126,7 @@ atau di kanan.
   \]
   dengan $t$ sebagai suku pertama yang hanya memuat !!{constant}s
   dalam~$C$ dan belum digunakan dalam reduksi
-  $\lexists[x][!B(x)]$ di kanan di bawah sekuen ini (atau $\Obj c_0$
+  $\lexists[x][!B(x)]$ di kanan di bawah sekuen ini (atau !!{constant} pertama dalam~$C$
   jika semua suku tersebut telah digunakan). Himpunan !!{constant}s
   yang diberikan kepada sekuen baru ialah~$C$.
   \item Kasus $!A \ident \lforall[x][!B(x)]$ serupa dan diserahkan
@@ -136,7 +137,7 @@ Jika pada tahap~$n+1$ kita tidak menambahkan sekuen baru kepada sekuen
 paling atas mana pun, algoritma berhenti dengan berhasil. Dalam hal ini
 kita telah menemukan !!a{proof} atas~$\Gamma \Sequent \Delta$, yang
 diperoleh dari pohon pada tahap~$n+1$ dengan menghapus semua indeks.
-Semua sekuen paling atas berbentuk $!A, \Pi \Sequent \Lambda, !A$ atau
+Semua sekuen paling atas berbentuk $!A, \Pi \Sequent \Lambda, !A$ dengan $!A$ atomik, atau
 $\lfalse, \Pi \Sequent \Lambda$. Semua inferensinya merupakan inferensi
 yang benar dalam~\Log{G3c}. Hal ini jelas bagi inferensi proposisional.
 Perhatikan bahwa pada setiap langkah, himpunan~$C$ dari !!{constant}s

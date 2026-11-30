@@ -24,11 +24,11 @@ $\Struct{N}$, maka $\Th{Q} \Proves !A$
 \begin{defn}
 \ollabel{defn:bd-quant}
 \emph{!!{formula} eksistensial terbatas} ialah formula berbentuk
-$\lexists[x][(x < t \land !A(x))]$, dengan $t$ sebarang suku, yang secara
+$\lexists[x][(x < t \land !A(x))]$, dengan $t$ suku yang tidak memuat $x$, yang secara
 konvensional kita tulis sebagai $\bexists{x < t}{!A(x)}$.
 %
 \emph{!!{formula} universal terbatas} ialah formula berbentuk
-$\lforall[x][(x < t \lif !A(x))]$, dengan $t$ sebarang suku, yang secara
+$\lforall[x][(x < t \lif !A(x))]$, dengan $t$ suku yang tidak memuat $x$, yang secara
 konvensional kita tulis sebagai $\bforall{x < t}{!A(x)}$.
 \end{defn}
 
@@ -142,9 +142,9 @@ $\eq[z' + t_1][t_2]$. Karena $\Th{Q} \Proves \eq[t_1][\num n]$ dan
 $\Th{Q} \Proves \eq[t_2][\num m]$, diperoleh
 $\eq[z' + \num n][\num m]$.
 %
-Dengan induksi eksternal pada~$m$ menggunakan~$!Q_5$, diperoleh
+Dengan induksi eksternal pada~$m$ menggunakan~$!Q_5$ dan~$!Q_1$, diperoleh
 $\eq[z' + \num{n - m}][\Obj 0]$. Jika $m = n$, maka
-$\eq[z'][\Obj 0]$, yang menghasilkan kontradiksi melalui~$!Q_2$.
+$\eq[z'][\Obj 0]$ menurut~$!Q_4$, yang menghasilkan kontradiksi melalui~$!Q_2$.
 Jika $m < n$, maka $\eq[(z' + \num{n - m - 1})'][\Obj 0]$ menurut~$!Q_5$
 sekali lagi, yang menghasilkan kontradiksi melalui~$!Q_2$.
 Jadi, $\Th{Q} \Proves \lnot(t_1 < t_2)$.
@@ -207,7 +207,10 @@ maka $\Th{Q} \Proves !A$.
 \end{lem}
 
 \begin{proof}
-Kita membuktikannya dengan induksi pada kompleksitas !!{formula}.
+Mula-mula ganti penghubung proposisional lainnya dengan ungkapan biasa
+menggunakan $\lnot$, $\land$, dan $\lor$; konstanta kebenaran ditangani oleh
+logika. Kita menggunakan induksi pada banyaknya penghubung-penghubung ini dan
+kuantor terbatas. Substitusi numeral tidak mengubah bilangan ini.
 %
 Kasus dasar diberikan oleh \olref{lem:atomic-completeness}, sehingga kita
 beralih ke langkah induksi. Demi kesederhanaan, kita membagi kasus negasi

@@ -102,7 +102,8 @@ premis.
 
   Jika $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ untuk suatu
   $!C \in \Gamma$, maka $!C \in \Theta$ juga karena
-  $\Theta = !A, \Gamma$, sehingga
+  $\Theta = !A, \Gamma$ untuk pelemahan kiri dan
+  $\Theta = \Gamma$ untuk pelemahan kanan, sehingga
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ untuk suatu $!C \in \Theta$.
   Demikian pula, jika $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ untuk suatu
   $!C \in \Delta$, karena $!C \in \Xi$, maka
@@ -166,9 +167,9 @@ premis.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$, dan $!C \in \Xi$ juga karena
   $\Xi = \Delta$. Jadi, dalam setiap kasus,
   \iftag{FOL}{$\Struct M$}{$\pAssign{v}$} memenuhi
-  $!A \land !B, \Gamma \Sequent \Delta$. Karena
+  $!A \land !B, \Gamma \Sequent \Delta$, yakni $\Theta \Sequent \Xi$. Karena
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} dipilih sebarang,
-  $!A \land !B, \Gamma \Sequent \Delta$ valid. Kasus ketika
+  $\Theta \Sequent \Xi$ valid. Kasus ketika
   $!A \land !B$ diinferensikan dari $!B$ ditangani dengan cara yang sama,
   dengan mengganti $!A$ menjadi $!B$.
 \item Inferensi terakhir adalah \RightR{\lor}. Ada dua varian:
@@ -222,9 +223,9 @@ premis.
   kasus (d), untuk suatu $!C \in \Delta$,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$. Dalam setiap kasus,
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} memenuhi
-  $\Gamma \Sequent \Delta, !A \lif !B$. Karena
+  $\Gamma \Sequent \Delta, !A \lif !B$, yakni $\Theta \Sequent \Xi$. Karena
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} dipilih sebarang,
-  $\Gamma \Sequent \Delta, !A \lif !B$ valid. \iftag{FOL}{%
+  $\Theta \Sequent \Xi$ valid. \iftag{FOL}{%
 \item Inferensi terakhir adalah \LeftR{\lforall}. Maka terdapat
   !!a{formula}~$!A(x)$ dan suatu suku tertutup~$t$ sedemikian sehingga
   $\pi$ berakhir dengan
@@ -245,7 +246,7 @@ premis.
   $\Sat/{M}{!A(t)}$, maka $\Sat/{M}{\lforall[x][!A(x)]}$. Dalam kasus
   (b) dan (c), $\Struct{M}$ juga memenuhi
   $\lforall[x][!A(x)], \Gamma \Sequent \Delta$. Karena $\Struct M$
-  dipilih sebarang, $\lforall[x][!A(x)], \Gamma \Sequent \Delta$ valid.
+  dipilih sebarang, $\lforall[x][!A(x)], \Gamma \Sequent \Delta$, yakni $\Theta \Sequent \Xi$, valid.
 \item Inferensi terakhir adalah \RightR{\lexists}: Latihan.
 \item Inferensi terakhir adalah \RightR{\lforall}. Maka terdapat
   !!a{formula}~$!A(x)$ dan !!a{constant}~$a$ sedemikian sehingga $\pi$
@@ -325,7 +326,7 @@ Sekarang mari kita bahas inferensi-inferensi yang mungkin dengan dua premis.
   Perhatikan \iftag{FOL}{!!a{structure}~$\Struct M$}{!!a{valuation}~$\pAssign{v}$}.
   Jika \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} memenuhi
   $\Gamma \Sequent \Delta$, pembuktian selesai. Jadi, andaikan ia tidak
-  memenuhinya. Karena $\Gamma \fCenter \Delta, !A$ valid menurut hipotesis
+  memenuhinya. Karena $\Gamma \Sequent \Delta, !A$ valid menurut hipotesis
   induksi, $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. Demikian pula, karena
   $\Gamma \Sequent \Delta, !B$ valid,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$. Namun, dengan demikian

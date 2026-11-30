@@ -14,6 +14,10 @@
 Mari kita berikan !!a{derivation} atas $(\lforall[x][!A(x)] \land
 \lforall[y][!B(y)]) \lif \lforall[x][(!A(x) \land !B(x))]$.
 
+Andaikan satu-satunya variabel yang mungkin bebas dalam $!A(x)$ dan
+$!B(y)$ berturut-turut adalah $x$ dan $y$, lalu pilih $a$ yang tidak
+muncul dalam kedua matriks.
+
 Pertama, perhatikan bahwa
 \begin{align*}
   (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif \lforall[x][!A(x)]\\
@@ -26,7 +30,7 @@ Pertama, perhatikan bahwa
     \lforall[y][!B(y)] & \lif !B(a)\\
     \intertext{masing-masing merupakan instansiasi dari \olref[prp]{ax:land2} dan \olref[qua]{ax:q1},}
     (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif !B(a)\\
-    \intertext{dapat diturunkan menurut \olref[pro]{prop:chain}. Dengan menggunakan instansiasi yang sesuai dari \olref[prp]{ax:land3} dan dua penerapan~\MP, kita melihat bahwa}
+    \intertext{dapat diturunkan menurut \olref[pro]{prop:chain}. Menurut \olref[prp]{ax:land3} dan \olref[pro]{prop:chain}, implikasi pertama di atas menghasilkan implikasi dari anteseden yang sama ke $!B(a) \lif (!A(a) \land !B(a))$. Instansiasi yang sesuai dari \olref[prp]{ax:lif2}, diikuti dua penerapan~\MP, menggabungkannya dengan implikasi kedua dan menunjukkan bahwa}
     (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif (!A(a) \land !B(a))\\
     \intertext{dapat diturunkan. Sekarang kita dapat menerapkan \QR{} untuk memperoleh}
 (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif \lforall[x][(!A(x) \land !B(x))].

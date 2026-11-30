@@ -1,4 +1,4 @@
-% part: intuitionistic-logic
+% part: proof-theory
 % chapter: propositions-as-types
 % section: proof-terms
 
@@ -10,9 +10,16 @@
 
 \olsection{Term Bukti}
 
+Dalam bab ini, korespondensi term bukti dibatasi pada fragmen
+proposisional dengan $\lif$, $\land$, $\lor$, dan $\lfalse$; negasi
+diperlakukan sebagai singkatan $\lnot !A\equiv(!A\lif\lfalse)$.
+Sistem proposisional berlabel term dalam tabel adalah \Log{tN2ip}
+dan \Log{tN3ip}; dalam uraian kita menyingkat nama-nama ini menjadi
+\Log{tN2i} dan \Log{tN3i}.
+
 Kita memberi asumsi-asumsi dalam \Log{N1i} label variabel (misalnya,
 $!A^x$) sebagai label pengosongan. Dalam \Log{N2i}, setiap sekuen
-$\Gamma \Sequent !A$ mempunyai suatu daftar pasangan
+$\Gamma \Sequent !A$ mempunyai suatu himpunan kompatibel pasangan
 variabel--!!{formula} dalam konteks~$\Gamma$ di sebelah kiri. Jadi, dalam
 \Log{N2i}, setiap sekuen dalam !!a{proof} tidak hanya membawa informasi
 tentang apa yang dicapai !!{proof} tersebut sejauh ini (yakni, bahwa

@@ -8,7 +8,7 @@ Kita menutup bab ini dengan mengekstrak beberapa hasil dari Penggantian. Hasil
 pertama berasal dari \citet{Montague1961}; perhatikan bahwa ini bukan bukti
 \emph{di dalam}~$\ZF$, melainkan bukti \emph{mengenai}~$\ZF$:
 \begin{thm}\ollabel{zfnotfinitely}
-	$\ZF$ tidak dapat diaksiomatisasi secara berhingga. Secara lebih umum: jika
+	Jika $\ZF$ konsisten, teori ini tidak dapat diaksiomatisasi secara berhingga. Secara lebih umum: jika
 	$\Th{T}$ berhingga dan $\Th{T}\Proves\ZF$, maka $\Th{T}$ tidak konsisten.
 
 	(Di sini, kita secara diam-diam membatasi pembahasan pada kalimat orde
@@ -21,24 +21,24 @@ pertama berasal dari \citet{Montague1961}; perhatikan bahwa ini bukan bukti
 	$\Th{T}\Proves\ZF$. Jadi, $\Th{T}$ membuktikan Refleksi, yakni
 	\olref[sth][replacement][ref]{reflectionschema}. Karena $\Th{T}$
 	berhingga, kita dapat menulisnya kembali sebagai satu konjungsi~$\theta$.
-	Dengan merefleksikan formula ini, kita memperoleh
-	$\Th{T}\Proves\exists\beta(\theta\liff\theta^{V_\beta})$. Karena secara
+	Dengan merefleksikan formula ini di atas tahap $0$, kita memperoleh
+	$\Th{T}\Proves\exists\beta(\beta>0\land(\theta\liff\theta^{V_\beta}))$. Karena secara
 	sepele $\Th{T}\Proves\theta$, kita memperoleh
-	$\Th{T}\Proves\exists\beta\ \theta^{V_\beta}$.
+	$\Th{T}\Proves\exists\beta(\beta>0\land\theta^{V_\beta})$.
 
 	Sekarang, misalkan $\psi(X)$ menyingkat:
 	\[
-		\theta^X \land X\text{ transitif} \land (\forall Y \in X)(Y\text{ transitif}\lif \lnot \theta^{Y})
+		\theta^X \land X\ne\emptyset \land X\text{ transitif} \land (\forall Y \in X)((Y\ne\emptyset\land Y\text{ transitif})\lif \lnot \theta^{Y})
 	\]
 	Secara kasar, ini mengatakan bahwa $X$ merupakan model transitif
 	dari~$\theta$ dan minimal menurut~$\in$ dalam hal tersebut. Dengan mengingat
-	bahwa $\Th{T}\Proves\exists\beta\ \theta^{V_\beta}$, serta menggunakan
+	bahwa $\Th{T}\Proves\exists\beta(\beta>0\land\theta^{V_\beta})$, serta menggunakan
 	fakta-fakta dasar mengenai peringkat di dalam~$\ZF$ dan karena itu di
 	dalam~$\Th{T}$, kita mempunyai:
 	\begin{equation}
 		\Th{T} \Proves \exists M \psi(M). \tag{*}\label{Mpsi}
 	\end{equation}
-	Dengan menggunakan konjung pertama dari~$\psi(X)$, setiap kali
+	Dengan menggunakan dua konjung pertama dari~$\psi(X)$, setiap kali
 	$\Th{T}\Proves\sigma$, kita mempunyai
 	$\Th{T}\Proves\forall X(\psi(X)\lif\sigma^X)$. Jadi, berdasarkan
 	\eqref{Mpsi}:
@@ -47,9 +47,9 @@ pertama berasal dari \citet{Montague1961}; perhatikan bahwa ini bukan bukti
 	\intertext{Dengan menggunakan hasil ini dan \eqref{Mpsi} sekali lagi:}
 		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \psi(N))^M)
 	\intertext{Maka, secara khusus:}
-		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)((N\text{ transitif})^N \land (\theta^N)^M))
+		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)((N\ne\emptyset\land N\text{ transitif})^M \land (\theta^N)^M))
 	\intertext{Jadi, berdasarkan penalaran elementer mengenai transitivitas:}
-		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)(N\text{ transitif} \land \theta^N)).
+		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)(N\ne\emptyset\land N\text{ transitif} \land \theta^N)).
 	\end{align*}
 	Dengan demikian, $\Th{T}$ tidak konsisten.\footnote{``Penalaran
 	elementer'' ini melibatkan pembuktian beberapa ``fakta keabsolutan'' bagi
@@ -68,6 +68,7 @@ Berikut hasil serupa yang dicatat oleh \citet[223]{Potter2004}:
 	Gunakan $\theta$ bagi konjungsi semua aksioma~$\Th{T}$ \emph{kecuali}
 	instans-instans Pemisahan (yang banyaknya tak berhingga). Dengan
 	mendefinisikan $\psi$ dari~$\theta$ seperti dalam \olref{zfnotfinitely},
+	tetapi mengganti “transitif” dengan “transitif dan poten” di kedua tempat,
 	kita dapat menunjukkan bahwa $\Th{T}\Proves\exists M\psi(M)$.
 
 	Seperti dalam \olref{zfnotfinitely}, kita dapat menetapkan skema bahwa,
@@ -79,12 +80,16 @@ Berikut hasil serupa yang dicatat oleh \citet[223]{Potter2004}:
 	daripada dalam \olref{zfnotfinitely}. Bagaimanapun, instans-instans
 	Pemisahan terdapat dalam~$\Th{T}$, tetapi bukan konjung-konjung~$\theta$.
 	Kita dapat mengatasi kendala ini dengan membuktikan bahwa
-	$\Th{T}\Proves\forall X(X\text{ transitif}\lif\sigma^X)$ bagi setiap
+	$\Th{T}\Proves\forall X(X\text{ transitif dan poten}\lif\sigma^X)$ bagi setiap
 	instans Pemisahan~$\sigma$. Kita menyerahkannya kepada pembaca.
 \end{proof}
 \begin{prob}
 	Tunjukkan bahwa, bagi setiap instans Pemisahan~$\sigma$, berlaku
-	$\Z\Proves\forall X(X\text{ transitif}\lif\sigma^X)$. (Kita menggunakan
+	
+	\[
+	\Z\Proves\forall X(X\text{ transitif dan poten}\lif\sigma^X).
+	\]
+	 (Kita menggunakan
 	skema ini dalam
 	\olref[sth][replacement][finiteaxiomatizability]{finiteextensionofZ}.)
 \end{prob}
@@ -114,6 +119,6 @@ Penggantian.
 	% \[
 	% 	S = \Setabs{x \in A}{\phi^{V_\alpha}(x)}
 	% \]
-	% Now $S \in V_\alpha$, since $S \subseteq A \in V_\alpha$, and clearly $(\forall x \in V_\alpha)(x \in S \liff (\phi^{V_\alpha}(x) \land x \in A)$.
+	% Now $S \in V_\alpha$, since $S \subseteq A \in V_\alpha$, and clearly $(\forall x \in V_\alpha)(x \in S \liff (\phi^{V_\alpha}(x) \land x \in A))$.
 
 \end{document}

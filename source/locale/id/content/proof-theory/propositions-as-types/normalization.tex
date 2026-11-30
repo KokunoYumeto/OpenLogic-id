@@ -10,18 +10,20 @@
 
 \olsection{Normalisasi}
 
-Dalam bagian ini kita membuktikan bahwa, melalui suatu urutan reduksi,
-setiap deduksi dapat direduksi menjadi deduksi normal; hasil ini disebut
-\emph{sifat normalisasi}. Kita akan menggunakan korespondensi proposisi
-sebagai tipe: kita menunjukkan bahwa setiap term bukti dapat direduksi
-menjadi bentuk normal; normalisasi bagi !!{derivation}s deduksi alami
-kemudian mengikuti.
+Bagian ini membahas term bertipe benar dalam fragmen proposisional
+dengan $\land$, $\lor$, $\lif$, dan $\lfalse$. Kita membedakan relasi
+beta utama $\redone[\beta]$ dari relasi konversi term penuh $\redone$,
+yang juga merepresentasikan permutasi bukti dan konversi falsitas.
+Pertama-tama kita memeriksa peringkat redex beta lokal. Normalisasi
+lemah penuh mengikuti teorema normalisasi deduksi alami sebelumnya dan
+korespondensi proposisi sebagai tipe. Sifat normalisasi beta kuat yang
+standar dinyatakan secara terpisah saat membahas komputasi dan konfluensi.
 
 Pertama-tama kita mendefinisikan beberapa fungsi yang mengukur
 kompleksitas term. \emph{Panjang}~$\len{!A}$ suatu !!a{formula}s didefinisikan
 oleh
 \begin{align*}
-  \len{p} &= 0\\
+  \len{p} &= 0,\qquad \len{\lfalse}=0\\
   \len{!A \land !B} &= \len{!A} + \len{!B} + 1\\
   \len{!A \lor !B} &= \len{!A} + \len{!B} + 1 \\
   \len{!A \lif !B} &= \len{!A} + \len{!B} + 1.
@@ -33,17 +35,17 @@ potongannya}~$\cutrank{M}$:
   \len{!A} + \len{!B} + 1 \\
   \cutrank{\ande{i}{\andi{\typeof{M}{!A}}{\typeof{N}{!B}}}} &=
   \len{!A} + \len{!B} + 1 \\
-  \cutrank{\ore{\ori{i}{!A_{i}}{\typeof{M}{!A_i}}}
+  \cutrank{\ore{\ori{i}{!A_{3-i}}{\typeof{M}{!A_i}}}
     {\typeof{x_1}{!A_1}}{\typeof{N_1}{!C}}
     {\typeof{x_2}{!A_2}}{\typeof{N_2}{!C}}} &=
   \len{!A_1} + \len{!A_2} + 1.
 \end{align*}
-Kompleksitas suatu term bukti diukur oleh redex paling kompleks di
-dalamnya, dan bernilai $0$ jika term itu normal:
+Kompleksitas suatu term bukti diukur oleh redex beta utama paling kompleks di
+dalamnya, dan bernilai $0$ jika term itu beta-normal:
 \[
   \maxrank{M} = \max \bigl(\{\cutrank{N} \mid
     N \text{ adalah subterm dari } M
-    \text{ dan merupakan redex}\} \cup \{0\}\bigr).
+    \text{ dan merupakan redex beta utama}\} \cup \{0\}\bigr).
 \]
 
 \begin{lem}\ollabel{lem:subst}
@@ -55,7 +57,7 @@ dalamnya, dan bernilai $0$ jika term itu normal:
     $\andi{P_1}{P_2}$;
   \item $M$ berbentuk $\ore{x}{x_1}{P_1}{x_2}{P_2}$, dan $N$ berbentuk
     $\ori{i}{}{Q}$; atau
-  \item $M$ berbentuk $x Q$, dan $N$ berbentuk $\lambd[x][P]$.
+  \item $M$ berbentuk $x Q$, dan $N$ berbentuk $\lambd[y][P]$, dengan memilih pengikat baru jika diperlukan.
   \end{enumerate}
   Dalam kasus pertama, $\cutrank{\Subst{M}{N}{x}} = \cutrank{M}$;
   dalam kasus-kasus lain,
@@ -108,8 +110,8 @@ dalamnya, dan bernilai $0$ jika term itu normal:
   \item Jika $M$ berbentuk
     $(\lambd[\typeof{x}{!A}][N])\typeof{Q}{!A}$, maka $M'$ ialah
     $\Subst{N}{\typeof{Q}{!A}}{\typeof{x}{!A}}$. Tinjau suatu redex dalam
-    $M'$. Redex itu bersesuaian dengan suatu redex dalam $N$ yang
-    mempunyai peringkat potongan sama, yang menurut asumsi lebih kecil
+    $M'$. Redex itu bersesuaian dengan suatu redex dalam $N$ atau redex yang disalin dari $Q$, dengan
+    peringkat potongan sama, yang menurut asumsi lebih kecil
     daripada $\cutrank{M}$; atau peringkat potongannya sama dengan
     $\len{!A}$, yang menurut definisi lebih kecil daripada
     $\cutrank{(\lambd[x^{!A}][N])Q}$.
@@ -121,7 +123,7 @@ dalamnya, dan bernilai $0$ jika term itu normal:
     \]
     maka $M' \ident \Subst{N_i}{N}{\typeof{x_i}{!A_i}}$. Tinjau suatu
     redex dalam~$M'$. Redex itu bersesuaian dengan suatu redex dalam
-    $N_i$ yang mempunyai peringkat potongan sama, yang menurut asumsi
+    $N_i$ atau redex yang disalin dari $N$, dengan peringkat potongan sama, yang menurut asumsi
     lebih kecil daripada $\cutrank{M}$; atau peringkat potongannya sama
     dengan $\len{!A_i}$, yang menurut definisi lebih kecil daripada
     $\cutrank{\ore{\ori{i}{}{\typeof{N}{!A_i}}}
@@ -130,45 +132,29 @@ dalamnya, dan bernilai $0$ jika term itu normal:
   \end{enumerate}
 \end{proof}
 
-\begin{thm}
-  Semua term bukti tereduksi menjadi bentuk normal; semua
-  !!{derivation}s tereduksi menjadi !!{derivation}s normal.
+\begin{thm}[Normalisasi lemah penuh]
+  Setiap term bukti bertipe benar dalam fragmen proposisional yang
+  dinyatakan mempunyai bentuk normal penuh. Setiap deduksi intuisionistik
+  yang bersesuaian mempunyai bentuk normal di bawah konversi bukti penuh.
 \end{thm}
 
 \begin{proof}
-  Klaim kedua mengikuti klaim pertama. Kita membuktikan klaim pertama
-  melalui induksi lengkap pada $m=\maxrank{M}$, dengan $M$ suatu term
-  bukti.
-  \begin{enumerate}
-
-  \item Jika $m=0$, $M$ sudah normal.
-  \item
-    Jika tidak, kita melakukan induksi pada~$n$, yaitu banyaknya redex
-    dalam $M$ yang mempunyai peringkat potongan sama dengan~$m$.
-    \begin{enumerate}
-    \item Jika $n=1$, pilih redex $N$ sedemikian rupa sehingga
-      $m = \cutrank{N} > \cutrank{P}$ bagi setiap subterm sejati $P$
-      yang juga merupakan redex. Redex semacam itu harus ada karena
-      setiap term hanya mempunyai berhingga banyak subterm.
-
-      Misalkan $N'$ adalah hasil reduksi $N$. Menurut lema,
-      $\maxrank{N'} < \maxrank{N}$, sehingga $n$, yaitu banyaknya redex
-      dengan $\cutrank=m$, berkurang. Dengan demikian $m$ berkurang
-      (sebesar $1$ atau lebih), dan kita dapat menerapkan hipotesis
-      induksi untuk~$m$.
-    \item Untuk langkah induksi, andaikan $n>1$. Prosesnya serupa, tetapi
-      $n$ hanya berkurang menjadi suatu bilangan positif sehingga $m$
-      tidak berubah. Kita cukup menerapkan hipotesis induksi untuk~$n$.
-    \end{enumerate}
-  \end{enumerate}
+  Rekonstruksikan deduksi alami term dengan memakai konteks variabel
+  bebasnya. Terapkan teorema normalisasi sebelumnya bagi \Log{N2i}, lalu
+  berikan term kepada deduksi-deduksi yang dihasilkan. Menurut definisi
+  konversi term penuh, setiap konversi bukti direpresentasikan oleh
+  konversi term yang bersesuaian. Deduksi akhir dan termnya normal penuh.
+  Konversi dapat membuang asumsi yang tidak dipakai; pelemahan memulihkan
+  konteks pengetikan ambien yang lebih besar. Argumen ini memakai teorema
+  normalisasi bukti sebelumnya, bukan lema peringkat lokal.
 \end{proof}
 
-Fakta bahwa term-$\lambd$ bertipe ternormalisasi berarti bahwa setiap
-term semacam itu \emph{memiliki bentuk normal}. Jika kita memandang
-reduksi-$\beta$ term-$\lambd$ menuju bentuk normalnya sebagai pelaksanaan
-komputasi, dan bentuk normal sebagai nilai komputasinya, ini berarti
-bahwa setiap komputasi dalam kalkulus-$\lambd$ bertipe akhirnya berhenti
-dan menghasilkan suatu nilai. Lebih lanjut, preservasi tipe memastikan
+Suatu term-$\lambd$ bertipe ternormalisasi beta jika term itu
+\emph{memiliki bentuk normal beta}. Jika kita memandang
+reduksi-$\beta$ term-$\lambd$ menuju suatu bentuk normal beta sebagai pelaksanaan
+komputasi, dan bentuk normal sebagai nilai komputasinya, normalisasi
+beta lemah berarti bahwa setiap komputasi dalam kalkulus-$\lambd$
+bertipe mempunyai suatu pelaksanaan yang berhenti dan menghasilkan nilai. Lebih lanjut, preservasi tipe memastikan
 bahwa nilai tersebut memiliki tipe yang tepat. Misalnya, jika $N$
 bertipe $!A \lif !B$ (yakni, ia merupakan fungsi yang seharusnya bekerja
 pada argumen bertipe~$!A$ dan menghasilkan nilai bertipe~$!B$), dan kita
@@ -185,30 +171,24 @@ menjamin bahwa komputasi akhirnya berhenti dan menghasilkan nilai,
 melainkan \emph{setiap} cara menjalankan komputasi pada akhirnya
 menghasilkan nilai.
 
-Bagaimana kita mengetahui bahwa cara-cara berbeda menjalankan komputasi
-menghasilkan nilai yang \emph{sama}? Sejauh ini kita hanya mengetahui
-(dari preservasi tipe) bahwa semua nilai yang dihasilkan bertipe sama.
-Kalkulus-$\lambd$ bertipe memiliki sifat penting lain: ia
-\emph{konfluen}, atau mempunyai sifat \emph{Church--Rosser}. Jika
-$N \red N_1$ dan $N \red N_2$, maka ada suatu term~$N'$ sedemikian rupa
-sehingga $N_1 \red N'$ dan $N_2 \red N'$. Ingat bahwa $N \red N'$
-berarti $N'$ dihasilkan dari nol atau lebih langkah reduksi~$\redone$.
-Jika $N_1$ berada dalam bentuk normal, satu-satunya term $N'$ sedemikian
-rupa sehingga $N_1 \red N'$ ialah $N_1$ sendiri (melalui nol langkah
-reduksi~$\redone$). Karena itu, jika $N_1$ dan $N_2$ keduanya berada
-dalam bentuk normal, maka $N_1 = N' = N_2$. Dengan kata lain, karena
-$\red$ ternormalisasi kuat, setiap cara mereduksi suatu term akhirnya
-menghasilkan bentuk normal. Karena $\red$ bersifat Church--Rosser, setiap
-dua bentuk normal sama. Jadi, komputasi dalam kalkulus-$\lambd$ bertipe
-selalu berhenti dan nilainya (bentuk normalnya) sama tanpa bergantung pada
-cara komputasi berlangsung.
+Komputasi beta yang berbeda dari term bertipe benar yang sama
+menghasilkan bentuk normal yang sama, hingga penggantian nama variabel
+terikat. Relasi satu langkah $\redone[\beta]$ ternormalisasi kuat, dan
+penutupan refleksif transitifnya $\red[\beta]$ bersifat konfluen: jika
+$N\red[\beta]N_1$ dan $N\red[\beta]N_2$, terdapat $N'$ dengan
+$N_1\red[\beta]N'$ dan $N_2\red[\beta]N'$. Jika kedua hasil tersebut
+beta-normal, reduksi terakhir ini memakai nol langkah, sehingga kedua
+bentuk normal sama hingga penggantian nama variabel terikat. Terminasi
+menyangkut reduksi satu langkah, bukan penutupan refleksifnya. Di bawah
+ini kita membuktikan konfluensi hanya untuk reduksi beta; pernyataan
+konfluensi bagi relasi konversi bukti penuh yang lebih besar tidak diperlukan.
 
 Membuktikan bahwa suatu relasi bersifat konfluen biasanya sulit. Namun,
 kita dapat dengan mudah menetapkan syarat yang lebih lemah berikut:
 
-\begin{prop}[Sifat Church--Rosser Lemah]
-Jika $N \redone N_1$ dan $N \redone N_2$, maka ada term~$N'$ sedemikian
-rupa sehingga $N_1 \red N'$ dan $N_2 \red N'$.
+\begin{prop}[Sifat Church--Rosser Lemah untuk reduksi beta]
+Jika $N \redone[\beta] N_1$ dan $N \redone[\beta] N_2$, maka ada term~$N'$ sedemikian
+rupa sehingga $N_1 \red[\beta] N'$ dan $N_2 \red[\beta] N'$.
 \end{prop}
 
 \begin{proof}
@@ -233,19 +213,20 @@ rupa sehingga $N_1 \red N'$ dan $N_2 \red N'$.
 \end{proof}
 
 \begin{lem}[Lema Newman]
-Jika $\red$ ternormalisasi kuat dan memiliki sifat Church--Rosser lemah,
-maka $\red$ bersifat konfluen.
+Jika suatu relasi satu langkah $\redone[\beta]$ ternormalisasi kuat
+dan memiliki sifat Church--Rosser lemah, penutupan refleksif transitifnya
+$\red[\beta]$ bersifat konfluen.
 \end{lem}
 
 \begin{proof}
-  Karena $\red$ ternormalisasi kuat, setiap barisan reduksi maksimal
+  Karena $\redone[\beta]$ ternormalisasi kuat, setiap barisan reduksi maksimal
   berakhir dalam bentuk normal. Bentuk normal unik jika dan hanya jika
-  $\red$ bersifat konfluen. Andaikan suatu term $N$ mempunyai dua bentuk
+  $\red[\beta]$ bersifat konfluen. Andaikan suatu term $N$ mempunyai dua bentuk
   normal berbeda, $N'$ dan $N''$, yang dihasilkan oleh barisan reduksi
   \begin{align*}
-  N & = N_1' \redone N_2' \redone \dots \redone N_k' = N'
+  N & = N_1' \redone[\beta] N_2' \redone[\beta] \dots \redone[\beta] N_k' = N'
     \text{ dan}\\
-  N & = N_1'' \redone N_2'' \redone \dots \redone N_l'' = N''.
+  N & = N_1'' \redone[\beta] N_2'' \redone[\beta] \dots \redone[\beta] N_l'' = N''.
   \end{align*}
   (Kedua barisan reduksi harus mempunyai panjang $>0$, sebab jika panjang
   salah satunya nol maka $N$ sudah berada dalam bentuk normal dan
@@ -253,16 +234,16 @@ maka $\red$ bersifat konfluen.
 
   Jika $N_2'=N_2''$, term ini mempunyai dua bentuk normal berbeda,
   $N'$ dan $N''$. Jika $N_2' \neq N_2''$, sifat Church--Rosser lemah
-  memberikan suatu $N'''$ sedemikian rupa sehingga $N_2' \red N'''$
-  dan $N_2'' \red N'''$. Karena normalisasi kuat, $N'''$ tereduksi
+  memberikan suatu $N'''$ sedemikian rupa sehingga $N_2' \red[\beta] N'''$
+  dan $N_2'' \red[\beta] N'''$. Karena normalisasi kuat, $N'''$ tereduksi
   menjadi suatu bentuk normal~$Q$. Jika $Q \neq N'$, maka $N_2'$
   mempunyai dua bentuk normal berbeda, $N'$ dan $Q$; jika $Q=N'$,
   maka, karena $N'\neq N''$, $N_2''$ mempunyai dua bentuk normal
   berbeda, $N''$ dan $Q$. Jadi, apabila $N$ mempunyai dua bentuk normal
-  berbeda, terdapat $N_1$ sedemikian rupa sehingga $N \redone N_1$ dan
+  berbeda, terdapat $N_1$ sedemikian rupa sehingga $N \redone[\beta] N_1$ dan
   $N_1$ mempunyai dua bentuk normal berbeda. Jelas kita dapat meneruskan
-  cara ini dan menghasilkan $N \redone N_1 \redone N_2 \redone \dots$,
-  tetapi hal itu mustahil karena $\redone$ ternormalisasi kuat.
+  cara ini dan menghasilkan $N \redone[\beta] N_1 \redone[\beta] N_2 \redone[\beta] \dots$,
+  tetapi hal itu mustahil karena $\redone[\beta]$ ternormalisasi kuat.
 \end{proof}
 
 \end{document}

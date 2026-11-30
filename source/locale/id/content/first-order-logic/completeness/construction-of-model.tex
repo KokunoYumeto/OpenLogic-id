@@ -139,7 +139,7 @@ Misalkan $\Struct M(\Gamma^*)$ adalah model suku dari
     sekurang-kurangnya satu penetapan variabel~$s$,
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$. Karena $\Domain{M(\Gamma^*)}$
     terdiri atas suku-suku tertutup dari~$\Lang{L}$, hal ini berlaku
-    jika dan hanya jika terdapat sekurang-kurangnya satu suku tertutup
+    jika dan hanya jika terdapat penetapan variabel~$s$ dan suku tertutup
     $t$ sedemikian sehingga $s(x) = t$ dan
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$. Berdasarkan
     \olref[fol][syn][ext]{prop:ext-formulas},
@@ -251,6 +251,20 @@ Kita membuktikan kedua arah sekaligus dengan induksi pada~$!A$.
     Hal ini berlaku jika dan hanya jika $(!B \lif !C) \in \Gamma^*$
     (berdasarkan \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if}).}}}{}
 
+\tagitem{prvIff}{%
+\iftag{probIff}{%
+  \indcase!{!A}{!B \liff !C}{}}{%
+  \indcase{!A}{!B \liff !C}
+    {Menurut aturan proposisional dan
+    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-prov-in}, bersama
+    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if} untuk kedua implikasi,
+    $(!B\liff !C)\in\Gamma^*$ jika dan hanya jika $!B$ dan $!C$
+    keduanya berada dalam~$\Gamma^*$ atau keduanya tidak berada di
+    dalamnya. Menurut hipotesis induksi, hal ini berlaku jika dan hanya
+    jika $!B$ dan $!C$ mempunyai nilai kebenaran yang sama dalam
+    \iftag{FOL}{$\Struct{M(\Gamma^*)}$}{$\pAssign{v(\Gamma^*)}$},
+    yang tepat merupakan syarat keterpenuhan bagi $!B\liff !C$.}}}{}
+
 \iftag{FOL}{%
 \tagitem{prvAll}{%
   \iftag{probAll}{%
@@ -279,7 +293,7 @@ Kita membuktikan kedua arah sekaligus dengan induksi pada~$!A$.
 \end{proof}
 
 
-\tagprob[FOL]{probOr,probAnd,probIf,probEx,probAll}
+\tagprob[FOL]{probOr,probAnd,probIf,probIff,probEx,probAll}
 
 \begin{prob}
 Lengkapilah pembuktian \olref[fol][com][mod]{lem:truth}.
@@ -287,7 +301,7 @@ Lengkapilah pembuktian \olref[fol][com][mod]{lem:truth}.
 
 \tagendprob
 
-\tagprob[notFOL]{probOr,probAnd,probIf}
+\tagprob[notFOL]{probOr,probAnd,probIf,probIff}
 
 \begin{prob}
 Lengkapilah pembuktian \olref[pl][com][mod]{lem:truth}.

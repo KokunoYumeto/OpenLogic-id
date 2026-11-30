@@ -1,5 +1,5 @@
-% Part: first-order-logic
-% Chapter: model-theory
+% Part: model-theory
+% Chapter: basics
 % Section: nonstandard-arithmetic
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -46,7 +46,7 @@ Teori tersebut dapat dipenuhi secara berhingga, sehingga menurut kekompakan teor
 itu mempunyai suatu model $\Struct{M}$, yang menurut teorema
 L\"owenheim--Skolem Menurun dapat dipilih !!{enumerable}. Jika
 $\Domain{M}$ adalah ranah $\Struct{M}$, misalkan $\Struct{M}$ menafsirkan
-konstanta-konstanta nonlogis dari $\Lang{L}$ sebagai $\mathbf{z} =
+konstanta-konstanta nonlogis dari $\Lang{L_N}$ sebagai $\mathbf{z} =
 \Assign{\Obj{0}}{M} \in \Domain{M}$, ${\prec} = \Assign{<}{M} \subseteq
 M^2$, $* = \Assign{\prime}{M} \colon \Domain{M} \to \Domain{M}$, serta
 $\oplus = \Assign{+}{M}, \otimes = \Assign{\times}{M} \colon
@@ -55,14 +55,15 @@ menulis $x^*$ bagi unsur $\Domain{M}$ yang diperoleh dari $x$ dengan
 menerapkan~$*$.
 
 Sekarang, seandainya $h$ merupakan suatu isomorfisme antara $\Struct{N}$
-dan $\Struct{M}$, akan ada $n \in \Nat$ sedemikian sehingga $h(n) =
+dan reduk $\Lang{L_N}$ dari $\Struct{M}$, akan ada $n \in \Nat$ sedemikian sehingga $h(n) =
 \Assign{c}{M}$. Jadi, ambil sebarang penetapan $s$ dalam $\Struct{N}$
 sedemikian sehingga $s(x) = n$. Maka $\Sat{N}{\eq[\num{n}][x]}[s]$;
 menurut bukti \olref[iso]{thm:isom}, juga
 $\Sat{M}{\eq[\num{n}][x]}[h \circ s]$, sehingga $\Assign{c}{M} =
 \mathbf{z}^{*\cdots *}$ (dengan $*$ diiterasikan $n$ kali). Namun, hal ini
 mustahil karena menurut asumsi $\Sat{M}{\num{n} < c}$ dan $\prec$
-irefleksif. Jadi, $\Struct{M}$ tak standar.
+irefleksif. Jadi, reduk $\Lang{L_N}$ dari $\Struct{M}$ tak standar; selanjutnya
+kita menyatakan reduk ini dengan $\Struct{M}$.
 \end{proof}
 
 \begin{prob}
@@ -126,13 +127,13 @@ tak standar dari $\Theory{N}$.
   itu, jika $x \prec y$ dan $x \not\approx y$, maka $x \prec {^*y}$.
   Karena itu, jika $x \prec y$ dan $x \not\approx y$, maka setiap
   $w \approx x$ $\prec$-kurang dari setiap $v \approx y$. Dengan demikian,
-  setiap blok $[x]$ membentuk rantai tak hingga ganda
+  setiap blok tak standar $[x]$ membentuk rantai tak hingga ganda
   \[
   \cdots \prec {^{**}x} \prec {^*}x \prec x \prec x^* \prec x^{**}
   \prec \cdots
   \]
   yang disebut rantai-$Z$ karena memiliki tipe urutan bilangan bulat.
-\item Pengurutan $\prec$ dapat diangkat ke blok-blok: jika $x \prec y$,
+\item Pengurutan $\prec$ dapat diangkat ke blok-blok: jika $x \prec y$ dan $x \not\approx y$,
   maka blok $x$ lebih kecil daripada blok $y$. Suatu blok bersifat
   \emph{tak standar} jika memuat unsur tak standar. Blok standar adalah
   blok terkecil.
@@ -159,7 +160,7 @@ tak standar dari $\Theory{N}$.
   sebelumnya, $x \oplus y$ habis dibagi dua (mungkin dengan sisa), sehingga
   terdapat $u \in \Domain{M}$ sedemikian sehingga berlaku $x \oplus y =
   u \oplus u$ atau $x \oplus y = u \oplus u \oplus \mathbf{z}^*$. Unsur
-  $u$ adalah nilai tengah $x$ dan $y$, sehingga terletak di antara keduanya.
+  $u$ adalah nilai tengah $x$ dan $y$, dibulatkan ke bawah, sehingga terletak di antara keduanya.
   Andaikan $x \oplus y = u \oplus u$ (kasus lain serupa): jika
   $u \approx x$, maka untuk suatu $n$ standar,
   \[
@@ -225,7 +226,7 @@ $\Domain{M}$ sedemikian sehingga $h(b)=c$ (mengapa?). Karena itu, jika $b$
 memenuhi $!A$, maka $c$ juga memenuhinya (mengapa?). Akibatnya, $!D$ benar
 dalam $\Struct{M}$, dan karenanya juga dalam $\Struct{N}$. Namun, ini
 menyiratkan bahwa himpunan bagian $\Struct{N}$ yang didefinisikan oleh $!A$
-berhingga atau kofinit.
+berhingga atau kofinit.)
 \end{prob}
 
 \end{document}

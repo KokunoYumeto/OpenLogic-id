@@ -68,13 +68,16 @@ membuktikan klaim kedua, misalkan $\ordtype{A, <} = \alpha$ dan
 $\ordtype{B, \lessdot} = \beta$, dan misalkan $f \colon \beta \to \tuple
 {B, \lessdot}$ merupakan isomorfisme kita. Maka:
 \begin{align*}
-	\alpha \in \beta&\text{ jika dan hanya jika }\funrestrictionto{f}{\alpha} \colon \alpha \to B_{f(\alpha)}\text{ merupakan suatu isomorfisme}\\
-	&\text{ jika dan hanya jika }\ordeq{\tuple{A, <}}{\tuple{B_{f(\alpha)}, \lessdot_{f(\alpha)}}}\\
-	&\text{ jika dan hanya jika }\ordeq{\tuple{A, <}}{\tuple{B_b, \lessdot_b}}\text{ untuk suatu $b \in B$}
+\alpha \in \beta&\text{ jika dan hanya jika }\ordeq{\alpha}{\tuple{B_b,\lessdot_b}}\text{ untuk suatu $b\in B$}\\
+&\text{ jika dan hanya jika }\ordeq{\tuple{A,<}}{\tuple{B_b,\lessdot_b}}\text{ untuk suatu $b\in B$}
 \end{align*}
 menurut \olref[iso]{ordisounique},
 \olref[iso]{wellordinitialsegment}, dan
-\olref[basic]{ordissetofsmallerord}.
+\olref[basic]{ordissetofsmallerord}. Untuk implikasi maju pertama,
+batasi $f$ pada $\alpha$ dan ambil $b=f(\alpha)$. Sebaliknya, untuk
+$b\in B$ yang diberikan, misalkan $\gamma=f^{-1}(b)\in\beta$.
+Pembatasan $f$ pada $\gamma$ menunjukkan bahwa $\gamma$ mempunyai tipe
+urutan $B_b$, sehingga keunikan memberikan $\alpha=\gamma\in\beta$.
 \end{proof}
 
 \end{document}

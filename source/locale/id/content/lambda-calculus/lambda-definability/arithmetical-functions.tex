@@ -1,5 +1,5 @@
 % Part: lambda-calculus
-% Chapter: lambda-definablity
+% Chapter: lambda-definability
 % Section: arithmetical-functions
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -27,8 +27,8 @@ Suku yang !!{lambda define}s fungsi penerus ialah
     numeral Church. Perhatikan:}
    (\lambd[a][\lambd[fx][f ({a} f x)]])\,\num{n} & \redone
    \lambd[fx][f ({\num{n}} f x)].
-   \intertext{Suku tertanam $\num{n}fx$ adalah suatu redex karena
-     $\num{n}$ adalah $\lambd[fx][f^nx]$. Jadi, $\num{n}fx \redone f^nx$;
+   \intertext{Suku tertanam $\num{n}fx$ memuat suatu redex karena
+     $\num{n}$ adalah $\lambd[fx][f^nx]$. Jadi, $\num{n}fx \red f^nx$;
      karena itu, untuk keseluruhan suku kita memperoleh}
    \fn{Succ}\, \num n & \red \lambd[fx][f(f^n(x))],
 \end{align*}
@@ -72,15 +72,15 @@ Suku-suku berikut !!{lambda define} penjumlahan:
   dan $b$ adalah numeral Church $\num{n}$ dan $\num{m}$, suku ini tereduksi
   menjadi $f^{n+m}(x)$, yang identik dengan $f^{n}(f^{m}(x))$. Atau, secara
   bertahap:}
-  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \redone
+  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \red
   \lambd[fx][\num{n}\, f (\num {m}\, f x)] \\
-  & \redone \lambd[fx][\num{n}\, f (f^m x)] \\
-  & \redone \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
+  & \red \lambd[fx][\num{n}\, f (f^m x)] \\
+  & \red \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
 \intertext{Representasi penjumlahan yang kedua, $\fn{Add'}$, bekerja dengan
   cara berbeda. Jika diterapkan pada dua numeral Church $\num{n}$ dan
   $\num{m}$,}
 \fn{Add}' \num n \,\num m
-& \redone \num{n}\, \fn{Succ}\, \num{m}.
+& \red \num{n}\, \fn{Succ}\, \num{m}.
 \intertext{Namun, $\num{n} f x$ selalu tereduksi menjadi $f^n(x)$. Jadi,}
   \num{n}\,  \fn{Succ}\, \num{m} & \red \fn{Succ}^n(\num{m}).
 \end{align*}
@@ -119,25 +119,32 @@ reduksi-$\eta$:
 Namun, untuk itu kita harus menjelaskan reduksi-$\eta$ terlebih dahulu.
 \end{editorial}
 
+\begin{prop}\ollabel{prop:mult-exp-ld}
+Perkalian dan perpangkatan dapat !!{lambda defined} oleh suku-suku
+\begin{align*}
+  \fn{Mult}' & \ident \lambd[ab][a (\fn{Add}\, b) \num{0}] \text{ dan}\\
+  \fn{Exp}' & \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
+\end{align*}
+\end{prop}
+
+\begin{proof}
+Latihan.
+\end{proof}
+
 \begin{prob}
-Suku berikut !!{lambda define} perkalian:
-\[
-  \fn{Mult}' \ident \lambd[ab][a (\fn{Add}\, a) \num{0}].
-\]
-Jelaskan mengapa definisi ini bekerja.
+Jelaskan mengapa definisi perkalian dan perpangkatan dalam
+\olref{prop:mult-exp-ld} bekerja.
 \end{prob}
 
+\begin{editorial}
 Definisi perpangkatan sebagai suku-$\lambd$ ternyata sangat sederhana:
 \[
   \fn{Exp} \ident \lambd[be][e b].
 \]
 Argumen pertama $b$ adalah basis dan argumen kedua~$e$ adalah eksponen.
-Secara intuitif, berdasarkan pengodean bilangan kita, $e f$ adalah $f^e$.
-Jika hal ini sulit dipahami, kita juga dapat mendefinisikan perpangkatan
-melalui perkalian berulang:
-\[
-  \fn{Exp}' \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
-\]
+Secara intuitif, berdasarkan pengodean bilangan kita, $e b$ adalah $b^e$.
+Namun, tanpa reduksi-$\eta$, definisi ini tidak bekerja untuk eksponen~$0$.
+\end{editorial}
 
 Fungsi pendahulu dan pengurangan pada numeral Church tidak sesederhana yang
 mungkin kita duga: keduanya memerlukan pengodean pasangan.

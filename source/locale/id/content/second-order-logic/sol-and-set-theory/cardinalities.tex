@@ -23,7 +23,7 @@ Formula $\fn{Inf}(X) \ident$
 \lexists[u][(\lforall[x][\lforall[y][((X(x) \land X(y) \land
       \eq[u(x)][u(y)]) \lif \eq[x][y])]] \land {}
       \\ \lforall[x][(X(x) \lif X(u(x)))] \land {}
-      \\\lexists[y][(X(y) \land \lforall[x][(X(x) \lif \eq/[y][u(x)])]])]
+      \\\lexists[y][(X(y) \land \lforall[x][(X(x) \lif \eq/[y][u(x)])])])]
 \end{multline*}
 dipenuhi relatif terhadap suatu penugasan variabel~$s$ jika dan hanya jika
 $s(X)$ tak hingga.
@@ -35,7 +35,7 @@ Formula $\fn{Count}(X) \ident $
 \lnot\lexists[x][X(x)] \lor {} \\
 \lexists[z][\lexists[u][(X(z) \land
     \lforall[x][(X(x) \lif X(u(x)))] \land {} \\ \lforall[Y][((Y(z) \land
-      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X \subseteq Y])]])
+      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X \subseteq Y)])]]
 \end{multline*}
 dipenuhi relatif terhadap suatu penugasan variabel~$s$ jika dan hanya jika
 $s(X)$ !!{enumerable}.
@@ -52,12 +52,12 @@ berikutnya ialah~$\aleph_1$. Ini adalah ukuran terkecil yang dapat dimiliki
 suatu himpunan tanpa menjadi terhitung (yakni, tanpa berukuran~$\aleph_0$).
 Kita dapat mendefinisikan ``$X$ berukuran $\aleph_0$'' sebagai
 $\fn{Aleph}_0(X) \liff \fn{Inf}(X) \land \fn{Count}(X)$. $X$ berukuran
-$\aleph_1$ jika dan hanya jika semua himpunan bagiannya berhingga atau
-berukuran~$\aleph_0$, tetapi himpunan itu sendiri tidak
-berukuran~$\aleph_0$. Oleh karena itu, kita dapat mengungkapkan hal ini dengan
+$\aleph_1$ jika dan hanya jika $X$ tak hingga, tidak berukuran~$\aleph_0$,
+dan setiap himpunan bagiannya yang tidak berkardinalitas sama dengan~$X$
+berhingga atau berukuran~$\aleph_0$. Oleh karena itu, kita dapat mengungkapkan hal ini dengan
 formula
 $\fn{Aleph_1}(X) \ident \fn{Inf}(X) \land
-  \lforall[Y][(Y \subseteq X \lif
+  \lforall[Y][((Y \subseteq X \land \lnot\cardeq{X}{Y}) \lif
   (\lnot\fn{Inf}(Y) \lor \fn{Aleph}_0(Y)))] \land \lnot
 \fn{Aleph}_0(X)$. Sifat berukuran $\aleph_2$ didefinisikan secara serupa,
 dan seterusnya.

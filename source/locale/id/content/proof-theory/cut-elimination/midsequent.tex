@@ -20,7 +20,8 @@ dalam~$\pi'$ bersifat proposisional dan semua inferensi di bawah~$S$
 merupakan inferensi kuantor. (!!^a{formula}~$!A$ disebut
 \emph{preneks} (atau berada dalam \emph{bentuk preneks}) jika berbentuk
 \[\mathsf{Q}_1x_1\dots\mathsf{Q}_nx_n\,!B(x_1,\dots,x_n)\]
-dengan setiap $\mathsf{Q}_i$ berupa $\lforall$ atau~$\lexists$.)
+dengan setiap $\mathsf{Q}_i$ berupa $\lforall$ atau~$\lexists$,
+dan $!B$ bebas kuantor.)
 Salah satu konsekuensi penting teorema sekuen tengah adalah teorema
 Herbrand. Kasus umumnya agak sulit diuraikan, tetapi secara sangat umum
 bentuknya adalah sebagai berikut: untuk setiap !!{sentence}~$!A$
@@ -49,10 +50,13 @@ Herbrand ada bagi setiap !!{formula}~$\lexists[x][!B(x)]$ yang
 $\lexists[x][!B(x)]$ memiliki disjungsi Herbrand maka formula tersebut
 dapat dibuktikan, adalah mudah. Bahkan, disjungsi Herbrand itu secara logis mengimplikasikan
 $\lexists[x][!B(x)]$. Misalnya, berikut !!a{proof} dalam~$\Log{G3c}$
-untuk kasus $n=2$:
+untuk kasus $n=2$, dengan memakai \olref[seq][ex]{prop:G3c-axioms}
+untuk kedua sub-!!{proof} teratas:
 \[
-\Axiom$!B(t_1) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
-\Axiom$!B(t_2) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
+\AxiomC{}
+\Deduce$!B(t_1) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
+\AxiomC{}
+\Deduce$!B(t_2) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$!B(t_1) \lor !B(t_2) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
 \RightLabel{\RightR{\lexists}}
@@ -77,7 +81,7 @@ berada di bagian akhir:
 \DisplayProof
 \]
 Jika semua inferensi $\RightR{\lexists}$ dalam~$\pi$ dengan
-$\lexists[x][!B(x)]$ aktif adalah inferensi-inferensi ini, maka tidak
+$\lexists[x][!B(x)]$ sebagai formula utama adalah inferensi-inferensi ini, maka tidak
 ada inferensi kuantor lain dalam~$\pi_1$. Alasannya, $!B(x)$ tidak
 memuat kuantor lain, dan sekuen akhir tidak memuat !!{formula} apa pun
 di sebelah kiri. Dengan kata lain,
@@ -112,9 +116,10 @@ merupakan inferensi proposisional.
   banyaknya inferensi proposisional di bawahnya, dan orde~$o(\pi)$ dari
   $\pi$ sebagai jumlah orde semua inferensi kuantornya. Jika
   $o(\pi)=0$, tidak ada inferensi kuantor yang memiliki inferensi
-  proposisional di bawahnya, dan kita selesai: karena semua inferensi
-  kuantor mempunyai satu premis, terdapat tepat satu inferensi kuantor
-  paling atas. Premisnya adalah sekuen tengah.
+  proposisional di bawahnya, dan kita selesai. Jika tidak ada inferensi
+  kuantor, sekuen akhir merupakan sekuen tengah. Jika ada, karena semua
+  inferensi kuantor mempunyai satu premis, terdapat tepat satu inferensi
+  kuantor paling atas, yang premisnya merupakan sekuen tengah.
 
   Jika $o(\pi)>0$, pilih inferensi kuantor paling bawah yang berorde
   $>0$. Karena ordenya $>0$, di bawahnya pasti terdapat inferensi
@@ -181,11 +186,11 @@ Kita menggunakan dapat diterimanya kontraksi untuk memperoleh
 $!B\lif !C,\Gamma'\fCenter\Delta',\lforall[x][!A(x)]$. Bukti dapat
 diterimanya $\RightR{\Contraction}$ bagi
 $\lforall[x][!A(x)]$ dan bukti keterbalikan $\RightR{\lforall}$ yang
-digunakan di dalamnya tidak mengubah orde inferensi apa pun: paling
+digunakan di dalamnya tidak menambah orde inferensi apa pun: paling
 jauh, bukti-bukti itu menghapus inferensi. Jadi, jumlah inferensi kuantor
 dalam~$\pi_1''$ tidak lebih banyak daripada dalam~$\pi_1$, dan setiap
 inferensi kuantor dalam~$\pi_1''$ memiliki jumlah inferensi proposisional
-di bawahnya yang sama dengan inferensi pasangannya dalam~$\pi_1$---kecuali
+di bawahnya yang tidak lebih banyak daripada inferensi pasangannya dalam~$\pi_1$---kecuali
 \RightR{\lforall} terakhir. Dalam~$\pi$, inferensi itu memiliki
 \LeftR{\lif} di bawahnya, sedangkan dalam~$\pi_1''$ kita telah
 memindahkan \LeftR{\lif} ke atasnya. Ganti $\pi_1$ dalam $\pi$ dengan

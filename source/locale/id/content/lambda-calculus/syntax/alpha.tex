@@ -161,7 +161,7 @@ sehingga kita memperoleh definisi ekuivalen berikut:
   \item Jika aturan terakhir adalah \olref{defn:aconvone4}, maka $P$
     berbentuk $\lambd[x][N]$ dan $Q$ berbentuk
     $\lambd[y][\Subst{N}{y}{x}]$, dengan $x \neq y$, $y \notin \FV{N}$,
-    dan $\Subst{N}{y}{x}$ terdefinisi. Pertama, kita mempunyai $y \notin
+    dan $\Subst{N}{y}{x}$ terdefinisi. Pertama, kita mempunyai $x \notin
     \FV{\Subst{N}{y}{x}}$ menurut \olref[sub]{thm:clr}. Menurut
     \olref[sub]{thm:inv}, $\Subst{\Subst{N}{y}{x}}{x}{y}$ tidak hanya
     terdefinisi, tetapi juga sama dengan~$N$. Maka, berdasarkan
@@ -237,37 +237,38 @@ ditunjukkan dalam teorema berikut:
 \end{thm}
 
 \begin{proof}
-  Dengan induksi pada pembentukan $M$:
-  \begin{enumerate}
-  \item $M$ adalah variabel~$z$: latihan.
-  \item Andaikan $M$ berbentuk $\lambd[x][N]$. Pilih suatu variabel $z$ yang
-    berbeda dari $x$ dan $y$, serta sedemikian sehingga $z \notin \FV{N}$
-    dan $z \notin \FV{R}$. Berdasarkan hipotesis induksi, terdapat $N'$
-    sedemikian sehingga $N' \aeq N$ dan $\Subst{N'}{z}{x}$ terdefinisi. Maka
-    $\lambd[x][N] \aeq \lambd[x][N']$ juga, berdasarkan
-    \olref{defn:aconvone}\olref{defn:aconvone1}. Sekarang
-    $\lambd[x][N'] \aeq \lambd[z][\Subst{N'}{z}{x}]$ berdasarkan
-    \olref{defn:aconvone}\olref{defn:aconvone4}. Kita dapat melakukan hal ini
-    karena $z \ne x$, $z \notin \FV{N'}$, dan $\Subst{N'}{z}{x}$
-    terdefinisi. Terakhir,
-    $\Subst{\lambd[z][\Subst{N'}{z}{x}]}{R}{y}$ terdefinisi, karena
-    $z \neq y$ dan $z \notin \FV{R}$.
+  Representasikan suatu suku dengan pohon pengikatannya: simpul aplikasi dan
+  abstraksi mempertahankan posisinya; setiap daun variabel diberi label berupa
+  nama variabel bebasnya atau penunjuk kepada abstraksi terdekat yang
+  mengikatnya. Setiap pengubahan variabel terikat yang diizinkan
+  mempertahankan pohon ini, sebagaimana langsung mengikuti dari syarat
+  kesegaran dan keterdefinisiannya.
 
-    Lebih lanjut, jika terdapat $N''$ dan $R''$ lain yang memenuhi
-    syarat-syarat yang sama,
-    \begin{multline*}
-      \Subst{(\lambd[z][\Subst{N''}{z}{x}])}{R''}{y} \\
-    \begin{aligned}
-      &= \lambd[z][\Subst{\Subst{N''}{z}{x}}{R''}{y}] \\
-      &\aeq \lambd[z][\Subst{\Subst{N''}{z}{x}}{R}{y}] && \text{menurut
-        \olref{lem:sub:R}}\\
-      &\aeq \lambd[z][\Subst{\Subst{N'}{z}{x}}{R}{y}]
-      && \text{menurut hipotesis induksi}\\
-      &=\Subst{(\lambd[z][\Subst{N'}{z}{x}])}{R}{y}
-    \end{aligned}
-    \end{multline*}
-    \item $M$ berbentuk $(PQ)$: latihan.
-  \end{enumerate}
+  Sebaliknya, suku dengan pohon pengikatan yang sama bersifat
+  $\alpha$-ekuivalen. Untuk semua posisi abstraksinya, pilih nama segar yang
+  berbeda satu sama lain dan tidak memakai nama apa pun dalam kedua suku
+  semula. Pada setiap suku, ganti nama pengikat dari yang terdalam ke yang
+  terluar, dengan nama segar yang sama pada posisi yang bersesuaian. Setiap
+  pengubahan diizinkan: pengikat di bagian dalam telah memakai nama segar
+  yang berbeda, sehingga substitusi parsial yang diperlukan terdefinisi,
+  dan nama baru tidak muncul di mana pun dalam badan. Suku-suku yang
+  dihasilkan identik secara harfiah. Keterbalikan dan transitivitas
+  konversi-$\alpha$ memberikan klaim tersebut.
+
+  Untuk eksistensi, terapkan prosedur pemilihan nama segar ini pada $M$,
+  dengan juga menghindari $y$ dan semua nama dalam $R$. Setiap pengikat pada
+  suku hasil $M'$ berbeda dari $y$ dan tidak termasuk dalam $\FV{R}$.
+  Induksi pada $M'$ dengan klausa-klausa substitusi kemudian menunjukkan
+  bahwa $\Subst{M'}{R}{y}$ terdefinisi.
+
+  Untuk keunikan, substitusi yang terdefinisi mengganti tepat daun-daun
+  bebas-$y$ suatu pohon pengikatan dengan salinan pohon pengikatan suku
+  pengganti. Penunjuk pengikatan internal tetap internal, dan syarat
+  keterdefinisian mencegah tertangkapnya nama bebas dalam suku pengganti.
+  Jika $M''\aeq M$ dan $R''\aeq R$, pohon-pohon pengikatan masing-masing
+  sama. Jadi kedua substitusi terdefinisi dalam teorema mempunyai pohon
+  pengikatan yang sama. Arah sebaliknya dari karakterisasi yang baru
+  dibuktikan memberikan $\Subst{M'}{R}{y}\aeq\Subst{M''}{R''}{y}$.
 \end{proof}
 
 \begin{prob}

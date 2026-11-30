@@ -21,10 +21,10 @@ Suatu aturan~$R$,
 \DisplayProof
 \]
 disebut \emph{dapat dibalik} dalam suatu sistem jika, setiap kali
-$\Proves S$, berlaku $\Proves[h_i] S_i$ untuk $i = 1$, \dots,~$n$.
+$\Proves S$, berlaku $\Proves S_i$ untuk $i = 1$, \dots,~$n$.
 Aturan tersebut disebut \emph{dapat dibalik dengan mempertahankan
-!!{height}} (atau \emph{!!{hp}-dapat dibalik}) dalam suatu sistem jika,
-setiap kali $\Proves_n S$, berlaku $\Proves[n] S_i$ untuk $i = 1$,
+!!{height}} (atau \emph{!!{hp}-dapat dibalik}) dalam suatu sistem jika, untuk setiap $h$,
+setiap kali $\Proves[h] S$, berlaku $\Proves[h] S_i$ untuk $i = 1$,
 \dots,~$n$.
 \end{defn}
 
@@ -73,7 +73,9 @@ dengan $\pheight{\pi'} \le \pheight{\pi}$. Kita melakukannya dengan
 induksi pada $n = \pheight{\pi}$.
 
 Jika $n = 0$, $\pi$ hanya terdiri atas sebuah aksioma: $!A \land !B,
-\Gamma \Sequent \Delta$. Dalam \Log{G3c}, aksioma berbentuk $!C,
+\Gamma \Sequent \Delta$. Jika $\lfalse$ muncul dalam~$\Gamma$,
+sekuen $!A, !B, \Gamma \Sequent \Delta$ kembali merupakan aksioma
+kepalsuan kiri. Jika tidak, aksiomanya berbentuk $!C,
 \Gamma \Sequent \Delta, !C$ dengan $!C$ atomik. Dengan kata lain,
 $!C$ tidak mungkin sama dengan $!A \land !B$. Jika $!A \land !B,
 \Gamma \Sequent \Delta$ merupakan aksioma, suatu $!C$ atomik harus
@@ -174,7 +176,8 @@ $\lforall[x][!A(x)]$ atau $\lexists[x][!A(x)]$, secara berturut-turut.
   memenuhi $\pheight{\pi_1} < \pheight{\pi}$. Selain itu, syarat
   variabel eigen memastikan bahwa $a$ tidak muncul dalam $\Gamma$,
   $\Delta$, ataupun $\lforall[x][!A(x)]$. Karena kita boleh mengandaikan
-  $\pi_1$ reguler, $\Subst{\pi_1}{c}{a}$ merupakan !!a{proof} dengan
+  $\pi_1$ reguler dan variabel-variabel eigennya berbeda dari $a$
+  dan~$c$, $\Subst{\pi_1}{c}{a}$ merupakan !!a{proof} dengan
   !!{height} yang sama atas $\Gamma \Sequent \Delta, !A(c)$ menurut
   \olref[qua]{lem:subst-regular}.
 
@@ -238,10 +241,11 @@ pada $n = \pheight{\pi}$.
 
 Jika $n=0$, $\pi$ hanyalah sebuah aksioma. Namun, jika $\Gamma \Sequent
 \Delta, !A, !A$ merupakan aksioma~\Log{G3c}, demikian pula $\Gamma
-\Sequent \Delta, !A$: entah suatu $!C$ atomik merupakan !!a{element}
+\Sequent \Delta, !A$: entah $\lfalse$ muncul dalam~$\Gamma$, suatu $!C$ atomik merupakan !!a{element}
 dari $\Gamma$ sekaligus~$\Delta$, atau $!A$ bersifat atomik dan merupakan
 !!a{element} dari~$\Gamma$. Penalaran yang sama berlaku jika sekuen
-akhirnya ialah $!A, !A, \Gamma \Sequent \Delta$.
+akhirnya ialah $!A, !A, \Gamma \Sequent \Delta$: mengontraksikan dua
+kemunculan $\lfalse$ di kiri tetap menyisakan aksioma kepalsuan kiri.
 
 Jika $n>0$, $\pi$ berakhir dengan suatu aturan~$R$. Jika $!A$ tidak
 prinsipal dalam inferensi terakhir ini, kita dapat memperoleh
@@ -347,7 +351,8 @@ Menurut \olref{lem:invert-quant}, terdapat !!a{proof}~$\pi_1'$ dengan
 !!{height} $\le \pheight{\pi_1}$ atas $\Gamma \fCenter \Delta, !B(c),
 !B(a)$ untuk setiap~$c$ yang tidak muncul dalam $\Gamma \fCenter \Delta,
 \lforall[x][!B(x)], !B(a)$. Kita boleh mengandaikan bahwa $\pi_1'$
-reguler; maka, menurut \olref[qua]{lem:subst-regular}, !!{proof}
+reguler dan tidak mempunyai variabel eigen yang sama dengan $a$
+atau~$c$; maka, menurut \olref[qua]{lem:subst-regular}, !!{proof}
 $\Subst{\pi_1'}{a}{c}$ merupakan !!a{proof} atas $\Gamma \fCenter
 \Delta, !B(a), !B(a)$ yang juga memiliki !!{height}~$\le
 \pheight{\pi_1}$. Kini hipotesis induksi berlaku dan memberi kita

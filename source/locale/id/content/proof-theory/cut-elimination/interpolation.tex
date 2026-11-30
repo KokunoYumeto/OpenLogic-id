@@ -11,7 +11,7 @@
 \olsection{Lema Maehara dan Teorema Interpolasi Craig}
 
 Teorema interpolasi, yang dikemukakan oleh William Craig, menyatakan bahwa
-jika $!A \Entails !B$, maka terdapat !!a{sentence}~$!C$ (sang
+jika $!A \Entails !B$, maka terdapat !!a{formula}~$!C$ (sang
 \emph{interpolan}) sedemikian sehingga $!A \Entails !C$ dan $!C \Entails
 !B$. Yang penting, interpolan~$!C$ dapat dipilih sedemikian sehingga semua
 !!{constant} dan !!{predicate} yang muncul dalam~$!C$ muncul baik dalam~$!A$
@@ -72,7 +72,8 @@ Jika $\Log{G3c} \Proves \maeh{\Gamma_1}{\Gamma_2} \Sequent
   induksi pada $n=\pheight{\pi}$.
 
   Jika $n=0$, maka $\maeh{\Gamma_1}{\Gamma_2} \Sequent
-  \maeh{\Delta_1}{\Delta_2}$ merupakan aksioma, dan suatu !!{formula}
+  \maeh{\Delta_1}{\Delta_2}$ merupakan aksioma. Mula-mula andaikan
+  aksioma itu ialah aksioma identitas atomik, sehingga suatu !!{formula}
   atomik~$!A$ muncul baik dalam $\Gamma_1, \Gamma_2$ maupun dalam
   $\Delta_1, \Delta_2$. Ada empat kasus, bergantung pada apakah $!A$
   termasuk bagian pertama atau kedua di kiri, dan apakah formula itu termasuk
@@ -82,15 +83,16 @@ Jika $\Log{G3c} \Proves \maeh{\Gamma_1}{\Gamma_2} \Sequent
     sedemikian sehingga $\Gamma_1 \Sequent \Delta_1, !C$ dan $!C, \Gamma_2
     \Sequent \Delta_2$ keduanya !!{provable}. Yang pertama sudah merupakan
     aksioma terlepas dari pilihan~$!C$, sebab $!A$ muncul di kiri maupun
-    kanan. Satu-satunya pilihan yang menjamin $!C, \Gamma_2 \Sequent
+    kanan. Salah satu pilihan yang menjamin $!C, \Gamma_2 \Sequent
     \Delta_2$ !!{provable} ialah menetapkan $!C \ident \lfalse$.
     \item $!A \in \Gamma_1$ dan $!A \in \Delta_2$. Maka $\Gamma_1
     \Sequent \Delta_1, !A$ dan $!A, \Gamma_2 \Sequent \Delta_2$ keduanya
     merupakan aksioma, sehingga kita dapat memilih $!C \ident !A$.
     \item $!A \in \Gamma_2$ dan $!A \in \Delta_1$. Maka $!A, \Gamma_1
     \Sequent \Delta_1$ dan $\Gamma_2 \Sequent \Delta_2, !A$ merupakan
-    aksioma, tetapi keduanya menempatkan~$!A$ pada sisi yang salah. Jadi,
-    $!A$ bukan interpolannya. Namun, dengan menggunakan $\RightR{\lnot}$
+    aksioma, tetapi keduanya menempatkan~$!A$ pada sisi yang salah. Aksioma-aksioma ini
+    tidak langsung memberikan dua sekuen yang diperlukan agar $!A$
+    menjadi interpolan. Sebagai gantinya, dengan menggunakan $\RightR{\lnot}$
     dan $\LeftR{\lnot}$, kita dapat !!{prove} $\Gamma_1 \Sequent
     \Delta_1, \lnot!A$ dan $\lnot !A, \Gamma_2 \Sequent \Delta_2$.
     \item $!A \in \Gamma_2$ dan $!A \in \Delta_2$. Latihan.
@@ -135,8 +137,9 @@ Jika $\Log{G3c} \Proves \maeh{\Gamma_1}{\Gamma_2} \Sequent
     pertama, kita juga menempatkan !!{formula} aktif~$!A$ dalam bagian
     pertama premis. Ini adalah pilihan yang dapat kita buat. Hipotesis
     induksi juga berlaku seandainya formula aktif kita tempatkan dalam
-    bagian lain, tetapi kemudian kita tidak akan dapat menemukan interpolan
-    (latihan: cobalah).
+    bagian lain, tetapi interpolan dari hipotesis induksi kemudian tidak
+    langsung memberikan dua sekuen yang diperlukan di bawah
+    (latihan: cobalah konstruksi ini).
 
     Pertama, perhatikan keadaan pertama, ketika $\lnot !A$ termasuk bagian
     pertama. Menurut hipotesis induksi, terdapat interpolan bagi sekuen akhir
@@ -356,8 +359,9 @@ Jika $\Log{G3c} \Proves \maeh{\Gamma_1}{\Gamma_2} \Sequent
     $\Gamma_1 \Sequent \Delta_1, !A(c), !C_1$ dan $!C_1, \Gamma_2 \Sequent
     \Delta_2$. Kita dapat menerapkan $\RightR{\lforall}$ pada yang pertama
     untuk memperoleh $\Gamma_1 \Sequent \Delta_1,
-    \lforall[x][!A(x)], !C_1$. (Syarat eigenvariabel terpenuhi, karena telah
-    terpenuhi pada aturan \RightR{\lforall} di akhir~$\pi$.) Jadi, $!C_1$
+    \lforall[x][!A(x)], !C_1$. (Syarat eigenvariabel terpenuhi: aturan semula melarang $c$
+    muncul dalam kesimpulannya, dan argumen irisan bahasa di bawah
+    juga melarang $c$ muncul dalam konteks tambahan $!C_1$.) Jadi, $!C_1$
     akan menjadi interpolan jika syarat $\Lang L(!C_1) \subseteq \Lang
     L(\Gamma_1, \Delta_1, \lforall[x][!A(x)]) \cap \Lang L(\Gamma_2,
     \Delta_2)$ terpenuhi. Menurut hipotesis induksi, $\Lang L(!C_1)
@@ -404,7 +408,8 @@ Jika $\Log{G3c} \Proves \maeh{\Gamma_1}{\Gamma_2} \Sequent
     interpolan. Namun, bagaimana jika $b \in \Lang L(!C_1)$ dan $b \notin
     \Lang L(\Gamma_1, \Delta_1, \lexists[x][!A(x)]) \cap \Lang
     L(\Gamma_2, \Delta_2)$? Pertama-tama, dengan mengganti semua kemunculan
-    $b$ dalam~$!C_1$ dengan !!a{variable}~$y$, kita dapat menulis
+    $b$ dalam~$!C_1$ dengan !!a{variable}~$y$ yang tidak muncul bebas
+    maupun terikat dalam~$!C_1$, kita dapat menulis
     $!C_1 \ident \Subst{!C_1'}{b}{y}$ dengan $!C_1'$ tidak memuat~$b$.
     Selain itu, berlaku $b \notin \Lang L(\Gamma_1, \Delta_1,
     \lexists[x][!A(x)])$ atau $b \notin \Lang L(\Gamma_2, \Delta_2)$.
@@ -521,32 +526,36 @@ tetap berlaku:
 
 \begin{proof}
   Andaikan $\Gamma$ mendefinisikan~$R$ secara implisit. Misalkan $R'$ dan
-  $\Gamma'$ seperti di atas, serta $\Lang L' = \Lang L(\Gamma') = \Lang L
-  \setminus \{R\} \cup \{R'\}$. Menurut hipotesis, kita mempunyai
+  $\Gamma'$ seperti di atas, serta $\Lang L' = (\Lang L \setminus \{R\}) \cup \{R'\}$
+  sebagai bahasa yang ditetapkan dengan penggantian nama itu, sehingga
+  $\Lang L(\Gamma') \subseteq \Lang L'$. Menurut hipotesis, kita mempunyai
   \begin{align*}
     \Gamma, \Gamma' &
     \Sequent \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n)
     \liff R'(x_1, \dots, x_n))]]
-  \intertext{Misalkan $c_1$, \dots,~$c_n$ adalah !!{constant}s yang tidak
-  muncul dalam~$\Gamma$. Menurut lema keterbalikan, kita mempunyai}
+  \intertext{Misalkan $c_1$, \dots,~$c_n$ adalah !!{constant}s yang berbeda
+  berpasangan dan tidak muncul dalam~$\Gamma$. Menurut lema keterbalikan, kita mempunyai}
     \Gamma, \Gamma', R(c_1,\dots,c_n) & \Sequent R'(c_1, \dots, c_n)
   \intertext{Terapkan Lema Maehara pada}
     \maeh{\Gamma, R(c_1,\dots,c_n)}{\Gamma'} & \Sequent
       \maeh{\ }{R'(c_1, \dots, c_n)}
-  \intertext{untuk menemukan interpolan~$!A(c_1, \dots, c_n)$. Dengan
-  mengganti konstanta-konstanta baru itu secara seragam oleh variabel bebas
-  yang bersesuaian, kita memperoleh formula dasarnya dan sekuen-sekuen}
+  \intertext{untuk menemukan interpolan yang kita tulis sebagai
+  $!A(c_1,\dots,c_n)$. Formula $!A(x_1,\dots,x_n)$ diperoleh dengan
+  mengganti konstanta-konstanta $c_i$ tersebut secara serentak oleh
+  variabel $x_i$, setelah terlebih dahulu mengganti nama variabel
+  terikat agar tidak terjadi penangkapan. Maka sekuen-sekuen}
     \Gamma, R(c_1,\dots,c_n) & \Sequent !A(c_1, \dots, c_n) \\
     !A(c_1, \dots, c_n), \Gamma' & \Sequent R'(c_1, \dots, c_n)
-  \intertext{sebagai sekuen-sekuen yang mempunyai !!{proof}s. Pembatasan
-  bahasa dalam Lema Maehara memberikan $\Lang L(!A) \subseteq
-  \Lang L(\Gamma) \setminus \{R\}$ setelah konstanta baru diganti oleh
-  variabel; khususnya, $!A$ tidak memuat~$R$. Ganti $R'$ dengan~$R$ di
-  mana-mana dalam !!{proof} sekuen kedua untuk memperoleh !!a{proof} dari}
+  \intertext{mempunyai !!{proof}s. Bahasa interpolan
+  $!A(c_1,\dots,c_n)$ termuat dalam
+  $\bigl(\Lang L(\Gamma) \setminus \{R\}\bigr) \cup \{c_1,\dots,c_n\}$.
+  Khususnya, $!A$ tidak memuat $R$ maupun $R'$. Ganti $R'$ dengan~$R$
+  di mana-mana dalam !!{proof} sekuen kedua untuk memperoleh !!a{proof} dari}
     !A(c_1, \dots, c_n), \Gamma & \Sequent R(c_1, \dots, c_n).
   \end{align*}
-  Terapkan \RightR{\lif}, \RightR{\land}, dan \RightR{\lforall} untuk
-  memperoleh !!a{proof} dari
+  Terapkan \RightR{\lif} pada setiap arah, gabungkan kedua implikasi
+  dengan \RightR{\land} (menggunakan definisi biasa dari $\liff$), lalu
+  terapkan \RightR{\lforall} berturut-turut untuk memperoleh !!a{proof} dari
   \[
     \Gamma \Sequent \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n)
     \liff !A(x_1, \dots, x_n))]].
@@ -557,9 +566,9 @@ tetap berlaku:
 
 Hasil ketiga yang ekuivalen dengan interpolasi (dan, seperti interpolasi,
 dapat dibuktikan dengan Lema Maehara) adalah teorema berikut: Jika dua teori
-konsisten~$\Gamma_1$, $\Gamma_2$ memuat suatu teori lengkap $\Gamma$ dalam
-bahasa~$\Lang L(\Gamma) \subseteq \Lang L(\Gamma_1) \cap \Lang
-L(\Gamma_2)$, maka $\Gamma_1 \cup \Gamma_2$ konsisten.
+konsisten~$\Gamma_1$, $\Gamma_2$ memuat suatu teori $\Gamma$ yang lengkap terhadap setiap
+!!{sentence} dalam seluruh bahasa bersama
+$\Lang L(\Gamma_1) \cap \Lang L(\Gamma_2)$, maka $\Gamma_1 \cup \Gamma_2$ konsisten.
 
 Ingat bahwa teori lengkap adalah teori sedemikian sehingga untuk setiap
 !!{sentence}~$!A$ dalam bahasanya berlaku $\Gamma \Proves !A$ atau $\Gamma

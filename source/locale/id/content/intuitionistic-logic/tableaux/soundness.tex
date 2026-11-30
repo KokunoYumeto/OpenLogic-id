@@ -41,8 +41,8 @@
   $P \subseteq (\PosInt)^* \setminus \{\emptyseq\}$, dan misalkan
   $\mModel{M}$ suatu model. Fungsi~$f\colon P \to W$ adalah
   \emph{interpretasi atas}~$P$ dalam~$\mModel{M}$ jika, setiap kali
-  $\sigma$ dan $\sigma.n$ keduanya berada dalam~$P$, berlaku
-  $Rf(\sigma)f(\sigma.n)$.
+  $\sigma$ dan $\sigma'$ keduanya berada dalam~$P$ dan $\sigma'$
+  memperpanjang $\sigma$, berlaku $Rf(\sigma)f(\sigma')$.
 
   Secara relatif terhadap interpretasi atas prefiks~$P$, kita dapat
   mendefinisikan:
@@ -54,9 +54,9 @@
   \end{enumerate}
 \end{defn}
 
-Perhatikan bahwa karena $R$ refleksif dan transitif, sedangkan $\sigma.{*}$
-menyatakan $\sigma$, $\sigma.n_1$, $\sigma.n_1.n_2$, \dots, kita juga
-mempunyai $Rf(\sigma)f(\sigma.{*})$.
+Jadi, setiap kali $\sigma$ dan $\sigma.{*}$ berada dalam~$P$,
+berlaku $Rf(\sigma)f(\sigma.{*})$; kasus perpanjangan kosong juga
+mengikuti refleksivitas~$R$.
 
 \begin{defn}
   Misalkan $\Gamma$ suatu himpunan !!{formula} berprefiks, dan misalkan
@@ -173,8 +173,12 @@ sekurang-kurangnya satu dari kedua cabang yang dihasilkan dapat dipenuhi.
   sedemikian sehingga $Rf(\sigma)w$, $\mSat{M}{!B}[w]$, dan
   $\mSat/{M}{!C}[w]$. Misalkan $f'$ sama seperti $f$, kecuali bahwa
   $f'(\sigma.n) = w$. Karena $f'(\sigma) = f(\sigma)$ dan
-  $Rf(\sigma)w$, berlaku $Rf'(\sigma)f'(\sigma.n)$; jadi, $f'$ adalah
-  interpretasi atas $P(\Gamma) \cup \{\sigma.n\}$. Jelas
+  $Rf(\sigma)w$, berlaku $Rf'(\sigma)f'(\sigma.n)$. Pada cabang yang
+  dibangun dari prefiks awal bersama, setiap prefiks antara muncul.
+  Karena $\sigma.n$ baru, tidak ada perpanjangannya dalam $P(\Gamma)$;
+  para pendahulunya yang lama adalah pendahulu~$\sigma$. Transitivitas~$R$
+  karena itu menunjukkan bahwa $f'$ merupakan interpretasi atas
+  $P(\Gamma) \cup \{\sigma.n\}$. Jelas
   $\mSat{M}{!B}[f'(\sigma.n)]$ dan
   $\mSat/{M}{!C}[f'(\sigma.n)]$. Karena
   $f(\sigma') = f'(\sigma')$ untuk semua prefiks

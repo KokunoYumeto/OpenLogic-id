@@ -21,7 +21,7 @@ $V^+=\{\True,\Undef\}$.
 \emph{Logika paradoks}~$\LogLP$ didefinisikan dengan menggunakan matriks
 berikut:
 \begin{enumerate}
-  \item Bahasa proposisional baku~$\Lang L_0$ dengan $\lnot$, $\land$,
+  \item Bagian bahasa $\Lang L_0$ yang hanya memuat $\lnot$, $\land$,
   $\lor$, $\lif$.
   \item Himpunan nilai kebenaran~$V=\{\True,\Undef,\False\}$.
   \item $\True$ dan~$\Undef$ ditetapkan, yakni
@@ -34,8 +34,8 @@ berikut:
 \emph{Logika ketakbermaknaan} Halld\'en~$\LogHal$ didefinisikan dengan
 menggunakan matriks berikut:
 \begin{enumerate}
-  \item Bahasa proposisional baku~$\Lang L_0$ dengan $\lnot$, $\land$,
-  $\lor$, $\lif$, dan suatu konektif $1$-tempat~$+$.
+  \item Bagian bahasa $\Lang L_0$ yang hanya memuat $\lnot$, $\land$,
+  $\lor$, $\lif$, diperluas dengan suatu konektif $1$-tempat~$+$.
   \item Himpunan nilai kebenaran~$V=\{\True,\Undef,\False\}$.
   \item $\True$ dan~$\Undef$ ditetapkan, yakni
   $V^+=\{\True,\Undef\}$.
@@ -169,7 +169,8 @@ beberapa kasus $!A$ dan~$!B$, misalnya jika $!B$ merupakan tautologi.)
   \end{enumerate}
 \end{prob}
 
-Apa yang terjadi jika $\Undef$ ditetapkan dalam~$\LogLuk[3]$?
+Apa yang terjadi jika $\Undef$ ditetapkan dalam~$\LogLuk[3]$ dan
+fungsi kebenaran bagi $\lif$ juga diubah?
 
 \begin{defn}
   \emph{R-Mingle bernilai~$3$}~$\LogRM[3]$ didefinisikan dengan menggunakan
@@ -180,8 +181,18 @@ Apa yang terjadi jika $\Undef$ ditetapkan dalam~$\LogLuk[3]$?
     \item Himpunan nilai kebenaran~$V=\{\True,\Undef,\False\}$.
     \item $\True$ dan~$\Undef$ ditetapkan, yakni
     $V^+=\{\True,\Undef\}$.
-    \item Fungsi kebenarannya sama seperti dalam logika
-    \L ukasiewicz~$\LogLuk[3]$.
+    \item Fungsi kebenaran bagi~$\lif$ diberikan oleh
+    \[
+      \begin{array}{c|ccc}
+        \tf{\lif} & \True & \Undef & \False\\
+        \hline
+        \True & \True & \False & \False\\
+        \Undef & \True & \Undef & \False\\
+        \False & \True & \True & \True
+      \end{array}
+    \]
+    dan fungsi kebenaran lainnya sama seperti dalam logika
+    \L ukasiewicz~$\LogLuk[3]$ (dengan $\tf{\lfalse} = \False$).
   \end{enumerate}
 \end{defn}
 

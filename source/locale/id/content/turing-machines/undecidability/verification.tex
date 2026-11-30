@@ -68,9 +68,9 @@ Misalkan $!C(M, w, n)$ adalah !!{sentence}
 \]
 di mana $q$ adalah keadaan $M$ pada saat~$n$, $M$ memindai petak~$m$ pada
 saat~$n$, petak~$i$ memuat simbol~$\sigma_i$ pada saat~$n$ untuk
-$0 \le i \le k$, dan $k$ adalah yang lebih besar di antara indeks petak
-tak-kosong paling kanan pada pita ketika saat~$0$ dan indeks petak paling kanan
-yang pernah dikunjungi kepala pita setelah $n$ langkah.
+$0 \le i \le k$, dan $k$ adalah yang lebih besar di antara panjang seluruh kata
+masukan~$w$ dan indeks petak paling kanan yang pernah dikunjungi kepala pita
+hingga saat~$n$ (termasuk posisi awalnya~$1$).
 \end{defn}
 
 \begin{lem}\ollabel{lem:halt-config-implies-halt}
@@ -115,8 +115,13 @@ konfigurasi setelah $n$ langkah, $!T(M, w) \Entails !C(M, w, n)$.
 \end{lem}
 
 \begin{proof}
-Basis induksi: Jika $n = 0$, maka konjungsi-konjungsi $!C(M, w, 0)$ juga
-merupakan konjungsi-konjungsi $!T(M, w)$, sehingga diperikutkan olehnya.
+Basis induksi: Jika $n = 0$ dan $w$ tidak kosong, konjungsi-konjungsi
+$!C(M, w, 0)$ merupakan konjungsi-konjungsi $!T(M, w)$. Jika $w$ kosong,
+maka $k=1$. Aksioma ekor masukan dan $\num{0}<\num{1}$ memberikan
+$\Obj S_\TMblank(\num{1},\num{0})$. Transitivitas memberikan
+$\num{1}<x\lif\num{0}<x$, sehingga aksioma ekor masukan yang sama juga
+memberikan konjungsi ekor di luar~$\num{1}$. Jadi $!T(M,w)$ memperikutkan
+semua konjungsi dalam kedua kasus.
 
 Hipotesis induksi: jika jalannya mesin telah mencapai konfigurasi setelah
 langkah ke-$n$, maka $!T(M,w) \Entails !C(M, w, n)$. Kita harus menunjukkan
@@ -251,7 +256,7 @@ Lengkapilah kasus~\olref[tur][und][ver]{stay} dalam bukti
 \begin{prob}
 Berikan !!a{derivation} bagi $\Obj S_{\sigma_i}(\num{i}, \num{n}')$ dari
 $\Obj S_{\sigma_i}(\num{i}, \num{n})$ dan
-$!A(\num{m}, \num{n})$ (dengan mengandaikan $i \neq m$, yakni $i < m$ atau
+$!A(\num{m}, \num{n})$, bersama dengan aksioma pertumbuhan penerus dan transitivitas untuk $<$ dalam $!T(M,w)$ (dengan mengandaikan $i \neq m$, yakni $i < m$ atau
 $m < i$).
 \end{prob}
 

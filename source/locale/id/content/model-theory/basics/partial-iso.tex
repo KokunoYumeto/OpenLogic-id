@@ -1,5 +1,5 @@
-% Bagian: first-order-logic
-% Bab: model-theory
+% Bagian: model-theory
+% Bab: basics
 % Subbagian: partial-iso
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -24,7 +24,8 @@
     \in \Assign P M$ jika dan hanya jika $\langle p(a_1), \dots,
     p(a_n) \rangle \in \Assign P N$;
   \item bagi setiap !!{function} beraritas-$n$~$f$: jika $a_1$, \dots,
-    $a_n$ berada dalam domain~$p$, maka $p(\Assign f M (a_1, \dots,a_n))
+    $a_n$ dan $\Assign f M (a_1, \dots,a_n)$ berada dalam domain~$p$,
+    maka $p(\Assign f M (a_1, \dots,a_n))
     = \Assign f N (p(a_1), \dots, p(a_n))$.
   \end{enumerate}
   Bahwa $p$ hingga berarti bahwa $\dom{p}$ hingga.
@@ -93,7 +94,8 @@ maka $p$ merupakan suatu isomorfisme antara $\Struct{M}$ dan $\Struct{N}$.
   bebas formula yang ditinjau termasuk di antara variabel-variabel yang
   ditampilkan, serta $a_1$,
   \dots, $a_n$ dan $b_1$, \dots, $b_n$ sedemikian sehingga terdapat suatu
-  isomorfisme parsial $p$ yang memetakan setiap $a_i$ ke $b_i$, serta
+  isomorfisme parsial $p \in I$ (dengan $I$ seperti dalam
+  \olref{defn:partialisom}) yang memetakan setiap $a_i$ ke $b_i$, serta
   $s_1(x_i) =a_i$ dan $s_2(x_i) =b_i$ (bagi $i =1$, \dots,~$n$), maka
   $\Sat{M}{!A}[s_1]$ jika dan hanya jika $\Sat{N}{!A}[s_2]$. Kasus
   $n=0$ menghasilkan $\Struct{M} \elemequiv \Struct{N}$.
@@ -131,7 +133,8 @@ isomorfisme parsial yang relevan dapat diperluas.
 \end{prop}
 
 \begin{proof}
-  Dengan induksi pada~$n$.
+  Dengan induksi pada~$n$, untuk !!{formula}s yang !!{variable}s bebasnya
+  termasuk dalam suatu himpunan hingga tetap dari !!{variable}s.
 \end{proof}
 
 \begin{defn}
@@ -204,7 +207,8 @@ isomorfisme parsial yang relevan dapat diperluas.
   Diberikan $a \in \Domain M$, misalkan $!T^a_n$ merupakan himpunan
   !!{formula}s $!B(x,\mathbf{y})$ berperingkat tidak lebih besar daripada
   $n$ yang dipenuhi oleh $\mathbf{a}a$ dalam $\Struct{M}$. Hingga ekuivalensi
-  logis, himpunan ini hanya mempunyai berhingga banyak anggota; jadi, dengan
+  logis, himpunan ini hanya mempunyai berhingga banyak anggota
+  (\olref{prop:qr-finite}); jadi, dengan
   memilih wakil-wakil dan mengambil konjungsinya, kita dapat memperlakukan
   $!T^a_n$ sebagai satu !!{formula} orde pertama. Karena itu,
   $\mathbf{a}$ memenuhi $\lexists[x][!T^a_n(x,\mathbf{y})]$, yang mempunyai

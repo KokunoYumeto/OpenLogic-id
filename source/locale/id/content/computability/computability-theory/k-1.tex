@@ -75,9 +75,14 @@ Khususnya, kita mempunyai
 Dengan kata lain, $\tuple{x,y} \in K_0$ jika dan hanya jika $s(e,x,y) \in
 K_1$. Jadi, fungsi $g$ yang didefinisikan oleh
 \[
-g(w) = s(e,(w)_0,(w)_1)
+g(w) = \begin{cases}
+s(e,(w)_0,(w)_1) & \text{jika $w = \tuple{(w)_0, (w)_1}$}\\
+a & \text{selain itu,}
+\end{cases}
 \]
-merupakan reduksi dari $K_0$ ke~$K_1$.
+dengan $a$ suatu indeks fungsi yang tidak terdefinisi di mana pun,
+merupakan reduksi dari $K_0$ ke~$K_1$. (Jika $w$ bukan kode pasangan,
+maka $w \notin K_0$ dan $g(w) = a \notin K_1$.)
 \end{proof}
 
 \end{document}

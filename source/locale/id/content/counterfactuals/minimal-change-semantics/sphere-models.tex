@@ -1,4 +1,4 @@
-% Bagian: conditional-logics
+% Bagian: counterfactuals
 % Bab: minimal-change-semantics
 % Subbagian: sphere-models
 
@@ -33,7 +33,7 @@ linear oleh relasi himpunan bagian.
 \end{defn}
 
 Intuisi di balik $O_w$ ialah bahwa dunia-dunia ``di sekitar'' $w$
-terstratifikasi menurut jaraknya dari~$w$. Bola terdalam hanyalah $w$ itu
+terstratifikasi menurut jaraknya dari~$w$. Bola tak kosong yang terdalam hanyalah $w$ itu
 sendiri, yakni himpunan~$\{w\}$: $w$ lebih dekat dengan~$w$ daripada
 dunia-dunia dalam bola lainnya. Jika $S \subsetneq S'$, maka dunia-dunia
 dalam $S' \setminus S$ lebih jauh dari $w$ daripada dunia-dunia dalam~$S$:
@@ -75,7 +75,7 @@ terkecil yang memuat dunia-$p$ adalah~$S_3$.
 
 Untuk mendefinisikan keterpenuhan suatu formula~$!A$ pada dunia~$w$ dalam
 model bola~$\mModel M$, $\mSat{M}{!A}[w]$, kita memperluas definisi bagi
-!!{formula}s modal dengan menyertakan satu klausa untuk $!B \cif !C$:
+!!{formula}s proposisional dengan menyertakan satu klausa untuk $!B \cif !C$:
 
 \begin{defn}
   $\mSat{M}{!B \cif !C}[w]$ jika dan hanya jika salah satu dari yang berikut
@@ -102,14 +102,14 @@ diperkirakan berdasarkan penjelasan intuitif. Namun, jika syarat
 dalam~\olref{sphere-nonvac} dipenuhi oleh suatu bola~$S$, syarat itu juga
 dipenuhi oleh setiap bola yang termuat dalam~$S$ dan masih memuat dunia yang
 membuat anteseden benar, sehingga khususnya dipenuhi oleh bola terdalam
-semacam itu.
+semacam itu, jika ada.
 
 Perhatikan pula bahwa definisi model bola tidak mensyaratkan bahwa
 \emph{terdapat} bola
 terdalam yang memuat dunia-$!B$: kita mungkin mempunyai barisan tak hingga
 $S_1 \supsetneq S_2 \supsetneq \dots \supsetneq \{w\}$ yang terdiri atas
-bola-bola yang memuat dunia-$!B$, sehingga tidak ada bola terdalam yang
-memuat dunia-$!B$. Dalam hal itu, $\mSat{M}{!B \cif !C}[w]$ jika dan hanya
+bola-bola yang memuat dunia-$!B$ dengan irisan $\{w\}$, sedangkan
+$!B$ salah pada~$w$. Maka tidak ada bola terdalam yang memuat dunia-$!B$. Dalam hal itu, $\mSat{M}{!B \cif !C}[w]$ jika dan hanya
 jika $!B \lif !C$ berlaku di seluruh bola $S_i$, $S_{i+1}$, \dots, untuk
 suatu~$i$.
 

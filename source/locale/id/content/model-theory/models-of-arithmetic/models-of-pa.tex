@@ -1,4 +1,4 @@
-% Bagian: first-order-logic
+% Bagian: model-theory
 % Bab: models-of-arithmetic
 % Subbagian: models-of-pa
 
@@ -114,7 +114,8 @@ $x \nsplus n = y$ atau $y \nsplus n = x$.
 \begin{proof}
 Jelas bahwa himpunan~$[x]$ semacam itu selalu ada. Setiap !!{element}~$y$
 dalam $[x]$ nonstandar, dan karenanya bukan~$\nszero$; jadi $y$ mempunyai
-penerus unik~$y^\nssucc$ dan pendahulu unik~$^\nssucc y$. Bagi
+penerus unik~$y^\nssucc$ dan pendahulu unik~$^\nssucc y$, keduanya juga
+nonstandar. Bagi
 !!{element}s berurutan $y$, $y^\nssucc$, kita mempunyai
 $y \nsless y^\nssucc$, dan $y^\nssucc$ merupakan !!{element} terkecil dari
 $\Domain{M}$ menurut~$\nsless$ yang lebih besar daripada~$y$. Karena selalu
@@ -246,9 +247,9 @@ $[z] \neq [y]$?
 \end{prob}
 
 \begin{explain}
-Jika model yang sedang ditinjau terhitung, blok-blok nonstandarnya dengan
-demikian terurut seperti bilangan rasional: blok-blok itu membentuk urutan linear rapat tanpa
-titik ujung yang !!{denumerable}. Kita dapat menunjukkan bahwa sembarang dua
+Jika $\Struct{M}$ nonstandar, blok-blok nonstandarnya membentuk urutan linear
+rapat tanpa titik ujung. Jika $\Struct{M}$ juga !!{enumerable}, urutan ini
+!!{denumerable} dan karena itu terurut seperti bilangan rasional. Kita dapat menunjukkan bahwa sembarang dua
 urutan yang !!{denumerable} semacam itu isomorfik. Dari sini mengikuti bahwa
 bagi sembarang dua model nonstandar !!{enumerable} $\Struct{M}_1$ dan
 $\Struct{M}_2$ dari aritmetika sejati, reduknya ke bahasa yang hanya memuat

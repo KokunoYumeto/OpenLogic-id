@@ -15,16 +15,21 @@ Setiap fungsi parsial yang dapat dihitung bersifat !!{lambda definable}.
 \end{thm}
 
 \begin{proof}
-Kita perlu menunjukkan bahwa setiap fungsi parsial dapat dihitung~$f$
-!!{lambda defined} oleh suatu suku lambda~$F$. Berdasarkan teorema bentuk
-normal Kleene, cukup ditunjukkan bahwa setiap fungsi rekursif primitif
-!!{lambda defined} oleh suatu suku lambda, kemudian bahwa fungsi-fungsi yang
-!!{lambda definable} tertutup terhadap komposisi yang sesuai dan pencarian tak
-terbatas. Untuk menunjukkan bahwa setiap fungsi rekursif primitif
-!!{lambda defined} oleh suatu suku lambda, cukup ditunjukkan bahwa fungsi
-awal bersifat !!{lambda definable}, serta bahwa fungsi parsial yang
-!!{lambda definable} tertutup terhadap komposisi, rekursi primitif, dan
-pencarian tak terbatas.
+Berdasarkan teorema bentuk normal Kleene, untuk setiap fungsi parsial dapat
+dihitung~$f$ terdapat fungsi rekursif primitif $r$ dan $u$ sedemikian sehingga
+\[
+f(\vec x)\simeq u(\umin{t}{r(\vec x,t)}).
+\] Pertama kita representasikan
+fungsi awal dan buktikan ketertutupan terhadap komposisi dan rekursi primitif
+untuk fungsi \emph{total}. Ini memberikan suku bagi $r$ dan $u$. Kemudian
+kita terapkan pencarian yang mengembalikan nilai yang didekodekan $u(t)$ hanya
+pada cabang yang berhasil; konstruksi di akhir \olref[min]{sec} juga
+membuktikan bahwa pencarian yang tidak berhasil tidak memiliki bentuk normal.
+Dengan demikian, teorema terbukti tanpa mengandaikan bahwa aplikasi lambda
+biasa mempertahankan ketakterdefinisian. Setelah konstruksi ini, hasil
+ketertutupan parsial umum mengikuti dari komputabilitas fungsi yang dapat
+didefinisikan dengan lambda (\olref[cmp]{thm:lambda-computable}) dan operasi
+ketertutupan ketat yang bersesuaian pada fungsi parsial dapat dihitung.
 \end{proof}
 
 Kita akan menggunakan notasi yang lebih konvensional agar sisa pembuktian lebih

@@ -1,6 +1,6 @@
 % Part: normal-modal-logic
-% Chapter: frame-correspondence
-% Section: standard-translation
+% Chapter: frame-definability
+% Section: second-order-definability
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -24,7 +24,8 @@ dalam~$!A$.
 
 \begin{defn}
   \emph{Terjemahan standar}~$\ST_x(!A)$ didefinisikan secara induktif sebagai
-  berikut:
+  berikut. Dalam klausa modal, pilih $y$ yang segar, dengan mengganti
+  nama variabel terikat bila diperlukan:
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\ST_x(\indfrm)=\lfalse$.}}{}
   \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\ST_x(\indfrm)=\ltrue$.}}{}
@@ -37,7 +38,7 @@ dalam~$!A$.
   \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\ST_x(\indfrm)=(\ST_x(!B)
       \lif \ST_x(!C))$.}}{}
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\ST_x(\indfrm)=(\ST_x(!B)
-      \liff \ST_x(!C))}$.}{}
+      \liff \ST_x(!C))$.}}{}
   \tagitem{prvBox}{\indcase{!A}{\Box !B}{$\ST_x(\indfrm)=
       \lforall[y][(\Atom{Q}{x,y} \lif \ST_y(!B))]$.}}{}
   \tagitem{prvDiamond}{\indcase{!A}{\Diamond !B}{$\ST_x(\indfrm)=
@@ -89,8 +90,8 @@ dengan pemenuhan~$\ST_x(!A)$ dalam !!{structure} yang bersesuaian.
 \end{prop}
 
 \begin{proof}
-  $\Sat{F'}{!A'}$ jika dan hanya jika, bagi setiap !!{structure}
-  $\mModel{M'}$ dengan $\Assign{P_i}{M'}\subseteq W$ bagi
+  $\Sat{F'}{!A'}$ jika dan hanya jika, bagi setiap ekspansi $\Struct{M'}$ dari
+  $\Struct{F'}$, dengan $\Domain{M'}=W$ dan $\Assign{Q}{M'}=R$, serta $\Assign{P_i}{M'}\subseteq W$ bagi
   $i=1$, \dots,~$n$, dan bagi setiap~$s$ dengan $s(x)\in W$, berlaku
   $\Sat{M'}{\ST_x(!A)}[s]$. Menurut \olref{prop:st}, hal itu berlaku jika
   dan hanya jika, bagi semua model~$\mModel{M}$ yang berbasis
@@ -134,7 +135,7 @@ itu benar dalam !!a{structure}~$\Struct{M}$. Karena $x$ dan~$X$
 dikuantifikasi secara universal, bagian selebihnya harus berlaku bagi
 sebarang $x\in W$ dan himpunan~$X\subseteq W$, misalnya himpunan
 $\Setabs{z}{Rxz}$ dengan $R=\Assign{Q}{M}$. Jadi, bagi sebarang~$s$ dengan
-$s(x)\in W$ dan $s(X)=\Setabs{z}{Rxz}$, berlaku
+$s(x)\in W$ dan $s(X)=\Setabs{z}{R s(x) z}$, berlaku
 $\Sat{M}{\lforall[y][(\Atom{Q}{x,y}\lif\Atom{X}{y})]\lif
     \Atom{X}{x}}[s]$. Namun, menurut cara kita memilih~$s(X)$, hal itu berarti
 $\Sat{M}{\lforall[y][(\Atom{Q}{x,y}\lif\Atom{Q}{x,y})]\lif

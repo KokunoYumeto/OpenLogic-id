@@ -62,7 +62,7 @@ pembuktian.
       &\qquad \text{karena $\SSubst{p_i}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}} \ident !D_i$}.
       \end{align*}}
-  \tagitem{prvFalse}{\indcase{!A}{\lnot !B}{%
+  \tagitem{prvNot}{\indcase{!A}{\lnot !B}{%
       \begin{align*}
         \pSat{v}{\lnot !B} \Leftrightarrow {} & \pSat/{v}{!B}\\
         &\qquad \text{menurut definisi $\pSat{v}{}$};\\
@@ -72,7 +72,7 @@ pembuktian.
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{\lnot !B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{menurut definisi $\pSat{v}{}$}.
+        &\qquad \text{menurut definisi $\mSat{M}{}[w]$}.
       \end{align*}}}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{%
       \begin{align*}
@@ -123,7 +123,7 @@ pembuktian.
       \end{align*}}}{}
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{%
       \begin{align*}
-        \pSat{v}{!B \lif !C} \Leftrightarrow {} &
+        \pSat{v}{!B \liff !C} \Leftrightarrow {} &
         \text{entah } \pSat{v}{!B} \text{ dan } \pSat{v}{!C}\\
         & \text{atau } \pSat/{v}{!B} \text{ dan } \pSat/{v}{!C}\\
         &\qquad \text{menurut definisi $\pSat{v}{}$}\\

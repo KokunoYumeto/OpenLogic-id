@@ -34,7 +34,7 @@ Misalkan $\Gamma$ konsisten maksimal; maka:
 \begin{enumerate}
 \item Misalkan $!A \in \Gamma$. Jika $\lnot !A \in \Gamma$ juga, maka
   $\Gamma$ tidak konsisten; dan jika baik $!A$ maupun $\lnot!A$ tidak berada
-  dalam $\Gamma$, maka menurut \olref[axd]{prop:phi}, salah satu dari
+  dalam $\Gamma$, maka menurut \olref[pl][axd][prv]{prop:provability-exhaustive}, salah satu dari
   $\Gamma\cup\{!A\}$ dan $\Gamma \cup \{\lnot !A\}$ konsisten, yang berarti
   bahwa $\Gamma$ tidak maksimal. Arah sebaliknya dibuktikan dengan cara yang
   sama.
@@ -81,7 +81,7 @@ Selanjutnya, bukti diteruskan dengan menetapkan fakta-fakta berikut secara
 berurutan:
 \begin{enumerate}
 \item Untuk setiap $n$, himpunan $\Gamma_n$ konsisten (melalui induksi pada
-  $n$, dengan menggunakan \olref[axd]{prop:phi});
+  $n$, dengan menggunakan \olref[pl][axd][prv]{prop:provability-exhaustive});
 \item $\Gamma^*$ konsisten;
 \item $\Gamma^*$ maksimal.
 \end{enumerate}
@@ -100,7 +100,7 @@ Jika $\Gamma \Entails !A$, maka $\Gamma \Proves !A$.
 
 \begin{proof}
 Jika $\Gamma\Proves/ !A$, maka $\Gamma \cup \{\lnot !A\}$ konsisten menurut
-\olref[axd]{prop:prov-incons}. Jadi, menurut teorema kelengkapan,
+\olref[pl][axd][prv]{prop:prov-incons}. Jadi, menurut teorema kelengkapan,
 $\Gamma \cup \{\lnot !A\}$ dapat dipenuhi, sehingga $\Gamma \Entails/ !A$.
 \end{proof}
 

@@ -122,7 +122,8 @@ singkatan bagi $(!A \lif !B) \land (!B \lif !A)$. Tunjukkan bahwa aturan
 \BinaryInf$\Gamma \fCenter \Delta, !A \liff !B$
 \DisplayProof
 \end{enumerate}
-dapat diturunkan dalam (a)~\Log{G1c} dan (b)~\Log{G3c}.
+dapat diturunkan dalam~\Log{G1c}. Dalam~\Log{G3c}, tunjukkan bahwa
+aturan kanan dapat diturunkan dan kedua aturan admisibel.
 \end{prob}
 
 \begin{ex}\ollabel{ex:weak-adm}
@@ -135,7 +136,9 @@ Aturan $\RightR{\Weakening}$ dari \Log{G1c},
 \]
 bersifat admisibel dalam~\Log{G3c}. Gagasan buktinya sederhana: andaikan
 terdapat !!a{proof}~$\pi$ bagi premis $\Gamma \Sequent \Delta$ dalam
-\Log{G3c}. Tambahkan !!{formula}~$!A$ pada sukseden setiap sekuen dalam~$\pi$.
+\Log{G3c}. Mula-mula ganti nama variabel-variabel eigen dari~$\pi$
+agar tidak satu pun muncul dalam~$!A$, tanpa mengubah tinggi bukti.
+Tambahkan !!{formula}~$!A$ pada sukseden setiap sekuen dalam~$\pi$.
 Aksioma tetap merupakan aksioma; inferensi yang benar tetap merupakan
 inferensi yang benar. Objek akhirnya bukan !!{formula}, melainkan sekuen
 akhir !!{proof} yang baru, yaitu
@@ -208,7 +211,8 @@ bersifat admisibel dengan mempertahankan !!{height} dalam~\Log{G3c}.
   \Log{G3c}-!!{proof}~$\pi'$ bagi $\Gamma\Sequent\Delta,!A$ dengan
   $\pheight{\pi'}=n$. Kita membuktikannya melalui induksi pada~$n$. Jika
   $n=0$, maka $\pi$ hanya berupa aksioma $\Gamma\Sequent\Delta$ (yakni,
-  suatu $!C$ atomik muncul baik dalam $\Gamma$ maupun~$\Delta$), dan
+  suatu $!C$ atomik muncul baik dalam $\Gamma$ maupun~$\Delta$, atau
+  $\lfalse$ muncul dalam~$\Gamma$), dan
   $\Gamma\Sequent\Delta,!A$ juga merupakan aksioma. Jika
   $n=\pheight{\pi}>0$, !!{proof}~$\pi$ mempunyai inferensi terakhir. Kita
   membedakan kasus berdasarkan aturan yang digunakan. Kita berikan satu

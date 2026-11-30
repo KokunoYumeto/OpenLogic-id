@@ -52,11 +52,14 @@ jika $f$ adalah suku yang merepresentasikan fungsi faktorial, maka suku
 \]
 yang diterapkan pada suku $f$, yakni $\fn{Fac}'\,f$, juga merepresentasikan
 fungsi faktorial. Artinya, jika kita memandang $\fn{Fac}'$ sebagai fungsi yang
-menerima suatu fungsi dan mengembalikan suatu fungsi, nilai
-$\fn{Fac'}\, f$ tidak lain adalah~$f$, asalkan $f$ merupakan fungsi faktorial.
-Suatu fungsi~$f$ dengan sifat $\fn{Fac}' \, f \equal[\beta] f$ disebut
-\emph{titik tetap} dari $\fn{Fac}'$. Jadi, fungsi faktorial merupakan titik
-tetap dari $\fn{Fac}'$.
+menerima suatu wakil fungsi numerik dan mengembalikan wakil lainnya,
+$\fn{Fac'}\,f$ memberikan hasil yang sama dengan $f$ pada masukan numeral
+Church apabila $f$ merepresentasikan faktorial. Kesamaan hasil numerik ini
+sendiri tidak mengimplikasikan ekuivalensi-$\beta$ antara suku-sukunya.
+Suatu suku~$f$ yang memenuhi persamaan yang lebih kuat
+$\fn{Fac}'\,f\equal[\beta]f$ disebut \emph{titik tetap} dari $\fn{Fac}'$.
+Konstruksi di bawah menghasilkan titik tetap semacam itu dan membuktikan
+bahwa titik tetap tersebut merepresentasikan faktorial.
 
 Dalam kalkulus lambda terdapat suku-suku yang menghitung titik tetap dari suatu
 suku yang diberikan, dan suku-suku tersebut kemudian dapat digunakan untuk
@@ -88,7 +91,7 @@ mengubah suku seperti $\fn{Fac}'$ menjadi definisi fungsi faktorial.
   $g(Yg) \equal[\beta] Yg$, sehingga $Yg$ merupakan titik tetap dari~$g$.
 \end{proof}
 
-Tentu saja, karena $Yg$ adalah suatu redex, reduksi dapat berlanjut tanpa
+Tentu saja, karena $Yg$ memuat suatu redex, reduksi dapat berlanjut tanpa
 batas:
 \begin{align*}
   Y g &\red g (Y g) \\
@@ -96,8 +99,8 @@ batas:
     &\red g(g (g (Y g)))\\
     &\ldots
 \end{align*}
-Jadi, kita dapat memandang $Yg$ sebagai $g$ yang diterapkan pada dirinya
-sendiri tak berhingga kali. Jika kita menerapkan~$g$ satu kali lagi, maka,
+Jadi, kita dapat memandang $Yg$ sebagai penerapan-penerapan $g$ yang terus disarangkan
+tanpa batas. Jika kita menerapkan~$g$ satu kali lagi, maka,
 boleh dikatakan, kita tidak melakukan hal tambahan apa pun; $g$ yang
 diterapkan pada~$g$ yang diterapkan tak berhingga kali pada~$Yg$ tetaplah
 $g$ yang diterapkan pada~$Yg$ tak berhingga kali.
@@ -148,7 +151,7 @@ terdapat suatu suku~$G \ident (Y \lambd[g][\lambd[x_1\dots x_n][N]])$
 sedemikian sehingga}
 G\,x_1 \dots x_n & \equal[\beta] \Subst{N}{G}{g}.
 \intertext{Sebab, berdasarkan teorema titik tetap,}
-G \ident (Y \lambd[g][\lambd[x_1\dots x_n][N]]) & \red \lambd[g][\lambd[x_1\dots x_n][N]](Y \lambd[g][\lambd[x_1\dots x_n][N]])\\
+G \ident (Y \lambd[g][\lambd[x_1\dots x_n][N]]) & \red (\lambd[g][\lambd[x_1\dots x_n][N]])(Y \lambd[g][\lambd[x_1\dots x_n][N]])\\
 & \ident (\lambd[g][\lambd[x_1\dots x_n][N]])\,G
 \intertext{dan akibatnya}
 G\,x_1 \dots x_n
@@ -157,12 +160,12 @@ G\,x_1 \dots x_n
   & \red \Subst{N}{G}{g}.
 \end{align*}
 
-Kombinator $Y$ pada \olref{defn:Turing-Y} dikemukakan oleh Alan Turing. Alonzo
-Church telah mengusulkan versi lain yang akan kita sebut~$Y_C$:
+Kombinator $Y$ pada \olref{defn:Turing-Y} dikemukakan oleh Alan Turing. Kombinator paradoksal Curry merupakan
+versi lain yang akan kita sebut~$Y_C$:
 \[
 Y_C \ident \lambd[g][(\lambd[x][g(xx)])(\lambd[x][g(xx)])].
 \]
-Kombinator Church sedikit lebih lemah daripada kombinator Turing, dalam arti
+Kombinator Curry sedikit lebih lemah daripada kombinator Turing, dalam arti
 bahwa $Y_Cg \equal[\beta] g(Y_Cg)$, tetapi reduksi satu-langkah
 $Y_Cg \redone g(Y_Cg)$ tidak berlaku (meskipun keduanya tereduksi ke suku
 yang sama). Misalkan $V$ adalah suku $\lambd[x][g(xx)]$, sehingga

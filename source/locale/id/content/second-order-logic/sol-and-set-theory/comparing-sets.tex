@@ -30,18 +30,17 @@ $\Sat{M}{\lexists[x][X(x)]}[s]$ jika dan hanya jika $s(X) \neq
 
 Suatu himpunan~$X$ tidak lebih besar daripada himpunan~$Y$,
 $\cardle{X}{Y}$, jika dan hanya jika terdapat fungsi !!a{injective}
-$f\colon X \to Y$. Karena kita dapat mengungkapkan bahwa suatu fungsi
-bersifat injektif, dan juga bahwa nilai-nilainya untuk argumen dalam~$X$
-berada dalam~$Y$, kita juga dapat mendefinisikan relasi tidak lebih besar
+$f\colon X \to Y$. Karena kita dapat mengungkapkan bahwa, untuk argumen dalam~$X$, suatu fungsi
+bernilai dalam~$Y$ dan bersifat injektif, kita juga dapat mendefinisikan relasi tidak lebih besar
 daripada di antara himpunan-himpunan bagian domain.
 
 \begin{prop}
 Formula
-\[
-\lexists[u][(\lforall[x][(X(x) \lif Y(u(x)))] \land
-  \lforall[x][\lforall[y][((X(x) \land X(y) \land
-    \eq[u(x)][u(y)]) \lif \eq[x][y])]])]
-\]
+\begin{multline*}
+\lexists[u][(\lforall[x][(X(x) \lif Y(u(x)))] \land {}\\
+\lforall[x][\lforall[y][((X(x) \land X(y) \land \eq[u(x)][u(y)]) \lif
+      \eq[x][y])]])]
+\end{multline*}
 mendefinisikan relasi tidak lebih besar daripada.
 \end{prop}
 

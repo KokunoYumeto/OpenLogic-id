@@ -12,12 +12,13 @@
 \begin{explain}
 Sering kali berguna untuk mendefinisikan suatu fungsi sebagai bilangan terkecil
 yang memenuhi sifat atau relasi~$P$. Jika $P$ dapat diputuskan, kita dapat
-menghitung fungsi ini cukup dengan mencoba semua bilangan yang mungkin,
-$0$, $1$, $2$, \dots, hingga menemukan bilangan terkecil yang memenuhi~$P$.
-Pencarian tak berbatas semacam ini membawa kita keluar dari ranah fungsi
-rekursif primitif. Akan tetapi, jika kita hanya tertarik pada bilangan terkecil
-yang \emph{kurang dari suatu batas yang diberikan secara terpisah}, kita tetap
-berada dalam ranah rekursif primitif. Dengan kata lain, dan secara sedikit lebih
+mencari bilangan itu dengan mencoba $0$, $1$, $2$, \dots, dan mengembalikan
+bilangan terkecil yang memenuhi~$P$ jika ada; jika tidak, pencarian tidak
+berakhir. Pencarian tak berbatas semacam ini dapat membawa kita keluar dari
+ranah fungsi rekursif primitif. Jika $P$ rekursif primitif dan kita hanya
+tertarik pada bilangan terkecil yang \emph{kurang dari suatu batas yang
+diberikan secara terpisah}, dengan nilai yang ditentukan ketika tidak
+ada saksi, fungsi yang dihasilkan bersifat rekursif primitif. Dengan kata lain, dan secara sedikit lebih
 umum, andaikan kita mempunyai relasi rekursif primitif~$R(x,z)$. Tinjau fungsi
 yang memetakan $x$ dan~$y$ ke $z < y$ terkecil sedemikian sehingga $R(x, z)$.
 Fungsi itu juga dapat dihitung dengan menguji $R(x, 0)$, $R(x, 1)$, \dots,

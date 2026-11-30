@@ -14,11 +14,12 @@ Kalkulus lambda adalah sebuah model komputasi sederhana. Kalkulus ini
 bekerja pada term yang dibangun dari variabel. Jika $N$ dan $M$ adalah
 term, maka $(NM)$ juga merupakan term (``$N$ diterapkan kepada~$M$'').
 Jika $N$ merupakan term, maka $\lambd[x][N]$ merupakan term. Jika $N$
-memuat variabel~$x$, kemunculan-kemunculan $x$ yang bersesuaian dalam
-$\lambd[x][N]$ diikat oleh operator $\lambd[x]$, sehingga tidak lagi
+memuat kemunculan bebas variabel~$x$, kemunculan-kemunculan itu menjadi
+terikat dalam $\lambd[x][N]$ oleh operator $\lambd[x]$ terluar, sehingga tidak lagi
 bebas. Term berbentuk $(\lambd[x][N]M)$ dikatakan
 berkontraksi-$\beta$ menjadi $\Subst{N}{M}{x}$ (hasil penggantian setiap
-kemunculan bebas $x$ dalam~$N$ dengan $M$). Term $N$
+kemunculan bebas $x$ dalam~$N$ dengan $M$ yang menghindari penangkapan,
+dengan terlebih dahulu mengganti nama variabel terikat dalam~$N$ jika diperlukan). Term $N$
 berkonversi-$\beta$ menjadi~$N'$ jika $N'$ dihasilkan dari $N$ dengan
 mengontraksi-$\beta$ suatu subterm, dan kita menulis $N \redone N'$.
 Komputasi dalam kalkulus-$\lambd$ adalah suatu barisan $N \redone N_1
@@ -39,8 +40,8 @@ $(\lambd[x][N]M)$ kemudian merupakan penerapan fungsi $\lambd[x][N]$
 kepada argumen~$M$, dan kontraksi-$\beta$ memberi tahu kita cara
 mengevaluasinya: gantikan $x$ dalam $N$ dengan~$M$ (lalu terus evaluasi
 term yang dihasilkan). Sekarang bayangkan semua itu sebagai fungsi dengan
-domain dan daerah nilai yang tetap. Jika domain $\lambd[x][N]$ adalah
-$A$ dan daerah nilainya~$B$, variabel~$x$ seharusnya dipandang hanya
+domain dan kodomain yang tetap. Jika domain $\lambd[x][N]$ adalah
+$A$ dan kodomainnya~$B$, variabel~$x$ seharusnya dipandang hanya
 menerima argumen dari~$A$, sedangkan $N$ menghasilkan nilai dari~$B$.
 Karena itu, $(\lambd[x][N]M)$ seharusnya bermakna hanya jika
 $\lambd[x][N]$ merupakan fungsi $A \to B$ dan $M \in A$. Jika informasi
@@ -57,7 +58,8 @@ yang sah; jika demikian, $(M_1M_2)$ bertipe~$B$.
 Aturan pengetikan ini jelas bersesuaian dengan !!{derivation}s dalam
 deduksi alami, dengan tipe direpresentasikan oleh !!{formula}s dan
 !!{derivation}s itu sendiri oleh term-$\lambd$. Misalnya,
-!!a{derivation} atas $!A \lif !B$ bersesuaian dengan term
+!!a{derivation} atas $!A \lif !B$ yang berakhir dengan \Intro{\lif}
+dan tidak menyisakan asumsi terbuka bersesuaian dengan term
 $\lambd[\typeof{x}{!A}][N]$, yang mempunyai tipe fungsi
 $!A \lif !B$. Aturan inferensi deduksi alami bersesuaian dengan aturan
 pengetikan dalam kalkulus lambda bertipe, misalnya,

@@ -12,7 +12,7 @@
 
 Untuk memberikan !!{proof}s atas sekuen, biasanya lebih mudah bekerja
 dari sekuen akhir ke arah atas: pilih !!a{formula} di dalamnya sebagai
-!!{formula} aktif, tuliskan premis-premis aturan yang bersesuaian di atas
+!!{formula} utama, tuliskan premis-premis aturan yang bersesuaian di atas
 sekuen itu, lalu ulangi proses tersebut sampai menghasilkan aksioma.
 Sebagai contoh, andaikan kita hendak membuktikan sekuen
 \[(!C \land !D) \lif !E \Sequent !C \lif (!D \lif !E)\]
@@ -31,7 +31,7 @@ Jadi, inferensi terakhir suatu bukti dapat berupa
 \UnaryInf$(!C \land !D) \lif !E \fCenter !C \lif (!D \lif !E)$
 \DisplayProof\]
 Jika gagasan ini kita ulangi dengan memusatkan perhatian pada $!D \lif
-!E$ sebagai formula aktif, kita memperoleh
+!E$ sebagai formula utama, kita memperoleh
 \[\Axiom$ !D, !C, (!C \land !D) \lif !E \fCenter !E$
 \RightLabel{\RightR{\lif}}
 \UnaryInf$!C, (!C \land !D) \lif !E \fCenter !D \lif !E$
@@ -128,9 +128,9 @@ bersifat \emph{skematis}.
 Dalam \Log{G3c}, aksioma adalah sekuen berbentuk $!A, \Gamma \Sequent
 \Delta, !A$ dengan syarat $!A$ atomik. Jadi, meskipun $!D, !C \Sequent
 !E, !C$ tampak seperti aksioma \Log{G3c} ($\Gamma = \{!D\}$; $\Delta =
-\{!E\}$), sekuen tersebut \emph{benar-benar} merupakan aksioma hanya jika
+\{!E\}$), sekuen tersebut pasti merupakan aksioma jika
 $!C$ memang atomik. Fragmen bukti kita menjadi bukti lengkap dalam
-\Log{G3c} hanya jika $!C$, $!D$, dan $!E$ merupakan !!{formula}s atomik.
+\Log{G3c} jika $!C$, $!D$, dan $!E$ merupakan !!{formula}s atomik.
 
 Meskipun, secara tegas, kita belum menunjukkan bahwa
 \[\Log{G3c} \Proves (!C \land !D) \lif !E \fCenter !C \lif (!D \lif
@@ -153,9 +153,9 @@ kedalaman~$\depth{!A}$ dari~$!A$.
 \end{defn}
 
 Tidak sulit membuktikan bahwa $\depth{A(x)} = \depth{A(t)}$ untuk setiap
-term~$t$. Fakta yang penting bagi kita ialah bahwa, dalam setiap aturan,
-kedalaman !!{formula} prinsipal selalu lebih besar daripada kedalaman
-!!{formula}s aktif. Sebagai contoh, kita mempunyai:
+term~$t$. Fakta yang penting bagi kita ialah bahwa, dalam setiap aturan logis,
+kedalaman !!{formula} prinsipal lebih besar daripada kedalaman
+!!{formula}s aktif selain salinan formula prinsipal yang dipertahankan. Sebagai contoh, kita mempunyai:
 \begin{align*}
 \depth{P(x)} = \depth{P(a)} & = 0,\\
 \depth{\lforall[x][P(x)]} & = 1,\\
@@ -205,7 +205,7 @@ Untuk setiap~$!A$, terdapat !!a{proof} dalam $\Log{G1c}$ atas $!A
   \RightLabel{$\pi_1$}
   \Deduce$!B \fCenter !B$
   \RightLabel{\LeftR{\Weakening}}
-  \UnaryInf$!B, !C, \fCenter !B$
+  \UnaryInf$!B, !C \fCenter !B$
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!B \land !C, !C\fCenter !B$
   \RightLabel{\LeftR{\land}}
@@ -214,7 +214,7 @@ Untuk setiap~$!A$, terdapat !!a{proof} dalam $\Log{G1c}$ atas $!A
   \RightLabel{$\pi_2$}
   \Deduce$!C \fCenter !C$
   \RightLabel{\LeftR{\Weakening}}
-  \UnaryInf$!B, !C, \fCenter !C$
+  \UnaryInf$!B, !C \fCenter !C$
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!B \land !C, !C \fCenter !C$
   \RightLabel{\LeftR{\land}}
@@ -266,15 +266,17 @@ menggunakan !!{proof}
 \DisplayProof
 \]
 Namun, ada sistem sekuen yang tidak memungkinkan cara ini. Kalkulus sekuen
-intuisionistik \Log{G1i} serupa dengan \Log{G1c}, kecuali bahwa semua
-sekuennya dibatasi agar memuat paling banyak satu !!a{formula} di sebelah
-kanan. Jika $\Delta = \emptyset$, !!{proof} pertama juga merupakan
+intuisionistik \Log{G1i} membatasi semua sekuen agar memuat paling
+banyak satu !!{formula} di sebelah kanan. Premis pertama \LeftR{\lif}
+juga diubah menjadi $\Gamma \Sequent !A$, tanpa sukseden samping.
+Jika sub-!!{proof}~$\pi_1$ memuat paling banyak satu formula dalam
+setiap sukseden, !!{proof} pertama juga merupakan
 !!a{proof} dalam~\Log{G1i}, tetapi yang kedua bukan, sebab salah satu
 sekuennya memuat $!B$ sekaligus~$\lnot !B$ di sebelah kanan.
 
 Perhatikan bahwa bahkan dalam \Log{G1c} kita tidak dapat menggunakan urutan
 aturan yang berbeda dalam kasus $!A \ident \lforall[x][!B(x)]$. Yang
-berikut \emph{bukan} !!a{proof}:
+berikut \emph{bukan} !!a{proof} apabila $x$ muncul bebas dalam~$!B(x)$:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -324,7 +326,7 @@ dan $\Lambda = \Delta$ sehingga diperoleh !!a{proof}~$\pi_2$ atas $!B,
 \DisplayProof
 \]
 
-Untuk $!A \ident \lforall[x][!B(x)]$, pilih !!a{constant} yang tidak
+Untuk $!A \ident \lforall[x][!B(x)]$, pilih !!a{constant}~$c$ yang tidak
 muncul dalam~$\lforall[x][!B(x)]$, $\Gamma$, ataupun~$\Delta$. Terapkan
 hipotesis induksi dengan $!D = !B(c)$, $\Pi = \lforall[x][!B(x)], \Gamma$,
 dan $\Lambda = \Delta$. Hal ini menghasilkan !!a{proof}~$\pi_1$ atas

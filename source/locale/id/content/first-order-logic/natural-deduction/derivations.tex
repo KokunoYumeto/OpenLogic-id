@@ -16,7 +16,8 @@
 Kita telah menjelaskan apa itu asumsi dan memberikan aturan-aturan
 inferensi. !!^{derivation}s dalam deduksi alami dibangkitkan secara
 induktif dari keduanya: setiap !!{derivation} merupakan sebuah asumsi
-itu sendiri, atau terdiri atas satu, dua, atau tiga !!{derivation}s yang
+itu sendiri, kesimpulan inferensi yang benar tanpa premis, atau terdiri
+atas satu, dua, atau tiga !!{derivation}s yang
 diikuti oleh suatu inferensi yang benar.
 \end{explain}
 
@@ -25,17 +26,18 @@ diikuti oleh suatu inferensi yang benar.
 asumsi-asumsi~$\Gamma$ adalah pohon berhingga yang terdiri atas
 !!{sentence}s dan memenuhi syarat berikut:
 \begin{enumerate}
-\item !!^{sentence}s paling atas pada pohon itu berada dalam $\Gamma$
-  atau !!{discharged} oleh suatu inferensi pada pohon tersebut.
+\item Setiap !!{sentence} paling atas merupakan kesimpulan inferensi
+  yang benar tanpa premis atau merupakan asumsi. Setiap asumsi berada
+  dalam $\Gamma$ atau !!{discharged} oleh inferensi pada cabangnya.
 \item !!^{sentence} paling bawah pada pohon itu adalah~$!A$.
-\item Setiap !!{sentence} pada pohon itu selain kalimat~$!A$ di bagian
-  paling bawah merupakan premis dari penerapan aturan inferensi yang
-  benar, dan kesimpulan aturan tersebut berada tepat di bawah
-  !!{sentence} itu pada pohon.
+\item Pada setiap simpul dengan premis, daftar lengkap pendahulu
+  langsungnya bersama simpul itu membentuk satu penerapan aturan
+  inferensi yang benar, termasuk syarat pelepasan asumsi dan variabel
+  eigen aturan tersebut.
 \end{enumerate}
 Kita lalu mengatakan bahwa $!A$ adalah \emph{kesimpulan} dari
-!!{derivation} tersebut dan $\Gamma$ adalah asumsi-asumsinya yang
-!!{undischarged}.
+!!{derivation} tersebut dan asumsi-asumsinya yang !!{undischarged}
+berada dalam $\Gamma$.
 
 Jika terdapat !!a{derivation} atas $!A$ dari~$\Gamma$, kita mengatakan
 bahwa $!A$ \emph{!!{derivable}} dari~$\Gamma$, atau dalam simbol:

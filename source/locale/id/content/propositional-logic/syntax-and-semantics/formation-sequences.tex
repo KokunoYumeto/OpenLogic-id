@@ -1,4 +1,4 @@
-% Bagian: first-order-logic
+% Bagian: propositional-logic
 % Bab: syntax-and-semantics
 % Subbagian: formation-sequences
 
@@ -33,6 +33,7 @@ berikut berlaku:
 \end{enumerate}
 \end{defn}
 
+\iftag{notprvNot,notprvAnd,notprvIf}{}{%
 \begin{ex}
 \[
 \tuple{
@@ -58,6 +59,7 @@ $\lnot (\Obj p_1 \land \Obj p_0)$, demikian pula
 Sebagaimana tampak dari contoh kedua, barisan pembentukan dapat memuat
 `sampah': formula yang mubazir atau tidak turut membangun hasil akhirnya.
 \end{ex}
+}
 
 \begin{prop}
 \ollabel{prop:formed}
@@ -125,7 +127,7 @@ Andaikan $!A$ memiliki barisan pembentukan $\tuple{!A_0,\dotsc,!A_n}$. Kita
 membuktikan bahwa $!A \in \Frm[L_0]$ melalui induksi kuat pada~$n$, yaitu
 indeks terakhir barisan tersebut. Hipotesis induksi kita menyatakan bahwa
 setiap untai simbol dengan barisan pembentukan berindeks terakhir $m < n$
-berada dalam~$\Frm[L_0]$. Menurut definisi barisan pembentukan, $!A_n$
+berada dalam $\Frm[L_0]$. Menurut definisi barisan pembentukan, $!A_n$
 merupakan formula atomik atau harus terdapat $j,k < n$ sedemikian sehingga
 salah satu dari hal berikut berlaku:
 \begin{enumerate}

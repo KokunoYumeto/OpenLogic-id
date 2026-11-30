@@ -18,28 +18,28 @@ didefinisikan melalui minimisasi reguler dari suatu fungsi yang
 
 \begin{lem}
   \ollabel{lem:min} Jika $f(x_1, \dots, x_k, y)$ reguler dan
-  !!{lambda definable}, maka $g$ yang didefinisikan oleh
+  !!{lambda definable}, maka $h$ yang didefinisikan oleh
   \[
-  g(x_1, \dots, x_k) = \umin{y}{f(x_1,\dots,x_k, y) = 0}
+  h(x_1, \dots, x_k) = \umin{y}{f(x_1,\dots,x_k, y) = 0}
   \]
   juga bersifat !!{lambda definable}.
 \end{lem}
 
 \begin{proof}
   Andaikan suku lambda~$F$ mendefinisikan secara~$\lambda$ fungsi reguler
-  $f(\vec x, y)$. Untuk !!{lambda define}~$g$, kita menggunakan suatu fungsi
+  $f(\vec x, y)$. Untuk !!{lambda define}~$h$, kita menggunakan suatu fungsi
   pencarian dan suatu kombinator titik tetap:
   \begin{align*}
     \fn{Search} & \ident \lambd[g][\lambd[f\,\vec{x}\,y][
         \fn{IsZero} (f\, \vec{x}\, y)\, y\, (g\, f \vec{x} (\fn{Succ}\, y))]]\\
     H & \ident \lambd[\vec x][(Y \, \fn{Search}) F\, \vec{x}\, \num{0}],
   \end{align*}
-  dengan $Y$ sebarang kombinator titik tetap. Secara informal,
-  $\fn{Search}$ adalah fungsi yang mengacu pada dirinya sendiri: mulai
-  dari~$y$, fungsi itu
-  menguji apakah $f\, \vec x\, y$ bernilai nol; jika ya, fungsi itu
-  mengembalikan~$y$, dan jika tidak, fungsi itu memanggil dirinya sendiri
-  dengan $\fn{Succ}\, y$. Jadi, $(Y \, \fn{Search}) F
+  dengan $Y$ kombinator titik tetap Turing dari \olref[fp]{defn:Turing-Y}.
+  Secara informal, $\fn{Search}$ menjelaskan satu langkah pencarian:
+  mulai dari~$y$, uji apakah $f\,\vec x\,y$ bernilai nol; jika ya,
+  kembalikan~$y$; jika tidak, panggil parameternya $g$ dengan $f$,
+  $\vec x$, dan $\fn{Succ}\,y$. Titik tetap $Y\,\fn{Search}$
+  menyediakan pencarian rekursif. Jadi, $(Y \, \fn{Search}) F
   \num{n_1}\dots\num{n_k}\,\num{0}$ mengembalikan $m$ terkecil yang memenuhi
   $f(n_1, \dots, n_k, m) = 0$.
 
@@ -53,7 +53,7 @@ didefinisikan melalui minimisasi reguler dari suatu fungsi yang
     \intertext{dalam kasus lainnya. Karena $f$ reguler,
       $f(n_1, \dots, n_k, y) = 0$ untuk suatu $y$, sehingga}
     (Y \, \fn{Search}) F \num{n_1} \dots\num{n_k}\,\num{0}
-    & \red \num{g(n_1, \dots, n_k)}.
+    & \red \num{h(n_1, \dots, n_k)}.
     \end{align*}
 \end{proof}
 

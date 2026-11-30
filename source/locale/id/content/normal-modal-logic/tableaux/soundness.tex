@@ -124,8 +124,7 @@ menunjukkan bahwa cabang yang telah diperluas, yakni $\Gamma$ bersama
 kesimpulan-kesimpulan aturan tersebut, masih dapat dipenuhi. Jika aturan
 tersebut membelah cabang, kita harus menunjukkan bahwa sekurang-kurangnya
 satu dari kedua cabang yang dihasilkan dapat dipenuhi.
-\tagfalse{prvDiamond}
-Pertama, kita membahas inferensi-inferensi yang hanya mempunyai satu premis.
+Pertama, kita membahas aturan-aturan yang tidak bercabang.
 \begin{enumerate}
 \item Cabang diperluas dengan menerapkan $\TRule{\True}{\lnot}$ pada
   $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$. Cabang yang telah
@@ -233,7 +232,7 @@ Pertama, kita membahas inferensi-inferensi yang hanya mempunyai satu premis.
     memenuhi $\sFmla{\False}{!B}[\sigma.n]$.}
   }{}
 \end{enumerate}
-Sekarang mari kita bahas inferensi-inferensi yang mempunyai dua premis.
+Sekarang mari kita bahas aturan-aturan yang bercabang.
 \begin{enumerate}
 \item Cabang diperluas dengan menerapkan $\TRule{\False}{\land}$ pada
   $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$, yang menghasilkan

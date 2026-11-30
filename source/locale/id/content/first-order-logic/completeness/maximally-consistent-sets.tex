@@ -108,14 +108,14 @@ $!B \in \Gamma$:
 
 Untuk arah maju, andaikan $(!A \land !B) \in \Gamma$. Maka
 $\Gamma \Proves !A \land !B$. Menurut
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-land-left},prfND/{fol:ntd:prv:prop:provability-land-left}},
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-land-left},prfND/{fol:ntd:ppr:prop:provability-land-left}},
 $\Gamma \Proves !A$ dan $\Gamma \Proves !B$. Menurut
 \olref{prop:mcs-prov-in}, $!A \in \Gamma$ dan $!B \in \Gamma$, seperti
 yang diperlukan.
 
 Untuk arah sebaliknya, misalkan $!A \in \Gamma$ dan $!B \in \Gamma$.
 Maka $\Gamma \Proves !A$ dan $\Gamma \Proves !B$. Menurut
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-land-right},prfND/{fol:ntd:prv:prop:provability-land-right}},
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-land-right},prfND/{fol:ntd:ppr:prop:provability-land-right}},
 $\Gamma \Proves !A \land !B$. Menurut \olref{prop:mcs-prov-in},
 $(!A \land !B) \in \Gamma$.}}
 
@@ -128,15 +128,16 @@ Untuk kontrapositif arah maju, andaikan bahwa $!A \notin \Gamma$ dan
 $!B \notin \Gamma$. Kita hendak menunjukkan bahwa
 $(!A \lor !B) \notin \Gamma$. Karena $\Gamma$ konsisten maksimal,
 $\Gamma \cup \{!A\} \Proves \lfalse$ dan
-$\Gamma \cup \{!B\} \Proves \lfalse$. Menurut
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-lor-left},prfND/{fol:ntd:prv:prop:provability-lor-left}},
+$\Gamma \cup \{!B\} \Proves \lfalse$. Selain itu, \olref{prop:mcs-either-or} memberikan
+$\lnot !A,\lnot !B \in \Gamma$. Menurut transitivitas dan
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor},prfND/{fol:ntd:ppr:prop:provability-lor}},
 $\Gamma \cup \{(!A \lor !B)\}$ tak konsisten. Jadi,
 $(!A \lor !B) \notin \Gamma$, seperti yang diperlukan.
 
 Untuk arah sebaliknya, andaikan bahwa $!A \in \Gamma$ atau
 $!B \in \Gamma$. Maka $\Gamma \Proves !A$ atau $\Gamma \Proves !B$.
 Menurut
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-lor-right},prfND/{fol:ntd:prv:prop:provability-lor-right}},
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor},prfND/{fol:ntd:ppr:prop:provability-lor}},
 $\Gamma \Proves !A \lor !B$. Menurut \olref{prop:mcs-prov-in},
 $(!A \lor !B) \in \Gamma$, seperti yang diperlukan.}}
 
@@ -149,7 +150,7 @@ Untuk arah maju, misalkan $(!A \lif !B) \in \Gamma$, lalu, demi memperoleh
 kontradiksi, andaikan bahwa $!A \in \Gamma$ dan $!B \notin \Gamma$.
 Berdasarkan asumsi-asumsi ini, $\Gamma \Proves !A \lif !B$ dan
 $\Gamma \Proves !A$. Menurut
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-mp},prfND/{fol:ntd:prv:prop:provability-mp}},
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-left},prfND/{fol:ntd:ppr:prop:provability-lif-left}},
 $\Gamma \Proves !B$. Namun, menurut \olref{prop:mcs-prov-in}, hal ini
 berarti $!B \in \Gamma$, bertentangan dengan asumsi bahwa
 $!B \notin \Gamma$.
@@ -157,14 +158,14 @@ $!B \notin \Gamma$.
 Untuk arah sebaliknya, pertama-tama tinjau kasus ketika
 $!A \notin \Gamma$. Menurut \olref{prop:mcs-either-or},
 $\lnot !A \in \Gamma$, sehingga $\Gamma \Proves \lnot !A$. Menurut
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-lif},prfND/{fol:ntd:prv:prop:provability-lif}},
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-right},prfND/{fol:ntd:ppr:prop:provability-lif-right}},
 $\Gamma \Proves !A \lif !B$. Sekali lagi, menurut
 \olref{prop:mcs-prov-in}, kita memperoleh $(!A \lif !B) \in \Gamma$,
 seperti yang diperlukan.
 
 Sekarang tinjau kasus ketika $!B \in \Gamma$. Maka $\Gamma \Proves !B$,
 dan menurut
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-lif},prfND/{fol:ntd:prv:prop:provability-lif}},
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-right},prfND/{fol:ntd:ppr:prop:provability-lif-right}},
 $\Gamma \Proves !A \lif !B$. Menurut \olref{prop:mcs-prov-in},
 $(!A \lif !B) \in \Gamma$.}}
 \end{enumerate}

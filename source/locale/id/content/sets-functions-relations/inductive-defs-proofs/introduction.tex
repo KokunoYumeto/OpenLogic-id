@@ -51,7 +51,7 @@ ganjil.
 
 Induksi berlaku pada bilangan asli karena setiap bilangan asli dapat dicapai
 dari 0 dengan menerapkan fungsi penerus sebanyak berhingga kali. Hal ini
-merupakan ciri setiap himpunan yang padanya kita dapat melakukan induksi.
+mencirikan bentuk induksi yang dibahas di sini.
 \end{explain}
 
 \begin{defn}[Induksi pada $\Nat$]
@@ -88,13 +88,13 @@ Untuk !!{formula}s, unsur-unsur dasarnya ialah !!{formula}s atomik.
 !!{formula}s yang lebih kompleks diperoleh dengan menggabungkan
 !!{formula}s yang lebih sederhana menggunakan operator. Setiap operator dapat
 dipandang sebagai fungsi pada !!{formula}s yang menghasilkan !!{formula}
-baru dengan menggabungkan kedua formula tersebut menggunakan operator yang
-bersangkutan. Sebagai contoh, fungsi yang menggabungkan dua !!{formula}s
-$!!^a$ dan $!B$ menjadi suatu konjungsi dapat ditulis sebagai
-$\mathcal E _\land (!!^a, !B) = !!^a \land !B$. Kita dapat menyebut fungsi
+baru dengan menerapkan operator pada argumennya (satu untuk negasi dan
+untuk kuantor dengan variabel tetap, dua untuk konektif biner). Sebagai contoh, fungsi yang menggabungkan dua !!{formula}s
+$!A$ dan $!B$ menjadi suatu konjungsi dapat ditulis sebagai
+$\mathcal E _\land (!A, !B) = !A \land !B$. Kita dapat menyebut fungsi
 semacam itu \emph{fungsi pembentuk formula}. Himpunan !!{formula}s tertutup
-terhadap fungsi-fungsi ini: setiap kali $!!^a$ dan $!B$ merupakan
-!!{formula}s, demikian pula $\lnot !!^a$, $!!^a \land !B$, dan sebagainya.
+terhadap fungsi-fungsi ini: setiap kali $!A$ dan $!B$ merupakan
+!!{formula}s, demikian pula $\lnot !A$, $!A \land !B$, dan sebagainya.
 \end{explain}
 
 \begin{defn}[Induksi pada !!{formula}s]
@@ -108,25 +108,25 @@ Definisi ini menyarankan suatu ``resep'' bagi bukti induktif pada
 !!{formula}s. Jika kita diminta menunjukkan bahwa setiap !!{formula} memiliki
 sifat $P$, ikuti langkah-langkah berikut:\\
 
-\textbf{Kasus Dasar.} Misalkan $!!^a$ suatu !!{formula} atomik. [\ldots]
-Jadi, $!!^a$ memiliki sifat $P$.
+\textbf{Kasus Dasar.} Misalkan $!A$ suatu !!{formula} atomik. [\ldots]
+Jadi, $!A$ memiliki sifat $P$.
 
-\textbf{Langkah Induktif.} Misalkan $!!^a$ dan $!B$ merupakan !!{formula}s
+\textbf{Langkah Induktif.} Misalkan $!A$ dan $!B$ merupakan !!{formula}s
 yang keduanya memiliki sifat $P$.
 
-Kasus $\lnot$: [\ldots] Jadi, $\lnot !!^a$ memiliki sifat $P$.
+Kasus $\lnot$: [\ldots] Jadi, $\lnot !A$ memiliki sifat $P$.
 
-Kasus $\land$: [\ldots] Jadi, $!!^a \land !B$ memiliki sifat $P$.
+Kasus $\land$: [\ldots] Jadi, $!A \land !B$ memiliki sifat $P$.
 
-Kasus $\lor$: [\ldots] Jadi, $!!^a \lor !B$ memiliki sifat $P$.
+Kasus $\lor$: [\ldots] Jadi, $!A \lor !B$ memiliki sifat $P$.
 
-Kasus $\lif$: [\ldots] Jadi, $!!^a \lif !B$ memiliki sifat $P$.
+Kasus $\lif$: [\ldots] Jadi, $!A \lif !B$ memiliki sifat $P$.
 
-Kasus $\liff$: [\ldots] Jadi, $!!^a \liff !B$ memiliki sifat $P$.
+Kasus $\liff$: [\ldots] Jadi, $!A \liff !B$ memiliki sifat $P$.
 
-Kasus $\lforall[]$: [\ldots] Jadi, $\lforall[x] !!^a$ memiliki sifat $P$.
+Kasus $\lforall[]$: [\ldots] Jadi, $\lforall[x] !A$ memiliki sifat $P$.
 
-Kasus $\lexists[]$: [\ldots] Jadi, $\lexists[x] !!^a$ memiliki sifat $P$. \\
+Kasus $\lexists[]$: [\ldots] Jadi, $\lexists[x] !A$ memiliki sifat $P$. \\
 
 Jadi, setiap !!{formula} memiliki sifat $P$.
 \end{explain}

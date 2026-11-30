@@ -64,7 +64,7 @@ hanya jika untuk setiap $i < k$:
 \begin{enumerate}
 \item $\fn{Var}((y)_i)$; atau
 \item $\fn{Const}((y)_i)$; atau
-\item terdapat $n$ dan bilangan~$z = \tuple{z_1, \dots, z_n}$ sedemikian rupa
+\item terdapat $n$, $j$, dan bilangan~$z = \tuple{z_1, \dots, z_n}$ sedemikian rupa
   sehingga setiap $z_l$ sama dengan suatu $(y)_{i'}$ untuk $i' < i$, dan
 \[
 (y)_i = \Gn{\Obj f^n_j(} \concat \fn{flatten}(z) \concat \Gn{)},
@@ -82,11 +82,10 @@ bagi suku dengan bilangan G\"odel~$x$'' dengan cara yang menunjukkan bahwa
 relasi ini rekursif primitif.
 
 Sekarang kita hanya perlu meyakinkan diri bahwa terdapat batas rekursif
-primitif bagi~$y$. Jika $x$ merupakan bilangan G\"odel suatu suku, suku itu
-harus memiliki barisan pembentukan yang memuat paling banyak $\len{x}$ suku
-(karena setiap suku dalam barisan pembentukan~$s$ harus dimulai pada suatu
-posisi dalam~$s$, dan tidak ada dua sub-suku yang dapat dimulai pada posisi
-yang sama). Tentu saja bilangan G\"odel setiap sub-suku~$s$ ialah $\le x$.
+primitif bagi~$y$. Jika $x$ merupakan bilangan G\"odel suatu suku, pilih barisan pembentukan yang terdiri atas sub-suku dari~$s$, diurutkan
+sehingga setiap suku mengikuti sub-suku langsungnya. Barisan ini memuat
+paling banyak $\len{x}$ entri karena setiap kemunculan sub-suku dimulai
+pada posisi yang berbeda dalam~$s$. Tentu saja bilangan G\"odel setiap sub-suku~$s$ ialah $\le x$.
 Jadi, selalu terdapat barisan pembentukan dengan kode
 $\le p_{k-1}^{k(x+1)}$, dengan $k=\len{x}$.
 

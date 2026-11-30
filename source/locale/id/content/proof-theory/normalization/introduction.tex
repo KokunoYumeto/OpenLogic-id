@@ -13,7 +13,7 @@
 Jika Anda telah !!{prove} suatu implikasi~$!A \lif !B$, Anda mungkin dapat
 menggunakannya dalam !!a{proof} bagi~$!B$ dengan memakai~\Elim{\lif}.
 Tentu saja, hal ini juga memerlukan !!a{proof}~$\delta_1$ bagi~$!A$.
-!!^a{proof}~$\delta_1$ Anda bagi~$!A \lif !B$ kemungkinan besar berakhir
+!!^a{proof} Anda bagi~$!A \lif !B$ kemungkinan besar berakhir
 dengan~\Intro{\lif}, yang mengubah !!a{proof}~$\delta_2$ bagi~$!B$ dari
 asumsi terbuka~$!A$ menjadi bukti bagi~$!A \lif !B$. Jika demikian,
 !!{proof} terakhir Anda berbentuk
@@ -52,10 +52,11 @@ membuktikan lebih banyak daripada ketika jalan memutar itu dihindari.
 Terdapat kemiripan lain: !!{proof}s normal dapat jauh lebih panjang daripada
 !!{proof} terpendek dengan jalan memutar yang memberikan hasil sama,
 sebagaimana !!{proof}s dalam kalkulus sekuen dapat jauh lebih pendek dengan
-potongan daripada !!{proof} bebas-potongan terpendek. Sifat sub!!{formula},
-yakni bahwa Anda selalu dapat !!{prove} suatu hasil hanya dengan memakai
-sub!!{formula}s dari hasil itu dalam !!{proof} Anda, mengikuti normalisasi
-bagi deduksi alami sebagaimana sifat tersebut mengikuti eliminasi potongan
-bagi kalkulus sekuen.
+potongan daripada !!{proof} bebas-potongan terpendek. Normalisasi juga memberikan sifat sub-!!{formula}. Bagi deduksi alami
+intuisionistik, suatu hasil dapat di-!!{prove} dengan memakai
+sub-!!{formula} dari kesimpulan dan asumsi terbukanya, dengan mengizinkan
+instans substitusi dari sub-!!{formula} berkuantor dan konstanta
+logis~$\lfalse$. Versi klasik memerlukan pembatasan yang bersesuaian
+bagi asumsi negasi yang dipakai oleh reductio klasik.
 
 \end{document}

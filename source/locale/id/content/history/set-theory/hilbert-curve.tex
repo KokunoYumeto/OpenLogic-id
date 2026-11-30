@@ -6,7 +6,7 @@
 
 \olsection{Lampiran: Kurva Pengisi Ruang Hilbert}
 
-Dalam bab \olref[pathology]{sec}, kita menyebutkan bahwa bukti Cantor bahwa
+Dalam bagian \olref[pathology]{sec}, kita menyebutkan bahwa bukti Cantor bahwa
 suatu garis dan suatu persegi mempunyai jumlah titik yang tepat sama
 (\olref[his][set][cantorplane]{thm:cantorplane}) mendorong Peano bertanya
 apakah mungkin terdapat suatu \emph{kurva} pengisi ruang. Ia memperoleh
@@ -96,13 +96,47 @@ dihubungkan dengan batas persegi (menggunakan garis !!{colorC}).
 	\end{scope}
 	\end{tikzpicture}
 \end{center}
-Sekarang kita melihat pola umum untuk mendefinisikan $h_{n+1}$ dari~$h_n$.
-Akhirnya, kita mendefinisikan kurva $h$ \emph{itu sendiri} dengan
-mempertimbangkan limit titik demi titik dari fungsi-fungsi berturutan
-$h_1,h_2$, \dots\@ Artinya, bagi setiap $x\in\unitline$:
+Kita membuat parameterisasi itu tepat. Nomori $4^n$ petak kisi tertutup
+menurut urutan yang dilalui dalam gambar sebagai
+$C_{n,0},\ldots,C_{n,4^n-1}$. Urutan ini dapat didefinisikan secara rekursif:
+mulai dengan persegi satuan pada tingkat $0$, lalu pada setiap tingkat
+gabungkan empat citra daftar terurut sebelumnya, secara berurutan, di bawah
 \begin{align*}
-	h(x) &= \lim_{n \rightarrow \infty} h_n(x)
+ S_0(u,v)&=(v/2,u/2), & S_1(u,v)&=(u/2,(v+1)/2),\\
+ S_2(u,v)&=((u+1)/2,(v+1)/2), & S_3(u,v)&=(1-v/2,(1-u)/2).
 \end{align*}
+Jadi, keempat anak setiap petak muncul berturutan, dan petak-petak yang
+berturutan berbagi satu sisi.
+
+Pasangkan petak $C_{n,j}$ dengan interval parameter tertutup
+$I_{n,j}=[j/4^n,(j+1)/4^n]$, dan tetapkan $h_n((j+1/2)/4^n)$ sama dengan
+pusat petak itu. Pada parameter $0$, gunakan $(2^{-(n+1)},0)$ untuk $n$
+ganjil dan $(0,2^{-(n+1)})$ untuk $n$ genap; pada $1$, gunakan
+pencerminannya terhadap garis tengah vertikal persegi. Inilah titik-titik
+ujung luar dari kedua segmen !!{colorC} pada gambar. Lakukan interpolasi
+linear di antara nilai-nilai berturutan yang telah ditetapkan ini.
+Pilihan ini mendefinisikan pemetaan poligonal kontinu $h_n$ dengan
+lintasan yang tepat seperti pada gambar.
+
+Untuk setiap $m\geq n$, berlaku $h_m(I_{n,j})\subseteq C_{n,j}$.
+Sebab, semua pusat petak yang lebih halus yang termasuk dalam interval
+ini terletak di dalam $C_{n,j}$. Pada titik ujung yang dimiliki bersama
+dengan interval berikutnya, penghubung linear antara pusat-pusat halus
+yang berturutan memotong sisi bersama pada titik tengahnya, yang terletak
+pada batas $C_{n,j}$. Pada $0$ dan $1$, titik-titik ujung !!{colorC}
+terletak di petak pertama dan terakhir. Kekonveksan petak-petak tertutup
+kemudian memberikan inklusi yang diklaim. Ini juga menangani parameter
+pada batas antarpetak.
+
+Akibatnya, untuk semua $x\in\unitline$ dan $m\geq n$,
+\[
+ \|h_m(x)-h_n(x)\|\leq\sqrt{2}\,2^{-n}.
+\]
+Barisan ini bersifat Cauchy secara seragam, sehingga kelengkapan $\Real^2$
+memberikan limit $h(x)=\lim_n h_n(x)$, dengan
+$\sup_x\|h(x)-h_n(x)\|\leq\sqrt{2}\,2^{-n}$.
+Jadi, limit itu ada dan konvergensinya seragam.
+
 Sekarang kita menunjukkan bahwa kurva ini mengisi ruang. Ketika menggambar
 kurva $h_n$, kita menempatkan kisi $2^n\times2^n$ pada $\unitsquare$.
 Berdasarkan Teorema Pythagoras, panjang diagonal setiap petak kisi ialah:
@@ -110,17 +144,21 @@ Berdasarkan Teorema Pythagoras, panjang diagonal setiap petak kisi ialah:
 \sqrt{\left(\nicefrac{1}{2^{n}}\right)^2+
 \left(\nicefrac{1}{2^{n}}\right)^2} = 2^{(\frac{1}{2}-n)}
 \]
-dan jelas $h_n$ melewati setiap petak kisi. Jadi, setiap titik dalam
-$\unitsquare$ berjarak \emph{paling jauh} $2^{(\frac{1}{2}-n)}$ dari suatu
-titik pada~$h_n$. Sekarang, $h$ didefinisikan sebagai limit fungsi-fungsi
-$h_1,h_2,h_3$, \dots\@ Jadi, jarak maksimum sebarang titik dari $h$
-diberikan oleh:
+dan $h_n$ melewati pusat setiap petak kisi. Untuk suatu titik tujuan
+$p\in\unitsquare$, pilih petak yang memuatnya dan misalkan $x_n$ parameter
+pusat petak itu. Maka $\|h_n(x_n)-p\|\leq\sqrt{2}\,2^{-n}$.
+Argumen kontinuitas di bawah menunjukkan bahwa $h$ kontinu.
+Berdasarkan kekompakan $\unitline$, suatu subbarisan $x_{n_k}$ mendekati
+$x\in\unitline$. Karena itu,
 \[
-\lim_{n \rightarrow \infty} 2^{(\frac{1}{2}-n)} = 0.
+ \|h(x)-p\|\leq
+ \|h(x)-h(x_{n_k})\|+
+ \|h(x_{n_k})-h_{n_k}(x_{n_k})\|+
+ \|h_{n_k}(x_{n_k})-p\|\longrightarrow0.
 \]
-Artinya, setiap titik dalam $\unitsquare$ berjarak $0$ dari~$h$. Dengan kata
-lain, setiap titik $\unitsquare$ terletak \emph{pada} kurva. Jadi, $h$
-mengisi ruang!{}
+Suku pertama mendekati nol berdasarkan kontinuitas, dan dua suku lainnya
+berdasarkan batas seragam serta batas kisi. Jadi, $h(x)=p$, sehingga
+setiap titik persegi mempunyai suatu titik asal: $h$ mengisi ruang.
 
 Masih perlu ditunjukkan bahwa $h$ memang merupakan suatu \emph{kurva}. Untuk
 menunjukkannya, kita harus mendefinisikan pengertian tersebut. Definisi
@@ -131,8 +169,8 @@ hanya beberapa tahun sebelum kurva pengisi ruang pertama diberikan):
 Suatu kurva ialah pemetaan kontinu dari $\unitline$ ke $\Real^2$.
 \end{defn}
 
-Definisi ini cukup intuitif: secara intuitif, suatu kurva merupakan pemetaan
-``mulus'' yang membawa suatu garis kanonis ke bidang $\Real^2$. Fungsi
+Definisi ini cukup intuitif: suatu kurva merupakan pemetaan kontinu
+dari interval satuan ke bidang $\Real^2$. Fungsi
 kita, $h$, memang merupakan pemetaan dari $\unitline$ ke $\Real^2$. Jadi,
 kita hanya perlu menunjukkan bahwa $h$ kontinu. Kita mendefinisikan
 kontinuitas dalam \olref[limits]{sec} dengan menggunakan notasi
@@ -152,6 +190,8 @@ titik. Karena $h_n$ kontinu, terdapat suatu bagian terbuka $I$ dari
 $\unitline$ yang memuat $x$ sedemikian sehingga, bagi setiap $y\in I$,
 $h_n(y)$ berada dalam $\nicefrac{\epsilon}{3}$ dari $h_n(x)$. Berdasarkan
 pertaksamaan segitiga, $h(y)$ kemudian berada dalam $\epsilon$ dari $h(x)$.
-Dengan demikian, $h$ kontinu, sehingga benar-benar merupakan suatu kurva.
+Lingkungan $I$ relatif terhadap $\unitline$, sehingga argumen yang sama
+berlaku pula pada titik ujung $x=0$ dan $x=1$. Dengan demikian, $h$ kontinu,
+sehingga benar-benar merupakan suatu kurva.
 
 \end{document}

@@ -88,7 +88,7 @@ primitif.
   mendefinisikan:
   \begin{multline*}
   \fn{IsAx}_{!B \lif (!C \lif !B)}(n) \defiff \bexists{b< n}{
-    \bexists{c < n}{(\fn{Sent}(b) \land \fn{Sent}(c) \land {}}}\\ n =
+    \bexists{c < n}{(\fn{Frm}(b) \land \fn{Frm}(c) \land {}}}\\ n =
   \Gn{(} \concat b \concat \Gn{\lif} \concat \Gn{(} \concat c \concat
   \Gn{\lif} \concat b \concat \Gn{))}).
   \end{multline*}
@@ -109,47 +109,48 @@ primitif.
 \item Suatu baris dalam $\delta$ dibenarkan oleh \QR{} jika berbentuk
   $!B \lif \lforall[x][!A(x)]$, suatu baris sebelumnya adalah
   $!B \lif !A(c)$ untuk suatu !!{constant}~$c$, dan $c$ tidak muncul dalam
-  $!B$. Hal ini berlaku jika dan hanya jika
+  $!B$ atau~$!A(x)$. Hal ini berlaku jika dan hanya jika
   \begin{enumerate}
-  \item terdapat !!a{sentence}~$!B$ dan
-  \item !!a{formula}~$!A(x)$ dengan satu-satunya variabel bebas~$x$ sedemikian
-    rupa sehingga
+  \item terdapat !!a{formula}~$!B$ dan
+  \item !!a{formula}~$!A(x)$ dan variabel~$x$ sedemikian rupa sehingga
   \item baris $i$ memuat $!B \lif \lforall[x][!A(x)]$,
   \item suatu baris $j < i$ memuat $!B \lif \Subst{!A}{c}{x}$ untuk suatu
     konstanta~$c$,
-  \item dan konstanta itu tidak muncul dalam~$!B$.
+  \item dan konstanta itu tidak muncul dalam~$!B$ atau~$!A(x)$.
   \end{enumerate}
   Semua hal ini dapat diuji secara rekursif primitif, karena bilangan G\"odel
   $!B$, $!A(x)$, dan $x$ lebih kecil daripada bilangan G\"odel formula pada
-  baris~$i$, sedangkan bilangan yang bersesuaian dengan $c$ lebih kecil daripada
-  G\"odel formula pada baris~$j$:
+  baris~$i$. Jika $x$ muncul bebas dalam $!A(x)$, kode konstanta~$c$
+  lebih kecil daripada kode premis pada baris~$j$. Jika tidak, kita dapat
+  memilih konstanta baru $\Obj c_d$, karena semua indeks simbol dalam bukti
+  lebih kecil daripada~$d$. Jadi, $c<1+\Gn{\Obj c_d}$ cukup dalam kedua kasus:
   \begin{multline*}
-    \fn{QR}_1(d, i) \defiff \bexists{j<i}{\bexists{b < (d)_i}{\bexists{x <
-        (d)_i}{\bexists{a < (d)_i}{\bexists{c < (d)_j}{(}}}}}
-    \\ \fn{Var}(x) \land \fn{Const}(c) \land {} \\
+    \fn{QR}_1(d, i) \defiff \bexists{j<i}{}\bexists{b < (d)_i}{}\bexists{x <
+        (d)_i}{}\\ \bexists{a < (d)_i}{}\bexists{c < 1+\Gn{\Obj c_d}}{(}
+    \fn{Var}(x) \land \fn{Const}(c) \land {} \\
     (d)_i = \Gn{(} \concat
     b \concat \Gn{\lif} \concat \Gn{\lforall} \concat x \concat a
     \concat \Gn{)} \land {}\\
     (d)_j = \Gn{(} \concat b \concat
     \Gn{\lif} \concat \fn{Subst}(a,c,x) \concat \Gn{)} \land {}\\
-    \fn{Sent}(b) \land \fn{Sent}(\fn{Subst}(a,c,x)) \land {}
-    \bforall{k < \len{b}}{(b)_k \neq (c)_0}).
+    \fn{Frm}(b) \land \fn{Frm}(a) \land {}
+    \bforall{k < \len{b \concat a}}{(b \concat a)_k \neq (c)_0}).
   \end{multline*}
   Di sini kita mengandaikan bahwa $c$ dan $x$ adalah bilangan G\"odel dari
-  variabel dan konstanta yang ditinjau sebagai suku (jadi, bukan kode
-  simbolnya). Kita menguji bahwa $x$ adalah satu-satunya variabel bebas dalam
-  $!A(x)$ dengan menguji apakah $\Subst{!A(x)}{c}{x}$ merupakan
-  !!a{sentence}, dan memastikan bahwa $c$ tidak muncul dalam $!B$ dengan
-  mensyaratkan agar setiap simbol~$!B$ berbeda dari~$c$.
+  konstanta dan variabel yang ditinjau sebagai suku (jadi, bukan kode
+  simbolnya). Kita menguji bahwa $!B$ dan $!A(x)$ adalah formula, dan memastikan
+  bahwa $c$ tidak muncul dalam $!B$ atau $!A(x)$ dengan mensyaratkan agar
+  setiap simbol dari kedua formula berbeda dari simbol berkode~$(c)_0$.
 
   Versi lain dari \QR{} kita tinggalkan sebagai latihan.
 \item $d$ adalah bilangan G\"odel !!{derivation} yang benar jika dan hanya
   jika setiap baris di dalamnya merupakan aksioma atau dibenarkan oleh modus
   ponens atau~\QR. Jadi:
-  \[
-  \fn{Deriv}(d) \defiff \bforall{i < \len{d}}{(\fn{IsAx}((d)_i) \lor
-    \fn{MP}(d,i) \lor \fn{QR}(d, i))}
-  \]
+  \begin{multline*}
+  \fn{Deriv}(d) \defiff \fn{Seq}(d) \land \len{d}>0 \land {}\\
+    \bforall{i < \len{d}}{(\fn{Frm}((d)_i) \land (\fn{IsAx}((d)_i) \lor
+    \fn{MP}(d,i) \lor \fn{QR}(d, i)))}
+  \end{multline*}
 \end{enumerate}
 \end{proof}
 
@@ -166,7 +167,7 @@ Definisikan relasi-relasi berikut seperti dalam
 \begin{prop}
 Andaikan $\Gamma$ adalah himpunan rekursif primitif yang terdiri atas
 !!{sentence}s. Maka relasi $\Prf[\Gamma](x, y)$ yang menyatakan ``$x$ adalah
-kode !!a{derivation}~$\delta$ dari $!A$ berdasarkan~$\Gamma$, dan $y$ adalah
+kode !!a{derivation}~$\delta$ tanpa asumsi dari suatu implikasi bersarang dengan anteseden-anteseden dalam~$\Gamma$ dan konsekuen~$!A$, dan $y$ adalah
 bilangan G\"odel dari~$!A$'' bersifat rekursif primitif.
 \end{prop}
 
@@ -175,7 +176,7 @@ Andaikan ``$y \in \Gamma$'' diberikan oleh predikat rekursif primitif
 $R_\Gamma(y)$. Kita harus menunjukkan bahwa relasi $\Prf[\Gamma](x, y)$
 bersifat rekursif primitif, dengan $\Prf[\Gamma](x, y)$ berlaku jika dan hanya
 jika $y$ adalah bilangan G\"odel !!a{sentence}~$!A$, dan $x$ adalah kode
-!!a{derivation} dari~$!A$ berdasarkan $\Gamma$.
+!!a{derivation} tanpa asumsi dari suatu implikasi bersarang dengan anteseden-anteseden dalam~$\Gamma$ dan konsekuen~$!A$.
 
 Menurut proposisi sebelumnya, sifat $\fn{Deriv}(x)$, yang berlaku jika dan hanya
 jika $x$ adalah kode !!{derivation}~$\delta$ yang benar, bersifat rekursif
@@ -183,8 +184,8 @@ primitif. Namun, definisi tersebut belum memperhitungkan himpunan $\Gamma$
 sebagai cara tambahan untuk membenarkan baris-baris dalam !!{derivation}.
 Pengujian rekursif primitif kita tentang apakah suatu baris dibenarkan oleh
 \QR{} juga belum memperhitungkan syarat bahwa konstanta~$c$ tidak boleh muncul
-dalam~$\Gamma$. Kita dapat mengubah definisi agar langsung memperhitungkan
-$\Gamma$, tetapi lebih mudah menggunakan $\fn{Deriv}$ dan teorema deduksi.
+dalam himpunan hingga asumsi yang digunakan dari~$\Gamma$. Kita dapat
+mengodekan himpunan hingga itu dan mengujinya secara langsung, tetapi lebih mudah menggunakan $\fn{Deriv}$ dan teorema deduksi.
 $\Gamma \Proves !A$ jika dan hanya jika terdapat suatu daftar berhingga
 !!{sentence}s $!B_1$, \dots, $!B_n \in \Gamma$ sedemikian rupa sehingga
 $\{!B_1, \dots, !B_n\} \Proves !A$. Menurut teorema deduksi, hal ini berlaku
@@ -194,7 +195,8 @@ G\"odel~$z$ memiliki bentuk ini. Jadi, alih-alih meninjau $x$ sebagai bilangan
 G\"odel !!a{derivation} dari !!{sentence} dengan bilangan G\"odel~$y$
 \emph{berdasarkan $\Gamma$}, kita meninjau $x$ sebagai bilangan G\"odel
 !!a{derivation} dari suatu implikasi bersarang berbentuk seperti di atas
-berdasarkan~$\emptyset$.
+berdasarkan~$\emptyset$. Teorema deduksi menjamin bahwa derivasi semacam
+itu ada jika dan hanya jika $\Gamma\Proves !A$.
 
 Pertama, jika kita memiliki barisan !!{sentence}s, kita dapat secara rekursif
 primitif membentuk implikasi yang menjadikan semua kalimat tersebut sebagai
@@ -205,7 +207,7 @@ anteseden dan suatu !!{sentence} yang diberikan sebagai konsekuen:
   \concat \fn{hCond}(s, y, n) \concat \Gn{)}\\
   \fn{Cond}(s, y) & = \fn{hCond}(s, y, \len{s})\\
   \intertext{Jadi, kita dapat mendefinisikan $\Prf[\Gamma](x, y)$ melalui}
-  \Prf[\Gamma](x, y) & \defiff \bexists{s < \fn{sequenceBound}(x,x)}{(} \\
+  \Prf[\Gamma](x, y) & \defiff \fn{Sent}(y) \land {} \bexists{s < \fn{sequenceBound}(x,x)}{(\fn{Seq}(s) \land {}} \\
   &\qquad (x)_{\len{x}-1} = \fn{Cond}(s,y) \land {} \\
   &\qquad\bforall{i<\len{s}}{R_\Gamma((s)_i)} \land {} \\
   &\qquad\fn{Deriv}(x)).

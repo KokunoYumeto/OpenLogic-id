@@ -33,7 +33,7 @@ Suatu !!{proof} deduksi alami~$\delta$ disebut \emph{reguler} jika
 \begin{lem}\ollabel{lem:subst-regular}
 Jika $\delta$ reguler dan berakhir pada~$!C$, $c$ adalah
 !!a{constant} yang tidak digunakan sebagai variabel eigen
-dalam~$\delta$, dan $t$ adalah suku yang tidak memuat variabel eigen
+dalam~$\delta$, dan $t$ adalah suku tertutup yang tidak memuat variabel eigen
 apa pun dari~$\delta$, maka $\Subst{\delta}{t}{c}$ yang diperoleh
 dari~$\delta$ dengan mengganti setiap kemunculan~$c$ dengan~$t$
 merupakan !!{proof} reguler. !!{formula} akhir
@@ -137,7 +137,7 @@ $\Subst{\delta}{t}{c}$.
     adalah benar:
     $\Subst{!A(x,t)}{a}{x}
     \ident \Subst{!A(a,c)}{t}{c}$, dan baik kesimpulan
-    $\Subst{!C}{t}{c}$ maupun asumsi terbuka mana pun tidak
+    $\Subst{!C}{t}{c}$ maupun asumsi yang masih terbuka mana pun tidak
     memuat~$a$.
   \end{enumerate}
 \end{proof}
@@ -146,14 +146,21 @@ $\Subst{\delta}{t}{c}$.
 Jika $\delta$ adalah !!a{proof} dalam \Log{N1c} atau \Log{N1i}, maka
 terdapat !!{proof} reguler~$\delta'$ dengan struktur yang sama (khususnya,
 dengan !!{height} yang sama) yang berbeda dari $\delta$ hanya melalui
-penggantian variabel-variabel eigen.
+penggantian variabel-variabel eigen dan penggantian nama label asumsi
+yang dilepas secara konsisten.
 \end{prop}
 
 \begin{proof}
+Mula-mula ganti nama label asumsi yang dilepas secara konsisten, agar
+suatu label pelepasan tidak dipakai lagi di luar asumsi-asumsi yang
+dilepas oleh inferensinya. Ini mempertahankan semua asumsi terbuka dan
+struktur bukti, serta mencegah substitusi lokal selanjutnya menghasilkan
+formula yang tidak cocok tetapi berlabel sama.
 Khusus untuk keperluan bukti ini, sebut suatu inferensi variabel eigen
 dalam~$\delta$ \emph{bersih} jika variabel eigennya bukan variabel eigen
 bagi inferensi lain dan tidak muncul di tempat mana pun dalam~$\delta$
-selain sub-!!{proof} langsung dari inferensi tersebut; sebut inferensi itu
+selain sub-!!{proof} langsung dari \Intro{\lforall}, atau sub-!!{proof}
+yang menuju premis minor dari \Elim{\lexists}, masing-masing; sebut inferensi itu
 \emph{kotor} jika tidak demikian. Misalkan $n$ banyaknya inferensi
 variabel eigen kotor dalam~$\delta$. Kita menunjukkan melalui induksi
 pada~$n$ bahwa $\delta$ dapat diubah menjadi !!{proof} reguler~$\delta'$
@@ -199,7 +206,7 @@ induksi.
 
 \begin{prob}
 Uraikan kasus dalam bukti \olref{prop:regular} ketika inferensi variabel
-eigen paling atas adalah~\Elim{\lexists}.
+eigen kotor paling atas yang dipilih adalah~\Elim{\lexists}.
 \end{prob}
 
 Kita tidak akan merujuk secara eksplisit pada proposisi yang baru saja

@@ -12,25 +12,31 @@
 
 \olsection{Aturan dan \usetoken{P}{derivation}}
 
+Dalam bab ini, $\ltrue$ merupakan singkatan dari $(\lfalse \lif \lfalse)$,
+dan $(!A \liff !B)$ merupakan singkatan dari
+$((!A \lif !B) \land (!B \lif !A))$. Uraikan singkatan-singkatan ini
+secara rekursif sebelum menerapkan aturan.
+
 \begin{explain}
 Sistem deduksi alami dimaksudkan untuk sangat menyerupai penalaran
 informal yang digunakan dalam pembuktian matematis (karena itu sistem
 ini agak ``alami''). Pembuktian deduksi alami dimulai dengan
 asumsi-asumsi. Kemudian aturan-aturan inferensi diterapkan. Asumsi
-``!!{discharged}'' oleh aturan inferensi \Intro{\lnot}, \Intro{\lif},
+``!!{discharged}'' oleh aturan inferensi \Intro{\lnot}, \Intro{\lif}, \FalseCl,
 \iftag{FOL}{\Elim{\lor}, dan \Elim{\lexists}}{dan \Elim{\lor}}. Agar
 jelas, label asumsi yang !!{discharged} ditempatkan di samping
 inferensinya.
 \end{explain}
 
 \begin{defn}[Asumsi]
-Sebuah \emph{asumsi} adalah !!{sentence} apa pun yang berada pada
-posisi teratas suatu cabang.
+Sebuah \emph{asumsi} adalah !!{sentence} pada posisi teratas suatu
+cabang yang tidak dibenarkan oleh inferensi tanpa premis.
 \end{defn}
 
 !!^{derivation}s dalam deduksi alami merupakan pohon-pohon tertentu
-yang terdiri atas !!{sentence}s; !!{sentence}s paling atas merupakan
-asumsi, dan jika !!a{sentence} berada di bawah satu, dua, atau tiga
+yang terdiri atas !!{sentence}s; setiap !!{sentence} paling atas merupakan
+asumsi atau kesimpulan inferensi tanpa premis, dan jika !!a{sentence}
+berada di bawah satu, dua, atau tiga
 !!{sentence} lain, kalimat itu harus mengikuti dengan benar berdasarkan
 suatu aturan inferensi. !!^{sentence}s di bagian atas inferensi disebut
 \emph{premis}, sedangkan !!{sentence} di bawahnya disebut
@@ -46,8 +52,8 @@ dan inferensinya. Hal ini ditunjukkan dengan menulis asumsi sebagai
 
 % Sertakan kalimat ini hanya jika salah satu dari \land, lor, lif, atau lnot didefinisikan.
 
-\iftag{notprvNot,notprvAnd,notprvOr,notprvIf}{}%
-	{Merupakan kebiasaan untuk mempertimbangkan aturan bagi semua !!{operator}s $\land$, $\lor$, $\lif$, $\lnot$, dan $\lfalse$, meskipun beberapa di antaranya didefinisikan.}
+\iftag{defNot,defAnd,defOr,defIf}%
+	{Merupakan kebiasaan untuk mempertimbangkan aturan bagi semua !!{operator}s $\land$, $\lor$, $\lif$, $\lnot$, dan $\lfalse$, meskipun beberapa di antaranya didefinisikan.}{}
 
 
 

@@ -1,5 +1,5 @@
 % Part: normal-modal-logic
-% Chapter: frame-correspondence
+% Chapter: frame-definability
 % Section: properties-accessibility
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -93,7 +93,7 @@ Perhatikan bahwa implikasi konvers dari \olref{thm:soundschemas} tidak
 berlaku: tidak benar bahwa jika suatu model memverifikasi sebuah skema, maka
 relasi aksesibilitas model itu mempunyai sifat yang bersesuaian. Dalam kasus
 \Ax{T} dan model refleksif, mudah diberikan contoh model tempat \Ax{T} sendiri
-gagal: misalkan $W=\{w\}$ dan $V(p)=\emptyset$. Maka $R$ tidak refleksif,
+gagal: misalkan $W=\{w\}$, $R = \emptyset$, dan $V(p)=\emptyset$. Maka $R$ tidak refleksif,
 tetapi $\mSat{M}{\Box p}[w]$ dan $\mSat/{M}{p}[w]$. Namun, di sini kita hanya
 mempunyai satu instansiasi \Ax{T} yang gagal dalam~$\mModel{M}$;
 instansiasi lain, misalnya $\Box\lnot p\lif\lnot p$, benar. Lebih sulit
@@ -103,7 +103,7 @@ model semacam itu memang ada:
 
 \begin{prop}\ollabel{prop:reflexive}
   Misalkan $\mModel{M}=\tuple{W,R,V}$ merupakan model dengan $W=\{u,v\}$,
-  dan dunia $u$ dan~$v$ saling berelasi melalui~$R$; yakni, $Ruv$ dan~$Rvu$.
+  dan dunia $u$ dan~$v$ saling berelasi melalui~$R$; yakni, $R = \{\tuple{u, v}, \tuple{v, u}\}$.
   Andaikan bagi semua $p$ berlaku $u\in V(p)\Leftrightarrow v\in V(p)$.
   Maka:
   \begin{enumerate}

@@ -54,7 +54,7 @@ $\Gamma \Entails !A$.
 
 Bagi kontraposisi arah sebaliknya, misalkan $!A$ tidak valid, sehingga
 terdapat !!a{structure}~$\Struct M$ dengan $\Sat/{M}{!A}$. Jika
-$\Gamma = \{ \ltrue \}$, karena $\ltrue$ valid, $\Sat{M}{\Gamma}$. Maka
+$\Gamma = \emptyset$, kita mempunyai $\Sat{M}{\Gamma}$. Maka
 terdapat !!a{structure}~$\Struct M$ sedemikian sehingga
 $\Sat{M}{\Gamma}$ tetapi $\Sat/{M}{!A}$, sehingga $\Gamma$ tidak
 mengakibatkan $!A$.
@@ -84,6 +84,8 @@ $\Gamma \Entails !A$.
 \end{proof}
 
 \begin{prob}
+Jika kepalsuan merupakan simbol terdefinisi, gunakan negasi penutupan
+universal suatu tautologi sebagai singkatannya dalam soal ini.
 \begin{enumerate}
 \item Tunjukkan bahwa $\Gamma \Entails \bot$ jika dan hanya jika $\Gamma$
   tidak dapat dipenuhi.

@@ -32,7 +32,7 @@ atas). Namun, kita tidak dapat menangani \olref{repeatedapplication} hanya
 dengan logika orde pertama. Terobosan Dedekind ialah merumuskan ulang syarat
 \olref{repeatedapplication}, dalam istilah teori himpunan, sebagai berikut:
 \begin{enumerate}
-	\item[3$'$.] Bilangan asli adalah himpunan terkecil yang
+	\item[3$'$.] Bilangan asli adalah himpunan terkecil yang memuat $0$ dan
 	\emph{tertutup terhadap fungsi penerus}: yakni, jika kita menerapkan
 	$s$ pada sembarang !!{element} dari himpunan tersebut, kita memperoleh
 	!!{element} lain dari himpunan itu.
@@ -40,10 +40,10 @@ dengan logika orde pertama. Terobosan Dedekind ialah merumuskan ulang syarat
 Namun, kita perlu menguraikan hal ini secara perlahan.
 
 \begin{defn}\ollabel{Closure}
-	Untuk sembarang fungsi $f$, himpunan $X$ bersifat $f$-\emph{tertutup}
-	{jika dan hanya jika} $(\forall x \in X)f(x) \in X$. Sekarang, untuk setiap $o$,
+	Untuk sembarang fungsi $f\colon A \to A$, himpunan $X \subseteq A$ bersifat $f$-\emph{tertutup}
+	{jika dan hanya jika} $(\forall x \in X)f(x) \in X$. Sekarang, untuk setiap $o \in A$,
 	definisikan
-	$$\closureofunder{f}{o} = \bigcap\Setabs{X}{o \in X\text{ dan }X
+	$$\closureofunder{f}{o} = \bigcap\Setabs{X \subseteq A}{o \in X\text{ dan }X
 \text{ bersifat $f$-tertutup}}$$
 \end{defn}
 
@@ -53,7 +53,7 @@ $\closureofunder{f}{o}$ merupakan himpunan $f$-tertutup \emph{terkecil}
 yang mempunyai $o$ sebagai !!a{element}. Hasil berikutnya membuat gagasan
 intuitif itu menjadi saksama:
 \begin{lem}\ollabel{closureproperties}
-	Untuk sembarang fungsi $f$ dan sembarang $o \in A$:
+	Untuk sembarang fungsi $f\colon A \to A$ dan sembarang $o \in A$:
 	\begin{enumerate}
 		\item\ollabel{closurehaselem} $o \in \closureofunder{f}{o}$; dan
 		\item\ollabel{closureclosed} $\closureofunder{f}{o}$ bersifat $f$-tertutup; dan

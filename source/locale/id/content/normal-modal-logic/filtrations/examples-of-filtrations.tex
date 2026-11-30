@@ -11,9 +11,9 @@
 \olsection{Contoh Filtrasi}
 
 Kita belum menunjukkan bahwa filtrasi apa pun memang ada. Namun, bagi setiap
-model $\mModel{M}$, sesungguhnya terdapat banyak filtrasi dari $\mModel{M}$
-melalui $\Gamma$. Secara khusus, kita mengidentifikasi dua di antaranya:
-filtrasi terhalus dan terkasar. Filtrasi dari model yang sama akan berbeda
+model $\mModel{M}$, terdapat sekurang-kurangnya satu filtrasi dari $\mModel{M}$
+melalui $\Gamma$. Kita memberikan dua konstruksi ekstremal:
+filtrasi terhalus dan terkasar, yang mungkin berimpit. Filtrasi dari model yang sama dapat berbeda
 dalam relasi aksesibilitasnya (sebab \olref[fil]{defn:filtration} secara
 langsung menetapkan seperti apa $W^*$ dan~$V^*$). Filtrasi terhalus akan
 mempunyai sesedikit mungkin dunia yang saling berelasi, sedangkan filtrasi
@@ -103,7 +103,7 @@ terkasar akan mempunyai sebanyak mungkin.
 
 \begin{ex}
   Misalkan $W = \PosInt$, $Rnm$ jika dan hanya jika $m = n + 1$, dan
-  $V(p) = \Setabs{2n}{n \in \Nat}$. Model
+  $V(p) = \Setabs{2n}{n \in \PosInt}$. Model
   $\mModel{M} = \tuple{W, R, V}$ digambarkan dalam
   \olref{fig:ex-filtration}. Dunia-dunianya adalah $1$, $2$, dan seterusnya;
   setiap dunia dapat mengakses tepat satu dunia lain---penerusnya---dan $p$
@@ -140,7 +140,11 @@ terkasar akan mempunyai sebanyak mungkin.
   \end{figure}
 
   Sekarang, misalkan $\Gamma$ merupakan himpunan sub-!!{formula}s dari
-  $\Box p \lif p$, yakni $\{p, \Box p, \Box p \lif p\}$. $p$ bernilai benar
+  $\Box p \lif p$, dengan menguraikan konektif terdefinisi sebelum
+  mengambil subformula. Jika $\Box$ dan $\lif$ primitif, himpunannya ialah
+  $\{p, \Box p, \Box p \lif p\}$. Subformula tambahan dalam penyajian
+  lainnya bergantung pada nilai kebenaran $p$ dan $\Box p$ yang sama,
+  sehingga kelas-kelas di bawah tidak berubah. $p$ bernilai benar
   tepat pada semua bilangan genap, sedangkan $\Box p$ bernilai benar tepat
   pada semua bilangan ganjil, sehingga $\Box p \lif p$ bernilai benar tepat
   pada semua bilangan genap. Dengan kata lain, setiap bilangan ganjil membuat
@@ -158,7 +162,7 @@ terkasar akan mempunyai sebanyak mungkin.
   sedangkan $[3]=[1]$. Relasi itu tidak dapat memuat $\tuple{[1],[1]}$:
   jika memuatnya, akan berlaku $R^*[1][1]$, $\mSat{M}{\Box p}[1]$, tetapi
   $\mSat/{M}{p}[1]$, berlawanan dengan
-  \olref[fil]{defn:filtration-R2}. Tidak ada syarat yang mewajibkan ataupun
+  \iftag{prvBox}{\olref[fil]{defn:filtration-R2}}{\olref[fil]{defn:filtration-R3} yang diterapkan pada $\Diamond\lnot p$: $\lnot p$ benar pada $1$, tetapi $\Diamond\lnot p$ salah di sana}. Tidak ada syarat yang mewajibkan ataupun
   melarang $R^*[2][2]$ berlaku. Jadi, terdapat dua filtrasi yang mungkin
   dari~$\mModel{M}$, yang bersesuaian dengan kedua relasi aksesibilitas
   \[
@@ -176,8 +180,8 @@ terkasar akan mempunyai sebanyak mungkin.
   $W = \Setabs{0\sigma}{\sigma \in \Bin^*}$, yakni himpunan barisan $0$ dan
   $1$ yang diawali~$0$, dengan $R\sigma\sigma'$ jika dan hanya jika
   $\sigma' = \sigma 0$ atau $\sigma' = \sigma 1$, serta
-  $V(p) = \Setabs{\sigma 0}{\sigma \in \Bin^*}$ dan
-  $V(q) = \Setabs{\sigma 1}{\sigma \in \Bin^* \setminus \{1\}}$.
+  $V(p) = W \cap \Setabs{\sigma 0}{\sigma \in \Bin^*}$ dan
+  $V(q) = W \cap \Setabs{\sigma 1}{\sigma \in \Bin^* \setminus \{1\}}$.
   Berikut gambarnya:
   \begin{center}
     \begin{tikzpicture}[modal,

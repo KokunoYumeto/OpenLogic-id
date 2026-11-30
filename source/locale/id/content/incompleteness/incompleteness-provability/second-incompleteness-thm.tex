@@ -55,7 +55,10 @@ syarat !!{derivability} (P1)--(P3) untuk menunjukkan bahwa $\Th{PA}$
 !!{derive}s $\OCon[\Th{PA}] \lif !G_\Th{PA}$. Hal ini akan menunjukkan
 bahwa $\Th{PA}$ tidak !!{derive} $\OCon[\Th{PA}]$. Berikut sketsa
 pembuktiannya di dalam~$\Th{PA}$. (Demi kesederhanaan, kita menghilangkan
-subskrip $\Th{PA}$.)
+subskrip $\Th{PA}$.) Karena $\Th{PA}$ membuktikan
+$\eq[0][1]\liff\lfalse$, syarat P1 dan P2 memberikan ekuivalensi
+pernyataan keterbuktiannya. Jadi $\Th{PA}$ membuktikan
+$\OCon\liff\lnot\OProv(\gn{\lfalse})$.
 \begin{align}
 & !G \liff \lnot \OProv(\gn{!G}) \ollabel{G2-1}\\
 & \qquad\text{$!G$ adalah kalimat G\"odel}\notag \\
@@ -82,7 +85,8 @@ subskrip $\Th{PA}$.)
 & \OProv(\gn{!G}) \lif \OProv(\gn{\lfalse}) \ollabel{G2-8}\\
   & \qquad \text{dari \olref{G2-6} dan \olref{G2-7} berdasarkan logika}\notag\\
 & \OCon \lif \lnot \OProv(\gn{!G}) \ollabel{G2-9}\\
-  & \qquad\text{kontraposisi \olref{G2-8} dan $\OCon \ident \lnot \OProv(\gn{\lfalse})$}\notag \\
+  & \qquad\text{kontraposisi \olref{G2-8} dan}\notag \\
+  & \qquad\text{ekuivalensi yang dapat dibuktikan $\OCon \liff \lnot \OProv(\gn{\lfalse})$}\notag \\
 & \OCon \lif !G \notag\\
   & \qquad\text{dari \olref{G2-1} dan \olref{G2-9} berdasarkan logika}\notag
 \end{align}

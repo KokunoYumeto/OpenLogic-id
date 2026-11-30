@@ -127,8 +127,8 @@ Bagi !!{formula}s orde kedua~$!A$, definisi keterpenuhan sama seperti
   memuat !!{variable}s orde kedua $X$ dan~$Y$ (di sini dipahami beraritas
   satu). !!{sentence} orde pertama yang bersesuaian,
   $\lforall[z][(\Atom{P}{z} \liff \lnot \Atom{R}{z})]$, menyatakan bahwa
-  apa pun yang termasuk dalam interpretasi~$P$ tidak termasuk dalam
-  interpretasi~$R$, dan sebaliknya. Dalam !!a{structure}, interpretasi
+  setiap objek termasuk dalam interpretasi~$P$ jika dan hanya jika
+  objek itu tidak termasuk dalam interpretasi~$R$. Dalam !!a{structure}, interpretasi
   !!a{predicate}~$P$ diberikan oleh interpretasi~$\Assign{P}{M}$. Namun,
   bagi !!{variable}s orde kedua seperti $X$ dan~$Y$, interpretasinya diberikan
   bukan oleh !!{structure} itu sendiri, melainkan oleh suatu penugasan
@@ -138,8 +138,8 @@ Bagi !!{formula}s orde kedua~$!A$, definisi keterpenuhan sama seperti
   suatu penugasan !!a{variable}~$s$.
 
   $\Sat{M}{\lforall[z][(\Atom{X}{z} \liff \lnot \Atom{Y}{z})]}[s]$
-  berlaku tepat ketika !!{element}s dari~$s(X)$ bukan !!{element}s
-  dari~$s(Y)$, dan sebaliknya, yakni, jika dan hanya jika
+  berlaku tepat ketika setiap objek termasuk dalam tepat satu dari
+  $s(X)$ dan~$s(Y)$, yakni, jika dan hanya jika
   $s(Y) = \Domain{M} \setminus s(X)$. Misalnya, ambil
   $\Domain{M} = \{1, 2, 3\}$. Karena tidak ada !!{predicate}s,
   !!{function}s, ataupun !!{constant}s yang terlibat, hanya domain
@@ -211,7 +211,7 @@ Bagi !!{formula}s orde kedua~$!A$, definisi keterpenuhan sama seperti
   \begin{enumerate}
     \item Buktikan bahwa dalam logika orde kedua $!A \land !B$ ekuivalen
     dengan $\lforall[X][(!A \lif (!B \lif \lforall[x][X(x)])\lif
-    \lforall[x][X(x)])]$.
+    \lforall[x][X(x)])]$, dengan $X$ suatu variabel relasi satu-tempat yang tidak muncul bebas dalam $!A$ atau~$!B$.
     \item Temukan suatu formula orde kedua yang hanya menggunakan $\lforall$
     dan~$\lif$ serta ekuivalen dengan $!A \lor !B$.
   \end{enumerate}

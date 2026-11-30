@@ -27,7 +27,7 @@ abstraksi luar mengikat variabel~$x$; abstraksi dalam mengikat variabel~$y$;
 subsuku $y x$ berada dalam lingkup abstraksi dalam. Tidak ada abstraksi antara
 $y$ dan abstraksinya, $\lambd[y]$, tetapi terdapat satu abstraksi antara $x$
 dan abstraksinya, $\lambd[x]$. Jadi, kita menulis $0\, 1$ untuk $y x$, dan
-$\lambd[][\lambd[][01]]$ untuk seluruh suku tersebut.
+$\lambd[][\lambd[][0\,1]]$ untuk seluruh suku tersebut.
 
 \begin{defn}
   Suku de Bruijn didefinisikan secara induktif sebagai berikut:
@@ -47,7 +47,7 @@ sebagai berikut:
     F_\Gamma(\lambd[x][N]) &= \lambd[][F_{x,\Gamma}(N)]
   \end{align*}
   dengan $\Gamma$ suatu daftar variabel yang diindeks mulai dari nol, dan
-  $\Gamma(x)$ menyatakan posisi variabel $x$ dalam $\Gamma$. Sebagai contoh,
+  $\Gamma(x)$ menyatakan posisi kemunculan pertama variabel $x$ dalam $\Gamma$. Sebagai contoh,
   jika $\Gamma$ adalah $x,y,z$, maka $\Gamma(x)$ adalah $0$ dan $\Gamma(z)$
   adalah $2$.
 

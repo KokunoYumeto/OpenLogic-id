@@ -14,7 +14,7 @@
 \emph{!!{propositional
     variable}s}\iftag{prvFalse}{\iftag{prvTrue}{,}{ dan}
   konstanta proposisional~$\lfalse$}{}\iftag{prvTrue}{\iftag{prvFalse}{
-    dan}{} konstanta proposisional~$\ltrue$}{} dengan
+    dan}{ dan} konstanta proposisional~$\ltrue$}{} dengan
 menggunakan \emph{penghubung logis}.
 
 \begin{enumerate}
@@ -34,7 +34,7 @@ menggunakan \emph{penghubung logis}.
 
 Kita menyatakan bahasa logika proposisi ini dengan $\Lang L_0$.
 
-\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}{%
+\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}{%
 Selain penghubung primitif yang diperkenalkan di atas, kita juga menggunakan
 simbol-simbol \emph{terdefinisi} berikut:
 \startycommalist
@@ -46,7 +46,7 @@ simbol-simbol \emph{terdefinisi} berikut:
   \iftag{defFalse}{\ycomma $\lfalse$ (!!{falsity})}{}%
   \iftag{defTrue}{\ycomma $\ltrue$ (!!{truth})}{}.}{}
 
-\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
+\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}
 \begin{explain}
 Suatu simbol terdefinisi secara resmi bukan bagian dari bahasa, tetapi
 diperkenalkan sebagai singkatan informal: simbol itu memungkinkan kita
@@ -133,12 +133,12 @@ Ketika menulis formula $(!B \ast !C)$ yang dibangun dari $!B$, $!C$ dengan
 menggunakan penghubung dua-tempat~$\ast$, kita akan sering menghilangkan
 pasangan tanda kurung terluar dan cukup menuliskan~$!B \ast !C$.
 
-\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
+\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}
 \begin{defn}
 Formula yang dibangun dengan menggunakan operator terdefinisi harus dipahami
 sebagai berikut:
 
-\begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff,defEx,defAll}
+\begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff}
 
 \tagitem{defTrue}{$\ltrue$ menyingkat
   \iftag{prvFalse}{$\lnot\lfalse$}{$(!A \lor \lnot !A)$ untuk suatu
@@ -159,7 +159,7 @@ sebagai berikut:
     \lnot !B)$}.}{}
 
 \tagitem{defIf}{$!A \lif !B$ menyingkat
-  \iftag{prvOr}{$\lnot !A \lor !B$}{$\lnot (!A \land \lnot !B)$}.}{}
+  \iftag{prvOr}{$(\lnot !A \lor !B)$}{$\lnot (!A \land \lnot !B)$}.}{}
 
 \tagitem{defIff}{$!A \liff !B$ menyingkat $(!A \lif !B) \land (!B
   \lif !A)$.}{}

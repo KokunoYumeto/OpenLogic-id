@@ -22,8 +22,9 @@ G\"odel dari !!{formula} atomik, bersifat rekursif primitif.
 Bilangan $x$ adalah bilangan G\"odel dari !!{formula} atomik jika dan hanya jika
 salah satu hal berikut berlaku:
 \begin{enumerate}
-\item Terdapat $n$, $j < x$, dan $z < x$ sedemikian rupa sehingga untuk setiap
-  $i < n$, $\fn{Term}((z)_i)$, $\len{z}=n$, dan $x = $
+\item Terdapat $n$, $j < x$, dan $z \le p_{k-1}^{k(x+1)}$, dengan
+  $k = \len{x}$, sedemikian rupa sehingga $\len{z}=n$, untuk setiap
+  $i < n$, $\fn{Term}((z)_i)$, dan $x = $
 \[
 \Gn{\Obj P^n_j(} \concat \fn{flatten}(z) \concat \Gn{)}.
 \]
@@ -47,9 +48,10 @@ G\"odel !!a{formula}, bersifat rekursif primitif.
 Suatu barisan simbol~$s$ adalah !!a{formula} jika dan hanya jika terdapat
 barisan pembentukan $s_0$, \dots, $s_{k-1} = s$ dari !!{formula} yang mencatat
 bagaimana~$s$ dibentuk dari !!{formula}s atomik menurut aturan pembentukan.
+Pilih barisan semacam itu yang hanya terdiri atas subformula dari~$s$.
 Kode setiap $s_i$ tidak melebihi kode~$x$ dari~$s$. Selain itu, kita dapat
 memilih $k \le \len{x}$, sehingga kode barisan
-$\tuple{s_0, \dots, s_{k-1}}$ memiliki batas rekursif primitif,
+$\tuple{\Gn{s_0}, \dots, \Gn{s_{k-1}}}$ memiliki batas rekursif primitif,
 misalnya $p_{k-1}^{k(x+1)}$. Karena itu, keberadaan barisan pembentukan yang
 sesuai dapat dinyatakan dengan kuantifikasi terbatas rekursif primitif.
 \end{proof}

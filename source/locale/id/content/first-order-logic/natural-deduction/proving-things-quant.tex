@@ -38,8 +38,9 @@ Karena tidak ada aturan yang jelas untuk diterapkan pada $\lnot
 menggunakan aturan \Elim{\lexists}. Di sini kita harus memperhatikan
 syarat variabel eigen dan memilih simbol konstanta yang tidak muncul
 dalam premis eksistensial $\lexists[x][\lnot !A(x)]$, kesimpulan, ataupun
-asumsi yang belum dilepaskan dan menjadi sandarannya. (Namun, karena tidak
-ada !!{constant}s yang muncul, pilihan apa pun dapat digunakan.)
+asumsi lain yang belum dilepaskan dan menjadi sandarannya. Pilih $a$
+yang baru untuk matriks yang sebenarnya; matriks itu dapat memuat
+!!{constant}s.
 \begin{prooftree}
 \AxiomC{$\Discharge{\lexists[x][\lnot !A(x)]}{1}$}
 \AxiomC{$\Discharge{\lnot !A(a)}{2}$}
@@ -113,7 +114,8 @@ Kita memiliki dua asumsi untuk digunakan. Untuk menggunakan yang
 pertama, yakni mencoba menemukan !!a{derivation} atas
 $\lexists[x][!C(x, b)]$ dari $\lexists[x][(!A(x) \land !B(x))]$, kita
 akan memakai aturan \Elim{\lexists}. Karena aturan ini memiliki syarat
-variabel eigen, kita akan menerapkannya terlebih dahulu. Kita memperoleh:
+variabel eigen, kita akan menerapkannya terlebih dahulu. Pilih $a$ dan $b$
+yang berbeda dan tidak muncul dalam kedua asumsi maupun kesimpulan. Kita memperoleh:
 \begin{prooftree}
 \AxiomC{$\lexists[x][(!A(x) \land !B(x))]$}
 \AxiomC{$\Discharge{!A(a) \land !B(a)}{1}$}

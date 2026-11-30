@@ -13,12 +13,16 @@
 \begin{lem}\ollabel{lem:one-par}
   Jika $M \bredone M'$, maka $M \bredpar M'$.
 \end{lem}
-\begin{proof} Jika $M \bredone M'$, maka untuk suatu $x$, $N$, dan~$Q$,
+\begin{proof} Gunakan induksi pada derivasi kontraksi satu-langkah yang kompatibel. Dalam kasus redex pada akar, untuk suatu $x$, $N$, dan~$Q$,
     $M=(\lambd[x][N])Q$ dan $M'=\Subst{N}{Q}{x}$. Karena
     $N\bredpar N$ dan $Q\bredpar Q$ berdasarkan \olref[pb]{thm:refl},
     kita langsung memperoleh $(\lambd[x][N])Q
     \bredpar\Subst{N}{Q}{x}$ berdasarkan
     \olref[pb]{defn:bredpar}\olref[pb]{defn:bredpar4}.
+  Untuk kontraksi di dalam abstraksi, angkat hipotesis induksi dengan
+    \olref[pb]{defn:bredpar2}. Untuk kontraksi pada salah satu anak suatu
+    aplikasi, gabungkan hipotesis induksi dengan \olref[pb]{thm:refl} pada
+    anak yang tidak berubah, lalu gunakan \olref[pb]{defn:bredpar3}.
 \end{proof}
 
 \begin{lem}\ollabel{lem:par-red}

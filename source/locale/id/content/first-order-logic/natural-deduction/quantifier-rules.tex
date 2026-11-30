@@ -97,7 +97,7 @@ hal berikut akan diizinkan:
   \AxiomC{$\Discharge{!A(a)}{1}$}
   \RightLabel{*\Intro{\lforall}}
   \UnaryInfC{$\lforall[x][!A(x)]$}
-  \RightLabel{\Elim{\lexists}}
+  \DischargeRule{\Elim{\lexists}}{1}
   \BinaryInfC{$\lforall[x][!A(x)]$}
 \end{prooftree}
 Padahal, $\lexists[x][!A(x)] \Entails/ \lforall[x][!A(x)]$.

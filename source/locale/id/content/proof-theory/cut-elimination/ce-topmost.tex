@@ -69,6 +69,10 @@ $= \cutrank{\pi}$ dan !!{height} potongan $< \cheight{\pi}$, atau mempunyai
 peringkat potongan~$< \cutrank{\pi}$. Kasus $\cheight{\pi} = 0$ (kedua
 premis merupakan aksioma) dicakup oleh kasus~A dan~B. Kasus
 $\cheight{\pi} > 0$ dicakup oleh kasus C--E.
+Versi pertama kasus A dan B mengandaikan bahwa aksiomanya ialah
+aksioma identitas atomik; versi alternatif di bawah juga mencakup
+aksioma kepalsuan.
+
 
 \paragraph{Kasus A:}
 Suatu $!B$ muncul baik dalam $\Gamma$ maupun~$\Delta$. Maka $\Gamma
@@ -260,7 +264,7 @@ Sekarang andaikan $\pi$ berakhir dengan:
 \UnaryInf$!A, \lexists[x][!B(x)], \Gamma' \fCenter \Delta$
 \RightSubproofLabel{$\pi_2$}
 \RightLabel{\CutCS}
-\BinaryInf$\Gamma' \fCenter \Delta$
+\BinaryInf$\lexists[x][!B(x)], \Gamma' \fCenter \Delta$
 \DisplayProof
 \]
 Kita kembali menerapkan hipotesis induksi pada
@@ -365,8 +369,9 @@ berakhir dengan inferensi tempat $!A$ prinsipal. Ada enam kasus, satu bagi
 setiap kemungkinan !!{main operator} dari~$!A$.
 
 Dalam setiap kasus, kita mengubah suatu \CutCS{} dengan !!{formula} potongan
-$!A$ menjadi satu atau lebih potongan atas sub-!!{formula}s dari~$!A$,
-yakni atas !!{formula}s aktif dari inferensi-inferensi tempat $!A$ menjadi
+$!A$ menjadi satu atau lebih potongan atas sub-!!{formula}s sejati dari~$!A$ atau
+instans substitusi dari matriks formula berkuantornya, semuanya dengan
+kedalaman lebih kecil, yakni atas !!{formula}s aktif dari inferensi-inferensi tempat $!A$ menjadi
 !!{formula} prinsipal. Karena itu, kasus-kasus ini sering disebut
 ``reduksi'' atau ``konversi'' inferensi potongan.
 
@@ -484,8 +489,8 @@ $\Gamma \fCenter \Delta$.
 \RightLabel{$\pi_1'$}
 \Deduce$!B, \Gamma \fCenter \Delta, !C$
 \AxiomC{}
-\RightLabel{$\pi_2''$}
-\Deduce$!C, \Gamma \fCenter \Delta$
+\RightLabel{$\pi_2''[!B \Sequent {}]$}
+\Deduce$!C, !B, \Gamma \fCenter \Delta$
 \RightLabel{\CutCS}
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \DisplayProof
@@ -548,8 +553,10 @@ tidak muncul dalam~$!B(x)$, $\Gamma$, atau~$\Delta$. Kita mengasumsikan
 !!{proof}~$\pi$ reguler, sehingga $c$ menjadi eigenvariabel hanya bagi
 inferensi~$\RightR{\lforall}$ berikut ini dan hanya muncul di atasnya,
 yakni hanya muncul dalam~$\pi_1'$ dan bukan eigenvariabel suatu inferensi
-dalam~$\pi_1'$. Karena $c$ tidak muncul dalam~$\pi_2$, ia tidak mungkin
-muncul dalam~$t$. Menurut \olref[seq][qua]{lem:subst-regular},
+dalam~$\pi_1'$. Jika $x$ tidak bebas dalam~$!B(x)$, pilih $t$ sebagai konstanta
+segar; pilihan ini tidak mengubah~$!B(t)$. Ganti nama setiap
+variabel eigen dari~$\pi_1'$ yang muncul dalam~$t$ dengan konstanta
+segar, tanpa mengubah sekuen akhir atau tinggi bukti. Menurut \olref[seq][qua]{lem:subst-regular},
 !!{proof}~$\Subst{\pi_1'}{t}{c}$ adalah !!a{proof} dari $\Gamma \Sequent
 \Delta, !B(t)$. Sekarang kita menerapkan hipotesis induksi pada !!{proof}
 \[
@@ -579,7 +586,7 @@ ini.)
 \end{prob}
 
 \begin{prob}
-Periksa subkasus dari kasus~D dalam bukti \olref{lem:cut-adm-G3c} ketika
+Periksa subkasus dari kasus~C dalam bukti \olref{lem:cut-adm-G3c} ketika
 $!A$ tidak prinsipal dalam inferensi terakhir~$\pi_1$, yang berakhir
 dengan~$\LeftR{\lforall}$.
 \end{prob}
@@ -609,8 +616,8 @@ melibatkan dua inferensi \CutCS{},
 \RightLabel{$\pi_1'$}
 \Deduce$!B, \Gamma \fCenter \Delta, !C$
 \AxiomC{}
-\RightLabel{$\pi_2''$}
-\Deduce$!C, \Gamma \fCenter \Delta$
+\RightLabel{$\pi_2''[!B \Sequent {}]$}
+\Deduce$!C, !B, \Gamma \fCenter \Delta$
 \RightLabel{\CutCS}
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \RightSubproofLabel{$\pi_1''$}
@@ -620,8 +627,9 @@ melibatkan dua inferensi \CutCS{},
 \]
 Inferensi \CutCS{} atas antara $\pi_1'$ dan $\pi_2''$ mempunyai peringkat
 maupun !!{height} potongan yang lebih rendah daripada~$\pi$. Namun,
-!!{proof}~$\pi_1''$---hasil penerapan hipotesis induksi---tidak lagi
-mempunyai !!{height} potongan yang lebih rendah daripada~$\pi$. Kendati
+bukti yang diperoleh dengan menghapus potongan atas dapat mempunyai
+!!{height} lebih besar, sehingga potongan bawah yang menggunakannya
+tidak harus mempunyai !!{height} potongan lebih rendah daripada~$\pi$. Kendati
 demikian, karena !!{formula} potongan dari \CutCS{} bawah adalah $!B$,
 \emph{peringkat} potongannya lebih rendah daripada peringkat potongan~$\pi$.
 

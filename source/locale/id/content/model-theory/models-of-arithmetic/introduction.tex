@@ -27,9 +27,11 @@ yakni $\emptyset$, $a$, $aa$, $aaa$, \dots), dan interpretasi
 \begin{align*}
   \Assign{\Obj{0}}{M} & = \emptyset\\
   \Assign{\prime}{M}(s) & = s \concat a\\
-  \Assign{+}{M}(n, m) & = a^{n + m}\\
-  \Assign{\times}{M}(n, m) & = a^{nm}
+  \Assign{+}{M}(a^n, a^m) & = a^{n + m}\\
+  \Assign{\times}{M}(a^n, a^m) & = a^{nm}
 \end{align*}
+Interpretasikan $<$ dalam $\Struct{M}$ dengan $\tuple{a^n,a^m} \in \Assign{<}{M}$
+jika dan hanya jika $n<m$.
 Kedua struktur ini ``pada hakikatnya sama'' dalam arti bahwa satu-satunya
 perbedaan terletak pada !!{element}s dari !!{domain}snya, bukan pada cara
 !!{element}s dari !!{domain}s tersebut saling berhubungan melalui fungsi-fungsi

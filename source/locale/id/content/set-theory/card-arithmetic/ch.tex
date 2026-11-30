@@ -70,17 +70,20 @@ $\cardfont{a} = \aleph_\gamma$ bagi suatu $\gamma$ yang unik.
 \end{prop}
 
 \begin{proof}
-Berdasarkan induksi transfinit atas kardinal. Untuk induksi, andaikan bahwa
-jika $\cardfont{b} < \cardfont{a}$, maka
-$\cardfont{b} = \aleph_{\gamma_\cardfont{b}}$. Jika
+Berdasarkan induksi transfinit atas kardinal tak hingga. Untuk induksi,
+andaikan bahwa jika $\omega \leq \cardfont{b} < \cardfont{a}$, maka
+$\cardfont{b} = \aleph_{\gamma_\cardfont{b}}$. Jika $\cardfont{a} = \omega$,
+maka $\cardfont{a} = \aleph_0$. Jika
 $\cardfont{a} = \cardsucc{\cardfont{b}}$ bagi suatu $\cardfont{b}$, maka
+$\cardfont{b}$ tak hingga dan
 $\cardfont{a} = \cardsucc{(\aleph_{\gamma_\cardfont{b}})}=
-\aleph_{\gamma_\cardfont{b}+1}$. Jika $\cardfont{a}$ bukan penerus dari
-sebarang kardinal, maka karena kardinal merupakan ordinal,
-$\cardfont{a} = \bigcup_{\cardfont{b} < \cardfont{a}} \cardfont{b} =
-\bigcup_{\cardfont{b} < \cardfont{a}}{\aleph_{\gamma_\cardfont{b}}}$,
+\aleph_{\gamma_\cardfont{b}+1}$. Jika tidak, $\omega < \cardfont{a}$,
+$\cardfont{a}$ bukan penerus dari sebarang kardinal, dan karena kardinal
+merupakan ordinal,
+$\cardfont{a} = \bigcup_{\omega \leq \cardfont{b} < \cardfont{a}} \cardfont{b} =
+\bigcup_{\omega \leq \cardfont{b} < \cardfont{a}}{\aleph_{\gamma_\cardfont{b}}}$,
 sehingga $\cardfont{a} = \aleph_\gamma$ dengan
-$\gamma = \bigcup_{\cardfont{b} < \cardfont{a}}\gamma_\cardfont{b}$.
+$\gamma = \bigcup_{\omega \leq \cardfont{b} < \cardfont{a}}\gamma_\cardfont{b}$.
 \end{proof}
 
 Karena setiap kardinal tak hingga merupakan suatu $\aleph$, hal ini mendorong
@@ -96,7 +99,7 @@ untuk semua $\alpha$.
 
 Lebih jauh, jika GCH berlaku, kita dapat membuat beberapa penyederhanaan
 besar pada eksponensiasi kardinal. Secara khusus, kita dapat menunjukkan bahwa
-ketika $\cardfont{b} < \cardfont{a}$, nilai
+ketika $\cardfont{a}$ tak hingga dan $0 < \cardfont{b} < \cardfont{a}$, nilai
 $\cardexpo{\cardfont{a}}{\cardfont{b}}$ dibatasi oleh
 $\cardfont{a}\leq \cardexpo{\cardfont{a}}{\cardfont{b}} \leq
 \cardsucc{\cardfont{a}}$. Selanjutnya, kita dapat memberikan syarat-syarat

@@ -44,7 +44,7 @@ $\cardneq{A}{B}$.
 Jelas bahwa relasi ini irefleksif dan transitif. (Hal ini ditinggalkan sebagai
 latihan.) Dengan menggunakan notasi ini, kita dapat mengatakan bahwa suatu
 himpunan $A$ adalah !!{enumerable} jika dan hanya jika $\cardle{A}{\Nat}$,
-serta bahwa $A$ adalah !!{nonenumerable} jika dan hanya jika
+serta, dengan menggunakan Aksioma Pilihan, bahwa $A$ adalah !!{nonenumerable} jika dan hanya jika
 $\cardless{\Nat}{A}$. Ini memungkinkan kita menyatakan kembali
 \oliflabeldef{sfr:siz:nen-alt:thm:nonenum-pownat}{%
 \olref[sfr][siz][nen-alt]{thm:nonenum-pownat}
@@ -87,9 +87,8 @@ jika tidak, kita menyajikan bukti lebih cepat yang selaras dengan
   himpunan itu tidak mungkin berada dalam daerah hasil~$g$. Ambil sebarang
   $x \in A$; kita akan menunjukkan bahwa $\overline{A} \neq g(x)$. Jika $x
   \in g(x)$, maka ia tidak memenuhi $x \notin g(x)$, sehingga menurut
-  definisi~$\overline{A}$, berlaku $x \notin \overline{A}$. Jika $x \in
-  \overline{A}$, ia harus memenuhi sifat pendefinisi
-  ~$\overline{A}$, yakni $x \in A$ dan $x \notin g(x)$. Karena $x$ dipilih
+  definisi~$\overline{A}$, berlaku $x \notin \overline{A}$. Jika $x \notin g(x)$, ia memenuhi sifat pendefinisi
+  ~$\overline{A}$, yakni $x \in A$ dan $x \notin g(x)$, sehingga $x \in \overline{A}$. Karena $x$ dipilih
   sebarang, hal ini menunjukkan bahwa untuk setiap $x \in A$, $x \in g(x)$
   jika dan hanya jika $x \notin \overline{A}$, sehingga $g(x) \neq
   \overline{A}$. Dengan kata lain, $\overline{A}$ tidak mungkin berada dalam

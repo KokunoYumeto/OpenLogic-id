@@ -21,7 +21,7 @@ alami untuk menguraikan masalah rumit menjadi bagian-bagian penyusunnya, kita
 dapat menangani masalah itu dalam beberapa tahap: membuat beberapa mesin
 Turing sederhana lalu menggabungkannya menjadi satu mesin yang dapat
 menyelesaikan masalah tersebut. Hal ini sangat penting ketika kita membahas
-Masalah Penghentian pada bagian berikutnya.
+Masalah Penghentian pada bab berikutnya.
 
 Bagaimana kita menggabungkan mesin Turing $M = \tuple{Q, \Sigma, q_0, \delta}$
 dan~$M' = \tuple{Q', \Sigma', q_0', \delta'}$? Kita gunakan konfigurasi pita
@@ -154,14 +154,14 @@ dalam \olref{fig:combined}.
 \begin{prop}
     Jika $M$ dan $M'$ bersifat disiplin dan masing-masing menghitung fungsi
     $f\colon \Nat^k \to \Nat$ dan $f'\colon \Nat \to \Nat$, maka
-    $M \frown M'$ bersifat disiplin dan menghitung~$\comp{f}{f'}$.
+    $M \frown M'$ menghitung~$\comp{f}{f'}$. Jika $M$ dan $M'$ memiliki alfabet pita yang sama, $M \frown M'$ juga bersifat disiplin.
 \end{prop}
 
 \begin{proof}
     Karena $M$ bersifat disiplin, ketika mesin itu berhenti dengan keluaran
     $f(n_1,\dots,n_k) = m$, kepalanya sedang memindai petak~$1$. Jika kita
     kemudian memasuki keadaan awal~$M'$, mesin akan berhenti dengan keluaran
-    $f'(m)$ dan kembali memindai petak~$1$. Syarat-syarat lain dalam
+    $f'(m)$ dan kembali memindai petak~$1$. Jika alfabet pitanya sama, syarat-syarat lain dalam
     \olref[dis]{defn:disciplined} juga terpenuhi.
 \end{proof}
 

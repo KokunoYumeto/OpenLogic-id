@@ -11,12 +11,12 @@
 \olsection{Pemisahan \printtoken{P}{sentence}}
 
 Kita memerlukan sedikit persiapan sebelum melanjutkan ke bukti teorema
-interpolasi. Interpolan bagi $!A$ dan $!B$ adalah !!a{sentence}~$!C$
+interpolasi. Interpolan bagi $!A$ dan $!B$ adalah !!a{sentence}~$!C$ dalam bahasa bersama keduanya
 sedemikian sehingga $!A \Entails !C$ dan $!C \Entails !B$. Dengan
 kontraposisi, yang terakhir berlaku jika dan hanya jika $\lnot !B \Entails
 \lnot !C$. !!^a{sentence}~$!C$ dengan sifat ini dikatakan
 \emph{memisahkan} $!A$ dan $\lnot !B$. Jadi, mencari interpolan bagi $!A$
-dan $!B$ sama dengan mencari !!a{sentence} yang memisahkan $!A$ dan
+dan $!B$ sama dengan mencari !!a{sentence} dalam bahasa bersama keduanya yang memisahkan $!A$ dan
 $\lnot !B$. Seperti sering terjadi, akan berguna untuk meninjau suatu
 generalisasi: kalimat yang memisahkan dua \emph{himpunan} !!{sentence}s.
 
@@ -60,7 +60,7 @@ Kita menggunakan pembuktian tak langsung: andaikan, demi memperoleh
 kontradiksi, bahwa $\Gamma$ dan $\Delta$ terpisahkan dalam $\Lang{L}'_0$.
 Maka $\Gamma \Entails \Subst{!C}{c}{x}$ dan $\Delta \Entails \lnot
 \Subst{!C}{c}{x}$ bagi suatu $!C \in \Lang{L}_0$ (dengan $c$ suatu
-!!{constant} baru---kasus ketika $!C$ memuat lebih dari satu !!{constant}
+!!{constant} baru---kasus ketika kalimat pemisah memuat lebih dari satu !!{constant}
 baru semacam itu serupa). Menurut kekompakan, terdapat himpunan bagian
 \emph{hingga} $\Gamma_0$ dari $\Gamma$ dan $\Delta_0$ dari $\Delta$
 sedemikian sehingga $\Gamma_0 \Entails \Subst{!C}{c}{x}$ dan
@@ -94,7 +94,7 @@ terpisahkan.
 \begin{proof}
 Andaikan, demi memperoleh kontradiksi, bahwa $!C$ memisahkan $\Gamma \cup
 \{\lexists[x][!S], \Subst{!S}{c}{x}\}$ dan $\Delta$, sementara
-$\Gamma \cup \{\lexists[x]{!S} \}$ dan $\Delta$ tidak terpisahkan.
+$\Gamma \cup \{\lexists[x][!S] \}$ dan $\Delta$ tidak terpisahkan.
 Kita membedakan dua kasus:
 \begin{enumerate}
 \item $c$ tidak terdapat dalam $!C$: dalam hal ini $\Gamma \cup

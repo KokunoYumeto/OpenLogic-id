@@ -186,9 +186,9 @@ suatu varian fungsi cetak, $\fn{print}(x,y)$, menerima untai~$x$ dan argumen
 numerik lain~$y$, lalu mencetak untai~$x$ sebanyak~$y$ kali.
 Maka ``program''
 \begin{quote}
+\footnotesize
 \begin{verbatim}
-getinput(y);
-print(diag('getinput(y); print(diag(x), y)'), y)
+getinput(y); print(diag('getinput(y); print(diag(x), y)'), y)
 \end{verbatim}
 \end{quote}
 mencetak dirinya sendiri sebanyak~$y$ kali ketika menerima masukan~$y$.
@@ -214,7 +214,7 @@ cara lain untuk memahami mengapa argumen ini berhasil.
 \begin{digress}
 Gagasan yang sama dapat digunakan untuk memperoleh kombinator ``titik
 tetap.'' Andaikan Anda mempunyai suku lambda~$g$ dan menginginkan suku lain
-$k$ dengan sifat bahwa $k$ ekuivalen-$\beta$ dengan $gk$. Definisikan suku
+$k$ dengan sifat bahwa $k$ ekuivalen-$\beta$ dengan $gk$. Pilih $x$ yang tidak bebas dalam $g$, lalu definisikan suku
 \[
 \fn{diag}(x) = xx
 \]

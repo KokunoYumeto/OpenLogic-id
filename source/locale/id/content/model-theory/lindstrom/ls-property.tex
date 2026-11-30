@@ -1,4 +1,4 @@
-% Bagian: first-order-logic
+% Bagian: model-theory
 % Bab: lindstrom
 % Subbagian: ls-property
 
@@ -22,7 +22,8 @@ yang hingga dapat dipenuhi.
 
 \begin{defn}
 $\tuple{L, \models_L}$ mempunyai \emph{sifat L\"owenheim--Skolem ke
-  Bawah} jika setiap $\Gamma$ yang dapat dipenuhi mempunyai model yang
+  Bawah} jika setiap himpunan~$\Gamma$ dari !!{sentence}s dalam
+!!a{language} yang !!{enumerable}, yang dapat dipenuhi, mempunyai model yang
 !!{enumerable}.
 \end{defn}
 
@@ -52,6 +53,10 @@ $\Struct{M} \models_L !E$ sedangkan $\Struct{N} \not\models_L !E$. Menurut
 Sifat Isomorfisme, kita dapat mengandaikan bahwa $\Domain{M}$ dan
 $\Domain{N}$ saling lepas; menurut Sifat Ekspansi, kita dapat mengandaikan
 bahwa $!E \in L(\Lang{L})$ bagi suatu !!{language} hingga~$\Lang{L}$.
+Gunakan salinan-salinan bahasa ini yang saling asing dan dinamai ulang untuk
+kedua komponen, serta salinan bertanda yang saling asing untuk domain unsur
+dan barisannya. Struktur komponen di bawah berarti reduk ke salinan bahasanya
+masing-masing, yang dinamai kembali saat dibandingkan.
 Misalkan $\mathcal{I}$ suatu himpunan isomorfisme parsial antara
 $\Struct{M}$ dan $\Struct{N}$, dan tanpa mengurangi keumuman andaikan pula
 bahwa jika $p \in \mathcal{I}$ dan $q \subseteq p$, maka $q \in
@@ -76,11 +81,13 @@ Definisikan $\Domain{N}^{<\omega}$, $S'$, $T'$, $P'$, $Q'$, dan
 $\Struct{N}^*$ secara analog. Karena menurut hipotesis $\Struct{M}
 \simeq_p \Struct{N}$, terdapat relasi $I$ antara $\Domain{M}^{<\omega}$
 dan $\Domain{N}^{<\omega}$ sedemikian sehingga $I(\mathbf{a}, \mathbf{b})$
-berlaku jika dan hanya jika $\mathbf{a}$ dan $\mathbf{b}$ isomorfik dan
-memenuhi syarat bolak-balik dari \olref[bas][pis]{defn:partialisom}.
+berlaku jika dan hanya jika pemetaan yang diinduksi pasangan entri
+$\mathbf{a}$ dan $\mathbf{b}$ termasuk dalam~$\mathcal{I}$. Keluarga
+pemetaan inilah yang memenuhi syarat bolak-balik dari
+\olref[bas][pis]{defn:partialisom}.
 Sekarang, misalkan $\Struct{U}$ adalah !!{structure} yang !!{domain}nya
 merupakan gabungan !!{domain}s dari $\Struct{M}^*$ dan $\Struct{N}^*$,
-memuat $\Struct{M}^*$ dan $\Struct{N}^*$ sebagai sub!!{structure}s, dalam
+memuat $\Struct{M}^*$ dan $\Struct{N}^*$ sebagai sub!!{structure}s dari reduk yang bersesuaian, dalam
 !!{language} dengan satu !!{predicate} biner tambahan~$R$ yang ditafsirkan
 oleh relasi~$I$, serta !!{predicate}s yang menyatakan !!{domain}s
 $\Domain{M^*}$ dan~$\Domain{N^*}$.
@@ -114,7 +121,7 @@ dalam $\Struct{U}$ dan menyatakan bahwa $\Struct{M} \simeq_p \Struct{N}$
 melalui isomorfisme parsial~$I$. Karena logika normal memuat logika orde
 pertama, keduanya dapat dipakai bersama dalam Sifat L\"owenheim--Skolem.
 Dengan sifat tersebut, $!D_1$ dan $!D_2$ benar bersama-sama dalam model
-$\Struct{U_0}$ yang !!{enumerable}, yang memuat substruktur $\Struct{M_0}$
+$\Struct{U_0}$ yang !!{enumerable}, yang memuat reduk komponen $\Struct{M_0}$
 dan $\Struct{N}_0$ yang isomorfik secara parsial sedemikian sehingga
 $\Struct{M_0} \models_L !E$ dan $\Struct{N_0} \not\models_L !E$. Namun,
 !!{structure}s yang !!{enumerable} dan isomorfik secara parsial sebenarnya

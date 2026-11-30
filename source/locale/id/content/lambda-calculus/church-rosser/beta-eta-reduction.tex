@@ -12,15 +12,20 @@
 
 Sifat Church--Rosser berlaku bagi reduksi-$\beta\eta$ ($\bered$).
 
+Tulis $M\beredone N$ jika $M\bredone N$ atau $M\eredone N$;
+jadi $\beredone$ adalah gabungan kedua relasi kontraksi satu-langkah yang
+kompatibel.
+
 \begin{lem}\ollabel{lem:one-par}
   Jika $M \beredone M'$, maka $M \beredpar M'$.
 \end{lem}
 
 \begin{proof}
-  Dengan induksi pada !!{derivation} $M \beredone M'$. Jika $M \beredone M'$
-  melalui konversi-$\eta$ (yakni \olref[syn][eta]{defn:beredone}), kita
-  menggunakan \olref[pbe]{thm:refl}. Kasus lainnya sama seperti dalam
-  \olref[b]{lem:one-par}.
+  Gunakan induksi pada derivasi kontraksi satu-langkah yang kompatibel.
+  Untuk kontraksi-$\eta$ pada akar, $M=\lambd[x][Nx]$, $M'=N$, dan
+  $x\notin\FV{N}$. Gunakan $N\beredpar N$ dari \olref[pbe]{thm:refl},
+  lalu \olref[pbe]{defn:beredpar5}. Kasus $\beta$ pada akar serta konteks
+  abstraksi dan aplikasi sama seperti dalam \olref[b]{lem:one-par}.
 \end{proof}
 
 \begin{lem}\ollabel{lem:par-red}

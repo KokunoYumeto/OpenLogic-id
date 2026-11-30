@@ -82,7 +82,9 @@ Salah satu hasil yang menakjubkan adalah sebagai berikut:
   (ingat, nomor simbol~$\TMstroke$ adalah~$3$, sedangkan $1$ merupakan nomor
   simbol~$\TMendtape$ dan $2$ nomor simbol~$\TMblank$). Pada ujung kiri urutan
   blok ini (yang dipisahkan oleh simbol~$\TMblank$ pada pita~$U$), mesin
-  menuliskan satu simbol~$\TMstroke$, yaitu kode bagi~$\TMendtape$.
+  menuliskan satu simbol~$\TMstroke$, yaitu kode bagi~$\TMendtape$. Mesin juga menambahkan blok dua simbol
+  untuk petak kosong awal; setiap kali kepala yang disimulasikan bergerak
+  melampaui pita yang direpresentasikan, mesin menambahkan satu blok semacam itu.
 
   Kini pita~$U$ memuat: indeks~$e$, bilangan~$n$, nomor keadaan awal
   (``keadaan sekarang''), bilangan bagi posisi awal kepala~$1$ (``posisi kepala
@@ -104,8 +106,10 @@ Salah satu hasil yang menakjubkan adalah sebagai berikut:
     \item Gerakkan kepala ke tempat pencatatan ``keadaan'' sekarang, lalu
     ganti bilangan di sana dengan nomor keadaan baru.
     \item Bergerak ke tempat pencatatan ``posisi pita'', lalu hapus satu
-    simbol~$\TMstroke$ atau tambahkan satu simbol~$\TMstroke$ (masing-masing
-    jika instruksi menyuruh bergerak ke kiri atau ke kanan).
+    simbol~$\TMstroke$ jika instruksi menyuruh bergerak ke kiri dan pencacah
+    tidak kosong, atau tambahkan satu simbol~$\TMstroke$ jika instruksi
+    menyuruh bergerak ke kanan. Biarkan pencacah tetap untuk instruksi diam
+    atau gerak ke kiri pada $0$.
     \item Ulangi.\footnote{Di sini kita mengabaikan beberapa kesulitan halus.
     Misalnya, $U$ mungkin memerlukan ruang tambahan ketika menaikkan pencacah
     tempat ``posisi kepala sekarang'' dicatat---dalam hal itu, mesin harus
@@ -114,19 +118,16 @@ Salah satu hasil yang menakjubkan adalah sebagai berikut:
   Jika $M_e$ yang dijalankan pada masukan~$n$ tidak pernah berhenti, maka $U$
   juga tidak pernah berhenti, sehingga keluarannya tidak terdefinisi.
 
-  Jika pada langkah~\olref{find-inst} ternyata deskripsi~$M_e$ tidak memuat
-  instruksi bagi pasangan ``keadaan''/``simbol'' sekarang, maka $M_e$ akan
-  berhenti. Jika ini terjadi, $U$ menghapus bagian pitanya di sebelah kiri
-  ``pita''. Untuk setiap blok berisi tiga simbol~$\TMstroke$ (yang
-  merepresentasikan satu simbol~$\TMstroke$ pada pita~$M_e$), mesin menuliskan
-  satu simbol~$\TMstroke$ pada ujung kiri pitanya sendiri dan secara berurutan
-  menghapus ``pita''. Setelah proses ini selesai, pita~$U$ memuat satu blok
-  simbol~$\TMstroke$ yang panjangnya~$m$.
-
-  Jika $U$ menjumpai sesuatu selain blok berisi tiga simbol~$\TMstroke$ pada
-  ``pita'', mesin langsung berhenti. Karena dalam hal ini pita~$U$ tidak memuat
-  satu blok tunggal simbol~$\TMstroke$, keluarannya bukan bilangan asli; yakni,
-  $f(e,n)$ tidak terdefinisi dalam hal ini.
+  Jika pada langkah~\olref{find-inst} tidak ada instruksi bagi pasangan
+  ``keadaan''/``simbol'' sekarang, maka $M_e$ akan berhenti. Periksa apakah
+  ``pita'' yang dikodekan terdiri atas kode bagi $\TMendtape$, diikuti $m$
+  kode bagi $\TMstroke$, lalu nol atau lebih kode bagi $\TMblank$. Dalam
+  kasus itu, $U$ menghapus data kerjanya sambil mempertahankan penanda ujung
+  pitanya sendiri, menulis $m$ simbol~$\TMstroke$ tepat di sebelah kanannya, lalu berhenti.
+  Ini mencakup $m=0$, ketika keluarannya kosong. Jika tidak, $U$ menghapus
+  data kerjanya dan berhenti dengan keluaran $\TMblank\TMstroke$, yang bukan
+  satu blok tunggal simbol~$\TMstroke$. Jadi $U$ berhenti setiap kali $M_e$ berhenti, dan
+  keluaran numeriknya terdefinisi tepat ketika $M_e$ memiliki keluaran numerik.
 \end{proof}
 
 \end{document}

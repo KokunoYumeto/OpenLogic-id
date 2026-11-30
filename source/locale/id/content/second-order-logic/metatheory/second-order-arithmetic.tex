@@ -38,7 +38,7 @@ Aksioma tersebut menyatakan bahwa jika suatu himpunan bagian~$X$ dari
 !!{domain} memuat~$\Assign{\Obj{0}}{M}$ dan, bersama setiap~$x \in
 \Domain{M}$, juga memuat~$\Assign{\prime}{M}(x)$ (yakni, himpunan itu
 ``tertutup terhadap penerus''), maka himpunan itu memuat segala sesuatu dalam
-!!{domain} (yakni, $X = \Domain{M})$.
+!!{domain} (yakni, $X = \Domain{M}$).
 
 Aksioma induksi menjamin bahwa setiap !!{structure} yang memenuhinya hanya
 memuat !!{element}s dari~$\Domain{M}$ yang keberadaannya dituntut oleh
@@ -111,9 +111,9 @@ formula
 \[
 !B(x, Y) \ident Y(x) \land \lforall[y][(Y(y) \lif Y(y'))]
 \]
-Jelas bahwa $!B(\num n, Y)$ dipenuhi oleh suatu himpunan $Y \subseteq \Nat$
-jika dan hanya jika $\Setabs{m}{n \le m} \subseteq Y$, sehingga kita dapat
-mengambil $!A_\le(x, y) \ident \lforall[Y][(!B(x, Y) \lif Y(y))]$.
+Jika $!B(\num n, Y)$ dipenuhi oleh suatu himpunan $Y \subseteq \Nat$,
+maka $\Setabs{m}{n \le m} \subseteq Y$. Himpunan $\Setabs{m}{n \le m}$ itu
+sendiri memenuhi $!B(\num n, Y)$, sehingga kita dapat mengambil $!A_\le(x, y) \ident \lforall[Y][(!B(x, Y) \lif Y(y))]$.
 
 Untuk melihat bahwa penjumlahan dapat didefinisikan, amati bahwa $k+l=m$
 jika dan hanya jika terdapat suatu fungsi $u$ sedemikian sehingga $u(0)=k$,

@@ -22,8 +22,8 @@ Andaikan masalah keputusan dapat diselesaikan, yakni andaikan terdapat mesin
 Turing~$D$. Maka kita dapat menyelesaikan masalah penghentian sebagai berikut.
 Kita mengonstruksi mesin Turing~$E$ yang, ketika diberi nomor~$e$ dari mesin
 Turing~$M_e$ dan masukan~$w$, menghitung !!{sentence} yang bersesuaian
-$!T(M_e, w) \lif !E(M_e, w)$, lalu berhenti sambil memindai petak paling kiri
-pada pita. Mesin $E \concat D$, ketika diberi masukan $e$ dan~$w$, mula-mula
+$!T(M_e, w) \lif !E(M_e, w)$, lalu berhenti sambil memindai petak~$1$, yakni petak pertama
+dari keluarannya. Mesin $E \concat D$, ketika diberi masukan $e$ dan~$w$, mula-mula
 akan menghitung $!T(M_e, w) \lif !E(M_e, w)$ lalu menjalankan mesin masalah
 keputusan~$D$ pada masukan tersebut. $D$ berhenti dengan keluaran~$1$ jika dan
 hanya jika $!T(M_e, w) \lif !E(M_e, w)$ valid, serta menghasilkan~$0$ jika
@@ -45,7 +45,7 @@ dapat dipenuhi.
 \begin{proof}
   Andaikan keterpenuhan dapat diputuskan oleh mesin Turing~$S$. Maka masalah
   keputusan dapat kita selesaikan sebagai berikut. Jika diberi
-  !!a{sentence}~$B$ sebagai masukan, pindahkan $!B$ satu petak ke kanan.
+  !!a{sentence}~$!B$ sebagai masukan, pindahkan $!B$ satu petak ke kanan.
   Kembalilah ke petak~$1$ lalu tuliskan simbol~$\lnot$.
 
   Sekarang jalankan mesin Turing~$S$. Mesin itu pada akhirnya berhenti dengan

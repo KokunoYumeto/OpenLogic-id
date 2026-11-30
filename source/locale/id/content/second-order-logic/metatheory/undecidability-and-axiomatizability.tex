@@ -31,10 +31,12 @@ Tidak ada sistem !!{derivation} yang sahih dan lengkap bagi logika orde kedua.
 Misalkan $!A$ adalah !!a{sentence} dalam bahasa aritmetika. $\Sat{N}{!A}$
 jika dan hanya jika $\Th{PA^2} \Entails !A$. Misalkan $!P$ adalah konjungsi
 kesembilan aksioma dari~$\Th{PA^2}$. $\Th{PA^2} \Entails !A$ jika dan hanya
-jika $\Entails !P \lif !A$, yakni $\Sat{M}{!P \lif !A}$. Sekarang tinjau
+jika $\Entails !P \lif !A$, yakni $\Sat{M}{!P \lif !A}$ untuk setiap !!{structure} aritmetika~$\Struct{M}$. Sekarang tinjau
 !!{sentence}
 $\lforall[z][\lforall[u][\lforall[u'][\lforall[u''][\lforall[L][(!P' \lif !A')]]]]]$
-yang diperoleh dengan mengganti $\Obj{0}$ dengan $z$, $\prime$ dengan
+yang diperoleh dengan terlebih dahulu mengganti nama variabel terikat
+sehingga $z$, $u$, $u'$, $u''$, dan~$L$ tidak muncul dalam~$!P$ atau~$!A$,
+lalu mengganti $\Obj{0}$ dengan $z$, $\prime$ dengan
 variabel fungsi satu-tempat $u$, $+$ dan $\times$ masing-masing dengan
 variabel fungsi dua-tempat $u'$ dan $u''$, serta $<$ dengan variabel relasi
 dua-tempat~$L$, lalu menguantifikasi semuanya secara universal. Kalimat ini

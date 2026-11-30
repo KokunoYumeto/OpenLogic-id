@@ -10,6 +10,12 @@
 
 \olsection{Pendahuluan}
 
+Untuk pencarian bukti, uraikan $\ltrue$ sebagai $\lnot\lfalse$ dan
+$!A\liff!B$ sebagai $(!A\lif!B)\land(!B\lif!A)$ secara rekursif sebelum
+menerapkan algoritma atau ukuran kompleksitasnya. Penguraian ini
+mempertahankan kebenaran, sehingga model penyangkal juga menyangkal
+masukan semula.
+
 Aksioma dan aturan inferensi sistem !!{proof}, seperti \Log{G3c} atau
 \Log{N1i}, menentukan pohon sekuen atau !!{formula}s mana yang dihitung
 sebagai !!{proof}s yang benar. Jika diberikan pohon sekuen atau !!{formula}s
@@ -103,7 +109,8 @@ Gagasan kunci untuk menunjukkan bahwa algoritma pencarian bukti menjamin
 keberhasilan ialah menunjukkan bahwa, jika algoritma gagal, cara kegagalan
 itu sendiri memungkinkan kita membuktikan bahwa sekuen tersebut tidak
 mungkin mempunyai !!a{proof}. Caranya ialah menunjukkan bahwa sekuen itu
-tidak valid. Dalam logika orde pertama klasik, sekuen valid
+tidak valid. Dalam bab ini kita bekerja dengan sekuen berhingga dari
+kalimat-kalimat orde pertama tanpa identitas. Bagi sekuen-sekuen ini, sekuen valid
 $\Gamma \Sequent \Delta$ adalah sekuen yang pada setiap !!{structure},
 sekurang-kurangnya satu !!{formula} dalam $\Gamma$ salah atau
 sekurang-kurangnya satu !!{formula} dalam~$\Delta$ benar. \Log{G3c}

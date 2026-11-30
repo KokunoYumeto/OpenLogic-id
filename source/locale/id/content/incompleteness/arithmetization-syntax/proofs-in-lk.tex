@@ -39,8 +39,8 @@ didefinisikan sebagai berikut:
     \tuple{0, \Gn{\Gamma \Sequent \Delta}}.
   \]
 \item Jika $\pi$ berakhir dengan inferensi yang memiliki satu atau dua premis,
-  sekuen kesimpulannya ialah $\Gamma \Sequent \Delta$, dan $\pi_1$ serta
-  $\pi_2$ adalah subpembuktian langsung yang berakhir dengan premis inferensi
+  sekuen kesimpulannya ialah $\Gamma \Sequent \Delta$, dan $\pi_1$ (serta $\pi_2$ dalam kasus dua premis) adalah
+  subpembuktian langsung yang berakhir dengan masing-masing premis inferensi
   terakhir, maka $\Gn{\pi}$ masing-masing ialah
   \begin{align*}
     & \tuple{1, \Gn{\pi_1}, \Gn{\Gamma \Sequent \Delta}, k} \text{ atau}\\
@@ -77,14 +77,14 @@ didefinisikan sebagai berikut:
     \RightLabel{\RightR{\lif}}
     \UnaryInf$\fCenter (!A \land !B) \lif !A$
   \end{prooftree}
-  Bilangan G\"odel sekuen awalnya ialah $p_0 = \tuple{0,
+  Bilangan G\"odel !!{derivation} satu simpulnya ialah $p_0 = \tuple{0,
     \Gn{!A \Sequent !A}}$. Bilangan G\"odel !!{derivation} yang berakhir
   pada kesimpulan~$\LeftR{\land}$ ialah $p_1 =
   \tuple{1, p_0, \Gn{!A \land !B \Sequent !A}, 9}$ ($1$ karena
   $\LeftR{\land}$ memiliki satu premis, lalu bilangan G\"odel kesimpulan
   $!A \land !B \Sequent !A$, dan $9$ adalah bilangan yang mengodekan
   $\LeftR{\land}$). Jadi, bilangan G\"odel seluruh !!{derivation} itu ialah
-  $\tuple{1, p_1, \Gn{\Sequent (!A \land !B) \lif !A)}, 14}$, yakni
+  $\tuple{1, p_1, \Gn{\Sequent (!A \land !B) \lif !A}, 14}$, yakni
   \[
   \tuple{1, \tuple{1, \tuple{0, \Gn{!A \Sequent !A}}, \Gn{!A \land !B \Sequent !A}, 9},
     \Gn{\Sequent (!A \land !B) \lif !A}, 14}.
@@ -101,7 +101,8 @@ bilangan G\"odel sekuen akhirnya dan $\fn{LastRule}(p) = (p)_{(p)_0+2}$
 memberikan kode aturan terakhirnya. Sifat $\fn{Sequent}(s)$ yang didefinisikan
 oleh
 \[
-  \len{s} = 2 \land \bforall{i<\len{(s)_0} + \len{(s)_1}}{\fn{Sent}(((s)_0 \concat (s)_1)_i)}
+  \fn{Seq}(s) \land \len{s} = 2 \land
+  \fn{SentSeq}((s)_0) \land \fn{SentSeq}((s)_1)
 \]
 berlaku bagi $s$ jika dan hanya jika $s$ adalah bilangan G\"odel sekuen yang
 terdiri atas !!{sentence}s. Sebagian sifat lain jauh lebih sulit. Setidaknya
@@ -109,6 +110,18 @@ kita akan membuat sketsa cara menanganinya. Tujuan kita ialah menunjukkan
 bahwa relasi ``$\pi$ adalah !!a{derivation} dari~$!A$ berdasarkan~$\Gamma$''
 merupakan relasi rekursif primitif antara bilangan G\"odel $\pi$ dan~$!A$.
 \end{explain}
+
+Di sini $\fn{SentSeq}(u)$ menyingkat
+$\fn{Seq}(u)\land\bforall{i<\len{u}}{\fn{Sent}((u)_i)}$.
+Kita juga menggunakan predikat rekursif primitif $\fn{Node}(p)$:
+\begin{multline*}
+\fn{Seq}(p)\land\fn{Sequent}(\fn{EndSequent}(p))\land{}\\
+[((p)_0=0\land\len{p}=2)\lor
+ ((p)_0=1\land\len{p}=4)\lor{}\\
+ ((p)_0=2\land\len{p}=5)].
+\end{multline*}
+Predikat ini menguji bentuk tupel yang ditentukan dan sekuen akhir; kebenaran
+inferensi serta subderivasinya diuji secara terpisah.
 
 \begin{prop}\ollabel{prop:followsby}
   Sifat $\fn{Correct}(p)$, yang berlaku jika dan hanya jika inferensi terakhir
@@ -119,16 +132,20 @@ merupakan relasi rekursif primitif antara bilangan G\"odel $\pi$ dan~$!A$.
 \begin{proof}
   $\Gamma \Sequent \Delta$ adalah sekuen awal jika terdapat
   !!a{sentence}~$!A$ sedemikian rupa sehingga $\Gamma \Sequent \Delta$ adalah
-  $!A \Sequent !A$, atau terdapat suku~$t$ sedemikian rupa sehingga
+  $!A \Sequent !A$, atau terdapat suku tertutup~$t$ sedemikian rupa sehingga
   $\Gamma \Sequent \Delta$ adalah $\emptyset \Sequent \eq[t][t]$. Dalam
   bilangan G\"odel, $\fn{InitSeq}(s)$ berlaku jika dan hanya jika
   \begin{align*}
   \bexists{x < s}{} (\fn{Sent}(x) & \land
   s = \tuple{\tuple{x},\tuple{x}})
   \lor {}\\
-  \bexists{t<s}{} (\fn{Term}(t) & \land
-  s = \tuple{0, \tuple{\Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)}}}).
+  \bexists{t<s}{} (\fn{ClTerm}(t) & \land
+  s = \tuple{0, \tuple{\Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)}}})
+  \iftag{prvTrue}{\\ {}\lor s &= \tuple{0,\tuple{\Gn{\ltrue}}}}{}
+  \iftag{prvFalse}{\\ {}\lor s &= \tuple{\tuple{\Gn{\lfalse}},0}}{}.
   \end{align*}
+\iftag{prvTrue}{Sekuen awal untuk $\ltrue$ juga disertakan.}{}
+\iftag{prvFalse}{Sekuen awal untuk $\lfalse$ juga disertakan.}{}
 
   Kita juga harus menunjukkan bahwa bagi setiap aturan inferensi~$R$, relasi
   $\fn{FollowsBy}_R(p)$ bersifat rekursif primitif, dengan
@@ -161,7 +178,10 @@ merupakan relasi rekursif primitif antara bilangan G\"odel $\pi$ dan~$!A$.
   $(s)_0 = \Gn{\Gamma}$ dan $(s)_1 = \Gn{\Delta}$. Jadi,
   $\fn{FollowsBy}_{\RightR{\land}}(p)$ berlaku jika dan hanya jika
 \begin{align*}
+& \fn{Node}(p)\land\fn{Node}((p)_1)\land\fn{Node}((p)_2)\land{}\\
 & \bexists{g < p}{\bexists{d < p}{\bexists{a < p}{\bexists{b < p}{\quad}}}} \\
+& \qquad \fn{SentSeq}(g)\land\fn{SentSeq}(d)\land
+  \fn{Sent}(a)\land\fn{Sent}(b)\land{}\\
 & \qquad \fn{EndSequent}(p) =
   \tuple{g, d \concat
     \tuple{\Gn{(} \concat a \concat \Gn{\land} \concat b \concat \Gn{)}}} \land {} \\
@@ -181,12 +201,15 @@ bilangan~$10$).''
 
 Inferensi terakhir dalam~$\pi$ merupakan penerapan $\RightR\lexists$ yang
 benar jika dan hanya jika terdapat barisan $\Gamma$ dan $\Delta$,
-!!a{formula}~$!A$, variabel~$x$, dan suku~$t$, sedemikian rupa sehingga sekuen
+!!a{formula}~$!A$, variabel~$x$, dan suku tertutup~$t$, sedemikian rupa sehingga sekuen
 akhir $\pi$ ialah $\Gamma \Sequent \Delta, \lexists[x][!A]$ dan sekuen akhir
 $\pi_1$ ialah $\Gamma \Sequent \Delta, \Subst{!A}{t}{x}$. Jadi, dalam bilangan
 G\"odel, $\fn{FollowsBy}_{\RightR\lexists}(p)$ berlaku jika dan hanya jika
 \begin{align*}
+  & \fn{Node}(p)\land\fn{Node}((p)_1)\land{}\\
   & \bexists{g<p}{\bexists{d<p}{\bexists{a<p}{\bexists{x<p}{\bexists{t<p}{\quad}}}}}\\
+  & \qquad \fn{SentSeq}(g)\land\fn{SentSeq}(d)\land
+  \fn{Frm}(a)\land\fn{Var}(x)\land\fn{ClTerm}(t)\land{}\\
   & \qquad \fn{EndSequent}(p) =
   \tuple{
     g,
@@ -201,7 +224,7 @@ G\"odel, $\fn{FollowsBy}_{\RightR\lexists}(p)$ berlaku jika dan hanya jika
 \end{align*}
 Kemudian kita mendefinisikan $\fn{Correct}(p)$ sebagai
 \begin{multline*}
-  \fn{Sequent}(\fn{EndSequent}(p)) \land {}\\
+  \fn{Node}(p) \land {}\\
   [(\fn{LastRule}(p) = 1 \land
   \fn{FollowsBy}_{\LeftR\Weakening}(p)) \lor \dots \lor {}\\
   (\fn{LastRule}(p) = 20 \land \fn{FollowsBy}_{\eq}(p)) \lor {}\\
@@ -229,7 +252,7 @@ hanyalah sekuen awal.
 
 \begin{prop}
   \ollabel{prop:deriv}
-  Relasi $\fn{Deriv}(p)$, yang berlaku jika $p$ adalah bilangan G\"odel suatu
+  Relasi $\fn{Deriv}(p)$, yang berlaku jika dan hanya jika $p$ adalah bilangan G\"odel suatu
   !!{derivation}~$\pi$ yang benar, bersifat rekursif primitif.
 \end{prop}
 

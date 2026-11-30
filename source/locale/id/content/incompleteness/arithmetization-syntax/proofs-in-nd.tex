@@ -22,8 +22,11 @@ bilangan yang menunjukkan jenis inferensi terakhir.
 \end{explain}
 
 \begin{defn}
-  Jika $\delta$ adalah !!a{derivation} dalam deduksi alami, maka
-  $\Gn{\delta}$ didefinisikan secara induktif sebagai berikut:
+  Sebelum mengodekan !!a{derivation} deduksi alami, namai ulang label
+  bilangan positif sehingga inferensi pelepasan yang berbeda mempunyai label
+  berbeda. Label pada asumsi merujuk pada inferensi itu dan hanya muncul
+  dalam premis yang mengizinkan pelepasan menurut aturan tersebut. Penamaan
+  ulang ini tidak mengubah formula ataupun hubungan pelepasan. Kemudian $\Gn{\delta}$ didefinisikan secara induktif sebagai berikut:
   \begin{enumerate}
   \item
     Jika $\delta$ hanya terdiri atas asumsi~$!A$, maka $\Gn{\delta}$ ialah
@@ -99,6 +102,16 @@ berdasarkan~$\Gamma$'' merupakan relasi rekursif primitif antara bilangan
 G\"odel $\delta$ dan~$!A$.
 \end{explain}
 
+Misalkan $\fn{Node}(d)$ adalah predikat rekursif primitif
+\[
+\fn{Seq}(d)\land
+[((d)_0=0\land\len{d}=3)\lor
+ ((d)_0\leq3\land\len{d}=(d)_0+4)].
+\]
+Predikat ini menguji bentuk tupel yang tepat untuk suatu asumsi atau inferensi.
+Setiap uji aturan di bawah juga mensyaratkan $\fn{Node}(d)$ dan
+$\fn{Node}((d)_i)$ bagi setiap subderivasi langsung, $1\leq i\leq(d)_0$.
+
 \begin{prop}
   Relasi-relasi berikut rekursif primitif:
   \begin{enumerate}
@@ -122,12 +135,13 @@ G\"odel $\delta$ dan~$!A$.
     cara kita mengodekan !!{derivation}s merupakan kasus khusus pengodean pohon
     yang diperkenalkan dalam \olref[cmp][rec][tre]{sec}, sehingga fungsi
     rekursif primitif $\fn{SubtreeSeq}(d)$ memberikan barisan bilangan G\"odel
-    dari semua sub-!!{derivation}s dari~$d$ (dengan panjang paling banyak $d$).
+    dari semua sub-!!{derivation}s dari~$d$. Daftar ini dapat memuat pengulangan.
     Jadi, kita dapat mendefinisikan
-    \[
-    \fn{Assum}(x, d, n) \defiff \bexists{i<d}{(\fn{SubtreeSeq}(d))_i =
+    \begin{multline*}
+    \fn{Assum}(x, d, n) \defiff {}\\
+    \bexists{i<\len{\fn{SubtreeSeq}(d)}}{(\fn{SubtreeSeq}(d))_i =
       \tuple{0, x, n}}.
-    \]
+    \end{multline*}
   \item Kita ingin menunjukkan bahwa $\fn{Discharge}(x, d, n)$ bersifat
     rekursif primitif, dengan relasi ini berlaku jika semua asumsi berlabel~$n$
     dalam !!{derivation} dengan bilangan G\"odel~$d$ merupakan !!{formula}
@@ -180,7 +194,7 @@ G\"odel $\delta$ dan~$!A$.
   label pelepasan, yakni $n=0$. Namun, $!A$ harus berbentuk $\eq[t][t]$ untuk
   suatu suku tertutup~$t$. Definisi rekursif primitifnya ialah
   \begin{multline*}
-    (d)_0 = 0 \land \fn{DischargeLabel}(d) = 0 \land {}\\
+    (d)_0 = 0 \land \fn{DischargeLabel}(d) = 0 \land \fn{LastRule}(d)=15 \land {}\\
     \bexists{t<d}{(\fn{ClTerm}(t) \land
       \fn{EndFmla}(d) = {}\\
       \Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)})}.
@@ -192,8 +206,11 @@ G\"odel $\delta$ dan~$!A$.
   $\delta$ yang berlabel~$n$ berbentuk~$!A$. Kita dapat menyatakannya secara
   rekursif primitif melalui
   \begin{multline*}
-    (d)_0 = 1 \land {}\\
-    \bexists{a<d}{(\fn{Discharge}(a, (d)_1, \fn{DischargeLabel}(d)) \land {}}\\
+    (d)_0 = 1 \land \fn{LastRule}(d)=5 \land {}\\
+    \bexists{a<d}{((\fn{DischargeLabel}(d)=0 \lor
+      \fn{Discharge}(a, (d)_1, \fn{DischargeLabel}(d))) \land {}}\\
+      (\fn{DischargeLabel}(d)=0 \lor
+      \fn{Assum}(a,(d)_1,\fn{DischargeLabel}(d))) \land {}\\
       \fn{EndFmla}(d) = (\Gn{(} \concat a \concat \Gn{\lif}
       \concat \fn{EndFmla}((d)_1) \concat \Gn{)}))
   \end{multline*}
@@ -206,7 +223,7 @@ G\"odel $\delta$ dan~$!A$.
   $\delta_1$, dan $\lexists[x][!A]$ merupakan kesimpulan inferensi terakhir.
   Jadi, $\fn{FollowsBy}_{\Intro{\lexists}}(d)$ berlaku jika dan hanya jika
   \begin{multline*}
-    (d)_0 = 1 \land \fn{DischargeLabel}(d) = 0 \land {} \\
+    (d)_0 = 1 \land \fn{DischargeLabel}(d) = 0 \land \fn{LastRule}(d)=13 \land {} \\
     \bexists{a < d}{\bexists{x<d}{\bexists{t<d}{
           (\fn{ClTerm}(t) \land \fn{Var}(x)  \land {}}}}\\
     \fn{Subst}(a,t,x) = \fn{EndFmla}((d)_1) \land
@@ -215,7 +232,7 @@ G\"odel $\delta$ dan~$!A$.
 
   Kemudian kita mendefinisikan $\fn{Correct}(d)$ sebagai
   \begin{multline*}
-    \fn{Sent}(\fn{EndFmla}(d)) \land {}\\
+    \fn{Node}(d)\land\fn{Sent}(\fn{EndFmla}(d)) \land {}\\
     [(\fn{LastRule}(d) = 1 \land
     \fn{FollowsBy}_{\Intro\land}(d)) \lor \dots \lor {}\\
     (\fn{LastRule}(d) = 16 \land \fn{FollowsBy}_{\Elim\eq}(d)) \lor {}\\
@@ -246,7 +263,7 @@ G\"odel $\delta$ dan~$!A$.
 
 \begin{prop}
   \ollabel{prop:deriv}
-  Relasi $\fn{Deriv}(d)$, yang berlaku jika $d$ adalah bilangan G\"odel suatu
+  Relasi $\fn{Deriv}(d)$, yang berlaku jika dan hanya jika $d$ adalah bilangan G\"odel suatu
   !!{derivation}~$\delta$ yang benar, bersifat rekursif primitif.
 \end{prop}
 
@@ -255,19 +272,32 @@ G\"odel $\delta$ dan~$!A$.
   aturan yang benar, yakni jika setiap sub-!!{derivation}s berakhir dengan
   inferensi yang benar. Jadi, $\fn{Deriv}(d)$ jika dan hanya jika
   \[
-  \bforall{i<\len{\fn{SubtreeSeq}(d)}}{\fn{Correct}((\fn{SubtreeSeq}(d))_i)}
+  \fn{Labels}(d)\land\bforall{i<\len{\fn{SubtreeSeq}(d)}}{\fn{Correct}((\fn{SubtreeSeq}(d))_i)}
   \]
+Di sini $\fn{Labels}(d)$ menguji konvensi pelabelan dalam definisi
+pengodean. Label inferensi positif hanya boleh muncul pada aturan pelepasan,
+dan setiap label itu dimiliki oleh tepat satu kemunculan inferensi. Setiap
+asumsi berlabel itu harus berada di atas inferensi tersebut, dalam premis
+yang mengizinkan pelepasan menurut aturannya: untuk $\Elim{\lor}$, premis
+kedua dan ketiga; untuk $\Elim{\lexists}$, premis kedua. Asumsi berlabel
+positif tanpa inferensi yang cocok dalam pohon masih terbuka dalam subderivasi
+ini. Pengujian ini rekursif primitif: enumerasikan kemunculan simpul dengan
+jalur indeks anak yang panjangnya paling banyak $d$, lalu bandingkan label
+dan jalur leluhurnya. Kode anak yang sesungguhnya lebih kecil daripada kode
+induk, sehingga batas ini mencakup setiap kemunculan. Berbeda dengan daftar
+subpohon kumulatif, jalur kemunculan membedakan salinan-salinan terpisah dari
+suatu subpohon.
 \end{proof}
 
 \begin{prop}
-  \ollabel{prop:openassum} Relasi $\fn{OpenAssum}(z, d)$, yang berlaku jika
+  \ollabel{prop:openassum} Relasi $\fn{OpenAssum}(z, d)$, yang berlaku jika dan hanya jika
   $z$ adalah bilangan G\"odel dari suatu asumsi~$!A$ yang !!a{undischarged} dalam
   !!{derivation}~$\delta$ dengan bilangan G\"odel~$d$, bersifat rekursif
   primitif.
 \end{prop}
 
 \begin{proof}
-  Suatu kemunculan asumsi !!{discharged} jika kemunculan itu berlabel~$n$ dalam
+  Suatu kemunculan asumsi !!{discharged} jika kemunculan itu berlabel positif~$n$ dalam
   sub-!!{derivation} dari~$\delta$ yang berakhir dengan aturan berlabel
   pelepasan~$n$. Jadi, $!A$ merupakan asumsi yang !!a{undischarged} dalam
   $\delta$ jika sedikitnya satu kemunculannya tidak !!{discharged} dalam
@@ -283,17 +313,17 @@ G\"odel $\delta$ dan~$!A$.
   asumsi yang !!a{undischarged} dalam~$\delta$.
 
   Fungsi rekursif primitif $\fn{SubtreeSeq}(d)$ memberikan barisan bilangan
-  G\"odel semua sub-!!{derivation}s dari~$\delta$. Setiap barisan bilangan
-  G\"odel sub-!!{derivation}s dari~$\delta$ terdiri atas elemen-elemen barisan
-  tersebut. Sifat menjadi subbarisan merupakan relasi rekursif primitif:
-  $\fn{Subseq}(s, s')$ berlaku jika dan hanya jika
+  G\"odel semua sub-!!{derivation}s dari~$\delta$. Kita dapat menguji secara rekursif primitif apakah setiap entri suatu
+  barisan muncul dalam daftar ini:
+  $\fn{AllIn}(s, s')$ berlaku jika dan hanya jika
   $\bforall{i<\len{s}}{\lexists[j<\len{s'}][(s)_i = (s')_j]}$. Sifat menjadi
   sub-!!{derivation} langsung juga rekursif primitif:
   $\fn{Subderiv}(d, d')$ berlaku jika dan hanya jika
   $\bexists{j<(d')_0}{d = (d')_{j+1}}$. Jadi, kita dapat mendefinisikan
   $\fn{OpenAssum}(z, d)$ melalui
   \begin{multline*}
-    \bexists{s\leq\fn{SubtreeSeq}(d)}{\fn{Subseq}(s, \fn{SubtreeSeq}(d))
+    \bexists{s\leq\fn{SubtreeSeq}(d)}{\fn{Seq}(s)\land\len{s}>0\land{}\\
+      \fn{AllIn}(s, \fn{SubtreeSeq}(d))
       \land (s)_0 = d \land {}\\
     \Bigl[(s)_{\len{s} \tsub 1} = \tuple{0, z, 0} \lor {}\\
       \bexists{n<d}{n \neq 0 \land
@@ -301,6 +331,11 @@ G\"odel $\delta$ dan~$!A$.
       \bforall{i<(\len{s} \tsub 1)}{\bigl(\fn{Subderiv}((s)_{i+1}, (s)_i) \land
       \fn{DischargeLabel}((s)_i) \neq n\bigr)}}\Bigr]}.
   \end{multline*}
+Uji $\fn{Subderiv}$ yang terpisah menetapkan urutan jalur dalam kasus
+label positif; asumsi berlabel nol terbuka tanpa pelepasan. Batasnya cukup
+karena setiap jalur dari akar ke daun mempunyai kemunculan yang menjaga
+urutan dalam daftar subpohon kumulatif, sehingga kode hasil kali pangkat
+primanya paling besar sama dengan kode daftar itu.
 \end{proof}
 
 \begin{prop}

@@ -10,8 +10,8 @@
 
 \olsection{Reduksi}
 
-Dalam !!{derivation}s deduksi alami, !!a{introduction} yang diikuti
-!!a{elimination} merupakan jalan memutar yang dapat ``direduksi''.
+Dalam !!{derivation}s deduksi alami, aturan !!{introduction} yang kesimpulannya langsung dipakai
+sebagai premis utama aturan !!{elimination} yang bersesuaian merupakan jalan memutar yang dapat ``direduksi''.
 Misalnya, \Intro{\land} yang diikuti \Elim{\land} ``saling meniadakan'',
 sebab kesimpulan \Elim{\land} selalu merupakan salah satu konjung dari
 konjungsi yang dihasilkan \Intro{\land}, sedangkan kedua premis
@@ -47,7 +47,7 @@ bagi~$\delta_1$ dan $N_2$ term bukti bagi~$\delta_2$, kita dapat mengatakan
 bahwa term bukti bagi bukti di sebelah kiri tereduksi (dalam satu langkah)
 menjadi term bukti bagi bukti di sebelah kanan:
 \[
-  \proj{i}{\pair{N_1}{N_2}} \redone N_i
+  \proj{i}{\pair{N_1}{N_2}} \redone[\beta] N_i
 \]
 Dalam kalkulus lambda bertipe, ini adalah aturan \emph{reduksi-$\beta$}
 bagi tipe hasil kali.
@@ -59,9 +59,17 @@ $\redone$ disebut \emph{redex}, sedangkan term di sebelah kanan disebut
 \emph{kontraktum}. Berbeda dengan kalkulus lambda tak bertipe, yang hanya
 menganggap $(\lambd[x][N])Q$ sebagai redex, kalkulus lambda bertipe
 memperluas sintaksnya dengan term yang melibatkan $\pair{N}{M}$,
-$\proj{i}{N}$, $\inj{i}{!A}{N}$,
-$\dcase{N}{x_1}{M_1}{x_2}{M_2}$, dan $\abort{!A}{N}$, beserta redex yang
-bersesuaian.
+$\proj{i}{N}$, $\inj[!A]{i}{N}$,
+$\dcase{N}{x_1}{M_1}{x_2}{M_2}$, dan $\abort{!A}{N}$.
+Kita menulis $\redone[\beta]$ untuk penutupan kompatibel dari tiga
+kontraksi beta utama: aplikasi suatu abstraksi, proyeksi suatu pasangan,
+dan analisis kasus suatu injeksi. Konstruktor abort tidak mempunyai
+kontraksi beta pada akar. Relasi tanpa penanda $\redone$ menyatakan
+relasi lebih besar yang dipindahkan dari konversi bukti \Log{N2i}
+proposisional, termasuk konversi permutasi dan falsitas. Jadi setiap
+langkah beta merupakan langkah~$\redone$, tetapi kebalikannya belum
+tentu berlaku. Semua substitusi dan konversi menghindari penangkapan,
+dengan nama variabel terikat diganti jika diperlukan.
 
 Demikian pula, kita mempunyai reduksi bagi disjungsi:
 \begin{gather*}
@@ -92,8 +100,8 @@ Demikian pula, kita mempunyai reduksi bagi disjungsi:
 \end{gather*}
 Hal ini bersesuaian dengan reduksi pada term bukti:
 \begin{gather*}
-  \dcase{\inj[!A_i]{i}{M}}{x_1}{N_1}{x_2}{N_2}
-  \redone \Subst{N_i}{M}{x_i}
+  \dcase{\inj[!A_{3-i}]{i}{M}}{x_1}{N_1}{x_2}{N_2}
+  \redone[\beta] \Subst{N_i}{M}{x_i}
 \end{gather*}
 dengan $M$ sebagai term bukti bagi~$\delta$, dan $N_i$ sebagai term bukti
 bagi~$\delta_i$. Ini adalah aturan reduksi-$\beta$ bagi tipe jumlah. Di
@@ -128,7 +136,7 @@ Reduksi tipe fungsi bersesuaian dengan penghapusan jalan memutar berupa
 Bagi term bukti, hal ini sama dengan reduksi-$\beta$ biasa:
 \begin{gather*}
   (\lambd[\typeof{x}{!A}][N]M)
-  \redone \Subst{N}{M}{x}
+  \redone[\beta] \Subst{N}{M}{x}
 \end{gather*}
 
 Selain konversi reduksi pada !!{proof}s, kita dapat mempertimbangkan
@@ -174,7 +182,8 @@ dengan \Elim{\lor} lalu diikuti aturan !!{elimination} lain, misalnya:
   \TrinaryInfC{$!C_i$}
   \DisplayProof
 \end{multline*}
-Jika term bukti bagi $\delta$, $\delta_1$, dan $\delta_2$ masing-masing
+Jika term bukti bagi seluruh bukti introduksi disjungsi, $\delta_1$,
+dan $\delta_2$ masing-masing
 adalah $M$, $N_1$, dan $N_2$, aturan reduksi yang bersesuaian bagi term
 bukti, yakni term-$\lambd$, adalah:
 \[
@@ -184,17 +193,19 @@ bukti, yakni term-$\lambd$, adalah:
 
 Tentu saja, kita dapat menghapus jalan memutar bukan hanya pada akhir
 !!{proof}s, melainkan juga di dalam !!{proof}s, dengan menerapkan konversi reduksi
-pada sub-!!{proof} yang berakhir dengan jalan memutar. Demikian pula,
-reduksi-$\beta$ berlaku pada subterm dari term-$\lambd$. Jika $N$ merupakan
+pada sub-!!{proof} yang berakhir dengan jalan memutar. Setiap relasi konversi term yang dinyatakan tertutup di bawah
+penggantian subterm. Jika $N$ merupakan
 subterm dari $M$ dan $N \redone N'$, kita dapat mengganti subterm $N$
 dalam~$M$ dengan $N'$ untuk memperoleh $M'$. Dalam hal ini kita juga menulis
 $M \redone M'$. Jika terdapat barisan
 $M=M_1 \redone M_2 \redone M_3 \redone \dots \redone M_k=M'$ (termasuk
 kasus $k=1$, yakni $M=M'$), kita menulis $M \red M'$.
 
-!!^a{proof} yang tidak memungkinkan penerapan konversi pada sub-!!{proof}
-mana pun disebut \emph{normal}. Demikian pula, term-$\lambd$ yang tidak
-memungkinkan penerapan konversi (pada subterm mana pun) disebut
-\emph{normal}. Term-$\lambd$ normal juga disebut \emph{bentuk normal}.
+Tulislah $\red[\beta]$ untuk nol atau lebih langkah beta. Suatu term
+disebut \emph{beta-normal} jika tidak ada langkah $\redone[\beta]$
+yang dapat diterapkan. Suatu bukti, atau term yang bersesuaian, disebut
+\emph{normal penuh} jika tidak ada konversi bukti penuh yang dapat
+diterapkan; bagi term, ini berarti tidak ada langkah $\redone$.
+Kedua pengertian ini berbeda jika terdapat konversi permutasi atau falsitas.
 
 \end{document}

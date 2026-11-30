@@ -35,14 +35,18 @@ dengan multiplisitas~$!A$ (yakni banyaknya salinan~$!A$) dalam~$\Gamma$.
 \begin{proof}
 Hal ini terlihat dengan memeriksa bukti
 \olref[nat][tgi]{prop:G2i-to-N2i}: kita menambahkan aturan
-!!{introduction} pada akhir !!{proof}s dan aturan !!{elimination} hanya pada
-bagian atas !!{proof}s, sehingga kita tidak pernah memperkenalkan
-!!{introduction} di atas !!a{elimination}.
+!!{introduction} pada akhir bukti-bukti hasil terjemahan. Aturan eliminasi
+yang diperkenalkan oleh terjemahan aturan kiri mempunyai asumsi baru
+sebagai premis mayor, dan bukti terjemahan yang digabungkan dengannya
+berada pada posisi premis minor. Karena itu, tidak ada kesimpulan
+introduksi atau \FalseInt yang ditempatkan pada rantai premis mayor
+eliminasi, dan tidak ada segmen eliminasi kasus yang menjadi potongan.
+Bukti yang dihasilkan adalah normal.
 \end{proof}
 
 Namun, terjemahan aturan \Cut{} yang diberikan dalam
 \olref[nat][tgi]{prop:G2i-to-N2i} dapat memperkenalkan potongan dalam
-!!{proof}~\Log{N2i}~$\delta$. Jika suatu !!{proof}~\Log{G2i} berakhir dengan
+!!{proof}~\Log{N2i}~$\delta$. Jika suatu !!{proof} dalam $\Log{G2i}+\Cut$ berakhir dengan
 \Cut{} dan mempunyai sub-!!{proof}s langsung $\pi_1$ dan $\pi_2$ masing-masing
 bagi $\Gamma_1 \Sequent !A$ dan $!A, \Gamma_2 \Sequent \Delta_2$, kita
 mencangkokkan terjemahan $\delta_1$ dari~$\pi_1$ pada aksioma-aksioma
@@ -56,23 +60,31 @@ Kita juga dapat menerjemahkan !!{proof}s dalam \Log{N2i} menjadi
 !!{proof}s dalam~\Log{G2i}. Dalam bukti
 \olref[nat][tni]{prop:N2-to-G2}, terjemahan \Elim{\land}, \Elim{\lif},
 \Elim{\lnot}, dan \Elim{\lforall} menghasilkan inferensi~\Cut{} dalam
-!!{proof}~\Log{G2i} yang dihasilkan. Akan tetapi, hal ini dapat dihindari
+!!{proof} dalam $\Log{G2i}+\Cut$ yang dihasilkan. Akan tetapi, hal ini dapat dihindari
 jika !!{proof}~\Log{N2i} yang menjadi titik awal kita bersifat normal.
 
-Sebutlah suatu daftar $S_1$, \dots,~$S_n$ dari kemunculan sekuen dalam
-!!{proof}~\Log{N2i}~$\delta$ sebagai \emph{cabang} jika $S_1$ adalah
-aksioma, dan setiap kali $S_i$ merupakan premis utama suatu inferensi,
-$S_{i+1}$ adalah kesimpulannya. Dengan kata lain, suatu cabang menelusuri
+Sebutlah suatu daftar maksimal $S_1$, \dots,~$S_n$ dari kemunculan
+sekuen dalam !!{proof}~\Log{N2i} $\delta$ sebagai \emph{cabang} jika
+$S_1$ adalah aksioma dan, untuk setiap $i<n$, $S_i$ merupakan premis
+utama suatu inferensi yang kesimpulannya adalah~$S_{i+1}$. Jadi $S_n$
+merupakan sekuen akhir atau premis minor suatu inferensi eliminasi. Dengan kata lain, suatu cabang menelusuri
 sekuen ke bawah dalam~$\delta$ dari aksioma, tetapi berhenti pada premis
 minor aturan !!{elimination}. Suatu \emph{cabang utama}~$\delta$ adalah
 cabang dengan $S_n$ sebagai sekuen akhir. Setiap !!{proof}~$\delta$ harus
 mempunyai sekurang-kurangnya satu cabang utama karena setiap aturan mempunyai
 sekurang-kurangnya satu premis utama (hanya \Intro{\land} yang mempunyai dua).
 
+Untuk \Log{N2c} klasik, bukti \Log{G2c} bebas-potongan ada bahkan
+tanpa asumsi normalitas: gunakan \olref[nat][tni]{prop:N2-to-G2} dan
+eliminasi potongan klasik. Simulasi struktural antara \Log{G2c} dan
+\Log{G3c} memungkinkan teorema tersebut dipakai di sini; simulasi ini
+menambahkan pelemahan dan kontraksi, tetapi tidak menambahkan potongan.
+Sekarang kita memberikan konstruksi langsung untuk bukti normal
+intuisionistik.
+
 \begin{prop}\ollabel{prop:normal-N2i-to-G2i} Jika $\delta$ merupakan
-!!{proof} normal~$\Log{N2c}$ atau~$\Log{N2i}$ bagi
-$\Gamma \Sequent !A$, maka terdapat !!{proof} (bebas-potongan)~$\Log{G2c}$
-(!!{proof}~$\Log{G2i}$)~$\pi$ bagi $\Gamma' \Sequent \Delta$, dengan
+!!{proof} normal~$\Log{N2i}$ bagi
+$\Gamma \Sequent !A$, maka terdapat !!{proof} (bebas-potongan)~$\Log{G2i}$~$\pi$ bagi $\Gamma' \Sequent \Delta$, dengan
 $\Gamma'$ sebagai multihimpunan !!{formula}s yang diperoleh dari $\Gamma$
 dengan menghapus label, serta $\Delta = \{!A\}$ jika $!A$ bukan~$\lfalse$,
 dan $\Delta = \emptyset$ jika $!A$ adalah~$\lfalse$.
@@ -80,7 +92,15 @@ dan $\Delta = \emptyset$ jika $!A$ adalah~$\lfalse$.
 
 \begin{proof}
 Kali ini, induksi dilakukan pada banyaknya inferensi dalam
-!!{proof}~$\delta$ bagi $\Gamma \Sequent !A$. Jika tidak ada inferensi
+!!{proof}~$\delta$ bagi $\Gamma \Sequent !A$.
+Sebelum penggantian cabang utama, berikan label baru yang berbeda
+kepada setiap kemunculan asumsi yang terbuka secara global dalam~$\delta$,
+dan hitung ulang konteks dari premis-premis aturan. Biarkan kemunculan
+yang dilepaskan beserta pengikatnya tetap seperti semula. Hal ini tidak
+mengubah formula atau banyaknya inferensi dan mempertahankan normalitas.
+Pada akhir, kontraksikan salinan tanpa label tambahan yang berasal dari
+kemunculan yang semula berbagi label, sehingga tepat~$\Gamma'$ dipulihkan.
+Jika tidak ada inferensi
 dalam~$\delta$, maka $\delta$ adalah aksioma $x:!A \Sequent !A$, dan $\pi$
 adalah aksioma bersesuaian $!A \Sequent !A$, atau
 $\lfalse \Sequent \ $ jika $!A \ident \lfalse$.
@@ -92,7 +112,7 @@ beberapa kasus:
   berlangsung tepat seperti dalam bukti
   \olref[nat][tni]{prop:N2-to-G2} dan tidak memerlukan~\Cut.
 
-  Jika aturan terakhir~$R$ dari~$\delta$ adalah !!a{elimination}, perhatikan
+  \item Jika aturan terakhir~$R$ dari~$\delta$ adalah !!a{elimination}, perhatikan
   hal-hal berikut:
   \begin{enumerate}
     \item Cabang utama~$\delta$ tidak melewati aturan !!{introduction},
@@ -110,7 +130,8 @@ beberapa kasus:
     premis utama !!a{elimination}; bukti tersebut tidak normal karena kita
     dapat menerapkan konversi permutasi.)
   \item Tidak ada aturan !!{elimination} selain \Elim{\lor} dan
-  \Elim{\lexists} yang melepaskan asumsi, yakni mengubah konteks kiri sekuen.
+  \Elim{\lexists} yang melepaskan asumsi, yakni menghapus formula dari konteks kiri.
+  Eliminasi lain dapat menambahkan asumsi terbuka dari premis minornya.
   \Elim{\lor} dan \Elim{\lexists} hanya melepaskan asumsi di atas premis
   minor, yakni hanya mengubah konteks kiri premis minornya. Dengan kata lain,
   jika suatu sekuen $S_i$ pada cabang utama~$\delta$ mempunyai
@@ -159,28 +180,18 @@ beberapa kasus:
   $\delta$ sama dengan banyaknya inferensi dalam $\delta_1$ ditambah~$1$.
 
   Berdasarkan hipotesis induksi, terdapat !!{proof}~\Log{G2i}~$\pi_1$ bagi
-  $!D, \Gamma_1' \Sequent !A$. Kita memperoleh !!{proof}~$\pi$ dengan
+  $!D, \Gamma_1' \Sequent \Delta$. Kita memperoleh !!{proof}~$\pi$ dengan
   menerapkan \LeftR{\land}:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$!D, \Gamma_1' \fCenter !A$
+  \Deduce$!D, \Gamma_1' \fCenter \Delta$
   \RightLabel{\LeftR{\land}}
-  \UnaryInf$!D \land !E, \Gamma_1' \fCenter !A$
+  \UnaryInf$!D \land !E, \Gamma_1' \fCenter \Delta$
   \DisplayProof
   \]
-  Jika $!A \ident \lfalse$, kita menyisipkan
-  \RightR{\Weakening}, misalnya,
-  \[
-  \AxiomC{}
-  \RightLabel{$\pi_1$}
-  \Deduce$!D, \Gamma_1' \fCenter $
-  \RightLabel{\LeftR{\land}}
-  \UnaryInf$!D \land !E, \Gamma_1' \fCenter $
-  \RightLabel{\RightR{\Weakening}}
-  \UnaryInf$!D \land !E, \Gamma_1' \fCenter !A$
-  \DisplayProof
-  \]
+  Jika $!A\ident\lfalse$, $\Delta$ kosong; pelemahan kanan tidak
+  diperlukan karena sukseden akhir yang diminta sudah kosong.
   \item Jika $!C \ident !D \lor !E$, kemunculan itu harus merupakan premis
   utama \Elim{\lor}, dan inferensi ini harus merupakan inferensi terakhir~$R$
   pada cabang utama. Dengan kata lain, $\delta$ berbentuk:
@@ -196,42 +207,24 @@ beberapa kasus:
   \TrinaryInf$x:!D \lor !E, \Gamma_1, \Gamma_2 \fCenter !A$
   \DisplayProof
   \]
-  Hipotesis induksi berlaku bagi !!{proof}s $\delta_1$ dan $\delta_2$; kita
-  memperoleh !!{proof}s~\Log{G2i} $\pi_1$ dan $\pi_2$ masing-masing bagi
-  $!D, \Gamma_1' \Sequent !A$ dan $!E, \Gamma_2' \Sequent !A$. Kita
-  menerapkan $\LeftR{\lor}$ untuk memperoleh~$\pi$:
+  Hipotesis induksi berlaku bagi !!{proof}s $\delta_1$ dan $\delta_2$,
+  menghasilkan bukti $!D,\Gamma_1'\Sequent\Delta$ dan
+  $!E,\Gamma_2'\Sequent\Delta$. Jika salah satu asumsi yang dilepaskan
+  tersebut tidak ada, tambahkan terlebih dahulu dengan
+  \LeftR{\Weakening}. Terapkan aturan \LeftR{\lor} dengan sukseden yang sama:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$!D, \Gamma_1' \fCenter !A$
+  \Deduce$!D, \Gamma_1' \fCenter \Delta$
   \AxiomC{}
   \RightLabel{$\pi_2$}
-  \Deduce$!E, \Gamma_2' \fCenter !A$
+  \Deduce$!E, \Gamma_2' \fCenter \Delta$
   \RightLabel{\LeftR{\lor}}
-  \BinaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter !A$
+  \BinaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter \Delta$
   \DisplayProof
   \]
-  Jika $\Elim{\lor}$ tidak melepaskan $y:!D$ atau $z:!E$ (yakni, asumsi
-  tersebut tidak terdapat dalam konteks premis minor), atau jika~$!A$
-  ternyata adalah $\lfalse$, kita harus menambahkan beberapa
-  \LeftR{\Weakening} dan \RightR{\Weakening}. Sebagai contoh,
-  \[
-  \AxiomC{}
-  \RightLabel{$\pi_1$}
-  \Deduce$\Gamma_1' \fCenter $
-  \RightLabel{\LeftR{\Weakening}}
-  \UnaryInf$!D, \Gamma_1' \fCenter $
-  \AxiomC{}
-  \RightLabel{$\pi_2$}
-  \Deduce$\Gamma_2' \fCenter $
-  \RightLabel{\LeftR{\Weakening}}
-  \UnaryInf$!E, \Gamma_2' \fCenter $
-  \RightLabel{\LeftR{\lor}}
-  \BinaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter $
-  \RightLabel{\RightR{\Weakening}}
-  \UnaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter !A$
-  \DisplayProof
-  \]
+  Ini juga berlaku jika $!A\ident\lfalse$ dan $\Delta$ kosong.
+  Kontraksikan salinan anteseden tambahan seperti yang dijelaskan di atas.
 
   \item $!C \ident !D \lif !E$. Maka $\delta$ berbentuk
   \[
@@ -276,37 +269,24 @@ beberapa kasus:
   terakhir~$R$ dalam $\delta$, maka $\delta_2'$ memuat $0$ inferensi.)
 
   Berdasarkan hipotesis induksi, terdapat !!{proof}s~\Log{G2i}, yakni
-  $\pi_1$ bagi $\Gamma_1' \Sequent !D$ dan $\pi_2$ bagi
-  $!E, \Gamma_2' \Sequent !A$. Kita memperoleh !!{proof}~$\pi$ dengan
-  menerapkan \LeftR{\lif}:
+  $\pi_1$ bagi $\Gamma_1' \Sequent !D$ (dengan sukseden kosong jika
+  $!D\ident\lfalse$), dan $\pi_2$ bagi $!E,\Gamma_2'\Sequent\Delta$.
+  Jika $!D\ident\lfalse$, hasil induksi~$\pi_1$ mempunyai sukseden
+  kosong; terapkan dahulu \RightR{\Weakening} untuk menyediakan
+  formula aktif~$!D$. Kemudian kita memperoleh~$\pi$ dengan \LeftR{\lif}:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
   \Deduce$\Gamma_1' \fCenter !D$
   \AxiomC{}
   \RightLabel{$\pi_2$}
-  \Deduce$!E, \Gamma_2' \fCenter !A$
+  \Deduce$!E, \Gamma_2' \fCenter \Delta$
   \RightLabel{\LeftR{\lif}}
-  \BinaryInf$!D \lif !E, \Gamma_1', \Gamma_2' \fCenter !A$
+  \BinaryInf$!D \lif !E, \Gamma_1', \Gamma_2' \fCenter \Delta$
   \DisplayProof
   \]
-  Jika $!D$ dan/atau $!A \ident \lfalse$, kita menyisipkan satu atau dua
-  \RightR{\Weakening}, misalnya,
-  \[
-  \AxiomC{}
-  \RightLabel{$\pi_1$}
-  \Deduce$\Gamma_1' \fCenter $
-  \RightLabel{\RightR{\Weakening}}
-  \UnaryInf$\Gamma_1' \fCenter !D$
-  \AxiomC{}
-  \RightLabel{$\pi_2$}
-  \Deduce$!E, \Gamma_2' \fCenter $
-  \RightLabel{\RightR{\Weakening}}
-  \UnaryInf$!E, \Gamma_2' \fCenter !A$
-  \RightLabel{\LeftR{\lif}}
-  \BinaryInf$!D \lif !E, \Gamma_1', \Gamma_2' \fCenter !A$
-  \DisplayProof
-  \]
+  Sukseden akhir tetap kosong jika $!A\ident\lfalse$.
+  Kontraksikan salinan anteseden tambahan seperti yang dijelaskan di atas.
 
 \end{enumerate}
 Kasus-kasus lainnya ditangani dengan cara serupa dan dibiarkan sebagai
@@ -314,16 +294,23 @@ latihan.
 \end{proof}
 
 \begin{cor}
-Setiap !!{formula} yang muncul dalam !!{proof} normal~\Log{N1i} atau
-\Log{N2i} merupakan sub!!{formula} dari !!{formula} akhir atau sekuen akhir.
+Setiap !!{formula} yang muncul dalam !!{proof} normal~\Log{N1i}
+merupakan sub-!!{formula} dari !!{formula} akhirnya atau suatu asumsi
+terbuka, dengan mengizinkan instans matriks sub-!!{formula} berkuantor
+yang tidak mengubah parameter bebas yang sudah ada, serta konstanta
+logis~$\lfalse$. Untuk !!{proof} normal~\Log{N2i}, sekuen akhir sudah
+memuat asumsi terbuka, dan kualifikasi yang sama berlaku.
 \end{cor}
 
 \begin{proof}
   Berdasarkan \olref{prop:normal-N2i-to-G2i}, setiap !!{proof}
   normal~\Log{N2i} dapat diterjemahkan menjadi !!{proof}~\Log{G2i}.
-  Pemeriksaan bukti menunjukkan bahwa setiap !!{formula} yang muncul dalam
-  !!{proof}~\Log{N2i} juga muncul dalam !!{proof}~\Log{G2i}. Karena tidak
-  mempunyai aturan \Cut{}, \Log{G2i} mempunyai sifat sub!!{formula}.
+  Pemeriksaan bukti menunjukkan bahwa setiap formula selain~$\lfalse$
+  yang muncul dalam !!{proof}~\Log{N2i} juga muncul dalam
+  !!{proof}~\Log{G2i}. Kesimpulan falsitas dapat diwakili oleh sukseden
+  kosong. \Log{G2i} bebas-potongan mempunyai sifat sub-!!{formula}
+  dengan instans matriks berkuantor yang biasa. Ini membuktikan batas
+  berkualifikasi yang dinyatakan.
 \end{proof}
 
 \end{document}

@@ -31,8 +31,9 @@ Dalam sistem !!{derivation} jenis Hilbert, !!a{derivation} dari !!a{formula}
 merupakan barisan !!{formula}s yang berawal dari aksioma-aksioma tertentu,
 melalui beberapa aturan inferensi, dan berakhir pada !!{formula} yang
 bersangkutan. Karena kita menginginkan agar sistem !!{derivation} cocok dengan
-semantik, kita harus menjamin bahwa himpunan formula yang !!{derivable} benar
-dalam semua model (atau benar dalam semua model tempat semua aksioma benar).
+semantik, kita harus menjamin bahwa semua formula yang !!{derivable} benar
+dalam semua model (atau benar dalam semua model tempat setiap instansiasi
+substitusi dari setiap aksioma benar).
 Mula-mula kita akan mengisolasi beberapa sifat logika modal yang diperlukan
 untuk tujuan tersebut: logika modal ``normal''. Bagi logika modal normal,
 hanya ada dua aturan inferensi yang perlu diasumsikan: modus ponens dan
@@ -83,9 +84,10 @@ bahwa $!A$ \emph{!!{derivable} dari~$\Sigma$}, dengan lambang
 $\Sigma\Proves !A$.
 \end{defn}
 
-Dengan definisi ini, akan ternyata bahwa himpunan formula yang !!{derivable}
-membentuk suatu logika modal normal, dan bahwa setiap !!{formula} yang
-!!{derivable} benar dalam setiap model tempat setiap aksioma benar. Sifat
+Dengan definisi ini, jika $\Sigma$ memuat $\Ax{K}$\iftag{prvDiamond}{
+dan $\Dual$}{}, himpunan formula yang !!{derivable} membentuk suatu logika
+modal normal. Setiap !!{formula} yang !!{derivable} benar dalam setiap model
+tempat setiap instansiasi substitusi dari setiap aksioma benar. Sifat
 !!{derivation}s ini disebut \emph{kesahihan}. Konversnya, yakni
 \emph{kelengkapan}, lebih sulit dibuktikan.
 

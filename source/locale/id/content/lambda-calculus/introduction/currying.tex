@@ -41,7 +41,8 @@ pertama, kita dapat menulis $\lambd[x][\lambd[y][x]]$, yang secara harfiah
 merupakan fungsi yang menerima argumen~$x$ dan mengembalikan fungsi
 $\lambd[y][x]$. Fungsi $\lambd[y][x]$ menerima argumen lain~$y$, tetapi
 mengabaikannya dan selalu mengembalikan~$x$. Mari kita lihat apa yang terjadi
-ketika $\lambd[x][\lambd[y][x]]$ diterapkan pada dua argumen:
+ketika $\lambd[x][\lambd[y][x]]$ diterapkan pada dua argumen, dengan memilih $y$ yang tidak bebas dalam $M$
+melalui penggantian nama variabel terikat terlebih dahulu jika perlu:
 \begin{align*}
   (\lambd[x][\lambd[y][x]])MN
   \bredone & (\lambd[y][M])N \\
@@ -51,9 +52,11 @@ ketika $\lambd[x][\lambd[y][x]]$ diterapkan pada dua argumen:
 Secara umum, untuk menulis fungsi dengan parameter $x_1$, \dots,~$x_n$ yang
 didefinisikan oleh suatu suku~$N$, kita dapat menulis
 $\lambd[x_1][\lambd[x_2][\ldots\lambd[x_n][N]]]$. Jika kita menerapkan $n$
-argumen padanya, kita memperoleh:
+argumen padanya, terlebih dahulu pilih $x_i$ yang berbeda satu sama lain dan
+tidak bebas dalam setiap $M_j$, dengan mengganti nama variabel terikat jika
+perlu. Maka kita memperoleh:
 \begin{multline*}
-  (\lambd[x_1][\lambd[x_2][\ldots\lambd[x_n][N]]]) M_1 \dots M_n \bredone\\
+  (\lambd[x_1][\lambd[x_2][\ldots\lambd[x_n][N]]]) M_1 \dots M_n\\
   \begin{aligned}
   \bredone {} & (\Subst{(\lambd[x_2][\ldots\lambd[x_n][N]])}{M_1}{x_1}) M_2
   \dots M_n\\

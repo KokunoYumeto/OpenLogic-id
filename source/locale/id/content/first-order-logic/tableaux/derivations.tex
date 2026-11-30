@@ -23,28 +23,34 @@ satu aturan inferensi pada suatu cabang.
 \begin{defn}[!!^{tableau}]
 !!^a{tableau} untuk asumsi-asumsi $\sFmla{S_1}{!A_1}$, \dots,
 $\sFmla{S_n}{!A_n}$ (dengan setiap $S_i$ berupa $\True$ atau~$\False$)
-adalah pohon berhingga yang terdiri atas !!{signed formula}s dan memenuhi
-syarat-syarat berikut:
+adalah pohon berhingga yang diperoleh dari cabang tak kosong berisi
+asumsi-asumsi tersebut dengan sejumlah berhingga penerapan lengkap aturan
+pada cabang-cabang yang dipilih. Aturan bercabang menambahkan kedua
+cabang hasilnya; aturan tanpa percabangan menambahkan semua kesimpulannya.
+Secara khusus, syarat-syarat berikut berlaku:
 \begin{enumerate}
 \item Sebanyak $n$ !!{signed formula}s paling atas pada pohon adalah
   $\sFmla{S_i}{!A_i}$, disusun satu di bawah yang lain.
 \item Setiap !!{signed formula} dalam pohon yang bukan salah satu asumsi
   dihasilkan melalui penerapan yang benar dari suatu aturan inferensi
-  pada !!a{signed formula} di cabang di atasnya.
+  dengan menggunakan !!{signed formula}s yang diperlukan di cabang
+  di atasnya (tidak ada untuk \Cut{}\iftag{FOL}{ atau refleksivitas
+  identitas, dan dua untuk substitusi identitas}{}).
 \end{enumerate}
 Suatu cabang dari !!a{tableau} \emph{tertutup} jika dan hanya jika
-cabang tersebut memuat $\sFmla{\True}{!A}$ dan~$\sFmla{\False}{!A}$,
-dan \emph{terbuka} jika tidak demikian. !!^a{tableau} yang setiap
+cabang tersebut memuat $\sFmla{\True}{!A}$ dan~$\sFmla{\False}{!A}$\iftag{prvTrue}{,
+atau memuat $\sFmla{\False}{\ltrue}$}{}\iftag{prvFalse}{,
+atau memuat $\sFmla{\True}{\lfalse}$}{}, dan \emph{terbuka} jika tidak demikian. !!^a{tableau} yang setiap
 cabangnya tertutup adalah \emph{!!{tableau} tertutup} (untuk himpunan
 asumsinya). Jika !!a{tableau} tidak tertutup, yaitu jika memuat
 sekurang-kurangnya satu cabang terbuka, tableau tersebut \emph{terbuka}.
 \end{defn}
 
 \begin{ex}
-  Setiap himpunan asumsi dengan sendirinya merupakan !!a{tableau}, tetapi
-  pada umumnya tidak tertutup. (Jelas bahwa tableau itu tertutup hanya
-  jika asumsi-asumsinya sudah memuat sepasang !!{signed formula}s
-  $\sFmla{\True}{!A}$ dan~$\sFmla{\False}{!A}$.)
+  Setiap himpunan asumsi berhingga yang tak kosong dengan sendirinya
+  merupakan !!a{tableau}, tetapi pada umumnya tidak tertutup. (Tableau itu
+  tertutup tepat ketika asumsi-asumsinya sudah memuat salah satu
+  konfigurasi penutup yang baru saja disebutkan.)
 
   Dari !!a{tableau} (terbuka ataupun tertutup), kita dapat memperoleh
   tableau baru yang lebih besar dengan menerapkan salah satu aturan
@@ -79,9 +85,9 @@ sekurang-kurangnya satu cabang terbuka, tableau tersebut \emph{terbuka}.
   berarti bahwa !!{signed formula} pada baris itu dihasilkan dengan
   menerapkan aturan $\TRule{\True}{\land}$ pada !!{signed formula} di
   baris~$1$). Hasilnya adalah !!{tableau} baru yang kini memuat
-  !!{signed formula}s tambahan, tetapi aturan hanya dapat diterapkan pada satu di antaranya,
-  yaitu $\sFmla{\True}{\lnot !A}$ (dalam hal ini, aturan
-  $\TRule{\True}{\lnot}$). Penerapan itu menghasilkan !!{tableau}
+  !!{signed formula}s tambahan, dan kita dapat menerapkan aturan
+  $\TRule{\True}{\lnot}$ pada $\sFmla{\True}{\lnot !A}$.
+  Penerapan itu menghasilkan !!{tableau}
   tertutup berikut:
   \begin{center}
     \begin{tableau}{}

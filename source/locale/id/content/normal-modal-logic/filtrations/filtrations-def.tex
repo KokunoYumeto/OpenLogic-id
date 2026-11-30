@@ -81,16 +81,20 @@ dapat menyimpulkan bahwa $w \equiv u$ bagi suatu $u \in V(p)$.
       asumsi $p \in \Gamma$ dan $\mSat{M}{p}[v]$, maka
       $\mSat{M}{\indfrm}[w]$.}
 
-    \tagitem{prvNot}{\iftag{probNot}{Latihan.}{\indcase{!A}{\lnot
-          !B}{$\mSat{M}{\indfrm}[w]$ jika dan hanya jika
+    \tagitem{prvNot}{\indcase{!A}{\lnot
+          !B}
+      {\iftag{probNot}{Latihan.}
+      {$\mSat{M}{\indfrm}[w]$ jika dan hanya jika
           $\mSat/{M}{!B}[w]$. Menurut hipotesis induksi,
           $\mSat/{M}{!B}[w]$ jika dan hanya jika
           $\mSat/{M^*}{!B}[{[w]}]$. Terakhir,
           $\mSat/{M^*}{!B}[{[w]}]$ jika dan hanya jika
           $\mSat{M^*}{\indfrm}[{[w]}]$.}}}{}
 
-    \tagitem{prvAnd}{\iftag{probAnd}{Latihan.}{\indcase{!A}{(!B \land
-          !C)}{$\mSat{M}{\indfrm}[w]$ jika dan hanya jika
+    \tagitem{prvAnd}{\indcase{!A}{(!B \land
+          !C)}
+      {\iftag{probAnd}{Latihan.}
+      {$\mSat{M}{\indfrm}[w]$ jika dan hanya jika
           $\mSat{M}{!B}[w]$ dan $\mSat{M}{!C}[w]$. Menurut hipotesis
           induksi, $\mSat{M}{!B}[w]$ jika dan hanya jika
           $\mSat{M^*}{!B}[{[w]}]$, dan $\mSat{M}{!C}[w]$ jika dan hanya
@@ -99,8 +103,10 @@ dapat menyimpulkan bahwa $w \equiv u$ bagi suatu $u \in V(p)$.
           $\mSat{M^*}{!B}[{[w]}]$ dan
           $\mSat{M^*}{!C}[{[w]}]$.}}}{}
 
-    \tagitem{prvOr}{\iftag{probOr}{Latihan.}{\indcase{!A}{(!B \lor
-          !C)}{$\mSat{M}{\indfrm}[w]$ jika dan hanya jika
+    \tagitem{prvOr}{\indcase{!A}{(!B \lor
+          !C)}
+      {\iftag{probOr}{Latihan.}
+      {$\mSat{M}{\indfrm}[w]$ jika dan hanya jika
           $\mSat{M}{!B}[w]$ atau $\mSat{M}{!C}[w]$. Menurut hipotesis
           induksi, $\mSat{M}{!B}[w]$ jika dan hanya jika
           $\mSat{M^*}{!B}[{[w]}]$, dan $\mSat{M}{!C}[w]$ jika dan hanya
@@ -109,8 +115,10 @@ dapat menyimpulkan bahwa $w \equiv u$ bagi suatu $u \in V(p)$.
           $\mSat{M^*}{!B}[{[w]}]$ atau
           $\mSat{M^*}{!C}[{[w]}]$.}}}{}
 
-    \tagitem{prvIf}{\iftag{probIf}{Latihan.}{\indcase{!A}{(!B \lif
-          !C)}{$\mSat{M}{\indfrm}[w]$ jika dan hanya jika
+    \tagitem{prvIf}{\indcase{!A}{(!B \lif
+          !C)}
+      {\iftag{probIf}{Latihan.}
+      {$\mSat{M}{\indfrm}[w]$ jika dan hanya jika
           $\mSat/{M}{!B}[w]$ atau $\mSat{M}{!C}[w]$. Menurut hipotesis
           induksi, $\mSat{M}{!B}[w]$ jika dan hanya jika
           $\mSat{M^*}{!B}[{[w]}]$, dan $\mSat{M}{!C}[w]$ jika dan hanya
@@ -119,8 +127,10 @@ dapat menyimpulkan bahwa $w \equiv u$ bagi suatu $u \in V(p)$.
           $\mSat/{M^*}{!B}[{[w]}]$ atau
           $\mSat{M^*}{!C}[{[w]}]$.}}}{}
 
-    \tagitem{prvIff}{\iftag{probIff}{Latihan.}{\indcase{!A}{(!B \liff
-          !C)}{$\mSat{M}{\indfrm}[w]$ jika dan hanya jika
+    \tagitem{prvIff}{\indcase{!A}{(!B \liff
+          !C)}
+      {\iftag{probIff}{Latihan.}
+      {$\mSat{M}{\indfrm}[w]$ jika dan hanya jika
           $\mSat{M}{!B}[w]$ dan $\mSat{M}{!C}[w]$, atau
           $\mSat/{M}{!B}[w]$ dan $\mSat/{M}{!C}[w]$. Menurut hipotesis
           induksi, $\mSat{M}{!B}[w]$ jika dan hanya jika
@@ -132,8 +142,10 @@ dapat menyimpulkan bahwa $w \equiv u$ bagi suatu $u \in V(p)$.
           $\mSat/{M^*}{!B}[{[w]}]$ dan
           $\mSat/{M^*}{!C}[{[w]}]$.}}}{}
 
-    \tagitem{prvBox}{\iftag{probBox}{Latihan.}{\indcase{!A}{\Box
-          !B}{Andaikan $\mSat{M}{\indfrm}[w]$; untuk menunjukkan bahwa
+    \tagitem{prvBox}{\indcase{!A}{\Box
+          !B}
+      {\iftag{probBox}{Latihan.}
+      {Andaikan $\mSat{M}{\indfrm}[w]$; untuk menunjukkan bahwa
           $\mSat{M^*}{\indfrm}[{[w]}]$, misalkan $v$ sedemikian sehingga
           $R^*[w][v]$. Dari
           \olref{defn:filtration}\olref{defn:filtration-R2}, kita memperoleh
@@ -148,8 +160,10 @@ dapat menyimpulkan bahwa $w \equiv u$ bagi suatu $u \in V(p)$.
           induksi $\mSat{M}{!B}[v]$, dan karena $v$ sebarang, diperoleh
           $\mSat{M}{\indfrm}[w]$.}}}{}
 
-    \tagitem{prvDiamond}{\iftag{probDiamond}{Latihan.}{\indcase{!A}{\Diamond
-          !B}{Andaikan $\mSat{M}{\indfrm}[w]$. Maka bagi suatu $v \in W$,
+    \tagitem{prvDiamond}{\indcase{!A}{\Diamond
+          !B}
+      {\iftag{probDiamond}{Latihan.}
+      {Andaikan $\mSat{M}{\indfrm}[w]$. Maka bagi suatu $v \in W$,
           $Rwv$ dan $\mSat{M}{!B}[v]$. Menurut hipotesis induksi
           $\mSat{M^*}{!B}[{[v]}]$, dan berdasarkan
           \olref{defn:filtration}\olref{defn:filtration-R1}, kita memperoleh

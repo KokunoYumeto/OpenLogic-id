@@ -26,8 +26,8 @@ selain \RightR{\lexists} atau \LeftR{\lforall} dengan menggunakan
 !!{proof}~$\pi'$ (atau !!{proof}s~$\pi'$, $\pi''$, bergantung pada apakah
 aturan tersebut mempunyai satu atau dua premis). Selain itu,
 (a)~$\pheight{\pi'}\le\pheight{\pi}$ (dan
-$\pheight{\pi''}\le\pheight{\pi}$) serta (b)~banyaknya inferensi \CutCS{}
-maupun peringkat masing-masing sama dalam~$\pi'$ (dan $\pi''$) seperti
+$\pheight{\pi''}\le\pheight{\pi}$) serta (b)~untuk setiap peringkat, banyaknya inferensi \CutCS{}
+dalam~$\pi'$ (dan dalam~$\pi''$) tidak melebihi banyaknya
 dalam~$\pi$.
 \end{lem}
 
@@ -40,7 +40,7 @@ terpenuhi secara sepele. Jika aturan terakhir dalam~$\pi$ adalah~$R$,
 sub-!!{proof}s langsungnya adalah !!{proof}s~$\pi_i$ yang kita inginkan,
 dan (a) maupun~(b) terpenuhi. Dalam semua kasus lain, kita menerapkan
 hipotesis induksi pada sub-!!{proof}s langsung dari~$\pi$, yakni yang
-menuju ke premis-premis inferensi terakhir~$R$, lalu menerapkan aturan~$R$
+menuju ke premis-premis inferensi terakhir~$S$, lalu menerapkan aturan~$S$
 yang sama pada hasilnya. Kondisi (a) dan~(b) berlaku bagi sub-!!{proof}s
 langsung bukti baru, sehingga (a) dan~(b) berlaku bagi seluruh bukti. Tinggal
 memeriksa kasus ketika inferensi terakhir adalah~\CutCS. Sekali lagi, kita
@@ -121,11 +121,18 @@ Andaikan $!A$ atomik. Perhatikan bahwa syarat semua inferensi \CutCS{} dalam
 $\pi_1$ dan $\pi_2$ harus mempunyai peringkat $< \depth{!A} = 0$
 menyiratkan bahwa tidak mungkin ada inferensi \CutCS{} dalam~$\pi_1$
 ataupun~$\pi_2$. Kita menunjukkan bahwa $\Gamma \Sequent \Delta$ mempunyai
-bukti bebas-potongan melalui induksi pada $\pheight{\pi_2}$. Jika
+bukti bebas-potongan melalui induksi pada $\pheight{\pi_2}$,
+secara seragam untuk semua bukti premis pertama dan konteks demikian. Jika
 $\pheight{\pi_2} = 0$, maka $!A, \Gamma \Sequent \Delta$ adalah suatu
-aksioma. Jika $!A$ tidak prinsipal, suatu $!C$ atomik merupakan
+aksioma. Jika $!A$ tidak prinsipal, entah $\lfalse$ muncul dalam~$\Gamma$
+atau suatu $!C$ atomik merupakan
 !!a{element} dari~$\Gamma$ maupun $\Delta$, dan $\Gamma \Sequent \Delta$
-sendiri merupakan aksioma. Jika $!A$ prinsipal, maka $\Delta = \Delta',
+sendiri merupakan aksioma. Jika $!A \ident \lfalse$ prinsipal, aksioma itu
+merupakan instansiasi \LeftR{\lfalse}; dengan menghapus kemunculan
+$\lfalse$ dalam sukseden-suksedennya~$\pi_1$ yang menurunkan $\lfalse$
+pada sekuen akhir, diperoleh bukti bebas-potongan dari
+$\Gamma \Sequent \Delta$, sebab $\lfalse$ tidak pernah prinsipal di kanan.
+Jika $!A$ prinsipal dalam kasus lainnya, maka $\Delta = \Delta',
 !A$. Dalam hal ini, $\pi_1$ berakhir dengan $\Gamma \Sequent \Delta', !A,
 !A$. Kita memperoleh bukti bebas-potongan dari $\Gamma \Sequent \Delta',
 !A$ dengan menerapkan \olref[seq][inv]{prop:G3c-cont-adm} (dapat diterimanya
@@ -133,7 +140,8 @@ kontraksi). Jika $\pheight{\pi_2} > 0$, bukti itu berakhir dengan suatu
 aturan~$R$. Ambil salah satu premis aturan tersebut: premis itu berbentuk
 $!A, \Gamma', \Pi \Sequent \Delta', \Lambda$, dengan $\Pi$ dan $\Lambda$
 sebagai !!{formula}s aktif dari~$R$. Penerapan
-\olref[seq][adm]{prop:weak-G3c-adm} pada~$\pi_1$ dan $\pi_2$ menghasilkan
+\olref[seq][adm]{prop:weak-G3c-adm} pada~$\pi_1$ dan sub-!!{proof} langsung dari~$\pi_2$ yang berakhir
+pada premis tersebut menghasilkan
 !!{proof}s dari $\Gamma, \Gamma', \Pi \Sequent \Delta, \Delta', \Lambda,
 !A$ dan $!A, \Gamma, \Gamma', \Pi \Sequent \Delta, \Delta', \Lambda$,
 yang memenuhi hipotesis induksi. Dengan demikian, kita memperoleh !!a{proof}
@@ -222,8 +230,14 @@ seperti dalam kasus~E pada bukti \olref[top]{lem:cut-adm-G3c}.
   \item $!A \ident \lforall[x][!B(x)]$. !!{proof}s $\pi_1$ dan
   $\pi_2$ berakhir dengan $\Gamma \Sequent \Delta,
   \lforall[x][!B(x)]$ dan $\lforall[x][!B(x)], \Gamma \Sequent \Delta$.
-  Menurut \olref{lem:inv-G3c-cut}, terdapat !!a{proof}~$\pi_1'$ dari
-  $\Gamma \Sequent \Delta, !B(c)$.
+  Pilih $c$ yang segar bagi $\pi_1$ maupun~$\pi_2$. Menurut \olref{lem:inv-G3c-cut}, terdapat !!a{proof}~$\pi_1'$ dari
+  $\Gamma \Sequent \Delta, !B(c)$. Sebelum menggunakan salinan~$\pi_1'$ dengan suku instans~$t$,
+  ganti nama variabel eigennya agar tidak muncul dalam~$t$ maupun
+  konteks yang ditambahkan oleh pelemahan. Suku~$t$ tertutup.
+  Substitusi seragam dan pelemahan mempertahankan inferensi \CutCS{}
+  dan tidak menambah kedalaman formula potongannya. Karena itu,
+  argumen substitusi dan pelemahan juga berlaku pada bukti-bukti
+  dengan potongan berperingkat lebih rendah ini.
 
   Sekarang perhatikan !!{proof}~$\pi_2$. Bukti itu berakhir dengan
   $\lforall[x][!B(x)], \Gamma \Sequent \Delta$. Dengan bergerak ke atas
@@ -241,10 +255,7 @@ seperti dalam kasus~E pada bukti \olref[top]{lem:cut-adm-G3c}.
   tersebut. Tidak satu pun aktif dalam aturan selain \LeftR{\lforall}
   (hanya !!{formula}s aktif dari \LeftR{\lforall} yang ditandai). Hapus
   semua kemunculan $\lforall[x][!B(x)]$ yang ditandai dalam $\pi_2$. Jika
-  hasilnya merupakan !!{proof} yang benar, kemunculan-kemunculan yang
-  $\lforall[x][!B(x)]$ yang ditandai tadi tidak pernah aktif; semuanya
-  berasal langsung dari aksioma.
-  !!{proof} itu berakhir dengan~$\Gamma \Sequent \Delta$, sehingga kita
+  hasilnya merupakan !!{proof} yang benar, bukti itu berakhir dengan~$\Gamma \Sequent \Delta$, sehingga kita
   dapat mengganti $\pi$ dengannya. Kita telah menghapus suatu potongan
   berperingkat maksimal.
 
@@ -273,17 +284,26 @@ seperti dalam kasus~E pada bukti \olref[top]{lem:cut-adm-G3c}.
   \DisplayProof
   \]
   dan tambahkan $\Gamma$ di sebelah kiri serta $\Delta$ di sebelah kanan
-  setiap sekuen di bawahnya. Ulangi sampai semua ``inferensi''
+  setiap sekuen di bawahnya. Pada setiap aturan berpremis dua,
+  lemahkan juga bukti premis pasangannya dengan konteks yang sama agar
+  konteks bersama tetap cocok; terlebih dahulu ganti nama variabel eigen
+  agar tidak muncul dalam konteks tambahan. Ulangi sampai semua ``inferensi''
   \LeftR{\lforall} dengan $!B(t)$ yang ditandai dalam premis telah diganti
   oleh inferensi \CutCS{} atas suatu~$!B(t)$. Sekuen akhir !!{proof} yang
   dihasilkan (dan kini benar-benar merupakan !!{proof}) berbentuk $\Gamma,
   \dots, \Gamma \Sequent \Delta, \dots, \Delta$. Terapkan dapat diterimanya
-  kontraksi untuk mengubahnya menjadi !!a{proof} dari~$\Gamma \Sequent
+  kontraksi (buktinya berlaku pula bagi !!{proof}s dalam
+  $\Log{G3c} + \CutCS$, tanpa memperkenalkan potongan berperingkat lebih tinggi)
+  untuk mengubahnya menjadi !!a{proof} dari~$\Gamma \Sequent
   \Delta$, lalu ganti $\pi$ dengannya. Kita telah mengganti satu potongan
   atas $\lforall[x][!B(x)]$ dengan (mungkin banyak) potongan atas $!B(t)$,
-  tetapi semuanya berperingkat lebih rendah. Setiap potongan yang telah
-  muncul dalam $\pi_1$ atau $\pi_2$ tetap ada, tetapi semuanya juga
-  berperingkat lebih rendah.
+  tetapi semuanya berperingkat lebih rendah. Setiap salinan yang masih ada dari potongan yang telah
+  muncul dalam $\pi_1$ atau $\pi_2$ juga berperingkat lebih rendah.
+  \item $!A \ident \lexists[x][!B(x)]$. Dual dari kasus sebelumnya:
+  terapkan \olref{lem:inv-G3c-cut} pada~$\pi_2$, tandai kemunculan
+  $\lexists[x][!B(x)]$ dalam~$\pi_1$ yang menurunkan formula potongan,
+  dan ganti inferensi \RightR{\lexists} yang premisnya memuat $!B(t)$
+  bertanda dengan potongan atas~$!B(t)$, yang berperingkat lebih rendah.
 \end{enumerate}
 \end{proof}
 

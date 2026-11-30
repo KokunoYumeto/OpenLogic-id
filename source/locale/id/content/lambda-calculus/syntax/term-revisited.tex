@@ -1,5 +1,5 @@
 % Part: lambda-calculus
-% Chapter: introduction
+% Chapter: syntax
 % Section: term-revisited
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -50,7 +50,7 @@ Definisi ini terdefinisi dengan baik karena $\FV{\rep{M}[0]} =
 Kita juga menggunakan kembali notasi substitusi pada kelas-kelas:
 \begin{defn} \ollabel{def:sub}
   \emph{Substitusi} $R$ bagi $y$ dalam $M$, atau $\Subst{M}{R}{y}$,
-  didefinisikan sebagai $\Subst{\rep{M}}{\rep{R}}{y}$, untuk sebarang
+  didefinisikan sebagai kelas ekuivalensi-$\alpha$ yang memuat $\Subst{\rep{M}}{\rep{R}}{y}$, untuk sebarang
   $\rep{M}$ dan $\rep{R}$ yang membuat substitusi tersebut terdefinisi.
 \end{defn}
 

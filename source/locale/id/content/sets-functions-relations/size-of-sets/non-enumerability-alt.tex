@@ -22,14 +22,14 @@ secara trivial !!{enumerable}. Namun, fakta yang luar biasa ialah bahwa
 terdapat himpunan \emph{!!{nonenumerable}}, yakni himpunan yang tidak
 !!{enumerable} (lihat \olref[sfr][siz][enm-alt]{defn:enumerable}).
 
-Hal ini mungkin mengejutkan. Bagaimanapun, mengatakan bahwa $A$ adalah
+Hal ini mungkin mengejutkan. Bagaimanapun, mengatakan bahwa himpunan tak hingga $A$ adalah
 !!{nonenumerable} berarti mengatakan bahwa \emph{tidak ada} !!{bijection} $f
 \colon \Nat \to A$; yakni, tidak ada fungsi yang memetakan !!{element}s
 $\Nat$ yang tak terhingga banyaknya ke~$A$ dan mencakup seluruh~$A$. Jadi,
 jika $A$ !!{nonenumerable}, terdapat ``lebih banyak'' !!{element}s dari~$A$
 daripada bilangan asli.
 
-Untuk membuktikan bahwa suatu himpunan !!{nonenumerable}, Anda harus
+Untuk membuktikan bahwa suatu himpunan tak hingga !!{nonenumerable}, Anda harus
 menunjukkan bahwa tidak mungkin ada !!{bijection} yang sesuai. Cara terbaik
 untuk melakukannya ialah menunjukkan bahwa setiap upaya mengenumerasi
 !!{element}s~$A$ pasti melewatkan setidaknya satu !!{element}; ini menunjukkan
@@ -43,12 +43,12 @@ Namun, semua ini paling baik dipahami melalui contoh. Jadi, contoh pertama
 kita adalah himpunan~$\Bin^\omega$ dari semua untai tak hingga yang terdiri
 atas $0$ dan $1$. (`$\Bin$' berarti biner, dan kita cukup memandangnya sebagai
 himpunan dengan dua anggota $\{0,1\}$.)
-\oliflabeldef{sfr:card-arithmetic:card-opps:sec}{\footnote{Secara lebih tepat,
+\oliflabeldef{sth:card-arithmetic:opps:sec}{\footnote{Secara lebih tepat,
 kita harus menetapkan bahwa $\Bin^\omega$ adalah himpunan semua barisan-$\omega$
 dari $0$ dan $1$, yakni himpunan $\funfromto{\omega}{\{0,1\}}$. Namun,
 maknanya baru akan menjadi jelas dalam
-\olref[sfr][card-arithmetic][card-opps]{sec}.}{} Rumusan yang sedikit longgar
-ini seharusnya tidak menimbulkan kebingungan untuk saat ini.}
+\olref[sth][card-arithmetic][opps]{sec}. Rumusan yang sedikit longgar
+ini seharusnya tidak menimbulkan kebingungan untuk saat ini.}}{}
 \end{explain}
 
 \begin{thm}
@@ -57,6 +57,8 @@ $\Bin^\omega$~adalah !!{nonenumerable}.
 \end{thm}
 
 \begin{proof}
+Himpunan $\Bin^\omega$ tak hingga: untai-untai dengan satu digit $1$
+pada setiap posisi yang mungkin saling berbeda.
 Untuk memperoleh kontradiksi, andaikan terdapat enumerasi seluruh
 $\Bin^\omega$. Jadi, kita mempunyai daftar $s_{0}$, $s_{1}$, $s_{2}$,
 \dots{} dengan setiap $s_n$
@@ -95,7 +97,7 @@ untuk setiap $n \in \Nat$. Artinya, $d$ berbeda dari $s_n$ pada entri ke-$n$.
 Jadi, $d \neq s_n$ untuk setiap $n\in \Nat$. Karena itu, $d$ tidak mungkin
 berada dalam daftar $s_0$, $s_1$, $s_2$, \dots
 
-Kita telah menunjukkan bahwa sebarang enumerasi dari suatu himpunan bagian
+Kita telah menunjukkan bahwa sebarang enumerasi dari suatu himpunan bagian tak hingga
 $\Bin^\omega$ akan melewatkan suatu !!{element} dari $\Bin^\omega$. Jadi,
 tidak terdapat enumerasi dari himpunan $\Bin^\omega$; yakni, $\Bin^\omega$
 adalah !!{nonenumerable}.
@@ -139,10 +141,10 @@ himpunan pertama dalam daftar itu ialah $\{0,1,2,\dots\}$, $\{1, 3, 5,
 berikut:
 \[
 \begin{array}{r@{}rrrrrrr}
-  N_0 = \{ & \mathbf{0}, & 1, & 2, & & & & \dots\}\\
+  N_0 = \{ & \mathbf{0}, & 1, & 2, & 3, & 4, & 5, & \dots\}\\
   N_1 = \{ &  & \mathbf{1}, &  & 3, &  & 5, & \dots\}\\
   N_2 = \{ & 0, & 1, &  &  & 4\phantom{,} &  & \}\\
-  N_3 = \{ &  &  & 2, & \mathbf{3}, & 4, & & \dots\}\\
+  N_3 = \{ &  &  & 2, & \mathbf{3}, & 4, & 5, & \dots\}\\
   &\vdots & & & & & & \ddots\phantom{\}}
   \end{array}
 \]

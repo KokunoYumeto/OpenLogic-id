@@ -69,12 +69,12 @@ satunya berada dalam~$\Gamma$.
 
 Hal ini menyarankan gagasan berikut: kita tambahkan !!{formula}s lain
 ke~$\Gamma$ sedemikian rupa sehingga (a)~himpunan yang dihasilkan tetap
-konsisten, (b)~untuk setiap !!{sentence} atomik~$!A$ yang mungkin,
+konsisten, (b)~untuk setiap !!{sentence}~$!A$ yang mungkin,
 himpunan yang dihasilkan memuat $!A$ atau $\lnot !A$, dan (c)~setiap
 kali himpunan itu memuat $!A \land !B$, himpunan tersebut juga memuat
 $!A$ dan $!B$; jika memuat $!A \lor !B$, himpunan tersebut juga memuat
 sekurang-kurangnya salah satu di antara $!A$ dan $!B$; dan seterusnya.
-Kita terus melakukan hal ini (mungkin tanpa akhir). Sebut himpunan semua
+Kita terus melakukan hal ini (mungkin tanpa akhir). Sebut himpunan yang terdiri atas $\Gamma$ dan semua
 !!{formula}s yang ditambahkan dengan cara tersebut~$\Gamma^*$. Konstruksi
 di atas kemudian memberikan \iftag{FOL}{!!a{structure}~$\Struct{M}$}
 {!!a{valuation}~$\pAssign{v}$} yang, melalui induksi, dapat kita buktikan
@@ -122,7 +122,7 @@ $\Obj f^n_i(t_1, \dots, t_n)$ sebagai nilainya.
 Potongan teka-teki terakhir adalah cara menangani~$\eq$.
 !!{predicate}~$\eq$ memiliki interpretasi tetap:
 $\Sat{M}{\eq[t][t']}$ jika dan hanya jika $\Value{t}{M} =
-\Value{t'}{M}$. Jika kita mengatur agar !!{value} suku~$t$ adalah $t$
+\Value{t'}{M}$. Jika kita mengatur agar !!{value} suku tertutup~$t$ adalah $t$
 sendiri, !!{structure} ini tidak akan membuat \emph{satu pun} kalimat
 berbentuk $\eq[t][t']$ benar, kecuali jika $t$ dan $t'$ merupakan suku
 yang sama persis. Tentu saja hal ini bermasalah, sebab hampir setiap
@@ -130,9 +130,9 @@ teori yang menarik dalam bahasa dengan !!{function}s memiliki kalimat
 $\eq[t][t']$ sebagai teorema meskipun $t$ dan $t'$ bukan suku yang sama
 (misalnya, dalam teori aritmetika: $\eq[(\Obj 0+ \Obj 0)][\Obj 0]$).
 Untuk menyelesaikan masalah ini, kita ubah domain~$\Struct M$: alih-alih
-menggunakan suku sebagai objek dalam~$\Domain{M}$, kita menggunakan
+menggunakan suku tertutup sebagai objek dalam~$\Domain{M}$, kita menggunakan
 himpunan-himpunan suku, dan setiap himpunan memuat semua suku yang harus
-disamakan menurut kalimat-kalimat dalam~$\Gamma$. Jadi, misalnya, jika
+disamakan menurut kalimat-kalimat dalam~$\Gamma^*$. Jadi, misalnya, jika
 $\Gamma$ merupakan teori aritmetika, salah satu himpunan ini akan memuat
 $\Obj 0$, $(\Obj 0 + \Obj 0)$, $(\Obj 0 \times \Obj 0)$, dan seterusnya.
 Himpunan inilah yang kita tetapkan kepada $\Obj 0$, dan ternyata himpunan

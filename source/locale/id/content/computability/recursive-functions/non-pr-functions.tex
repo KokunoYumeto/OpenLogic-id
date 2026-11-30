@@ -49,8 +49,8 @@ primitif; jadi, cukup mengenumerasi notasi-notasi tersebut. Kita dapat
 menetapkan suatu bilangan asli $\#(F)$ bagi setiap notasi~$F$, secara rekursif,
 sebagai berikut:
 \begin{eqnarray*}
-\#(0) & = & \langle 0 \rangle \\
-\#(S) & = & \langle 1 \rangle \\
+\#(\Zero) & = & \langle 0 \rangle \\
+\#(\Succ) & = & \langle 1 \rangle \\
 \#(\Proj{n}{i}) & = & \langle 2, n, i \rangle \\
 \#(\fn{Comp}_{k,l}[H,G_0,\dots,G_{k-1}]) & = & \langle
 3,k,l,\#(H),\#(G_0),\dots,\#(G_{k-1}) \rangle \\
@@ -69,8 +69,8 @@ uner.
 (Sebenarnya, beberapa fungsi, seperti fungsi nol konstan, akan muncul lebih
 dari sekali dalam daftar. Ini bukan hanya akibat pengodean kita, tetapi juga
 akibat fakta bahwa fungsi nol konstan mempunyai lebih dari satu notasi. Kita
-akan melihat kemudian bahwa pengulangan ini tidak dapat dihindari secara
-dapat dihitung; misalnya, tidak ada fungsi yang dapat dihitung untuk memutuskan
+akan melihat kemudian bahwa tidak dapat diputuskan secara komputabel
+notasi mana yang merepresentasikan fungsi yang sama; misalnya, tidak ada fungsi yang dapat dihitung untuk memutuskan
 apakah suatu notasi tertentu merepresentasikan fungsi nol konstan.)
 
 Sekarang kita dapat mengambil fungsi $g(x,y)$ yang diberikan oleh~$f_x(y)$,

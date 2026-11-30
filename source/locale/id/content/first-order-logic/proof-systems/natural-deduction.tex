@@ -23,10 +23,10 @@ langsung memungkinkan kita menetapkan suatu kesimpulan dengan
 menunjukkan bahwa negasinya mengarah pada kontradiksi. Pembuktian
 bersyarat menetapkan klaim bersyarat ``jika \dots maka \dots'' dengan
 menunjukkan bahwa konsekuen mengikuti dari anteseden. Deduksi alami
-merupakan formalisasi dari beberapa inferensi alami ini. Setiap
-penghubung logis dan kuantor memiliki dua aturan, yaitu aturan
-introduksi dan aturan eliminasi, dan masing-masing bersesuaian dengan
-salah satu pola inferensi alami tersebut. Sebagai contoh,
+merupakan formalisasi dari beberapa inferensi alami ini. Banyak
+aturannya merupakan aturan introduksi atau eliminasi bagi penghubung
+logis\iftag{FOL}{ dan kuantor}{}, yang bersesuaian dengan pola-pola
+inferensi alami tersebut. Sebagai contoh,
 $\Intro{\lif}$ bersesuaian dengan pembuktian bersyarat, dan
 $\Elim{\lor}$ dengan pembuktian per kasus. Aturan yang sangat sederhana
 ialah $\Elim{\land}$, yang memungkinkan inferensi dari $!A \land !B$

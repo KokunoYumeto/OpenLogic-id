@@ -20,11 +20,11 @@ himpunan
 & \lforall[x][\lforall[y][\lforall[z][((x < y
       \land y < z) \lif x < z)]]] \quad \}
 \end{align*}
-Himpunan ini sepenuhnya menangkap !!{structure}s yang dimaksudkan: setiap
-urutan linear ketat merupakan model sistem aksioma ini, dan sebaliknya, jika
-$R$ merupakan urutan linear ketat pada suatu himpunan $X$, maka struktur
+Himpunan ini sepenuhnya menangkap !!{structure}s yang dimaksudkan: jika
+$R$ merupakan urutan linear ketat pada suatu himpunan takkosong $X$, maka struktur
 $\Struct M$ dengan $\Domain M = X$ dan $\Assign{<}{M} = R$ merupakan model
-teori ini.
+teori ini; dan sebaliknya, jika $\Struct M$ merupakan model teori ini,
+maka $\Assign{<}{M}$ merupakan urutan linear ketat pada~$\Domain M$.
 \end{ex}
 
 \begin{ex}
@@ -57,7 +57,7 @@ sistem aksioma ini tak hingga. Bentuk terakhir tersebut disebut
 \emph{skema induksi}. (Sebenarnya, skema induksi sedikit lebih rumit daripada
 yang kita paparkan di sini.)
 
-Aksioma terakhir merupakan \emph{definisi eksplisit} dari~$<$.
+Aksioma terakhir sebelum skema induksi merupakan \emph{definisi eksplisit} dari~$<$.
 \end{ex}
 
 \begin{ex}
@@ -79,7 +79,8 @@ murni:
 (\eq[u][x] \lor \eq[u][y]))]]]]\\
 & \lforall[x][\lexists[y][\lforall[z][(z \in y \liff \lexists[u][(z \in
         u \land u \in x)])]]]\\
-\intertext{ditambah semua kalimat berbentuk} &
+\intertext{ditambah penutupan universal semua formula berbentuk seperti di bawah,
+dengan $x$ tidak muncul dalam $!A(y)$} &
 \lexists[x][\lforall[y][(y \in x \liff !A(y))]]
 \end{align*}
 Aksioma pertama menyatakan bahwa terdapat suatu himpunan tanpa !!{element}s

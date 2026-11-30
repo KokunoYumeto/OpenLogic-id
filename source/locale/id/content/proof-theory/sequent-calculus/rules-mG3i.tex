@@ -1,6 +1,6 @@
 % Part: proof-theory
 % Chapter: sequent-calculus
-% Section: rules-G3c
+% Section: rules-mG3i
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -61,7 +61,7 @@ $!C, \Gamma \Sequent \Delta, !C$ & $\lfalse, \Gamma \Sequent \Delta$
 &
 \Axiom$ \Gamma \fCenter !A(a) $
 \RightLabel{\RightR{\lforall}}
-\UnaryInf$ \Gamma \fCenter \lforall[x][!A(x)]$
+\UnaryInf$ \Gamma \fCenter \Delta, \lforall[x][!A(x)]$
 \DisplayProof
 \\[4ex]
 \Axiom$ !A(a), \Gamma \fCenter \Delta $
@@ -78,10 +78,11 @@ $!C, \Gamma \Sequent \Delta, !C$ & $\lfalse, \Gamma \Sequent \Delta$
 intuisionistik. Dalam $\RightR{\forall}$ dan $\LeftR{\exists}$,
 !!{constant}~$a$ tidak boleh muncul dalam sekuen kesimpulan.
 $\Gamma$~dan $\Delta$ merupakan multihimpunan !!{formula}s. Dalam
-aksioma, !!{formula}~$!C$ harus atomik. \Log{mG1m} adalah
-\Log{mG1i} tanpa aksioma $\lfalse,
-\Gamma \Sequent \Delta$.}
-\ollabel{tab:G3c}
+aksioma, !!{formula}~$!C$ harus atomik. Kalkulus minimal \Log{mG3m} menggunakan fragmen \Log{mG3i}
+dengan multihimpunan sukseden tak kosong, memperlakukan $\lnot !A$
+sebagai $!A\lif\lfalse$, serta menghapus aturan negasi primitif
+dan aksioma kepalsuan $\lfalse,\Gamma\Sequent\Delta$.}
+\ollabel{tab:mG3i}
 \end{table}
 
 \end{document}

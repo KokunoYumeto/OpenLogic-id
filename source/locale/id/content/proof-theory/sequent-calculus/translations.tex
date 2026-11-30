@@ -39,11 +39,14 @@ Jika $\Log{G1c} \Proves S$, maka $\Log{G3c} \Proves S$.
   bahwa terdapat !!{proof}s bagi premis-premis aturan itu dalam~\Log{G3c},
   yakni sub-!!{proof}s langsungnya memiliki terjemahan dalam~\Log{G3c}. Jika
   aturan~$R$ juga merupakan aturan dalam \Log{G3c}, kita menerapkannya pada
-  !!{proof}s terjemahan bagi premis-premis tersebut. Untuk aturan-aturan yang
-  bukan merupakan aturan dalam~\Log{G3c}, kita telah menunjukkan bahwa
-  aturan-aturan itu setidaknya admisibel. Jadi, jika aturan~$R$ adalah
-  $\LeftR{\land}$ atau $\RightR{\lor}$, terapkan
-  \olref[adm]{prop:lor-G3-adm}. Jika aturan itu aturan pelemahan, terapkan
+  !!{proof}s terjemahan bagi premis-premis tersebut. Untuk aturan yang bukan
+  aturan dalam~\Log{G3c}, kita menggunakan pelemahan yang admisibel.
+  Jika aturan~$R$ ialah $\LeftR{\land}$ atau $\RightR{\lor}$,
+  tambahkan dahulu konjung atau disjung aktif yang belum ada dengan
+  \olref[adm]{prop:weak-G3c-adm}, lalu terapkan aturan \Log{G3c}.
+  Untuk $\LeftR{\lforall}$ atau $\RightR{\lexists}$, tambahkan
+  dahulu formula utama yang dipertahankan dengan pelemahan, lalu
+  terapkan aturan \Log{G3c}. Jika aturan itu aturan pelemahan, terapkan
   \olref[adm]{prop:weak-G3c-adm}. Jika aturan itu aturan kontraksi, terapkan
   \olref[inv]{prop:G3c-cont-adm}.
 \end{proof}
@@ -75,8 +78,9 @@ Jika $\Log{G3c} \Proves S$, maka $\Log{G1c} \Proves S$.
   Jika $\pi$ berakhir pada aturan~$R$, hipotesis induksi menghasilkan
   !!{proof}s dalam \Log{G1c} bagi premis-premisnya, dan kita dapat menerapkan
   aturan~$R$ yang sama pada !!{proof}s tersebut. Pengecualiannya ialah aturan
-  \LeftR{\land} dan \RightR{\lor}, yang berbeda antara \Log{G1c}
-  dan~\Log{G3c}. Versi \Log{G3c} dapat diturunkan dalam \Log{G1c} sebagai
+  \LeftR{\land}, \RightR{\lor}, \LeftR{\lforall}, dan
+  \RightR{\lexists}, yang berbeda antara \Log{G1c}
+  dan~\Log{G3c}. Dua aturan \Log{G3c} yang pertama dapat diturunkan dalam \Log{G1c} sebagai
   berikut:
   \[
   \Axiom$!A, !B, \Gamma \fCenter \Delta$
@@ -97,6 +101,11 @@ Jika $\Log{G3c} \Proves S$, maka $\Log{G1c} \Proves S$.
   \UnaryInf$\Gamma \fCenter \Delta, !A \lor !B$
     \DisplayProof
   \]
+Untuk \LeftR{\lforall} dan \RightR{\lexists}, terapkan aturan
+\Log{G1c} dengan formula utama yang dipertahankan sebagai bagian
+dari konteks. Hal ini menghasilkan dua salinan formula tersebut;
+satu penerapan aturan kontraksi yang bersesuaian memberikan
+kesimpulan yang diperlukan.
 \end{proof}
 
 \end{document}

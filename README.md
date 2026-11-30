@@ -1,26 +1,44 @@
 # Open Logic Project — Bahasa Indonesia
 
 Terjemahan bahasa Indonesia dari Open Logic Project, dengan satu pembaca
-mandiri yang mencakup **722 unit sumber beku dalam 1.255 halaman**. Bagian
+mandiri yang mencakup **722 unit sumber beku dalam 1.275 halaman**. Bagian
 utama berisi 642 unit dan bagian pelengkap berisi 80 unit; keduanya tersedia
 dalam **satu PDF**, sehingga tidak perlu mengunduh dua buku untuk membaca
 seluruh cakupan tersebut.
 
-[Baca atau unduh PDF lengkap 722 unit](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-20260814/08_OPENLOGIC_id_STANDALONE_READER_ALL_722_20260905.pdf)
+[Baca atau unduh PDF lengkap 722 unit](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-sync-20261130/08_OPENLOGIC_id_STANDALONE_READER_ALL_722_20261130.pdf)
 
-[Unduh LaTeX lengkap 722 unit](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-20260814/08a_OPENLOGIC_id_ALL_722_CUMULATIVE_SOURCE.tex)
-· [Unduh paket sumber lengkap dan perangkat reproduksi](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-20260814/08b_OPENLOGIC_id_ALL_722_EDITABLE_SOURCE_TREE_20261014.zip).
+[Unduh LaTeX lengkap 722 unit](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-sync-20261130/08a_OPENLOGIC_id_ALL_722_CUMULATIVE_SOURCE.tex)
+· [Unduh paket sumber lengkap dan perangkat reproduksi](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-sync-20261130/08b_OPENLOGIC_id_ALL_722_EDITABLE_SOURCE_TREE_20261130.zip).
 
-Paket sumber ditambahkan pada 14 Oktober 2026. Seluruh 722 unit, gaya,
-bibliografi, enam aset biner, perangkat pembangunan, pilihan font historis,
-dan resep penggabungan disertakan. Berkas LaTeX kumulatif memuat seluruh teks;
-pulihkan struktur modular dengan perangkat di dalam ZIP sebelum mengompilasi.
-Ini sumber untuk PDF historis di atas, bukan pembaca baru yang sudah memasukkan
-koreksi setelah rilis. Arsip komponen terdahulu tetap tersedia.
+Paket sumber memuat seluruh 722 unit, gaya, bibliografi, enam aset biner,
+perangkat pembangunan, pilihan font historis, dan resep penggabungan, termasuk
+resep baru `MERGE_STANDALONE_20261130.py`. Berkas LaTeX kumulatif memuat seluruh
+teks; pulihkan struktur modular dengan perangkat di dalam ZIP sebelum
+mengompilasi. Paket ini adalah sumber PDF di atas. Arsip komponen terdahulu
+tetap tersedia.
+
+## Pembaruan 30 November 2026
+
+Sejak terjemahan dibuat, teks Inggris berubah dengan dua cara. Open Logic Project
+merevisi 71 unit hingga [revisi 2e19d095](https://github.com/OpenLogicProject/OpenLogic/tree/2e19d0957dca5effe1e739efb13018573bbc41ce) tanggal 24 November 2026. Selain itu, 154 koreksi
+teks Inggris, yang berasal dari kesalahan yang ditemukan oleh terjemahan-terjemahan
+dalam koleksi ini, diusulkan ke Open Logic Project pada 29 November 2026 (permintaan
+tarik [451](https://github.com/OpenLogicProject/OpenLogic/pull/451) hingga [460](https://github.com/OpenLogicProject/OpenLogic/pull/460)). Pembaruan ini membawa semua perubahan itu ke dalam teks
+Indonesia dan tidak mengubah hal lain; koreksi Cauchy tanggal 2 Oktober 2026 kini
+juga termuat dalam PDF. Pemindahan perubahan: GPT-6.0 Astra (OpenAI), mode
+ChatGPT Pro. Integrasi, kompilasi, dan pemeriksaan: Claude Opus 5.5 (Anthropic),
+effort max. Catatan lengkap: [`evidence/sync-20261130/`](evidence/sync-20261130/README.md).
+
+PDF utama 1.133 halaman, pelengkap 142 halaman, pembaca mandiri 1.275 halaman;
+tanpa galat dan tanpa rujukan tak terdefinisi. Di pembaca mandiri, rujukan pelengkap
+ke bagian utama kini menjadi tautan ke halaman di dalam PDF yang sama. HTML dan
+EPUB di bawah belum dibangun ulang untuk pembaruan ini.
 
 ## HTML dan EPUB lengkap — 14 Oktober 2026
 
-Pembaca reflowable memuat **seluruh 722 berkas sumber dalam 774 kemunculan**,
+Pembaca reflowable ini memuat teks 14 Oktober 2026, belum pembaruan 30 November
+2026. Isinya **seluruh 722 berkas sumber dalam 774 kemunculan**,
 termasuk dua koreksi Cauchy yang sudah diterbitkan. Teks tidak diringkas.
 Rumus memakai MathML, diagram memakai SVG, dan 792 diagram derivasi dilengkapi
 bentuk terstruktur yang dapat ditelusuri. HTML dibagi menurut bagian dan bab.
@@ -55,13 +73,14 @@ Cauchy**, bukan barisan mentah. Formula, bukti, dan bagian lain tidak diubah.
 [Catatan penelaahan dalam bahasa Indonesia](evidence/source-corrections/20261002-cauchy-ordered-field/REVIEW_ID.txt)
 · [Rekaman pilihan bahasa dan sumber yang dikonsultasikan](evidence/source-corrections/20261002-cauchy-ordered-field/CHOICES_ID.json).
 
-**PDF historis dan sumber reproduksinya belum memuat koreksi ini; HTML/EPUB
-14 Oktober sudah memuatnya.** Pemeriksaan bahasa pada koreksi tersebut hanya
+**PDF historis (rilis id-olp-0722-20260814) belum memuat koreksi ini; HTML/EPUB
+14 Oktober dan PDF pembaruan 30 November 2026 sudah memuatnya.** Pemeriksaan bahasa pada koreksi tersebut hanya
 mencakup dua penggantian, bukan sertifikasi ulang seluruh terjemahan.
 
 ## Rilis, lisensi, dan asal sumber
 
-- [Seluruh berkas rilis GitHub](https://github.com/KokunoYumeto/OpenLogic-id/releases/tag/id-olp-0722-20260814).
+- [Berkas rilis pembaruan 30 November 2026](https://github.com/KokunoYumeto/OpenLogic-id/releases/tag/id-olp-0722-sync-20261130);
+  [rilis sebelumnya](https://github.com/KokunoYumeto/OpenLogic-id/releases/tag/id-olp-0722-20260814).
 - [Sumber terjemahan yang dapat disunting](source/locale/id/).
 - [Proyek sumber Open Logic](https://openlogicproject.org/).
 - Lisensi: [CC BY 4.0](LICENSE). Pertahankan pula pemberitahuan lisensi dan
@@ -76,12 +95,12 @@ pengesahan dari Open Logic Project.
 
 Sumber beku: Open Logic Project, revisi
 [`9620cc73f9c8e0ad003c514a5d3748f29611c4c0`](https://github.com/OpenLogicProject/OpenLogic/commit/9620cc73f9c8e0ad003c514a5d3748f29611c4c0).
-Tag rilis GitHub: `id-olp-0722-20260814`.
+Tag rilis GitHub: `id-olp-0722-sync-20261130` (sebelumnya `id-olp-0722-20260814`).
 
-Pembaca mandiri: `08_OPENLOGIC_id_STANDALONE_READER_ALL_722_20260905.pdf`,
-5.754.676 bita, SHA-256
-`1b763b8b15c9f28a1212d81ee3e3a3f60ee3212fe1ffa4620c947caf43c89930`.
-Salinan GitHub diperiksa ulang pada 2 Oktober 2026; identitas bita
+Pembaca mandiri: `08_OPENLOGIC_id_STANDALONE_READER_ALL_722_20261130.pdf`,
+6.378.889 bita, SHA-256
+`6523080ac98611ea52c97090f6e7c9b11d85f400552d28dddb87fd239ec2f0e6`.
+Salinan GitHub dibaca kembali tanpa autentikasi setelah rilis; identitas bita
 tidak berarti ada penelaahan kebahasaan baru atas seluruh buku.
 
 </details>
@@ -93,7 +112,10 @@ mencatat cakupan 722 unit, urutan teks dan geometri 1.255 halaman yang sesuai
 dengan kedua komponen, serta 3.359 tautan yang dipertahankan. Pemeriksaan
 visual pembaca gabungan menggunakan tujuh halaman sampel, termasuk batas
 antara bagian utama dan pelengkap; ini bukan klaim pemeriksaan visual baru
-atas setiap halaman.
+atas setiap halaman. Untuk pembaruan 30 November 2026, kuitansi penggabungan
+(`08_OPENLOGIC_id_STANDALONE_READER_ALL_722_20261130.merge.json` dalam rilis)
+mencatat 1.275 halaman serta 206 tautan internal pelengkap dan 25 rujukan ke
+bagian utama yang diikat ulang ke halaman tujuannya.
 
 Kuitansi penelaahan independen yang dipertahankan dalam bukti rilis awal
 mencakup hingga OLP-0321. Sebanyak 401 unit setelahnya tidak diklaim mempunyai
@@ -133,8 +155,8 @@ Pembaca mandiri di atas mempertahankan isi bagian utama dan pelengkap.
 Kedua komponen tetap tersedia untuk keperluan
 perbandingan dan asal-usul terbitan:
 
-- [PDF bagian utama, 642 unit](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-20260814/00_OPENLOGIC_id_COMPLETE_LINKED_READER_OLP-0722.pdf) · [LaTeX lengkap bagian utama](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-20260814/00a_OPENLOGIC_id_MAIN_642_CUMULATIVE_SOURCE.tex).
-- [PDF bagian pelengkap, 80 unit](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-20260814/04_OPENLOGIC_id_READER_SUPPLEMENT_80_20260904.pdf) · [LaTeX lengkap pelengkap](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-20260814/04a_OPENLOGIC_id_SUPPLEMENT_80_CUMULATIVE_SOURCE.tex).
+- [PDF bagian utama, 642 unit](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-sync-20261130/00_OPENLOGIC_id_COMPLETE_LINKED_READER_OLP-0722.pdf) · [LaTeX lengkap bagian utama](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-sync-20261130/00a_OPENLOGIC_id_MAIN_642_CUMULATIVE_SOURCE.tex).
+- [PDF bagian pelengkap, 80 unit](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-sync-20261130/04_OPENLOGIC_id_READER_SUPPLEMENT_80_20261130.pdf) · [LaTeX lengkap pelengkap](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-sync-20261130/04a_OPENLOGIC_id_SUPPLEMENT_80_CUMULATIVE_SOURCE.tex).
 
 Tidak ada berkas rilis lama yang dihapus atau diganti dalam pembaruan ini.
 
@@ -145,6 +167,9 @@ Sampul pelengkap hanya menyebut OpenAI Codex; model/upaya tidak tercatat.
 Koreksi sumber terbatas dan pembaruan akses pada 2 Oktober 2026 dikerjakan
 oleh **OpenAI Codex — GPT-6 Astra, Ultra effort**. Rekonstruksi dan pengemasan
 sumber pada 14 Oktober 2026 menggunakan model serta tingkat upaya yang sama.
+Pembaruan 30 November 2026: pemindahan perubahan teks Inggris oleh **GPT-6.0 Astra
+(OpenAI), mode ChatGPT Pro**; integrasi, kompilasi, dan pemeriksaan oleh
+**Claude Opus 5.5 (Anthropic), effort max**.
 Keterangan ini tidak
 menyatakan bahwa ada penyuntingan, persetujuan, atau penelaahan manusia.
 

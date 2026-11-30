@@ -1,6 +1,6 @@
 % Part: proof-theory
 % Chapter: sequent-calculus
-% Section: rules-G1c
+% Section: rules-G1i
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -108,10 +108,11 @@ $!A \Sequent !A$ & $\lfalse \Sequent \quad$
 $\RightR{\forall}$ dan $\LeftR{\exists}$, !!{constant}~$a$ tidak boleh
 muncul dalam sekuen kesimpulan. $\Gamma$ merupakan multihimpunan
 !!{formula}s, sedangkan $\Delta$ boleh kosong atau memuat satu
-!!a{formula}. Tidak ada aturan \RightR{\Contraction}. \Log{G1m} adalah
-\Log{G1i} tanpa~\RightR{\Weakening} dan tanpa aksioma $\lfalse,
-\Gamma \Sequent \Delta$.}
-\ollabel{tab:G1c}
+!!a{formula}. Tidak ada aturan \RightR{\Contraction}. Untuk \Log{G1m}, gunakan sukseden tak kosong dan baca $\lnot !A$
+sebagai $!A\lif\lfalse$, dengan menghapus kedua aturan negasi primitif.
+Aturan lainnya ialah aturan \Log{G1i} tanpa~\RightR{\Weakening}
+dan tanpa aksioma $\lfalse \Sequent \quad$.}
+\ollabel{tab:G1i}
 \end{table}
 
 \end{document}

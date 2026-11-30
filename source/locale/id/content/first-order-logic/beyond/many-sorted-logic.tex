@@ -21,7 +21,8 @@ daftar ``sorta''---``sorta'' suatu objek menunjukkan ``!!{domain}'' yang
 seharusnya ditempatinya. Kemudian kita mempunyai !!{variable}s dan kuantor
 untuk setiap sorta, serta (biasanya) !!{identity} untuk setiap sorta. Fungsi
 dan relasi juga ``diberi tipe'' berdasarkan sorta objek yang dapat menjadi
-argumennya. Selain itu, aturan-aturan logika orde pertama yang biasa tetap
+argumennya; setiap fungsi juga mempunyai sorta hasil yang ditentukan.
+Domain setiap sorta tak kosong. Selain itu, aturan-aturan logika orde pertama yang biasa tetap
 digunakan, dengan versi aturan kuantor yang diulangi untuk setiap sorta.
 
 Misalnya, untuk mengkaji hubungan internasional kita dapat memilih suatu
@@ -34,8 +35,8 @@ sorta kedua. Jika kita menggunakan variabel $a$, $b$, $c$ untuk merentang atas
 warga negara Prancis dan $x$, $y$, $z$ untuk merentang atas warga negara
 Jerman, maka
 \[
-\lforall[a][\lforall x][(\Atom{\Obj{MarriedTo}}{a,x} \lif
-(\Atom{\Obj{DrinksWine}}{a} \lor \lnot \Atom{\Obj{EatsWurst}}{x})]]
+\lforall[a][\lforall[x][(\Atom{\Obj{MarriedTo}}{a,x} \lif
+(\Atom{\Obj{DrinksWine}}{a} \lor \lnot \Atom{\Obj{EatsWurst}}{x}))]]
 \]
 menyatakan bahwa jika seorang Prancis menikah dengan seorang Jerman, maka
 orang Prancis itu minum anggur atau orang Jerman itu tidak makan sosis
@@ -57,7 +58,10 @@ Kita perlu menambahkan aksioma yang memastikan bahwa sorta-sorta itu terpisah
 ---misalnya, $\lforall[x][\lnot (\Atom{\Obj{German}}{x} \land
   \Atom{\Obj{French}}{x})]$---serta aksioma yang menjamin bahwa ``minum
 anggur'' hanya berlaku pada objek yang memenuhi predikat
-$\Atom{\Obj{French}}{x}$, dan seterusnya. Dengan konvensi dan aksioma ini,
+$\Atom{\Obj{French}}{x}$, dan seterusnya. Tambahkan aksioma keberadaan
+bagi setiap sorta, serta aksioma yang menempatkan konstanta dan nilai
+fungsi dalam sorta hasil yang ditentukan setiap kali argumennya berada
+dalam sorta yang ditentukan. Dengan konvensi dan aksioma ini,
 tidak sulit untuk menunjukkan bahwa !!{sentence}s banyak-sorta diterjemahkan
 menjadi !!{sentence}s orde pertama, dan !!{derivation}s banyak-sorta
 diterjemahkan menjadi !!{derivation}s orde pertama. Selain itu,

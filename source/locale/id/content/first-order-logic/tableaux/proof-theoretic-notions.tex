@@ -126,7 +126,13 @@ $\sFmla{\False}{!A}$. Jadi, pada cabang pertama, semua anggota
 \{\sFmla{\False}{!B}, \sFmla{\True}{!A},
 \sFmla{\True}{!C_1}, \dots, \sFmla{\True}{!C_n}\}
 \]
-tersedia. Karena terdapat !!{tableau} tertutup untuk asumsi-asumsi ini,
+tersedia.
+\iftag{FOL}{Sebelum menempelkan salah satu tableau, ganti secara seragam
+konstanta eigennya dengan konstanta baru yang tidak muncul dalam gabungan
+asumsi maupun formula potong. Asumsi-asumsi awal tidak memuat konstanta
+eigen tersebut, sehingga tetap; semua penerapan aturan dan penutupan
+cabang terpelihara.}{}
+Karena terdapat !!{tableau} tertutup untuk asumsi-asumsi ini,
 kita dapat menempelkannya pada cabang tersebut; setiap cabang yang
 melewati $\sFmla{\True}{!A}$ tertutup. Pada cabang lainnya, semua anggota
 \[

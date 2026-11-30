@@ -66,7 +66,7 @@ berikut adalah konstruksi yang benar, meskipun \Intro{\lif} pertama tidak
 melepaskan asumsi apa pun:
 \[
 \AxiomC{$\Discharge{!A}{y}$}
-\DischargeRule{\Intro{\lif}}{x}
+\RightLabel{\Intro{\lif}}
 \UnaryInfC{$!B \lif !A$}
 \DischargeRule{\Intro{\lif}}{y}
 \UnaryInfC{$!A \lif (!B \lif !A)$}
@@ -130,8 +130,8 @@ dalam asumsi terbuka selain $!A(c)$ yang dilepaskan, tidak muncul
 dalam~$!B$, dan tidak muncul dalam~$!A$. Ketentuan ini disebut
 \emph{syarat variabel eigen}.
 
-!!^{proof} dalam \Log{N1c} dan~\Log{N1i} adalah pohon berhingga formula
-yang dibentuk secara induktif dari aksioma dengan menggunakan
+!!^{proof} dalam \Log{N1c} dan~\Log{N1i} adalah pohon berhingga kemunculan !!{formula}
+yang dibentuk secara induktif dari asumsi dengan menggunakan
 aturan inferensi. Setiap daun merupakan asumsi, yang mungkin diberi label
 pelepasan, dan setiap !!{formula} lainnya mengikuti dari
 semua !!{formula} tepat di atasnya melalui salah satu aturan
@@ -193,7 +193,8 @@ kemunculan itu disebut \emph{terbuka} (pada inferensi tersebut).
   itu merupakan asumsi terbuka dari $\delta_1$, $\delta_2$,
   atau~$\delta_3$, kecuali kemunculan yang dilepaskan oleh aturan.
   Jika aturan diberi label~$x$ (atau $x\,y$), maka untuk
-  \Intro{\lif} dan~\Intro{\lnot}, kemunculan yang dilepaskan ialah
+  \Intro{\lif}, \Intro{\lnot}, dan (dalam \Log{N1c}) \FalseCl,
+  kemunculan yang dilepaskan ialah
   semua asumsi terbuka dalam~$\delta_1$ berlabel~$x$; untuk
   \Elim{\lexists}, semua asumsi terbuka berlabel~$x$
   dalam~$\delta_2$; dan untuk \Elim{\lor}, semua asumsi terbuka
@@ -228,7 +229,7 @@ didefinisikan secara induktif sebagai berikut.
   $\pheight{\delta}=
   \max(\pheight{\delta_1},\pheight{\delta_2},\pheight{\delta_3})+1$.
 \end{enumerate}
-Jika suatu sekuen~$S$ memiliki !!a{proof} dengan tinggi $\le n$, kita
+Jika suatu !!{formula}~$S$ memiliki !!a{proof} dengan tinggi $\le n$, kita
 menulis $\Proves[n] S$.
 \end{defn}
 

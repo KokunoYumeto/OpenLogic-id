@@ -20,7 +20,7 @@ dan bergantung pada inferensi !!{elimination} yang premis utamanya adalah
 kemunculan tersebut.
 
 Sebagai contoh, jika inferensi yang terlibat ialah \Elim{\lor} dan
-\Elim{\land}, $!A \ident !B \lor !C$, dan terdapat
+\Elim{\land}, $!A \ident !B \land !C$, dan terdapat
 sub-!!{proof}~$\delta_1$ yang berakhir dengan:
 \[
 \AxiomC{}
@@ -67,24 +67,27 @@ kita mengganti subbukti~$\delta_1$ dalam~$\delta$ dengan yang berikut:
 Potongan-potongan yang sebelumnya berakhir pada premis \Elim{\land} di
 bawah \Elim{\lor} kini berakhir pada premis salah satu inferensi
 \Elim{\land} di atas premis-premis minor \Elim{\lor}; dengan kata lain,
-panjang masing-masing berkurang~$1$.
+setiap segmen yang bersesuaian memendek~$1$. Segmen yang menjadi
+asumsi tunggal dapat berhenti menjadi potongan.
 
 Selain itu, setiap potongan yang seluruhnya terletak dalam $\delta_2$,
 $\delta_3$, atau $\delta_4$, maupun seluruhnya di luar~$\delta_1$ dalam
 $\delta$, tidak berubah: potongan tersebut masih melibatkan !!{formula}s
 yang sama dan melewati inferensi yang sama, sehingga khususnya mempunyai
 peringkat dan panjang yang sama dengan potongan bersesuaian dalam~$\delta$.
-Jadi, peringkat potongan !!{proof} baru tidak meningkat, dan panjang
-potongan !!{proof} baru lebih kecil daripada panjang potongan !!{proof} lama.
+Jadi, peringkat potongan tidak meningkat. Jika potongan yang dikonversi
+maksimal, peringkat potongan menurun, atau tetap sama sementara panjang
+potongan menurun.
 
 \begin{prob}
-Setelah suatu konversi permutasi, panjang sekurang-kurangnya satu potongan
-berkurang~$1$. Jika kita mempermutasikan \Elim{\land} melintasi
-\Elim{\lor}, sebenarnya terdapat dua segmen potongan yang panjangnya
-berkurang, sehingga dalam kasus ini panjang potongan !!{proof} berkurang
-sekurang-kurangnya~$2$. Dapatkah panjang potongan !!a{proof} berkurang lebih
-dari~$2$ melalui satu permutasi seperti itu? Dapatkah \emph{peringkat}
-potongannya berkurang?
+Setelah suatu konversi permutasi, sekurang-kurangnya satu segmen
+memendek~$1$ dan dapat berhenti menjadi potongan. Andaikan kita
+mempermutasikan \Elim{\land} melintasi \Elim{\lor} pada potongan
+maksimal dan peringkat potongannya tetap sama. Sekurang-kurangnya dua
+segmen maksimal memendek atau hilang, sehingga panjang potongan
+berkurang sekurang-kurangnya~$2$. Dapatkah panjangnya berkurang lebih
+dari~$2$ dalam keadaan ini? Dapatkah permutasi demikian justru
+menurunkan \emph{peringkat} potongan?
 \end{prob}
 
 Proses memindahkan !!a{elimination} ke atas aturan \Elim{\lor} atau
@@ -281,37 +284,6 @@ $\longrightarrow$\\[6ex]
 \AxiomC{$!D \lor !E$}
 \AxiomC{$\Discharge{!D}{x}$}
 \shortDeduce
-\DeduceC{$!B \lif !C$}
-\AxiomC{$\Discharge{!E}{y}$}
-\shortDeduce
-\DeduceC{$!B \lif !C$}
-\DischargeRule{\Elim{\lor}}{x\,y}
-\TrinaryInfC{$!B \lif !C$}
-\AxiomC{$!B$}
-\RightLabel{\Elim{\lif}}
-\BinaryInfC{$!C$}
-\DisplayProof
-$\longrightarrow$\\[6ex]
-\AxiomC{$!D \lor !E$}
-\AxiomC{$\Discharge{!D}{x}$}
-\shortDeduce
-\DeduceC{$!B \lif !C$}
-\AxiomC{$!B$}
-\RightLabel{\Elim{\lif}}
-\BinaryInfC{$!C$}
-\AxiomC{$\Discharge{!E}{y}$}
-\shortDeduce
-\DeduceC{$!B \lif !C$}
-\AxiomC{$!B$}
-\RightLabel{\Elim{\lif}}
-\BinaryInfC{$!C$}
-\DischargeRule{\Elim{\lor}}{x\,y}
-\TrinaryInfC{$!C$}
-\DisplayProof
-\\[10ex]
-\AxiomC{$!D \lor !E$}
-\AxiomC{$\Discharge{!D}{x}$}
-\shortDeduce
 \DeduceC{$\lforall[x][!B(x)]$}
 \AxiomC{$\Discharge{!E}{y}$}
 \shortDeduce
@@ -350,7 +322,7 @@ Berikan konversi permutasi bagi \Elim{\lor} yang diikuti \Elim{\lor} atau
 \begin{prob}
 Berikan konversi permutasi bagi \Elim{\lexists} yang diikuti
 \Elim{\lexists}. Jelaskan mengapa tidak ada syarat variabel eigen yang
-dilanggar pada kasus terakhir.
+dilanggar pada kasus ini.
 \end{prob}
 
 Kita perlu meyakinkan diri bahwa penerapan konversi permutasi tidak mungkin
@@ -374,7 +346,9 @@ melanggar suatu syarat variabel eigen. Pertimbangkan
 \BinaryInfC{$!C$}
 \DisplayProof
 \]
-Jika kita menggantinya dengan
+Sebelum pemindahan, ganti nama label asumsi yang dilepas agar berbeda
+dari semua label terbuka yang akan dipindahkan ke dalam cakupannya.
+Ganti bukti ini dengan
 \[
 \AxiomC{}
 \RightLabel{$\delta_2$}
@@ -382,24 +356,28 @@ Jika kita menggantinya dengan
 \AxiomC{$\Discharge{!D}{x}$}
 \RightLabel{$\delta_3$}
 \DeduceC{$\lexists[x][!B(x)]$}
-\AxiomC{$\Discharge{!B(c)}{z}$}
-\RightLabel{$\delta_5$}
+\AxiomC{$\Discharge{!B(c_1)}{z_1}$}
+\RightLabel{$\delta_5^{(1)}$}
 \DeduceC{$!C$}
-\DischargeRule{\Elim{\lexists}}{z}
+\DischargeRule{\Elim{\lexists}}{z_1}
 \BinaryInfC{$!C$}
 \AxiomC{$\Discharge{!E}{y}$}
 \RightLabel{$\delta_4$}
 \DeduceC{$\lexists[x][!B(x)]$}
-\AxiomC{$\Discharge{!B(c)}{z}$}
-\RightLabel{$\delta_5$}
+\AxiomC{$\Discharge{!B(c_2)}{z_2}$}
+\RightLabel{$\delta_5^{(2)}$}
 \DeduceC{$!C$}
-\DischargeRule{\Elim{\lexists}}{z}
+\DischargeRule{\Elim{\lexists}}{z_2}
 \BinaryInfC{$!C$}
 \DischargeRule{\Elim{\lor}}{x\,y}
 \TrinaryInfC{$!C$}
 \DisplayProof
 \]
-kita mungkin khawatir bahwa variabel eigen~$c$ muncul, misalnya, dalam~$!D$.
+Di sini $\delta_5^{(1)}$ dan $\delta_5^{(2)}$ adalah salinan yang
+masing-masing diberi nama baru secara mandiri: ganti $c$ dengan konstanta
+baru yang berbeda $c_1,c_2$, dan ganti nama semua label internal yang
+dilepas serta variabel eigen secara konsisten, sambil mempertahankan
+label asumsi terbuka. Kita mungkin khawatir bahwa variabel eigen~$c$ muncul, misalnya, dalam~$!D$.
 Bagaimanapun, asumsi $!D$ dilepaskan di atas \Elim{\lexists} semula, sehingga
 dalam !!{proof} semula asumsi itu tidak muncul dalam asumsi yang terbuka di
 atas premis utama inferensi \Elim{\lexists}; dengan demikian, syarat
@@ -411,16 +389,26 @@ variabel eigen dari tepat satu inferensi dan hanya muncul di atas premis
 minor \Elim{\lexists} dalam !!{proof}. Khususnya, $c$ tidak mungkin muncul
 dalam $\delta_3$ maupun~$\delta_4$.
 
-Contoh ini menunjukkan hal lain: perhatikan bahwa !!{proof} baru mempunyai
-dua salinan~$\delta_5$. Artinya, jika $\delta_5$ memuat suatu potongan
-maksimal, kita \emph{belum} mengurangi panjang potongan! Karena itu, kita
-harus memastikan bahwa konversi permutasi diterapkan hanya jika kita tahu
-tidak ada potongan maksimal dalam $\delta_5$. Kita akan menjaminnya dengan
-selalu memilih potongan maksimal yang \emph{paling atas}, yaitu potongan
-maksimal sedemikian sehingga sub-!!{proof} (dalam kasus ini,~$\delta_1$)
-tidak memuat potongan maksimal yang berakhir di atas inferensi terakhir
-dalam sub-!!{proof} tersebut. Hal ini meniadakan kemungkinan adanya
-potongan maksimal lain dalam~$\delta_5$ (atau bahkan dalam $\delta_2$,
-$\delta_3$, maupun~$\delta_4$).
+!!^a{proof} baru mempunyai dua salinan~$\delta_5$. Jika potongan
+maksimal bermula dalam sub-!!{proof} itu, meskipun berakhir di bawahnya,
+penggandaan dapat mencegah berkurangnya panjang potongan. Karena itu,
+kita memilih potongan menurut kemunculan pertamanya, bukan hanya titik
+akhirnya. Urutkan kemunculan formula dengan penelusuran postorder pohon
+bukti berikut: kunjungi setiap sub-!!{proof} langsung sebelum
+kesimpulannya; pada inferensi !!{elimination}, kunjungi semua
+sub-!!{proof} premis minor sebelum sub-!!{proof} premis mayor; gunakan
+urutan tetap bagi premis lainnya. Di antara potongan maksimal, pilih
+potongan yang kemunculan pertamanya paling awal dalam urutan ini.
+Setiap sub-!!{proof} samping yang disalin dalam permutasi dikunjungi
+sebelum kemunculan pertama yang dipilih. Jadi, sub-!!{proof} itu tidak
+memuat kemunculan pertama potongan maksimal, termasuk potongan yang
+berlanjut di luarnya. Segmen yang dipilih memendek atau hilang. Segmen
+baru sepanjang kesimpulan eliminasi yang dipindahkan memiliki peringkat
+lebih rendah (komponen atau instans matriks formula yang dieliminasi),
+atau, bagi \Elim{\lor} dan \Elim{\lexists}, bermula dalam
+sub-!!{proof} minor yang disalin sehingga tidak dapat berperingkat
+maksimal. Jadi, peringkat potongan menurun, atau tetap sama sementara
+panjang potongan menurun. Urutan pemilihan yang sama akan dipakai untuk
+konversi reduksi.
 
 \end{document}

@@ -1,4 +1,4 @@
-% Part: applied-modal-logics
+% Part: applied-modal-logic
 % Chapter: epistemic-logic
 % Section: public-announcement-logic-semantics
 
@@ -118,11 +118,17 @@ pengetahuan bersama. Mungkin mengejutkan bahwa jawabannya tidak. Bahkan,
 !!{formula}s yang diumumkan dengan benar mungkin tidak lagi benar setelah
 diumumkan. Sebagai contoh, pertimbangkan akibat pengumuman
 $p\land\lnot\Knows_b p$ pada~$w_1$ dalam
-\olref{fig:announcement-example}. Model $\mModel M\mid p$ dan
-$\mModel M\mid(p\land\lnot\Knows_b p)$ sebenarnya sama. Akan tetapi, seperti
-telah kita perhatikan, $\mSat{M\mid p}{\Knows_b p}[w'_1]$. Oleh karena itu,
-$\mSat{M\mid(p\land\lnot\Knows_b p)}{\lnot
-(p\land\lnot\Knows_b p)}[w'_1]$; jadi, ini merupakan !!a{formula} yang
+\olref{fig:announcement-example}. Karena $\mSat{M}{\Knows_b p}[w_3]$,
+$\mModel M\mid(p\land\lnot\Knows_b p)$ adalah $\mModel M\mid p$
+tanpa~$w'_3$. Dalam kedua model, $w'_1$ merupakan satu-satunya dunia yang
+terakses-$b$ dari~$w'_1$; maka, sebagaimana
+$\mSat{M\mid p}{\Knows_b p}[w'_1]$, juga berlaku
+$\mSat{M\mid(p\land\lnot\Knows_b p)}{\Knows_b p}[w'_1]$. Oleh karena itu,
+\[
+\mSat{M\mid(p\land\lnot\Knows_b p)}{\lnot
+(p\land\lnot\Knows_b p)}[w'_1];
+\]
+jadi, ini merupakan !!a{formula} yang
 menjadi salah setelah diumumkan.
 
 \end{document}

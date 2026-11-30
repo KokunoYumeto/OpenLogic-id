@@ -135,7 +135,7 @@ $\eq[(x' + \num n')][(x + \num n')']$. Rantai kesamaan berikut dapat
 diturunkan dalam $\Th{Q}$:
 \begin{eqnarray*}
 (x' + \num n') & \eq & (x' + \num n)' \quad \text{aksioma 5} \\
-& \eq & (x + \num n')' \quad \text{menurut hipotesis induksi}
+& \eq & (x + \num n')' \quad \text{menurut hipotesis induksi dan aksioma 5}
 \end{eqnarray*}
 \end{proof}
 
@@ -160,11 +160,11 @@ $\lforall[y][\eq/[(y' + x)][0]]$. Berikut gagasannya: andaikan
 $\eq[(y'+x)][0]$. Jika $x$ ialah~0, kita mempunyai
 $\eq[(y' + 0)][0]$. Namun, menurut aksioma~4 dari $\Th{Q}$, kita mempunyai
 $\eq[(y' + 0)][y']$, dan menurut aksioma~2 kita mempunyai $\eq/[y'][0]$,
-suatu kontradiksi. Jadi, $\lforall[y][\eq/[(y' +x)][0]]$. Jika $x$ bukan
+suatu kontradiksi. Jika $x$ bukan
 $0$, menurut aksioma~3 terdapat suatu~$z$ sedemikian sehingga
 $\eq[x][z']$. Namun, kemudian kita mempunyai $\eq[(y' + z')][0]$.
 Menurut aksioma~5, kita mempunyai $\eq[(y' + z)'][0]$, yang kembali
-bertentangan dengan aksioma~2.
+bertentangan dengan aksioma~2. Jadi, $\lforall[y][\eq/[(y' +x)][0]]$.
 
 Untuk butir~2, gunakan induksi pada $n$. Mari kita perhatikan kasus dasar
 ketika $n =0$. Dalam kasus itu, kita perlu menunjukkan
@@ -189,7 +189,7 @@ kerepresentasian, tidak sulit melihat bahwa setiap teori yang memperluas
 $\Th{Q}$ (atau yang memungkinkan $\Th{Q}$ ditafsirkan di dalamnya) dapat
 merepresentasikan fungsi-fungsi yang dapat dihitung; sebaliknya, dalam setiap
 sistem !!{derivation} yang pengertian buktinya dapat dihitung, setiap fungsi
-yang dapat direpresentasikan juga dapat dihitung. Jadi, sebagai contoh,
+yang dapat direpresentasikan dalam teori yang konsisten juga dapat dihitung. Jadi, sebagai contoh,
 himpunan fungsi yang dapat dihitung dapat dicirikan sebagai himpunan fungsi
 yang direpresentasikan dalam aritmetika Peano, atau bahkan teori himpunan
 Zermelo--Fraenkel. Seperti dicatat G\"odel, hal ini agak mengejutkan. Kita

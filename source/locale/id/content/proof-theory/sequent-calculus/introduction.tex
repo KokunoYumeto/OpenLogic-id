@@ -48,7 +48,7 @@ disebut \emph{sukseden}.
 Misalkan $!G$ adalah konjungsi !!{formula}s dalam~$\Gamma$ (dengan konjungsi
 kosong dianggap sebagai~$\ltrue$), dan $!D$ adalah disjungsi !!{formula}s
 dalam~$\Delta$ (dengan disjungsi kosong dianggap sebagai~$\lfalse$). Maka
-sekuen $\Gamma\Sequent\Delta$ benar (dalam suatu struktur~$\Struct{M}$) jika
+sekuen $\Gamma\Sequent\Delta$ benar (dalam suatu struktur~$\Struct{M}$ di bawah penugasan variabel yang tetap) jika
 dan hanya jika $!G\lif !D$ benar. Dalam logika klasik, hal ini sama dengan
 mengatakan bahwa suatu !!{formula} dalam~$\Gamma$ salah atau suatu
 !!{formula} dalam~$\Delta$ benar.
@@ -89,8 +89,14 @@ tambahan yang disebut ``kontraksi''
 (\LeftR{\Contraction}, \RightR{\Contraction}) dan ``pelemahan''
 (\LeftR{\Weakening}, \RightR{\Weakening}).
 
+Dalam kalkulus teori bukti, $\ltrue$ menyingkat $\lnot\lfalse$ dan
+$!A\liff!B$ menyingkat $(!A\lif!B)\land(!B\lif!A)$. Uraikan singkatan
+ini secara rekursif sebelum menerapkan aturan atau menghitung ukuran
+sintaktis maupun subformula.
+
 Sistem \Log{G1c} dan \Log{G3c} sama-sama sahih dan lengkap bagi logika
-klasik. Dengan kata lain, setiap sekuen yang !!{provable} dalam sistem ini
+orde pertama klasik tanpa identitas, dengan pembatasan pada sekuen dari
+kalimat-kalimat. Dengan kata lain, setiap sekuen demikian yang !!{provable} dalam sistem ini
 benar dalam setiap !!{structure}, dan setiap sekuen yang benar dalam setiap
 !!{structure} mempunyai !!a{proof}. Jadi, pertanyaan \emph{apakah} suatu
 sekuen mempunyai !!a{proof} juga dapat dijawab dengan metode logika lain
