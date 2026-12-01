@@ -33,31 +33,35 @@ effort max. Catatan lengkap: [`evidence/sync-20261130/`](evidence/sync-20261130/
 PDF utama 1.133 halaman, pelengkap 142 halaman, pembaca mandiri 1.275 halaman;
 tanpa galat dan tanpa rujukan tak terdefinisi. Di pembaca mandiri, rujukan pelengkap
 ke bagian utama kini menjadi tautan ke halaman di dalam PDF yang sama. HTML dan
-EPUB di bawah belum dibangun ulang untuk pembaruan ini.
+EPUB di bawah sudah dibangun ulang dengan teks ini (1 Desember 2026).
 
-## HTML dan EPUB lengkap — 14 Oktober 2026
+## HTML dan EPUB lengkap — teks 30 November 2026
 
-Pembaca reflowable ini memuat teks 14 Oktober 2026, belum pembaruan 30 November
-2026. Isinya **seluruh 722 berkas sumber dalam 774 kemunculan**,
+Pembaca reflowable ini memuat teks rilis kedua 30 November 2026 (rilis
+[id-olp-0722-reflowable-20261201](https://github.com/KokunoYumeto/OpenLogic-id/releases/tag/id-olp-0722-reflowable-20261201),
+[catatan](evidence/reflowable-20261201/README.md)). Isinya **seluruh 722 berkas sumber dalam 774 kemunculan**,
 termasuk dua koreksi Cauchy yang sudah diterbitkan. Teks tidak diringkas.
 Rumus memakai MathML, diagram memakai SVG, dan 792 diagram derivasi dilengkapi
 bentuk terstruktur yang dapat ditelusuri. HTML dibagi menurut bagian dan bab.
 
-1. [LaTeX lengkap untuk edisi HTML/EPUB](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-20260814/09a_OPENLOGIC_id_REFLOWABLE_722_SOURCE.tex).
-2. [Seluruh sumber, dependensi dan perangkat reproduksi](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-20260814/09b_OPENLOGIC_id_REFLOWABLE_SOURCE_20261014.zip).
+1. [Unduh LaTeX lengkap 722 unit](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-english-errata-20261130/08a_OPENLOGIC_id_ALL_722_CUMULATIVE_SOURCE.tex).
+2. [Seluruh sumber, dependensi dan perangkat reproduksi](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-reflowable-20261201/09b_OPENLOGIC_id_REFLOWABLE_SOURCE_20261130.zip).
 3. [Baca daring dalam bahasa Indonesia](https://kokunoyumeto.github.io/OpenLogic-translations/readers/id-722/index.xhtml).
-4. [Unduh EPUB lengkap 722 unit](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-20260814/09c_OPENLOGIC_id_REFLOWABLE_722_20261014.epub).
-5. [Unduh HTML lengkap untuk penggunaan luring](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-20260814/09d_OPENLOGIC_id_REFLOWABLE_HTML_20261014.zip).
+4. [Unduh EPUB lengkap 722 unit](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-reflowable-20261201/09c_OPENLOGIC_id_REFLOWABLE_722_20261130.epub).
+5. [Unduh HTML lengkap untuk penggunaan luring](https://github.com/KokunoYumeto/OpenLogic-id/releases/download/id-olp-0722-reflowable-20261201/09d_OPENLOGIC_id_REFLOWABLE_HTML_20261130.zip).
 
-Ekspor dan pengemasan: **OpenAI Codex — GPT-6 Astra, Ultra**. Ini bukan
+Versi 14 Oktober 2026 tetap ada di rilis [id-olp-0722-20260814](https://github.com/KokunoYumeto/OpenLogic-id/releases/tag/id-olp-0722-20260814).
+
+Ekspor dan pengemasan edisi Oktober: **OpenAI Codex — GPT-6 Astra, Ultra**;
+pembangunan ulang atas teks 30 November: **GPT-6 Astra Pro (OpenAI), mode ChatGPT
+Pro**; pemeriksaan dan rilis: **Claude Opus 5.5 (Anthropic), effort max**. Ini bukan
 terjemahan ulang atau audit kanon baru atas seluruh pilihan bahasa. Naskah
 utama mencatat terjemahan awal oleh OpenAI 5.6 Sol, Ultra mode; sampul pelengkap
 hanya mencatat OpenAI Codex, sehingga model dan tingkat upaya yang tidak
 tercatat tidak ditebak. Tidak ada klaim penelaahan manusia.
 
-Seluruh 771 berkas sumber, 42.611 objek MathML asli dan 9.135 tautan diperiksa;
-99 pengujian lulus. EPUBCheck 5.4.0 tidak melaporkan kesalahan atau peringatan.
-Reproduksi dari LaTeX asli menghasilkan EPUB dengan bita identik. Catatan
+EPUBCheck 5.3.0 tidak melaporkan kesalahan atau peringatan. Reproduksi dari paket
+sumber menghasilkan EPUB dengan bita identik. Catatan
 pilihan ekspor dan hasil pemeriksaan tersedia di direktori review dalam ZIP.
 Ucapan pembaca layar belum diuji secara langsung; dukungan MathML berbeda
 antarpembaca. Kelengkapan ekspor bukan sertifikasi kebahasaan seluruh korpus.
@@ -74,7 +78,7 @@ Cauchy**, bukan barisan mentah. Formula, bukti, dan bagian lain tidak diubah.
 · [Rekaman pilihan bahasa dan sumber yang dikonsultasikan](evidence/source-corrections/20261002-cauchy-ordered-field/CHOICES_ID.json).
 
 **PDF historis (rilis id-olp-0722-20260814) belum memuat koreksi ini; HTML/EPUB
-14 Oktober dan PDF pembaruan 30 November 2026 sudah memuatnya.** Pemeriksaan bahasa pada koreksi tersebut hanya
+serta PDF sejak itu sudah memuatnya.** Pemeriksaan bahasa pada koreksi tersebut hanya
 mencakup dua penggantian, bukan sertifikasi ulang seluruh terjemahan.
 
 ## Rilis, lisensi, dan asal sumber
