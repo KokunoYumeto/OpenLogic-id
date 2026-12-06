@@ -1,0 +1,246 @@
+{
+  "language": "id",
+  "bindings": [
+    {
+      "helper": "stageshier",
+      "english": "Stages-are-key",
+      "translation": "Tahap-tahap merupakan dasar",
+      "macro_body": "\\emph{Tahap-tahap merupakan dasar}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "386396556cfd101966aee88e31422f44fc529a18c70abee118886200b98d8877",
+        "line": 12,
+        "excerpt": "\\item[] \\stageshier. Setiap himpunan dibentuk pada suatu tahap.\n",
+        "origin": "source/locale/id/content/set-theory/z/story.tex",
+        "origin_sha256": "386396556cfd101966aee88e31422f44fc529a18c70abee118886200b98d8877"
+      },
+      "components": {
+        "stage_noun": "tahap",
+        "source_phrase_components": "stage(s); foundational role in the displayed account of set formation",
+        "native_label": "Tahap-tahap merupakan dasar"
+      },
+      "mapping": "The same \\stageshier control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesord",
+      "english": "Stages-are-ordered",
+      "translation": "Tahap-tahap terurut",
+      "macro_body": "\\emph{Tahap-tahap terurut}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "386396556cfd101966aee88e31422f44fc529a18c70abee118886200b98d8877",
+        "line": 13,
+        "excerpt": "\\item[] \\stagesord. Tahap-tahap terurut: beberapa tahap berada\n\\emph{sebelum} tahap lainnya.\\footnote{Sebenarnya, kita akan mengasumsikan\nsecara diam-diam bahwa tahap-tahap itu \\emph{terurut baik}. Makna anggapan ini\ndijelaskan dalam \\olref[ordinals][]{chap}. Ini merupakan asumsi yang\nsubstansial. Bahkan, dengan menggunakan teknik sangat cerdas yang berasal\ndari \\citet{Scott1974}, asumsi ini dapat \\emph{dihindari}, lalu\n\\emph{diturunkan}. (Hal ini juga akan menjelaskan mengapa kita patut\nmenganggap bahwa terdapat tahap awal.) Kita tidak dapat membahasnya di sini;\nuntuk uraian lebih lanjut, lihat \\citet{ButtonLT1}.}\n",
+        "origin": "source/locale/id/content/set-theory/z/story.tex",
+        "origin_sha256": "386396556cfd101966aee88e31422f44fc529a18c70abee118886200b98d8877"
+      },
+      "components": {
+        "stage_noun": "tahap",
+        "source_phrase_components": "stage(s); ordered, with the displayed before/after relation",
+        "native_label": "Tahap-tahap terurut"
+      },
+      "mapping": "The same \\stagesord control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesacc",
+      "english": "Stages-accumulate",
+      "translation": "Tahap-tahap terakumulasi",
+      "macro_body": "\\emph{Tahap-tahap terakumulasi}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "386396556cfd101966aee88e31422f44fc529a18c70abee118886200b98d8877",
+        "line": 22,
+        "excerpt": "\\item[] \\stagesacc. Untuk setiap tahap $S$, dan untuk sembarang himpunan yang\ndibentuk \\emph{sebelum} tahap~$S$: pada tahap~$S$ dibentuk suatu himpunan yang\nanggotanya tepat semua himpunan tersebut. Tidak ada hal lain yang dibentuk\npada tahap~$S$.\n",
+        "origin": "source/locale/id/content/set-theory/z/story.tex",
+        "origin_sha256": "386396556cfd101966aee88e31422f44fc529a18c70abee118886200b98d8877"
+      },
+      "components": {
+        "stage_noun": "tahap",
+        "source_phrase_components": "stage(s); accumulation of the displayed collections of earlier sets",
+        "native_label": "Tahap-tahap terakumulasi"
+      },
+      "mapping": "The same \\stagesacc control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagessucc",
+      "english": "Stages-keep-going",
+      "translation": "Tahap-tahap terus berlanjut",
+      "macro_body": "\\emph{Tahap-tahap terus berlanjut}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/pairs.tex",
+        "sha256": "4d54b0bb3e0297a3f320657837e696aec7db5ced32bbfb425926cf72edebbd8b",
+        "line": 28,
+        "excerpt": "\\item[] \\stagessucc. Tidak ada tahap terakhir.\n",
+        "origin": "source/locale/id/content/set-theory/z/pairs.tex",
+        "origin_sha256": "4d54b0bb3e0297a3f320657837e696aec7db5ced32bbfb425926cf72edebbd8b"
+      },
+      "components": {
+        "stage_noun": "tahap",
+        "source_phrase_components": "stage(s); continuation, expressed by the source as absence of a last stage",
+        "native_label": "Tahap-tahap terus berlanjut"
+      },
+      "mapping": "The same \\stagessucc control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesinf",
+      "english": "Stages-hit-infinity",
+      "translation": "Tahap-tahap mencapai ketakhinggaan",
+      "macro_body": "\\emph{Tahap-tahap mencapai ketakhinggaan}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/infinity-again.tex",
+        "sha256": "2f4dc21f76ab2c01264fc3b70016571c1da1673bd9cce5e3e2d785e1cf9eed7d",
+        "line": 114,
+        "excerpt": "\\item[] \\stagesinf. Terdapat suatu tahap tak hingga. Artinya, terdapat\n\ttahap yang (a) bukan tahap pertama, (b) mempunyai beberapa tahap yang\n\tmendahuluinya, tetapi (c) tidak mempunyai pendahulu langsung.\n",
+        "origin": "source/locale/id/content/set-theory/z/infinity-again.tex",
+        "origin_sha256": "2f4dc21f76ab2c01264fc3b70016571c1da1673bd9cce5e3e2d785e1cf9eed7d"
+      },
+      "components": {
+        "stage_noun": "tahap",
+        "source_phrase_components": "stage(s); reaching infinity, with the displayed definition of an infinite stage",
+        "native_label": "Tahap-tahap mencapai ketakhinggaan"
+      },
+      "mapping": "The same \\stagesinf control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "limofsize",
+      "english": "Limitation-of-size",
+      "translation": "Pembatasan Ukuran",
+      "macro_body": "\\emph{Pembatasan Ukuran}",
+      "status": "exact_native_section_title",
+      "source": {
+        "path": "content/set-theory/replacement/limofsize.tex",
+        "sha256": "df5b9540c99ff9d36798c11e7e2975e3c5bcf1397bd481b2f521f3ada5736559",
+        "line": 6,
+        "excerpt": "\\olsection{Pembatasan Ukuran}",
+        "origin": "source/locale/id/content/set-theory/replacement/limofsize.tex",
+        "origin_sha256": "df5b9540c99ff9d36798c11e7e2975e3c5bcf1397bd481b2f521f3ada5736559"
+      },
+      "definition": {
+        "path": "content/set-theory/replacement/limofsize.tex",
+        "sha256": "df5b9540c99ff9d36798c11e7e2975e3c5bcf1397bd481b2f521f3ada5736559",
+        "line": 6,
+        "excerpt": "\\olsection{Pembatasan Ukuran}",
+        "origin": "source/locale/id/content/set-theory/replacement/limofsize.tex",
+        "origin_sha256": "df5b9540c99ff9d36798c11e7e2975e3c5bcf1397bd481b2f521f3ada5736559"
+      },
+      "components": {
+        "stage_noun": "tahap",
+        "source_phrase_components": "size; limitation; exact native section heading",
+        "native_label": "Pembatasan Ukuran"
+      },
+      "mapping": "The same \\limofsize control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesinex",
+      "english": "Stages-are-inexhaustible",
+      "translation": "Tahap-tahap tidak dapat dihabiskan",
+      "macro_body": "\\emph{Tahap-tahap tidak dapat dihabiskan}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/replacement/absinf.tex",
+        "sha256": "8de489afb6bdf3abd55224152e77c1d2ca50ce4b19f79969bc76153fc9d016f0",
+        "line": 23,
+        "excerpt": "\\item[] \\stagesinex. Banyaknya tahap bersifat tak hingga secara mutlak;\n\thierarki itu setinggi mungkin.\n",
+        "origin": "source/locale/id/content/set-theory/replacement/absinf.tex",
+        "origin_sha256": "8de489afb6bdf3abd55224152e77c1d2ca50ce4b19f79969bc76153fc9d016f0"
+      },
+      "components": {
+        "stage_noun": "tahap",
+        "source_phrase_components": "stage(s); inexhaustibility, retaining the source statement about absolute infinity",
+        "native_label": "Tahap-tahap tidak dapat dihabiskan"
+      },
+      "mapping": "The same \\stagesinex control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagescofin",
+      "english": "Stages-are-super-cofinal",
+      "translation": "Tahap-tahap melampaui setiap keluarga tahap berindeks himpunan",
+      "macro_body": "\\emph{Tahap-tahap melampaui setiap keluarga tahap berindeks himpunan}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/replacement/absinf.tex",
+        "sha256": "8de489afb6bdf3abd55224152e77c1d2ca50ce4b19f79969bc76153fc9d016f0",
+        "line": 79,
+        "excerpt": "\\item[] \\stagescofin. Jika $A$ merupakan himpunan dan $\\tau(x)$ merupakan\n\ttahap bagi setiap $x \\in A$, maka terdapat suatu tahap yang berada sesudah\n\tsetiap $\\tau(x)$ untuk $x \\in A$.\n",
+        "origin": "source/locale/id/content/set-theory/replacement/absinf.tex",
+        "origin_sha256": "8de489afb6bdf3abd55224152e77c1d2ca50ce4b19f79969bc76153fc9d016f0"
+      },
+      "components": {
+        "stage_noun": "tahap",
+        "source_phrase_components": "stage(s); beyond every family of stages indexed by a set, retaining the exact displayed A/tau(x) statement",
+        "native_label": "Tahap-tahap melampaui setiap keluarga tahap berindeks himpunan"
+      },
+      "mapping": "The same \\stagescofin control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "indcase*",
+      "english": "is atomic",
+      "translation": "$#3$ atomik: ",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "319b40e6298b3c4fb882952b630d58ec0dcc229c0ec9c602359302aad33fde35",
+        "line": 243,
+        "excerpt": "\\RenewDocumentCommand \\indcase { s t{!} m m +m }{%\n  \\DeclareDocumentMacro \\indfrm {#3}%\n  \\DeclareDocumentMacro \\indfrmp {#3}%\n  \\DeclareDocumentMacro \\indcomplex {#4}%\n  \\IfBooleanTF{#1}\n     {$#3$ atomik: }{$#3 \\ident #4$: }\n  \\IfBooleanTF{#2}\n     {latihan.}\n     {#5}}",
+        "origin": "source/locale/id/open-logic-config.sty",
+        "origin_sha256": "671cb87683292cc1baa4c9bbfd91f248757abb04986ab18f7ce6c2341c3f1e70"
+      },
+      "components": "Exact supplied native branch body; #3 remains the formula argument."
+    },
+    {
+      "helper": "indcase!",
+      "english": "exercise.",
+      "translation": "latihan.",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "319b40e6298b3c4fb882952b630d58ec0dcc229c0ec9c602359302aad33fde35",
+        "line": 243,
+        "excerpt": "\\RenewDocumentCommand \\indcase { s t{!} m m +m }{%\n  \\DeclareDocumentMacro \\indfrm {#3}%\n  \\DeclareDocumentMacro \\indfrmp {#3}%\n  \\DeclareDocumentMacro \\indcomplex {#4}%\n  \\IfBooleanTF{#1}\n     {$#3$ atomik: }{$#3 \\ident #4$: }\n  \\IfBooleanTF{#2}\n     {latihan.}\n     {#5}}",
+        "origin": "source/locale/id/open-logic-config.sty",
+        "origin_sha256": "671cb87683292cc1baa4c9bbfd91f248757abb04986ab18f7ce6c2341c3f1e70"
+      },
+      "components": "Exact supplied native exercise branch, including punctuation."
+    },
+    {
+      "helper": "equation",
+      "english": "equation",
+      "translation": "Pers.",
+      "forms": {
+        "singular": "Pers.",
+        "plural": "Pers.",
+        "capital_singular": "Pers.",
+        "capital_plural": "Pers."
+      },
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-reference-ui.sty",
+        "sha256": "ff9556e13f3427f28cacb4039cc638c9975c9c217aa73dd5474149f411756da8",
+        "line": 1,
+        "excerpt": "",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "components": "Exact existing native singular/plural declarations, both reference interfaces.",
+      "mapping": "Only cleveref equation name strings change. Existing equation labels, equation counter values and reference targets retain their exact bytes."
+    }
+  ],
+  "indcase_signature": " s t{!} m m +m ",
+  "content_files": 722,
+  "content_hash_mapping_identity": true,
+  "content_manifest_sha256": "771810627accbff9b7db0c4b86b2cbea39bdfc3c1bbce5e3f9c9ab9570118c53",
+  "scope": "Configuration-only bindings. Native labels are preserved where supplied. Newly authored labels are identified individually and map to the exact same displayed source principle and macro. No assertion about a different theorem or about unexecuted native rendering is made.",
+  "validation": "Pending native fixture execution; this report records construction and exact source evidence."
+}

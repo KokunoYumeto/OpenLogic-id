@@ -1,0 +1,18 @@
+{
+  "edition": "id",
+  "count_method": "Number of current content files containing the exact written rendering, after TeX line comments are removed. Token rows separately count exact token syntax, including its article/capital modifiers. No case folding, Unicode normalization or synonym expansion is performed.",
+  "registers": [
+    {
+      "path": "source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv",
+      "sha256": "a40d285dc6a3946a981d3eb43d45dd3c54380a05934d1c26582d5910dadfb42c",
+      "bytes": 85865,
+      "provenance": "supplied",
+      "records": 148,
+      "term_records": 148,
+      "new_rows": 147,
+      "identifier_joins": 0,
+      "non_term_records": [],
+      "records_without_pair": []
+    }
+  ]
+}

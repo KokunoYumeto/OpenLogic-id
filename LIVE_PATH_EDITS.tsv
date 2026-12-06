@@ -1,0 +1,7 @@
+file	line	kind	before	after	reason
+edition/README.before-instruction-migration.md	0	directory-link	source/locale/id/	./	Editable locale is the repository root; 1 links
+validate_release.ps1	10	path	source\locale\id\open-logic-complete-id.tex	edition\previous-drivers\open-logic-complete-id.tex	Exact origin map or verified uniform directory move
+validate_release.ps1	11	path	source\locale\id\open-logic-config.sty	open-logic-config.sty	Exact origin map or verified uniform directory move
+validate_release.ps1	12	path	source\locale\id\open-logic-locale.sty	open-logic-locale.sty	Exact origin map or verified uniform directory move
+validate_release.ps1	49	path	source\locale\id\content	content	Exact origin map or verified uniform directory move
+edition/README.original.md	0	readme-original-archive	README.md	edition/README.original.md	Exact original SHA256 ce1fe5b7add91b7c7223ed253f9decc02ce32816e0a0e58a56f4927e0f7371a9

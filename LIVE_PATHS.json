@@ -1,0 +1,32 @@
+{
+  "schema": "olp-live-paths/1",
+  "language": "id",
+  "inventory_rows": 1,
+  "audit_rows": 5,
+  "dispositions": {
+    "archived-modified-documentation": 1,
+    "live-script": 1,
+    "archived-original-documentation": 1,
+    "live-documentation": 2
+  },
+  "changed_live_files": [
+    "README.en.md",
+    "README.md",
+    "validate_release.ps1"
+  ],
+  "archived_drivers": [],
+  "historical_evidence_changed": [],
+  "unresolved_live_content_references": [],
+  "release_urls_policy": "All HTTP(S) URL bytes retained; local active paths are mapped independently",
+  "execution_scope": "Path/hash/source preservation checks only; these records do not claim execution of every legacy packaging tool",
+  "archived_documentation": [
+    {
+      "old_path": "README.md",
+      "path": "edition/README.original.md",
+      "sha256": "ce1fe5b7add91b7c7223ed253f9decc02ce32816e0a0e58a56f4927e0f7371a9",
+      "bytes": 12383,
+      "exact_original_move": true
+    }
+  ],
+  "readme_migration": "README_MIGRATION.json"
+}

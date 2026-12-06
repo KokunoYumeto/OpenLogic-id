@@ -1,0 +1,14 @@
+% Native helper names; new adapter code MIT. Existing native words retain their source licence.
+\providecommand*\OLPNativeHelperNames{}
+\renewcommand*\OLPNativeHelperNames{%
+\renewcommand*\stageshier{\emph{Tahap-tahap merupakan dasar}}%
+\renewcommand*\stagesord{\emph{Tahap-tahap terurut}}%
+\renewcommand*\stagesacc{\emph{Tahap-tahap terakumulasi}}%
+\renewcommand*\stagessucc{\emph{Tahap-tahap terus berlanjut}}%
+\renewcommand*\stagesinf{\emph{Tahap-tahap mencapai ketakhinggaan}}%
+\renewcommand*\limofsize{\emph{Pembatasan Ukuran}}%
+\renewcommand*\stagesinex{\emph{Tahap-tahap tidak dapat dihabiskan}}%
+\renewcommand*\stagescofin{\emph{Tahap-tahap melampaui setiap keluarga tahap berindeks himpunan}}%
+}
+\AddToHook{begindocument/end}[olp-native-helper-names]{\OLPNativeHelperNames}
+\expandafter\addto\csname extrasindonesian\endcsname{\OLPNativeHelperNames}

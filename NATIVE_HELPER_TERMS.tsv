@@ -1,0 +1,12 @@
+english	translation	forms	token	set_in	uses	decision
+Stages-are-key	Tahap-tahap merupakan dasar	"{""macro_body"": ""\\emph{Tahap-tahap merupakan dasar}""}"	\stageshier	open-logic-native-helpers.sty	6	NATIVE_HELPERS.json:stageshier; new_editorial_rendering
+Stages-are-ordered	Tahap-tahap terurut	"{""macro_body"": ""\\emph{Tahap-tahap terurut}""}"	\stagesord	open-logic-native-helpers.sty	3	NATIVE_HELPERS.json:stagesord; new_editorial_rendering
+Stages-accumulate	Tahap-tahap terakumulasi	"{""macro_body"": ""\\emph{Tahap-tahap terakumulasi}""}"	\stagesacc	open-logic-native-helpers.sty	7	NATIVE_HELPERS.json:stagesacc; new_editorial_rendering
+Stages-keep-going	Tahap-tahap terus berlanjut	"{""macro_body"": ""\\emph{Tahap-tahap terus berlanjut}""}"	\stagessucc	open-logic-native-helpers.sty	5	NATIVE_HELPERS.json:stagessucc; new_editorial_rendering
+Stages-hit-infinity	Tahap-tahap mencapai ketakhinggaan	"{""macro_body"": ""\\emph{Tahap-tahap mencapai ketakhinggaan}""}"	\stagesinf	open-logic-native-helpers.sty	5	NATIVE_HELPERS.json:stagesinf; new_editorial_rendering
+Limitation-of-size	Pembatasan Ukuran	"{""macro_body"": ""\\emph{Pembatasan Ukuran}""}"	\limofsize	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:limofsize; exact_native_section_title
+Stages-are-inexhaustible	Tahap-tahap tidak dapat dihabiskan	"{""macro_body"": ""\\emph{Tahap-tahap tidak dapat dihabiskan}""}"	\stagesinex	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:stagesinex; new_editorial_rendering
+Stages-are-super-cofinal	Tahap-tahap melampaui setiap keluarga tahap berindeks himpunan	"{""macro_body"": ""\\emph{Tahap-tahap melampaui setiap keluarga tahap berindeks himpunan}""}"	\stagescofin	open-logic-native-helpers.sty	1	NATIVE_HELPERS.json:stagescofin; new_editorial_rendering
+is atomic	$#3$ atomik: 	"{""macro_body"": ""$#3$ atomik: ""}"	\indcase*	open-logic-config.sty	2	NATIVE_HELPERS.json:indcase*; preserved_active_definition
+exercise.	latihan.	"{""macro_body"": ""latihan.""}"	\indcase!	open-logic-config.sty	3	NATIVE_HELPERS.json:indcase!; preserved_active_definition
+equation	Pers.	"{""singular"": ""Pers."", ""plural"": ""Pers."", ""capital_singular"": ""Pers."", ""capital_plural"": ""Pers.""}"	\equation	open-logic-reference-ui.sty	7	NATIVE_HELPERS.json:equation; preserved_active_definition

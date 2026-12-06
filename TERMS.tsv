@@ -1,0 +1,229 @@
+english	translation	forms	token	set_in	uses	decision
+height	tinggi	"{""singular"": ""tinggi"", ""plural"": ""tinggi"", ""capital singular"": ""Tinggi"", ""capital plural"": ""Tinggi""}"	height	open-logic-config.sty:99	11	
+hp	hp	"{""singular"": ""hp"", ""plural"": ""hp"", ""capital singular"": ""HP"", ""capital plural"": ""HP""}"	hp	open-logic-config.sty:103	2	
+depth	kedalaman	"{""singular"": ""kedalaman"", ""plural"": ""kedalaman"", ""capital singular"": ""Kedalaman"", ""capital plural"": ""Kedalaman""}"	depth	open-logic-config.sty:100	1	
+language	bahasa	"{""singular"": ""bahasa"", ""plural"": ""bahasa"", ""capital singular"": ""Bahasa"", ""capital plural"": ""Bahasa"", ""article"": """", ""capital article"": """"}"	language	open-logic-config.sty:193	16	
+formula	formula	"{""singular"": ""formula"", ""plural"": ""formula"", ""article"": """", ""capital article"": """"}"	formula	open-logic-config.sty:41	245	
+subformula	subformula	"{""singular"": ""subformula"", ""plural"": ""subformula"", ""capital singular"": ""Subformula"", ""capital plural"": ""Subformula"", ""article"": """", ""capital article"": """"}"	subformula	open-logic-config.sty:233	6	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:116
+sentence	kalimat	"{""singular"": ""kalimat"", ""plural"": ""kalimat"", ""capital singular"": ""Kalimat"", ""capital plural"": ""Kalimat"", ""article"": """", ""capital article"": """"}"	sentence	open-logic-config.sty:79	119	
+variable	variabel	"{""singular"": ""variabel"", ""plural"": ""variabel"", ""capital singular"": ""Variabel"", ""capital plural"": ""Variabel"", ""article"": """", ""capital article"": """"}"	variable	open-logic-config.sty:88	42	
+propositional variable	variabel proposisi	"{""singular"": ""variabel proposisi"", ""plural"": ""variabel proposisi"", ""capital singular"": ""Variabel proposisi"", ""capital plural"": ""Variabel proposisi"", ""article"": """", ""capital article"": """"}"	propositional variable	open-logic-config.sty:50	36	
+constant symbol	simbol konstanta	"{""singular"": ""simbol konstanta"", ""plural"": ""simbol konstanta"", ""capital singular"": ""Simbol konstanta"", ""capital plural"": ""Simbol konstanta"", ""article"": """", ""capital article"": """"}"	constant	open-logic-config.sty:89	76	
+predicate symbol	simbol predikat	"{""singular"": ""simbol predikat"", ""plural"": ""simbol predikat"", ""capital singular"": ""Simbol predikat"", ""capital plural"": ""Simbol predikat"", ""article"": """", ""capital article"": """"}"	predicate	open-logic-config.sty:194	50	
+function symbol	simbol fungsi	"{""singular"": ""simbol fungsi"", ""plural"": ""simbol fungsi"", ""capital singular"": ""Simbol fungsi"", ""capital plural"": ""Simbol fungsi"", ""article"": """", ""capital article"": """"}"	function	open-logic-config.sty:195	46	
+logical operator	operator logis	"{""singular"": ""operator logis"", ""plural"": ""operator logis"", ""capital singular"": ""Operator logis"", ""capital plural"": ""Operator logis"", ""article"": """", ""capital article"": """"}"	operator	open-logic-config.sty:51	5	
+main operator	operator utama	"{""singular"": ""operator utama"", ""plural"": ""operator utama"", ""capital singular"": ""Operator utama"", ""capital plural"": ""Operator utama"", ""article"": """", ""capital article"": """"}"	main operator	open-logic-config.sty:90	11	
+free for	bebas disubstitusikan bagi	"{""singular"": ""bebas disubstitusikan bagi"", ""plural"": ""bebas disubstitusikan bagi"", ""capital singular"": ""Bebas disubstitusikan bagi"", ""capital plural"": ""Bebas disubstitusikan bagi"", ""article"": """", ""capital article"": """"}"	free for	open-logic-config.sty:234	5	
+identity predicate	predikat identitas	"{""singular"": ""predikat identitas"", ""plural"": ""predikat identitas"", ""capital singular"": ""Predikat identitas"", ""capital plural"": ""Predikat identitas"", ""article"": """", ""capital article"": """"}"	identity	open-logic-config.sty:91	13	
+conditional	implikasi	"{""singular"": ""implikasi"", ""plural"": ""implikasi"", ""capital singular"": ""Implikasi"", ""capital plural"": ""Implikasi"", ""article"": """", ""capital article"": """"}"	conditional	open-logic-config.sty:52	8	
+biconditional	biimplikasi	"{""singular"": ""biimplikasi"", ""plural"": ""biimplikasi"", ""capital singular"": ""Biimplikasi"", ""capital plural"": ""Biimplikasi"", ""article"": """", ""capital article"": """"}"	biconditional	open-logic-config.sty:53	10	
+falsity	kepalsuan	"{""singular"": ""kepalsuan"", ""plural"": ""kepalsuan"", ""capital singular"": ""Kepalsuan"", ""capital plural"": ""Kepalsuan"", ""article"": """", ""capital article"": """"}"	falsity	open-logic-config.sty:54	8	
+truth	kebenaran	"{""singular"": ""kebenaran"", ""plural"": ""kebenaran"", ""capital singular"": ""Kebenaran"", ""capital plural"": ""Kebenaran"", ""article"": """", ""capital article"": """"}"	truth	open-logic-config.sty:55	7	
+structure	struktur	"{""singular"": ""struktur"", ""plural"": ""struktur"", ""capital singular"": ""Struktur"", ""capital plural"": ""Struktur"", ""article"": """", ""capital article"": """"}"	structure	open-logic-config.sty:56	91	
+valuation	valuasi	"{""singular"": ""valuasi"", ""plural"": ""valuasi"", ""capital singular"": ""Valuasi"", ""capital plural"": ""Valuasi"", ""article"": """", ""capital article"": """"}"	valuation	open-logic-config.sty:57	29	
+domain	domain	"{""singular"": ""domain"", ""plural"": ""domain"", ""capital singular"": ""Domain"", ""capital plural"": ""Domain"", ""article"": """", ""capital article"": """"}"	domain	open-logic-config.sty:196	32	
+value	nilai	"{""singular"": ""nilai"", ""plural"": ""nilai"", ""capital singular"": ""Nilai"", ""capital plural"": ""Nilai"", ""article"": """", ""capital article"": """"}"	value	open-logic-config.sty:197	4	
+relational model	model relasional	"{""singular"": ""model relasional"", ""plural"": ""model relasional"", ""capital singular"": ""Model relasional"", ""capital plural"": ""Model relasional"", ""article"": """", ""capital article"": ""Suatu""}"	relational model	open-logic-config.sty:104	4	
+derivation	derivasi	"{""singular"": ""derivasi"", ""plural"": ""derivasi"", ""article"": """", ""capital article"": ""Suatu""}"	derivation	open-logic-config.sty:42	121	
+derive	menurunkan	"{""singular"": ""menurunkan"", ""plural"": ""menurunkan"", ""capital singular"": ""Menurunkan"", ""capital plural"": ""Menurunkan""}"	derive	open-logic-config.sty:80	34	
+derivable	dapat diturunkan	"{""singular"": ""dapat diturunkan"", ""plural"": ""dapat diturunkan"", ""capital singular"": ""Dapat diturunkan"", ""capital plural"": ""Dapat diturunkan""}"	derivable	open-logic-config.sty:81	40	
+derivability	keterderivasian	"{""singular"": ""keterderivasian"", ""plural"": ""keterderivasian"", ""capital singular"": ""Keterderivasian"", ""capital plural"": ""Keterderivasian"", ""article"": """", ""capital article"": """"}"	derivability	open-logic-config.sty:82	31	
+non-derivability	ketakterderivasian	"{""singular"": ""ketakterderivasian"", ""plural"": ""ketakterderivasian"", ""capital singular"": ""Ketakterderivasian"", ""capital plural"": ""Ketakterderivasian"", ""article"": """", ""capital article"": """"}"	nonderivability	open-logic-config.sty:92	4	
+derivation	bukti	"{""singular"": ""bukti"", ""plural"": ""bukti"", ""capital singular"": ""Bukti"", ""capital plural"": ""Bukti"", ""article"": """", ""capital article"": ""Suatu""}"	proof	open-logic-config.sty:93	37	
+derive	membuktikan	"{""singular"": ""membuktikan"", ""plural"": ""membuktikan"", ""capital singular"": ""Membuktikan"", ""capital plural"": ""Membuktikan""}"	prove	open-logic-config.sty:94	13	
+deriving	membuktikan	"{""singular"": ""membuktikan"", ""plural"": ""membuktikan"", ""capital singular"": ""Membuktikan"", ""capital plural"": ""Membuktikan""}"	proving	open-logic-config.sty:95	3	
+derivable	dapat dibuktikan	"{""singular"": ""dapat dibuktikan"", ""plural"": ""dapat dibuktikan"", ""capital singular"": ""Dapat dibuktikan"", ""capital plural"": ""Dapat dibuktikan""}"	provable	open-logic-config.sty:96	5	
+derivability		"{""singular"": ""derivability"", ""plural"": ""derivabilities""}"	provability		0	Inherited English definition; current token occurrence count is in uses
+non-derivability		"{""singular"": ""non-derivability"", ""plural"": ""non-derivabilities""}"	nonprovability		0	Inherited English definition; current token occurrence count is in uses
+introduction	introduksi	"{""singular"": ""introduksi"", ""plural"": ""introduksi"", ""capital singular"": ""Introduksi"", ""capital plural"": ""Introduksi"", ""article"": """", ""capital article"": ""Suatu""}"	introduction	open-logic-config.sty:97	8	
+elimination	eliminasi	"{""singular"": ""eliminasi"", ""plural"": ""eliminasi"", ""capital singular"": ""Eliminasi"", ""capital plural"": ""Eliminasi"", ""article"": """", ""capital article"": ""Suatu""}"	elimination	open-logic-config.sty:98	9	
+tableau	tableau	"{""singular"": ""tableau"", ""plural"": ""tableau"", ""capital singular"": ""Tableau"", ""capital plural"": ""Tableau"", ""article"": """", ""capital article"": ""Suatu""}"	tableau	open-logic-config.sty:83	27	
+signed formula	formula bertanda	"{""singular"": ""formula bertanda"", ""plural"": ""formula bertanda"", ""capital singular"": ""Formula bertanda"", ""capital plural"": ""Formula bertanda"", ""article"": """", ""capital article"": ""Suatu""}"	signed formula	open-logic-config.sty:84	14	
+complete	lengkap	"{""singular"": ""lengkap"", ""plural"": ""lengkap"", ""capital singular"": ""Lengkap"", ""capital plural"": ""Lengkap"", ""article"": """", ""capital article"": """"}"	complete	open-logic-config.sty:183	10	
+axiomatizable	dapat diaksiomatisasi	"{""singular"": ""dapat diaksiomatisasi"", ""plural"": ""dapat diaksiomatisasi"", ""capital singular"": ""Dapat diaksiomatisasi"", ""capital plural"": ""Dapat diaksiomatisasi"", ""article"": """", ""capital article"": """"}"	axiomatizable	open-logic-config.sty:184	11	
+axiomatized	diaksiomatisasi	"{""singular"": ""diaksiomatisasi"", ""plural"": ""diaksiomatisasi"", ""capital singular"": ""Diaksiomatisasi"", ""capital plural"": ""Diaksiomatisasi"", ""article"": """", ""capital article"": """"}"	axiomatized	open-logic-config.sty:185	1	
+axiomatizability	keteraksiomatisasian	"{""singular"": ""keteraksiomatisasian"", ""plural"": ""keteraksiomatisasian"", ""capital singular"": ""Keteraksiomatisasian"", ""capital plural"": ""Keteraksiomatisasian"", ""article"": """", ""capital article"": """"}"	axiomatizability	open-logic-config.sty:186	2	
+represents	merepresentasikan	"{""singular"": ""merepresentasikan"", ""plural"": ""merepresentasikan"", ""capital singular"": ""Merepresentasikan"", ""capital plural"": ""Merepresentasikan"", ""article"": """", ""capital article"": """"}"	represents	open-logic-config.sty:187	3	
+representable	dapat direpresentasikan	"{""singular"": ""dapat direpresentasikan"", ""plural"": ""dapat direpresentasikan"", ""capital singular"": ""Dapat direpresentasikan"", ""capital plural"": ""Dapat direpresentasikan"", ""article"": """", ""capital article"": """"}"	representable	open-logic-config.sty:188	0	
+discharge	melepaskan	"{""singular"": ""melepaskan"", ""plural"": ""melepaskan"", ""capital singular"": ""Melepaskan"", ""capital plural"": ""Melepaskan""}"	discharge	open-logic-config.sty:85	5	
+discharged	dilepaskan	"{""singular"": ""dilepaskan"", ""plural"": ""dilepaskan"", ""capital singular"": ""Dilepaskan"", ""capital plural"": ""Dilepaskan""}"	discharged	open-logic-config.sty:86	8	
+undischarged	belum dilepaskan	"{""singular"": ""belum dilepaskan"", ""plural"": ""belum dilepaskan"", ""capital singular"": ""Belum dilepaskan"", ""capital plural"": ""Belum dilepaskan"", ""article"": """", ""capital article"": """"}"	undischarged	open-logic-config.sty:87	12	
+enumerable	terhitung	"{""singular"": ""terhitung"", ""plural"": ""terhitung"", ""article"": """", ""capital article"": """"}"	enumerable	open-logic-config.sty:160	35	
+non-enumerable	takterhitung	"{""singular"": ""takterhitung"", ""plural"": ""takterhitung"", ""article"": """", ""capital article"": """"}"	nonenumerable	open-logic-config.sty:161	18	
+denumerable	terbilang	"{""singular"": ""terbilang"", ""plural"": ""terbilang"", ""article"": """", ""capital article"": """"}"	denumerable	open-logic-config.sty:162	23	
+element	anggota	"{""singular"": ""anggota"", ""plural"": ""anggota"", ""capital singular"": ""Anggota"", ""capital plural"": ""Anggota"", ""article"": """", ""capital article"": """"}"	element	open-logic-config.sty:7	111	
+injective	injektif	"{""singular"": ""injektif"", ""plural"": ""injektif"", ""article"": """", ""capital article"": """"}"	injective	open-logic-config.sty:17	20	
+injection	injeksi	"{""singular"": ""injeksi"", ""plural"": ""injeksi"", ""article"": """", ""capital article"": """"}"	injection	open-logic-config.sty:18	15	
+surjective	surjektif	"{""singular"": ""surjektif"", ""plural"": ""surjektif"", ""article"": """", ""capital article"": """"}"	surjective	open-logic-config.sty:19	18	
+surjection	surjeksi	"{""singular"": ""surjeksi"", ""plural"": ""surjeksi"", ""article"": """", ""capital article"": """"}"	surjection	open-logic-config.sty:20	7	
+bijective	bijektif	"{""singular"": ""bijektif"", ""plural"": ""bijektif"", ""article"": """", ""capital article"": """"}"	bijective	open-logic-config.sty:21	7	
+bijection	bijeksi	"{""singular"": ""bijeksi"", ""plural"": ""bijeksi"", ""article"": """", ""capital article"": """"}"	bijection	open-logic-config.sty:22	23	
+decidable	dapat diputuskan	"{""singular"": ""dapat diputuskan"", ""plural"": ""dapat diputuskan"", ""capital singular"": ""Dapat diputuskan"", ""capital plural"": ""Dapat diputuskan"", ""article"": """", ""capital article"": """"}"	decidable	open-logic-config.sty:189	4	
+computably enumerable	terenumerasi secara komputabel	"{""singular"": ""terenumerasi secara komputabel"", ""plural"": ""terenumerasi secara komputabel"", ""capital singular"": ""Terenumerasi secara komputabel"", ""capital plural"": ""Terenumerasi secara komputabel"", ""article"": """", ""capital article"": """"}"	computably enumerable	open-logic-config.sty:172	6	
+c.e.\@	c.e.\@	"{""singular"": ""c.e.\\@"", ""plural"": ""c.e.\\@"", ""capital singular"": ""C.e.\\@"", ""capital plural"": ""C.e.\\@"", ""article"": """", ""capital article"": """"}"	c.e.	open-logic-config.sty:173	5	
+argument		"{""singular"": ""argument"", ""plural"": ""arguments""}"	argument		0	Inherited English definition; current token occurrence count is in uses
+parameter	parameter	"{""singular"": ""parameter"", ""plural"": ""parameter"", ""capital singular"": ""Parameter"", ""capital plural"": ""Parameter"", ""article"": """", ""capital article"": ""Suatu""}"	parameter	open-logic-config.sty:105	1	
+$\lambd$-define	mendefinisikan secara $\lambd$	"{""singular"": ""mendefinisikan secara $\\lambd$"", ""plural"": ""mendefinisikan secara $\\lambd$"", ""capital singular"": ""Mendefinisikan secara $\\lambd$"", ""capital plural"": ""Mendefinisikan secara $\\lambd$"", ""article"": """", ""capital article"": """"}"	lambda define	open-logic-config.sty:190	11	
+$\lambd$-defined	didefinisikan secara $\lambd$	"{""singular"": ""didefinisikan secara $\\lambd$"", ""plural"": ""didefinisikan secara $\\lambd$"", ""capital singular"": ""Didefinisikan secara $\\lambd$"", ""capital plural"": ""Didefinisikan secara $\\lambd$"", ""article"": """", ""capital article"": """"}"	lambda defined	open-logic-config.sty:191	9	
+$\lambd$-definable	dapat didefinisikan secara $\lambd$	"{""singular"": ""dapat didefinisikan secara $\\lambd$"", ""plural"": ""dapat didefinisikan secara $\\lambd$"", ""capital singular"": ""Dapat didefinisikan secara $\\lambd$"", ""capital plural"": ""Dapat didefinisikan secara $\\lambd$"", ""article"": """", ""capital article"": """"}"	lambda definable	open-logic-config.sty:192	12	
+red	merah	"{""singular"": ""merah"", ""plural"": ""merah"", ""capital singular"": ""Merah"", ""capital plural"": ""Merah""}"	colorC	open-logic-config.sty:106	3	
+blue	biru	"{""singular"": ""biru"", ""plural"": ""biru"", ""capital singular"": ""Biru"", ""capital plural"": ""Biru""}"	colorD	open-logic-config.sty:107	1	
+green	hijau	"{""singular"": ""hijau"", ""plural"": ""hijau"", ""capital singular"": ""Hijau"", ""capital plural"": ""Hijau""}"	colorE	open-logic-config.sty:108	2	
+set	himpunan				380	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:2
+element; member	anggota				90	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:3
+extensionality	ekstensionalitas				14	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:4
+empty set	himpunan kosong				11	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:5
+subset	himpunan bagian				75	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:6
+proper subset	himpunan bagian sejati				3	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:7
+power set	himpunan kuasa				10	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:8
+union	gabungan				39	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:9
+intersection	irisan				19	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:10
+disjoint	saling asing				3	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:11
+set difference	selisih himpunan				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:12
+ordered pair	pasangan terurut				9	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:13
+ordered n-tuple	tupel-$n$ terurut				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:14
+triple; quadruple	tripel; kuadruplet				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:15
+Cartesian product	hasil kali Kartesius				4	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:16
+finite string; empty string	untai berhingga; untai kosong				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:17
+natural numbers including zero	bilangan asli (dengan 0)				1	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:18
+comprehension	komprehensi				6	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:19
+non-self-membered	tidak beranggotakan diri sendiri				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:20
+naive set theory	teori himpunan naif				7	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:21
+automatic section reference	Bagian				48	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:22
+Open Logic Project; Open Logic Text	Proyek Logika Terbuka; Teks Logika Terbuka				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:23
+formal meta-logic	metalogika formal				1	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:24
+formal methods	metode formal				1	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:25
+open source	sumber terbuka				1	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:26
+binary relation	relasi biner				11	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:27
+equivalence relation; equivalence class	relasi ekuivalensi; kelas ekuivalensi				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:28
+partial order; strict order; linear order	urutan parsial; urutan ketat; urutan linear				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:29
+directed edge	busur				1	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:30
+domain; codomain; range	domain; kodomain; daerah hasil				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:31
+injective; surjective; bijective	injektif; surjektif; bijektif				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:32
+function composition; inverse function	komposisi fungsi; invers fungsi				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:33
+partial function; total function	fungsi parsial; fungsi total				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:34
+formula; derivation	formula; derivasi				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:35
+identity relation symbol in natural-number example	\\Id{\\Nat}				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:36
+reflexive-closure local symbol	S = R union Id(A)				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:37
+principal square root on natural numbers including zero	akar kuadrat utama, yaitu akar kuadrat nonnegatif				1	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:38
+left inverse of an injection	injeksi dengan domain tidak kosong mempunyai invers kiri				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:39
+modular-equivalence variable scope	a and b natural; n positive				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:40
+tree branch carrier; subtree nonemptiness	A setminus B; nonempty prefix-closed subset				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:41
+enumeration; enumerate	enumerasi; mengenumerasi				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:42
+enumerable set	himpunan terhitung				2	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:43
+nonenumerable set	himpunan takterhitung				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:44
+denumerable set	himpunan terbilang				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:45
+cardinality; equinumerous	kardinalitas; berkardinalitas sama				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:46
+pairing function; encode; decode	fungsi pemasangan; mengodekan; mendekodekan				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:47
+diagonal method; diagonalization	metode diagonalisasi; diagonalisasi				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:48
+reduction; reduce one problem to another	reduksi; mereduksi satu masalah ke masalah lain				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:49
+pairing enumeration defects	second pair tuple(0,1); next row tuple(3,m); triangular integers through k; partial inverse on range				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:50
+Size of Sets symbol and reference defects	nen-alt; sequence s; f(x)=y; x in A; corrected diagonal indices and bit flip; red-alt label namespace				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:51
+arithmetization; number-system construction	aritmetisasi; konstruksi sistem bilangan				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:52
+integer; rational number; real number	bilangan bulat; bilangan rasional; bilangan real				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:53
+cut; initial segment; supremum	potongan; segmen awal; supremum				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:54
+Cauchy sequence; tends to zero; equivalence class	barisan Cauchy; mendekati nol; kelas ekuivalensi				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:55
+rational subtraction orientation	s-r				12	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:56
+supremum union existence premise	S nonempty				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:57
+real zero notation	0_Real				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:58
+Cauchy appendix sequence/class typing	operations and order on equivalence classes represented by Cauchy sequences				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:59
+representative independence; undefined derived operations	future proof obligations for well-defined quotient operations; subtraction/division definitions				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:60
+Dedekind-infinite set	himpunan tak hingga Dedekind				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:61
+Dedekind algebra; f-closed; closure	aljabar Dedekind; f-tertutup; penutupan				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:62
+Schroeder-Bernstein intermediate consequent	B approximately C				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:63
+range inclusion in Schroeder-Bernstein helper	ran(g) subseteq B proved explicitly				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:64
+Closure lemma carrier and function premise	unbound A and unspecified function premise retained as adverse evidence				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:65
+propositional variable; logical operator	variabel proposisi; operator logis				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:66
+conditional; biconditional; falsity; truth	implikasi; biimplikasi; kepalsuan; kebenaran				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:67
+structure; valuation	struktur; valuasi				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:68
+sentence; signed formula	kalimat; formula bertanda				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:69
+derive; derivable; derivability	menurunkan; dapat diturunkan; keterderivasian				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:70
+tableau; discharge; discharged; undischarged	tableau; melepaskan; dilepaskan; belum dilepaskan				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:71
+semantic consequence direction	formula merupakan konsekuensi semantis dari Gamma				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:72
+defined-connective tag punctuation	period inside the outer true branch				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:73
+implication abbreviation parenthesis	not A or B without unmatched closing parenthesis				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:74
+formation-sequence identity relation	syntactic identity ident				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:75
+formation-sequence strong-induction measure	last index n and smaller last index m				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:76
+Local Determination fixed formula	the previously fixed formula A				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:77
+incorrect upstream header comments	retain as non-rendering adverse metadata				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:78
+natural deduction; sequent calculus; soundness; validity; entailment	deduksi alami; kalkulus sekuen; kesahihan; validitas; perikutan				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:79
+tableau assumption label	Asumsi				17	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:80
+sentence-initial indefinite article token	Suatu plus lower-case technical noun; explicit Suatu sistem derivasi for reordered compound				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:81
+sequent calculus; sequent; antecedent; succedent	kalkulus sekuen; sekuen; anteseden; sukseden				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:82
+soundness; validity; satisfaction	kesahihan; validitas; keterpenuhan				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:83
+derivability; derivable; subset	keterderivasian; dapat diturunkan; himpunan bagian				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:84
+antecedent exchange rule labels	left exchange on four antecedent reorderings				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:85
+De Morgan proof-search target formulas	both occurrences retain negation before B				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:86
+propositional conjunction derivation context	both premises explicitly weakened/exchanged to antecedent A,B				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:87
+soundness induction conclusions	A and B,Gamma=>Delta; Pi=>Lambda				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:88
+partial proof-search construction; proof-system editorial scope	pohon pencarian bukti parsial; kalkulus sekuen				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:89
+natural deduction; discharge; eigenvariable	deduksi alami; melepaskan asumsi; variabel eigen				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:90
+soundness consequence wording	kesimpulan mengikuti premis-premisnya				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:91
+quantifier-rule scope	aturan-aturan eliminasi kuantor				1	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:92
+natural-deduction source defects	path-scoped corrected formulas, labels, side conditions, and semantic carriers				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:93
+tableau; branch; closed; open	tableau; cabang; tertutup; terbuka				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:94
+signed formula; sentence	formula bertanda; kalimat				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:95
+closed term; eigenvariable; constant symbol	suku tertutup; variabel eigen; simbol konstanta				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:96
+proof-theoretic notion; satisfiable; unsatisfiable; consistency	gagasan teori-bukti; dapat dipenuhi; tak dapat dipenuhi; konsistensi				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:97
+reflexivity; monotonicity; transitivity; compactness	refleksivitas; monotonisitas; transitivitas; kekompakan				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:98
+cut rule	aturan potong				2	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:99
+tableaux source defects OLP-0098--OLP-0104	path-scoped editorial, carrier, term-scope, signed-formula, assumption, and line-reference repairs				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:100
+tableaux source defects OLP-0105--OLP-0111	path-scoped carrier, set-brace, compactness, index, polarity, signed-formula, quantifier, symmetry, transitivity, and identity-sign repairs				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:101
+axiomatic derivation; modus ponens; quantifier rule	derivasi aksiomatik; modus ponens; aturan kuantor				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:102
+QR eigenconstant freshness	constant absent from Gamma, B, and generalized matrix A(x)				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:103
+axiomatic-deduction source defects OLP-0112--OLP-0125	path-scoped formula-marker, carrier, axiom-reference, closed-term, QR, compactness, deduction, soundness, and identity repairs				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:104
+upstream courtesy reporting	exact frozen-source locator plus minimal proposed diff				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:105
+axiomatic hypothesis justification label	Hip				26	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:106
+equation reference label	Pers.				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:107
+completeness and model-theory token family	lengkap; bahasa; simbol predikat; simbol fungsi; domain; nilai				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:108
+finitely satisfiable	dapat dipenuhi secara berhingga				7	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:109
+term model; saturated; covered; factoring	model suku; jenuh; tercakup; pemfaktoran				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:110
+direct compactness proof with identity	preserve the upstream ordinary-term-model argument and flag the missing quotient/factored analogue				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:111
+indexed equivalence scope in well-definedness	explicitly read t_i approximately equals t_i' for every i=1,...,n				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:112
+validity versus soundness	valid or validitas; sahih or kesahihan				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:113
+First-Order Logic introduction determinate source defects	path-scoped quantifier, bracket, arity, domain-value, and Atom-delimiter repairs				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:114
+First-Order Logic introduction upstream exposition risks	preserve seven exact source claims for later bounded upstream review				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:115
+free for substitution	bebas disubstitusikan bagi				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:117
+atomic induction case; exercise marker	atomik; latihan				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:118
+First-Order Logic syntax determinate source defects	path-scoped tag, delimiter, formation-index, language-subscript, and syntactic-identity repairs				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:119
+First-Order Logic semantics term family	struktur; interpretasi; penugasan variabel; kepuasan; ekstensionalitas; perikutan				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:120
+First-Order Logic semantics determinate source defects	path-scoped arity, delimiter, satisfaction-clause, relation-argument, index, witness, assignment-base, carrier, extensionality, and free-variable repairs				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:121
+exclusive logical alternatives in Indonesian	P atau Q; either both or neither rendered as two alternatives joined by atau				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:122
+First-Order Logic semantics upstream clarification candidates	preserve fresh-constant clarification and unused-structure cleanup as bounded later issue candidates				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:123
+theory; model; strict linear order	teori; model; urutan linear ketat				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:124
+Theories and Their Models determinate source defects	path-scoped strict-order, object-variable, formula-parenthesis, and malformed-prose repairs				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:125
+Open Logic uppercase semantic-token syntax	preserve !!^{token} and !!^{token}s at sentence start				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:126
+logicism; many-sorted logic; forcing relation; default logic	logisisme; logika banyak-sorta; relasi pemaksaan; logika default				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:127
+semantic entailment in the beyond chapter	perikutan				28	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:128
+married-pair example relation	membentuk pasangan menikah multinasional				1	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:129
+Beyond First-Order Logic determinate source defects	path-scoped atomic-relation macro, successor-symbol, and lambda-binder-type repairs				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:130
+intuitionistic equivalent-schema list	preserve items 1 and 3 exactly and flag their duplicate expansion				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:131
+explicit irrational-power witness	preserve b=log_3 4 and flag the omitted irrationality justification				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:132
+Beyond audit false positives	preserve iterated-binder ellipsis, R-not-free comprehension condition, and S5 universal-frame presentation				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:133
+Model Theory Basics term family	teori model; reduk; ekspansi; substruktur; peluapan; ekuivalen secara elementer; isomorfisme parsial; sifat bolak-balik; peringkat kuantor; urutan linear rapat				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:134
+Model Theory Basics Indonesian target defects	one DLO duplicate; three arity surfaces; three raw -structure fallbacks; three enumerable adjective-order surfaces				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:135
+Model Theory Basics determinate source defects	nonempty substructure domain; explicit isomorphism argument ranges; M-prime interpretation and closing parenthesis; parity, free-variable, sequence-length, and finite-type repairs; complete DLO proof cases				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:136
+Model Theory Basics upstream candidates and preserved risks	correct the English is at planning grammar; qualify definable as parameter-free or require fixed parameters; require function-value definedness in partial isomorphisms				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:137
+Model Theory Basics audit false positives	preserve Sat-slash negated satisfaction, the empty partial map under positive arities, and the direct R/Q partial-isomorphism remark				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:138
+standard/nonstandard model and element	model standar/nonstandar; unsur standar/nonstandar				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:139
+primitive recursive; computable; partial computable	rekursif primitif; dapat dihitung; dapat dihitung parsial				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:140
+computably enumerable; c.e.	terenumerasi secara komputabel; c.e.				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:141
+partial-function equality	\\simeq				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:142
+Models of Arithmetic determinate source defects	path-scoped proof-code, nonstandardity, compactness/countability, predecessor/block, bijection, and Tennenbaum-scope repairs				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:143
+Interpolation and Lindstrom determinate source defects	path-scoped priming, carrier, formula/sentence, satisfaction, representative, and normality repairs				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:144
+Recursive Functions and Computability determinate source defects	path-scoped recursion/projection indices, sequence/tree bounds, diagonal variables, reduction directions, and partial equalities				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:145
+OLP-0191--0251 audit retractions and preserved risks	preserve valid project composition/negation macros, characteristic complement identity, exercise reduction, total equality, and code literals; retain exact sequence-bound, enumeration, typing, compatibility, and arity risks				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:146
+cumulative reader synthetic references and paragraph boundary	single localized reference names and explicit paragraph separation after a conditional block				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:147
+Incompleteness determinate source defects	path-scoped hypotheses, binders, indices, proof predicates, coding notation, citations, labels, and partial-equality repairs				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:148
+Incompleteness preserved upstream risks and retractions	retain exact Subseq/path-bound, aggregate-QR, beta-remainder, alternating-formula, existential-scope, meta-constant, representing-formula, and coded-relation candidates; retract valid project-macro false positives				0	source/locale/id/TERMINOLOGY_AND_ADVERSE_LEDGER.csv:149
+Stages-are-key	Tahap-tahap merupakan dasar	"{""macro_body"": ""\\emph{Tahap-tahap merupakan dasar}""}"	\stageshier	open-logic-native-helpers.sty	6	NATIVE_HELPERS.json:stageshier; new_editorial_rendering
+Stages-are-ordered	Tahap-tahap terurut	"{""macro_body"": ""\\emph{Tahap-tahap terurut}""}"	\stagesord	open-logic-native-helpers.sty	3	NATIVE_HELPERS.json:stagesord; new_editorial_rendering
+Stages-accumulate	Tahap-tahap terakumulasi	"{""macro_body"": ""\\emph{Tahap-tahap terakumulasi}""}"	\stagesacc	open-logic-native-helpers.sty	7	NATIVE_HELPERS.json:stagesacc; new_editorial_rendering
+Stages-keep-going	Tahap-tahap terus berlanjut	"{""macro_body"": ""\\emph{Tahap-tahap terus berlanjut}""}"	\stagessucc	open-logic-native-helpers.sty	5	NATIVE_HELPERS.json:stagessucc; new_editorial_rendering
+Stages-hit-infinity	Tahap-tahap mencapai ketakhinggaan	"{""macro_body"": ""\\emph{Tahap-tahap mencapai ketakhinggaan}""}"	\stagesinf	open-logic-native-helpers.sty	4	NATIVE_HELPERS.json:stagesinf; new_editorial_rendering
+Limitation-of-size	Pembatasan Ukuran	"{""macro_body"": ""\\emph{Pembatasan Ukuran}""}"	\limofsize	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:limofsize; exact_native_section_title
+Stages-are-inexhaustible	Tahap-tahap tidak dapat dihabiskan	"{""macro_body"": ""\\emph{Tahap-tahap tidak dapat dihabiskan}""}"	\stagesinex	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:stagesinex; new_editorial_rendering
+Stages-are-super-cofinal	Tahap-tahap melampaui setiap keluarga tahap berindeks himpunan	"{""macro_body"": ""\\emph{Tahap-tahap melampaui setiap keluarga tahap berindeks himpunan}""}"	\stagescofin	open-logic-native-helpers.sty	1	NATIVE_HELPERS.json:stagescofin; new_editorial_rendering
+is atomic	$#3$ atomik: 	"{""macro_body"": ""$#3$ atomik: ""}"	\indcase*	open-logic-config.sty	2	NATIVE_HELPERS.json:indcase*; preserved_active_definition
+exercise.	latihan.	"{""macro_body"": ""latihan.""}"	\indcase!	open-logic-config.sty	3	NATIVE_HELPERS.json:indcase!; preserved_active_definition
+equation	Pers.	"{""singular"": ""Pers."", ""plural"": ""Pers."", ""capital_singular"": ""Pers."", ""capital_plural"": ""Pers.""}"	\equation	open-logic-reference-ui.sty	7	NATIVE_HELPERS.json:equation; preserved_active_definition

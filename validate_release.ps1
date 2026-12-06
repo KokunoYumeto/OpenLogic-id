@@ -7,9 +7,9 @@ $errors = [System.Collections.Generic.List[string]]::new()
 $required = @(
   'README.md', 'CITATION.cff', '.zenodo.json', 'LICENSE',
   'reader\00_OPENLOGIC_id_COMPLETE_LINKED_READER_OLP-0722.pdf',
-  'source\README.txt', 'source\locale\id\open-logic-complete-id.tex',
-  'source\locale\id\open-logic-config.sty',
-  'source\locale\id\open-logic-locale.sty',
+  'source\README.txt', 'edition\previous-drivers\open-logic-complete-id.tex',
+  'open-logic-config.sty',
+  'open-logic-locale.sty',
   'source\locale\id\TRANSLATION_MANIFEST.csv',
   'source\locale\id\TARGET_SHA256SUMS.txt',
   'evidence\SOURCE_AUTHORITY.json', 'evidence\COMPONENT_COVERAGE.tsv',
@@ -46,7 +46,7 @@ foreach ($row in $artifactRows) {
   }
 }
 
-$content = Get-ChildItem -LiteralPath (Join-Path $root 'source\locale\id\content') -Filter '*.tex' -File -Recurse
+$content = Get-ChildItem -LiteralPath (Join-Path $root 'content') -Filter '*.tex' -File -Recurse
 if ($content.Count -ne 722) { $errors.Add("CONTENT_TEX_COUNT expected=722 observed=$($content.Count)") }
 
 $coverage = Get-Content -LiteralPath (Join-Path $root 'evidence\COMPONENT_COVERAGE.tsv')

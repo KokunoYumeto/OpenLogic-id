@@ -1,0 +1,52 @@
+% Native reference UI; new adapter code MIT. Original names retain edition licence.
+\newcommand*\OLPLocaleReferenceNames{%
+\Crefname{axiom}{Aksioma}{Aksioma}%
+\Crefname{case}{Kasus}{Kasus}%
+\Crefname{chapter}{Bab}{Bab}%
+\Crefname{conv}{Konvensi}{Konvensi}%
+\Crefname{cor}{Akibat}{Akibat}%
+\Crefname{defn}{Definisi}{Definisi}%
+\Crefname{equation}{Pers.}{Pers.}%
+\Crefname{ex}{Contoh}{Contoh}%
+\Crefname{figure}{Gambar}{Gambar}%
+\Crefname{lem}{Lema}{Lema}%
+\Crefname{note}{Catatan}{Catatan}%
+\Crefname{page}{hlm.}{hlm.}%
+\Crefname{part}{Bagian}{Bagian}%
+\Crefname{prob}{Soal}{Soal}%
+\Crefname{probd}{Soal}{Soal}%
+\Crefname{prop}{Proposisi}{Proposisi}%
+\Crefname{rem}{Catatan}{Catatan}%
+\Crefname{section}{Bagian}{Bagian}%
+\Crefname{table}{Tabel}{Tabel}%
+\Crefname{thm}{Teorema}{Teorema}%
+\crefname{axiom}{Aksioma}{Aksioma}%
+\crefname{case}{Kasus}{Kasus}%
+\crefname{chapter}{Bab}{Bab}%
+\crefname{conv}{Konvensi}{Konvensi}%
+\crefname{cor}{Akibat}{Akibat}%
+\crefname{defn}{Definisi}{Definisi}%
+\crefname{equation}{Pers.}{Pers.}%
+\crefname{ex}{Contoh}{Contoh}%
+\crefname{figure}{Gambar}{Gambar}%
+\crefname{lem}{Lema}{Lema}%
+\crefname{note}{Catatan}{Catatan}%
+\crefname{page}{hlm.}{hlm.}%
+\crefname{part}{Bagian}{Bagian}%
+\crefname{prob}{Soal}{Soal}%
+\crefname{probd}{Soal}{Soal}%
+\crefname{prop}{Proposisi}{Proposisi}%
+\crefname{rem}{Catatan}{Catatan}%
+\crefname{section}{Bagian}{Bagian}%
+\crefname{table}{Tabel}{Tabel}%
+\crefname{thm}{Teorema}{Teorema}%
+\def\crefpairconjunction{ dan\nobreakspace}%
+\def\crefmiddleconjunction{, }%
+\def\creflastconjunction{, dan\nobreakspace}%
+\def\crefpairgroupconjunction{; dan\nobreakspace}%
+\def\crefmiddlegroupconjunction{; }%
+\def\creflastgroupconjunction{; dan\nobreakspace}%
+\def\crefrangeconjunction{--}%
+}
+\AddToHook{begindocument/end}{\OLPLocaleReferenceNames}
+\expandafter\addto\csname extrasindonesian\endcsname{\OLPLocaleReferenceNames}
