@@ -27,7 +27,7 @@ Pembaruan ini membawa semua perubahan itu ke dalam teks Indonesia dan tidak meng
   alfa dan eta kalkulus lambda diperbaiki; baris hulu yang memasukkan teori bukti ke buku lengkap tidak diambil, karena
   edisi ini sudah memuat unit-unit itu; lingkungan `maxwidth` yang baru di hulu didefinisikan; tata letak dilonggarkan
   tanpa mengubah teks (`\emergencystretch`, lebar nomor halaman daftar isi); halaman judul, kolofon, dan metadata PDF
-  menyebut pembaruan ini; dua DOI Zenodo di kolofon dihapus karena rekamannya sudah tidak ada; label pembaca utama yang
+  menyebut pembaruan ini; label pembaca utama yang
   dipakai suplemen (`canonical-main-labels.aux`) dibuat ulang dari kompilasi baru, dan rujukan suplemen ke pembaca utama
   kini menaut ke PDF utama rilis ini; di pembaca mandiri, tautan itu menuju halaman di dalam PDF yang sama
   (`MERGE_STANDALONE_20261130.py`).

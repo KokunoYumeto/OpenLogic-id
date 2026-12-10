@@ -14,8 +14,6 @@ driver, terminology/adverse ledger, translation manifest, and target hash
 manifest are adjacent. The reproducible build entry point is
 ../build/BUILD.ps1.
 
-Stable Indonesian concept DOI: 10.5281/zenodo.21932786
-Exact release DOI:            10.5281/zenodo.21932787
 
 Generated TeX intermediates, render scratch images, caches, credentials,
 workbench Git metadata, and other-language trees are intentionally excluded.
