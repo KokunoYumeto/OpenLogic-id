@@ -2,9 +2,9 @@
 
 Publication date: 2026-08-14
 
-- Public record: https://zenodo.org/records/21932787
-- Exact version DOI: https://doi.org/10.5281/zenodo.21932787
-- Stable Indonesian concept DOI: https://doi.org/10.5281/zenodo.21932786
+- Public record: record `21932787`
+- Exact version DOI: `10.5281/zenodo.21932787`
+- Stable Indonesian concept DOI: `10.5281/zenodo.21932786`
 - Version: OLP-0722-20260814
 - Language: Bahasa Indonesia (Zenodo ind; BCP 47 id)
 - License: CC BY 4.0
