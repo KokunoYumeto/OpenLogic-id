@@ -313,9 +313,10 @@ suatu subpohon.
   asumsi yang !!a{undischarged} dalam~$\delta$.
 
   Fungsi rekursif primitif $\fn{SubtreeSeq}(d)$ memberikan barisan bilangan
-  G\"odel semua sub-!!{derivation}s dari~$\delta$. Kita dapat menguji secara rekursif primitif apakah setiap entri suatu
-  barisan muncul dalam daftar ini:
-  $\fn{AllIn}(s, s')$ berlaku jika dan hanya jika
+  G\"odel semua sub-!!{derivation}s dari~$\delta$. Setiap barisan bilangan
+  G\"odel sub-!!{derivation}s dari~$\delta$ merupakan subbarisan dari barisan itu.
+  Relasi menjadi subbarisan bersifat rekursif primitif:
+  $\fn{Subseq}(s, s')$ berlaku jika dan hanya jika
   $\bforall{i<\len{s}}{\lexists[j<\len{s'}][(s)_i = (s')_j]}$. Sifat menjadi
   sub-!!{derivation} langsung juga rekursif primitif:
   $\fn{Subderiv}(d, d')$ berlaku jika dan hanya jika
@@ -323,7 +324,7 @@ suatu subpohon.
   $\fn{OpenAssum}(z, d)$ melalui
   \begin{multline*}
     \bexists{s\leq\fn{SubtreeSeq}(d)}{\fn{Seq}(s)\land\len{s}>0\land{}\\
-      \fn{AllIn}(s, \fn{SubtreeSeq}(d))
+      \fn{Subseq}(s, \fn{SubtreeSeq}(d))
       \land (s)_0 = d \land {}\\
     \Bigl[(s)_{\len{s} \tsub 1} = \tuple{0, z, 0} \lor {}\\
       \bexists{n<d}{n \neq 0 \land

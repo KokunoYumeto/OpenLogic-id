@@ -276,26 +276,26 @@ RESULT	CHECK
 L1. 'akan melihat kemudian bahwa tidak dapat diputuskan secara komputabel', output line 72: This is an ordinary Indonesian lexical run in the reviewed native paragraph. The detector recognizes ASCII letters rather than English language, so native words (and attached proper names) satisfy its three-word pattern. Native context: 'ga\nakibat fakta bahwa fungsi nol konstan mempunyai lebih dari satu notasi. Kita\nakan melihat kemudian bahwa tidak dapat diputuskan secara komputabel\nnotasi mana yang merepresentasikan fungsi yang sama; misalnya, tidak ada fungsi' Changed-passage evidence: C:14:content/computability/recursive-functions/non-pr-functions.tex:1: Replaced the overstrong impossibility of repetition-free enumeration with undecidability of equality of represented functions.
 L2. 'notasi mana yang merepresentasikan fungsi yang sama; misalnya, tidak ada fungsi yang dapat dihitung untuk memutuskan', output line 73: This is an ordinary Indonesian lexical run in the reviewed native paragraph. The detector recognizes ASCII letters rather than English language, so native words (and attached proper names) satisfy its three-word pattern. Native context: 'tasi. Kita\nakan melihat kemudian bahwa tidak dapat diputuskan secara komputabel\nnotasi mana yang merepresentasikan fungsi yang sama; misalnya, tidak ada fungsi yang dapat dihitung untuk memutuskan\napakah suatu notasi tertentu merepresentasikan fungsi nol konstan.)\n\nSekarang k' The exact native context above identifies the occurrence even where the checker joins text across removed TeX commands."	56dd597916a8ae464c5810dba50c14d057525b241b1489eb3a8cd01e9131744b	2026-11-30T01:39:11.327905+00:00	0
 id	content/computability/recursive-functions/notation-pr-functions.tex	"Traceback (most recent call last):
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 97, in <module>
+  File ""recorded-workspace/work/tools/check_unit.py"", line 97, in <module>
     main(*sys.argv[1:])
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 58, in main
+  File ""recorded-workspace/work/tools/check_unit.py"", line 58, in main
     rev, fa, eo, en = (open(p, encoding=""utf-8"").read() for p in (rev_p, fa_p, eo_p, en_p))
     ^^^^^^^^^^^^^^^
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 58, in <genexpr>
+  File ""recorded-workspace/work/tools/check_unit.py"", line 58, in <genexpr>
     rev, fa, eo, en = (open(p, encoding=""utf-8"").read() for p in (rev_p, fa_p, eo_p, en_p))
                        ^^^^^^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/46f06c57d1af/work/english/corrected-115e277/content/computability/recursive-functions/notation-pr-functions.tex'
+FileNotFoundError: [Errno 2] No such file or directory: 'recorded-workspace/work/english/corrected-115e277/content/computability/recursive-functions/notation-pr-functions.tex'
 "	"EXCEPTION	Traceback (most recent call last):
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 97, in <module>
+  File ""recorded-workspace/work/tools/check_unit.py"", line 97, in <module>
     main(*sys.argv[1:])
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 58, in main
+  File ""recorded-workspace/work/tools/check_unit.py"", line 58, in main
     rev, fa, eo, en = (open(p, encoding=""utf-8"").read() for p in (rev_p, fa_p, eo_p, en_p))
     ^^^^^^^^^^^^^^^
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 58, in <genexpr>
+  File ""recorded-workspace/work/tools/check_unit.py"", line 58, in <genexpr>
     rev, fa, eo, en = (open(p, encoding=""utf-8"").read() for p in (rev_p, fa_p, eo_p, en_p))
                        ^^^^^^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/46f06c57d1af/work/english/corrected-115e277/content/computability/recursive-functions/notation-pr-functions.tex'
-The supplied command raised FileNotFoundError because its requested English snapshot path is absent from the sparse attachment. Base comparison source: {'method': 'supplied snapshot', 'path': '/workspace/scratch/46f06c57d1af/work/english/9620cc73/content/computability/recursive-functions/notation-pr-functions.tex'}; SHA-256 8e10b20204065445cbf26871cb999e37664b46af04a7bb7233f880c9404f4a5f. Final comparison source: {'method': 'chronological hunk reconstruction; supplied path absent', 'change_id': 'U:9620cc73:content/computability/recursive-functions/notation-pr-functions.tex:1', 'side': 'after', 'missing_path': '/workspace/scratch/46f06c57d1af/work/english/corrected-115e277/content/computability/recursive-functions/notation-pr-functions.tex'}; SHA-256 28632413fbaf670bdb63555173df81053921d914d138dd98706ae639e16602e7. The exact chronological hunk reconstruction supplies the missing English text without modifying the sources. The native formulas, labels and references were compared in the recorded hunk review; the original checker functions were additionally executed against these recovered strings. Expanded comparison: 0 literal math discrepancies, structure OK, brace balance OK, 0 new detector Latin runs. Every remaining discrepancy has its individual explanation in this same unit record. No parser exception is treated as an OK result."	6fe625272bc14d01fee60a488bd57c13fc689eb41a9b701e61aa01fb6152c614	2026-11-30T01:39:11.330845+00:00	1
+FileNotFoundError: [Errno 2] No such file or directory: 'recorded-workspace/work/english/corrected-115e277/content/computability/recursive-functions/notation-pr-functions.tex'
+The supplied command raised FileNotFoundError because its requested English snapshot path is absent from the sparse attachment. Base comparison source: {'method': 'supplied snapshot', 'path': 'recorded-workspace/work/english/9620cc73/content/computability/recursive-functions/notation-pr-functions.tex'}; SHA-256 8e10b20204065445cbf26871cb999e37664b46af04a7bb7233f880c9404f4a5f. Final comparison source: {'method': 'chronological hunk reconstruction; supplied path absent', 'change_id': 'U:9620cc73:content/computability/recursive-functions/notation-pr-functions.tex:1', 'side': 'after', 'missing_path': 'recorded-workspace/work/english/corrected-115e277/content/computability/recursive-functions/notation-pr-functions.tex'}; SHA-256 28632413fbaf670bdb63555173df81053921d914d138dd98706ae639e16602e7. The exact chronological hunk reconstruction supplies the missing English text without modifying the sources. The native formulas, labels and references were compared in the recorded hunk review; the original checker functions were additionally executed against these recovered strings. Expanded comparison: 0 literal math discrepancies, structure OK, brace balance OK, 0 new detector Latin runs. Every remaining discrepancy has its individual explanation in this same unit record. No parser exception is treated as an OK result."	6fe625272bc14d01fee60a488bd57c13fc689eb41a9b701e61aa01fb6152c614	2026-11-30T01:39:11.330845+00:00	1
 id	content/computability/recursive-functions/primes.tex	"math	6 strings moved differently from the English: $2$ | $> 0$ | $>0$ | $x=0$ | $x=1$ | $x>0$
 struct	OK
 braces	OK
@@ -796,26 +796,26 @@ L6. 'semua parameter bebas yang tersisa, dari', output line 159: This is an ordi
 L7. 'sekali lagi dengan mengambil penutupan universal atas semua parameter', output line 175: This is an ordinary Indonesian lexical run in the reviewed native paragraph. The detector recognizes ASCII letters rather than English language, so native words (and attached proper names) satisfy its three-word pattern. Native context: 'uat versi terbatas\n---dan konsisten---dari prinsip ini, yakni prinsip separasi\n(sekali lagi dengan mengambil penutupan universal atas semua parameter\nbebas yang tersisa):\n\\[\n\\lforall[z][\\lexists[y][\\lforall[x][(x \\in y \\liff (x \\' Changed-passage evidence: C:84:content/first-order-logic/models-theories/set-theory.tex:5: State explicitly that separation instances also include universal closure over the remaining free parameters.
 L8. 'bebas yang tersisa', output line 176: This is an ordinary Indonesian lexical run in the reviewed native paragraph. The detector recognizes ASCII letters rather than English language, so native words (and attached proper names) satisfy its three-word pattern. Native context: 'separasi\n(sekali lagi dengan mengambil penutupan universal atas semua parameter\nbebas yang tersisa):\n\\[\n\\lforall[z][\\lexists[y][\\lforall[x][(x \\in y \\liff (x \\in z \\land\n      !A' Changed-passage evidence: C:84:content/first-order-logic/models-theories/set-theory.tex:4: Choose y absent from the matrix, and universally close all remaining free parameters to obtain the comprehension sentence. C:84:content/first-order-logic/models-theories/set-theory.tex:5: State explicitly that separation instances also include universal closure over the remaining free parameters."	10e8b7287ac48be201f897b74fa090a2f5034c603bff2d3eee38a14a8ccb5cda	2026-11-30T01:39:11.479537+00:00	0
 id	content/first-order-logic/models-theories/size-of-structures.tex	"Traceback (most recent call last):
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 97, in <module>
+  File ""recorded-workspace/work/tools/check_unit.py"", line 97, in <module>
     main(*sys.argv[1:])
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 58, in main
+  File ""recorded-workspace/work/tools/check_unit.py"", line 58, in main
     rev, fa, eo, en = (open(p, encoding=""utf-8"").read() for p in (rev_p, fa_p, eo_p, en_p))
     ^^^^^^^^^^^^^^^
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 58, in <genexpr>
+  File ""recorded-workspace/work/tools/check_unit.py"", line 58, in <genexpr>
     rev, fa, eo, en = (open(p, encoding=""utf-8"").read() for p in (rev_p, fa_p, eo_p, en_p))
                        ^^^^^^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/46f06c57d1af/work/english/corrected-115e277/content/first-order-logic/models-theories/size-of-structures.tex'
+FileNotFoundError: [Errno 2] No such file or directory: 'recorded-workspace/work/english/corrected-115e277/content/first-order-logic/models-theories/size-of-structures.tex'
 "	"EXCEPTION	Traceback (most recent call last):
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 97, in <module>
+  File ""recorded-workspace/work/tools/check_unit.py"", line 97, in <module>
     main(*sys.argv[1:])
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 58, in main
+  File ""recorded-workspace/work/tools/check_unit.py"", line 58, in main
     rev, fa, eo, en = (open(p, encoding=""utf-8"").read() for p in (rev_p, fa_p, eo_p, en_p))
     ^^^^^^^^^^^^^^^
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 58, in <genexpr>
+  File ""recorded-workspace/work/tools/check_unit.py"", line 58, in <genexpr>
     rev, fa, eo, en = (open(p, encoding=""utf-8"").read() for p in (rev_p, fa_p, eo_p, en_p))
                        ^^^^^^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/46f06c57d1af/work/english/corrected-115e277/content/first-order-logic/models-theories/size-of-structures.tex'
-The supplied command raised FileNotFoundError because its requested English snapshot path is absent from the sparse attachment. Base comparison source: {'method': 'supplied snapshot', 'path': '/workspace/scratch/46f06c57d1af/work/english/9620cc73/content/first-order-logic/models-theories/size-of-structures.tex'}; SHA-256 8b7238c293db0a3717f1fcf3ad2420e093cd65593237c26faaaf36d7b131e934. Final comparison source: {'method': 'chronological hunk reconstruction; supplied path absent', 'change_id': 'U:9620cc73:content/first-order-logic/models-theories/size-of-structures.tex:1', 'side': 'after', 'missing_path': '/workspace/scratch/46f06c57d1af/work/english/corrected-115e277/content/first-order-logic/models-theories/size-of-structures.tex'}; SHA-256 d0e2f55e56620cf99b1f2f79eb2fb5e43cdb5da9c37febadffef2c51ce648846. The exact chronological hunk reconstruction supplies the missing English text without modifying the sources. The native formulas, labels and references were compared in the recorded hunk review; the original checker functions were additionally executed against these recovered strings. Expanded comparison: 0 literal math discrepancies, structure OK, brace balance OK, 0 new detector Latin runs. Every remaining discrepancy has its individual explanation in this same unit record. No parser exception is treated as an OK result."	e47de66568c169850221a0ddf3b7cfe88476b0b73846dc25b0949effaf8b686f	2026-11-30T01:39:11.473870+00:00	1
+FileNotFoundError: [Errno 2] No such file or directory: 'recorded-workspace/work/english/corrected-115e277/content/first-order-logic/models-theories/size-of-structures.tex'
+The supplied command raised FileNotFoundError because its requested English snapshot path is absent from the sparse attachment. Base comparison source: {'method': 'supplied snapshot', 'path': 'recorded-workspace/work/english/9620cc73/content/first-order-logic/models-theories/size-of-structures.tex'}; SHA-256 8b7238c293db0a3717f1fcf3ad2420e093cd65593237c26faaaf36d7b131e934. Final comparison source: {'method': 'chronological hunk reconstruction; supplied path absent', 'change_id': 'U:9620cc73:content/first-order-logic/models-theories/size-of-structures.tex:1', 'side': 'after', 'missing_path': 'recorded-workspace/work/english/corrected-115e277/content/first-order-logic/models-theories/size-of-structures.tex'}; SHA-256 d0e2f55e56620cf99b1f2f79eb2fb5e43cdb5da9c37febadffef2c51ce648846. The exact chronological hunk reconstruction supplies the missing English text without modifying the sources. The native formulas, labels and references were compared in the recorded hunk review; the original checker functions were additionally executed against these recovered strings. Expanded comparison: 0 literal math discrepancies, structure OK, brace balance OK, 0 new detector Latin runs. Every remaining discrepancy has its individual explanation in this same unit record. No parser exception is treated as an OK result."	e47de66568c169850221a0ddf3b7cfe88476b0b73846dc25b0949effaf8b686f	2026-11-30T01:39:11.473870+00:00	1
 id	content/first-order-logic/models-theories/theories.tex	"math	4 strings moved differently from the English: \begin{align*} & \lexists[x][\lnot \lexists[y][y \in x]]\\ & \lforall[x][\lforall[y][(\lforall[z](z \in x \liff z \in y) \lif \eq[x][y])]]\\ & \lforall[x][\lforall[y][\lexists[z][\lforall[u][(u \in z \liff (\eq[u][x] \lor \eq[u][y]))]]]]\\ & \lforall[x][\lexists[y][\lforall[z][(z \in y \liff \lexists[u][(z \in u \land u \in x)])]]]\\ \intertext{ditambah penutupan universal semua formula berbentuk seperti di bawah, dengan $x$ tidak muncul dalam $!A(y)$} & \lexists[x][\lforall[y][(y \in x \liff !A(y))]] \end{align*} | \begin{align*} & \lexists[x][\lnot \lexists[y][y \in x]]\\ & \lforall[x][\lfor
 struct	OK
 braces	OK
@@ -2641,26 +2641,26 @@ M5. Exact signature '\\begin{align} \\Subst{\\lambd[x][x]}{y}{x} & \\ollabel{eq:
 latin	Latin-script runs: didefinisikan sebagai kelas ekuivalensi-  yang memuat  , untuk sebarang (in all 46, of which 45 were in the input)
 L1. 'didefinisikan sebagai kelas ekuivalensi-  yang memuat  , untuk sebarang', output line 53: This is an ordinary Indonesian lexical run in the reviewed native paragraph. The detector recognizes ASCII letters rather than English language, so native words (and attached proper names) satisfy its three-word pattern. Native context: '{def:sub}\n  \\emph{Substitusi} $R$ bagi $y$ dalam $M$, atau $\\Subst{M}{R}{y}$,\n  didefinisikan sebagai kelas ekuivalensi-$\\alpha$ yang memuat $\\Subst{\\rep{M}}{\\rep{R}}{y}$, untuk sebarang\n  $\\rep{M}$ dan $\\rep{R}$ yang membuat substitusi tersebut terdefinisi.\n\\end{de' The exact native context above identifies the occurrence even where the checker joins text across removed TeX commands."	85f4a5f85ba816586ec61449b5d7b84c9d935add47606d4a1febc8615761cae9	2026-11-30T01:39:12.063139+00:00	0
 id	content/lambda-calculus/syntax/terms.tex	"Traceback (most recent call last):
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 97, in <module>
+  File ""recorded-workspace/work/tools/check_unit.py"", line 97, in <module>
     main(*sys.argv[1:])
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 58, in main
+  File ""recorded-workspace/work/tools/check_unit.py"", line 58, in main
     rev, fa, eo, en = (open(p, encoding=""utf-8"").read() for p in (rev_p, fa_p, eo_p, en_p))
     ^^^^^^^^^^^^^^^
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 58, in <genexpr>
+  File ""recorded-workspace/work/tools/check_unit.py"", line 58, in <genexpr>
     rev, fa, eo, en = (open(p, encoding=""utf-8"").read() for p in (rev_p, fa_p, eo_p, en_p))
                        ^^^^^^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/46f06c57d1af/work/english/corrected-115e277/content/lambda-calculus/syntax/terms.tex'
+FileNotFoundError: [Errno 2] No such file or directory: 'recorded-workspace/work/english/corrected-115e277/content/lambda-calculus/syntax/terms.tex'
 "	"EXCEPTION	Traceback (most recent call last):
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 97, in <module>
+  File ""recorded-workspace/work/tools/check_unit.py"", line 97, in <module>
     main(*sys.argv[1:])
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 58, in main
+  File ""recorded-workspace/work/tools/check_unit.py"", line 58, in main
     rev, fa, eo, en = (open(p, encoding=""utf-8"").read() for p in (rev_p, fa_p, eo_p, en_p))
     ^^^^^^^^^^^^^^^
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 58, in <genexpr>
+  File ""recorded-workspace/work/tools/check_unit.py"", line 58, in <genexpr>
     rev, fa, eo, en = (open(p, encoding=""utf-8"").read() for p in (rev_p, fa_p, eo_p, en_p))
                        ^^^^^^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/46f06c57d1af/work/english/corrected-115e277/content/lambda-calculus/syntax/terms.tex'
-The supplied command raised FileNotFoundError because its requested English snapshot path is absent from the sparse attachment. Base comparison source: {'method': 'supplied snapshot', 'path': '/workspace/scratch/46f06c57d1af/work/english/9620cc73/content/lambda-calculus/syntax/terms.tex'}; SHA-256 145fce509501861988851ee8a42591b3ec7e2acd4f570f34004c5c459b491ecb. Final comparison source: {'method': 'chronological hunk reconstruction; supplied path absent', 'change_id': 'U:9620cc73:content/lambda-calculus/syntax/terms.tex:3', 'side': 'after', 'missing_path': '/workspace/scratch/46f06c57d1af/work/english/corrected-115e277/content/lambda-calculus/syntax/terms.tex'}; SHA-256 b2c014562c34aaa003c6f25bb3ebf9d95cb86da9295eb86e8692023e4532c084. The exact chronological hunk reconstruction supplies the missing English text without modifying the sources. The native formulas, labels and references were compared in the recorded hunk review; the original checker functions were additionally executed against these recovered strings. Expanded comparison: 0 literal math discrepancies, structure OK, brace balance OK, 0 new detector Latin runs. Every remaining discrepancy has its individual explanation in this same unit record. No parser exception is treated as an OK result."	b3d6076ffe2789ef405dd11ff1c4fa51a4e2838d76c626980c91844ba4cdf948	2026-11-30T01:39:12.060642+00:00	1
+FileNotFoundError: [Errno 2] No such file or directory: 'recorded-workspace/work/english/corrected-115e277/content/lambda-calculus/syntax/terms.tex'
+The supplied command raised FileNotFoundError because its requested English snapshot path is absent from the sparse attachment. Base comparison source: {'method': 'supplied snapshot', 'path': 'recorded-workspace/work/english/9620cc73/content/lambda-calculus/syntax/terms.tex'}; SHA-256 145fce509501861988851ee8a42591b3ec7e2acd4f570f34004c5c459b491ecb. Final comparison source: {'method': 'chronological hunk reconstruction; supplied path absent', 'change_id': 'U:9620cc73:content/lambda-calculus/syntax/terms.tex:3', 'side': 'after', 'missing_path': 'recorded-workspace/work/english/corrected-115e277/content/lambda-calculus/syntax/terms.tex'}; SHA-256 b2c014562c34aaa003c6f25bb3ebf9d95cb86da9295eb86e8692023e4532c084. The exact chronological hunk reconstruction supplies the missing English text without modifying the sources. The native formulas, labels and references were compared in the recorded hunk review; the original checker functions were additionally executed against these recovered strings. Expanded comparison: 0 literal math discrepancies, structure OK, brace balance OK, 0 new detector Latin runs. Every remaining discrepancy has its individual explanation in this same unit record. No parser exception is treated as an OK result."	b3d6076ffe2789ef405dd11ff1c4fa51a4e2838d76c626980c91844ba4cdf948	2026-11-30T01:39:12.060642+00:00	1
 id	content/lambda-calculus/syntax/unique-readability.tex	"math	OK
 struct	OK
 braces	OK
@@ -3383,26 +3383,26 @@ L7. 'lainnya bergantung pada nilai kebenaran   dan   yang sama', output line 146
 L8. 'sehingga kelas-kelas di bawah tidak berubah.   bernilai benar', output line 147: This is an ordinary Indonesian lexical run in the reviewed native paragraph. The detector recognizes ASCII letters rather than English language, so native words (and attached proper names) satisfy its three-word pattern. Native context: 'nyajian\n  lainnya bergantung pada nilai kebenaran $p$ dan $\\Box p$ yang sama,\n  sehingga kelas-kelas di bawah tidak berubah. $p$ bernilai benar\n  tepat pada semua bilangan genap, sedangkan $\\Box p$ bernilai benar tepat\n  pa' The exact native context above identifies the occurrence even where the checker joins text across removed TeX commands.
 L9. 'yang diterapkan pada  :   benar pada  , tetapi   salah di sana', output line 165: This is an ordinary Indonesian lexical run in the reviewed native paragraph. The detector recognizes ASCII letters rather than English language, so native words (and attached proper names) satisfy its three-word pattern. Native context: '\\iftag{prvBox}{\\olref[fil]{defn:filtration-R2}}{\\olref[fil]{defn:filtration-R3} yang diterapkan pada $\\Diamond\\lnot p$: $\\lnot p$ benar pada $1$, tetapi $\\Diamond\\lnot p$ salah di sana}. Tidak ada syarat yang mewajibkan ataupun\n  melarang $R^*[2][2]$ berlaku. Jadi' The exact native context above identifies the occurrence even where the checker joins text across removed TeX commands."	2523f86fcb0aecbcf66273c877b0ce3b9337bc6c18c0cb9c069acf88937191ca	2026-11-30T01:39:12.330145+00:00	0
 id	content/normal-modal-logic/filtrations/filtrations-def.tex	"Traceback (most recent call last):
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 97, in <module>
+  File ""recorded-workspace/work/tools/check_unit.py"", line 97, in <module>
     main(*sys.argv[1:])
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 58, in main
+  File ""recorded-workspace/work/tools/check_unit.py"", line 58, in main
     rev, fa, eo, en = (open(p, encoding=""utf-8"").read() for p in (rev_p, fa_p, eo_p, en_p))
     ^^^^^^^^^^^^^^^
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 58, in <genexpr>
+  File ""recorded-workspace/work/tools/check_unit.py"", line 58, in <genexpr>
     rev, fa, eo, en = (open(p, encoding=""utf-8"").read() for p in (rev_p, fa_p, eo_p, en_p))
                        ^^^^^^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/46f06c57d1af/work/english/corrected-115e277/content/normal-modal-logic/filtrations/filtrations-def.tex'
+FileNotFoundError: [Errno 2] No such file or directory: 'recorded-workspace/work/english/corrected-115e277/content/normal-modal-logic/filtrations/filtrations-def.tex'
 "	"EXCEPTION	Traceback (most recent call last):
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 97, in <module>
+  File ""recorded-workspace/work/tools/check_unit.py"", line 97, in <module>
     main(*sys.argv[1:])
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 58, in main
+  File ""recorded-workspace/work/tools/check_unit.py"", line 58, in main
     rev, fa, eo, en = (open(p, encoding=""utf-8"").read() for p in (rev_p, fa_p, eo_p, en_p))
     ^^^^^^^^^^^^^^^
-  File ""/workspace/scratch/46f06c57d1af/work/tools/check_unit.py"", line 58, in <genexpr>
+  File ""recorded-workspace/work/tools/check_unit.py"", line 58, in <genexpr>
     rev, fa, eo, en = (open(p, encoding=""utf-8"").read() for p in (rev_p, fa_p, eo_p, en_p))
                        ^^^^^^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/46f06c57d1af/work/english/corrected-115e277/content/normal-modal-logic/filtrations/filtrations-def.tex'
-The supplied command raised FileNotFoundError because its requested English snapshot path is absent from the sparse attachment. Base comparison source: {'method': 'supplied snapshot', 'path': '/workspace/scratch/46f06c57d1af/work/english/9620cc73/content/normal-modal-logic/filtrations/filtrations-def.tex'}; SHA-256 e7f0f36522a5549a046c4c7999dec2c80751ed486edb72efaa3c3962bb4d02d1. Final comparison source: {'method': 'chronological hunk reconstruction; supplied path absent', 'change_id': 'U:9620cc73:content/normal-modal-logic/filtrations/filtrations-def.tex:3', 'side': 'after', 'missing_path': '/workspace/scratch/46f06c57d1af/work/english/corrected-115e277/content/normal-modal-logic/filtrations/filtrations-def.tex'}; SHA-256 288027623e7e36375921e4481e457eb7b419bd48cd2acc2fecbdbf9b7ecf2851. The exact chronological hunk reconstruction supplies the missing English text without modifying the sources. The native formulas, labels and references were compared in the recorded hunk review; the original checker functions were additionally executed against these recovered strings. Expanded comparison: 0 literal math discrepancies, structure OK, brace balance OK, 12 new detector Latin runs. Every remaining discrepancy has its individual explanation in this same unit record. No parser exception is treated as an OK result.
+FileNotFoundError: [Errno 2] No such file or directory: 'recorded-workspace/work/english/corrected-115e277/content/normal-modal-logic/filtrations/filtrations-def.tex'
+The supplied command raised FileNotFoundError because its requested English snapshot path is absent from the sparse attachment. Base comparison source: {'method': 'supplied snapshot', 'path': 'recorded-workspace/work/english/9620cc73/content/normal-modal-logic/filtrations/filtrations-def.tex'}; SHA-256 e7f0f36522a5549a046c4c7999dec2c80751ed486edb72efaa3c3962bb4d02d1. Final comparison source: {'method': 'chronological hunk reconstruction; supplied path absent', 'change_id': 'U:9620cc73:content/normal-modal-logic/filtrations/filtrations-def.tex:3', 'side': 'after', 'missing_path': 'recorded-workspace/work/english/corrected-115e277/content/normal-modal-logic/filtrations/filtrations-def.tex'}; SHA-256 288027623e7e36375921e4481e457eb7b419bd48cd2acc2fecbdbf9b7ecf2851. The exact chronological hunk reconstruction supplies the missing English text without modifying the sources. The native formulas, labels and references were compared in the recorded hunk review; the original checker functions were additionally executed against these recovered strings. Expanded comparison: 0 literal math discrepancies, structure OK, brace balance OK, 12 new detector Latin runs. Every remaining discrepancy has its individual explanation in this same unit record. No parser exception is treated as an OK result.
 
 SUPPLEMENTAL latin after recovering the missing English snapshot
 L1. 'dan  . Menurut hipotesis', output line 98: This is an ordinary Indonesian lexical run in the reviewed native paragraph. The detector recognizes ASCII letters rather than English language, so native words (and attached proper names) satisfy its three-word pattern. Native context: '}\n      {$\\mSat{M}{\\indfrm}[w]$ jika dan hanya jika\n          $\\mSat{M}{!B}[w]$ dan $\\mSat{M}{!C}[w]$. Menurut hipotesis\n          induksi, $\\mSat{M}{!B}[w]$ jika dan hanya jika\n          $\\mSat{M^*}{' The exact native context above identifies the occurrence even where the checker joins text across removed TeX commands.

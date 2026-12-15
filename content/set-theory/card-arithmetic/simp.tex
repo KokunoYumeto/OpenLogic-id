@@ -108,7 +108,8 @@ Schr\"oder--Bernstein.
 Akhirnya, kita memperoleh hasil penyederhanaan kita:
 
 \begin{thm}\ollabel{cardplustimesmax}
-Jika $\cardfont{a}, \cardfont{b}$ merupakan kardinal tak hingga, maka:
+Jika $\cardfont{a}, \cardfont{b}$ merupakan kardinal selain~$0$, dan
+setidaknya salah satunya tak hingga, maka:
 \[
 	\cardfont{a}
 \cardtimes \cardfont{b} = \cardfont{a} \cardplus \cardfont{b} =
@@ -118,11 +119,17 @@ Jika $\cardfont{a}, \cardfont{b}$ merupakan kardinal tak hingga, maka:
 
 \begin{proof}
 Tanpa mengurangi keumuman, andaikan
-$\cardfont{a} = \max(\cardfont{a}, \cardfont{b})$. Kemudian, dengan
-menggunakan \olref{alphatimesalpha},
-$\cardfont{a}\cardtimes\cardfont{a} = \cardfont{a} \leq \cardfont{a}
-\cardplus \cardfont{b} \leq \cardfont{a} \cardplus \cardfont{a} \leq
-\cardfont{a} \cardtimes \cardfont{a}$. \end{proof}\noindent Serupa dengan
+$\cardfont{a} = \max(\cardfont{a}, \cardfont{b})$. Maka $\cardfont{a}$
+tak hingga dan $1 \leq \cardfont{b} \leq \cardfont{a}$. Jadi, dengan
+menggunakan \olref[opps]{cardopsmonotone} dan \olref{alphatimesalpha}:
+\begin{align*}
+	\cardfont{a} &\leq \cardfont{a} \cardplus \cardfont{b} \leq
+	\cardfont{a} \cardplus \cardfont{a} \leq \cardfont{a} \cardtimes
+	\cardfont{a} = \cardfont{a}\\
+	\cardfont{a} &= \cardfont{a} \cardtimes 1 \leq \cardfont{a} \cardtimes \cardfont{b} \leq
+	\cardfont{a} \cardtimes \cardfont{a} = \cardfont{a}
+\end{align*}
+\end{proof}\noindent Serupa dengan
 itu, jika $\cardfont{a}$ tak hingga, suatu gabungan berukuran
 $\cardfont{a}$ dari himpunan-himpunan yang masing-masing berukuran
 $\leq\cardfont{a}$ mempunyai ukuran $\leq\cardfont{a}$:

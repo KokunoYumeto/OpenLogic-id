@@ -16,11 +16,11 @@ content corpus at frozen commit
 `9620cc73f9c8e0ad003c514a5d3748f29611c4c0` into independent Bahasa
 Indonesia (`id-ID`). The controlling closure manifest is:
 
-`C:\Users\user\Documents\interlanguage\04_mirrors\id\_control\OPENLOGIC_CLOSURE_MANIFEST_20260812.csv`
+`recorded-workspace/04_mirrors\id\_control\OPENLOGIC_CLOSURE_MANIFEST_20260812.csv`
 
 The source/translation repository is:
 
-`C:\Users\user\Documents\interlanguage\04_mirrors\id\openlogic`
+`recorded-workspace/04_mirrors\id\openlogic`
 
 The closure has 722 units. All 722 Indonesian target files exist; the
 continuation remainder is zero and there is no next translation cursor for
@@ -34,7 +34,7 @@ delta cycle and must not rewrite this source identity silently.
 - Missing target files: 0.
 - English source-hash mismatches against the manifest: 0.
 - Per-unit source/target inventory:
-  `C:\Users\user\Documents\interlanguage\04_mirrors\id\_control\OPENLOGIC_ID_COMPLETE_SOURCE_INVENTORY_20260814.csv`
+  `recorded-workspace/04_mirrors\id\_control\OPENLOGIC_ID_COMPLETE_SOURCE_INVENTORY_20260814.csv`
   (722 rows; 252,486 bytes; SHA-256
   `964a274b418c06c99130ad33e8326629d5c35bf677d7c9a6166c19a6f91a033b`).
 - Inventory replay: 722/722 target hashes passed; zero missing or mismatched
@@ -46,7 +46,7 @@ delta cycle and must not rewrite this source identity silently.
 
 The final closure replay is:
 
-`C:\Users\user\Documents\interlanguage\04_mirrors\id\_control\OPENLOGIC_ID_COMPLETE_CLOSURE_REPLAY_20260814.json`
+`recorded-workspace/04_mirrors\id\_control\OPENLOGIC_ID_COMPLETE_CLOSURE_REPLAY_20260814.json`
 
 It is 3,169 bytes with SHA-256
 `a55c8a7ffed61531d1d90f606e8ef50ea0e21c41cbddfe5117bd4419bb3cba59`.
@@ -63,14 +63,14 @@ fallback; the exact closure IDs remain in the JSON.
 
 Driver:
 
-`C:\Users\user\Documents\interlanguage\04_mirrors\id\openlogic\locale\id\open-logic-complete-id.tex`
+`recorded-workspace/04_mirrors\id\openlogic\locale\id\open-logic-complete-id.tex`
 
 - Bytes: 2,202.
 - SHA-256: `0eed9355caa7b96ffb6a6ad00e50db8aaa955e23fc5e5e98d56f772efa529c0a`.
 
 Reader PDF:
 
-`C:\Users\user\Documents\interlanguage\04_mirrors\id\openlogic\locale\id\open-logic-complete-id.pdf`
+`recorded-workspace/04_mirrors\id\openlogic\locale\id\open-logic-complete-id.pdf`
 
 - Pages: 1,116.
 - Bytes: 5,591,857.
@@ -95,7 +95,7 @@ warnings. These warnings are preserved adverse evidence, not erased.
 
 Final text extraction:
 
-`C:\Users\user\Documents\interlanguage\tmp\pdfs\openlogic-id-complete\open-logic-complete-id-footer-fixed.txt`
+`recorded-workspace/tmp\pdfs\openlogic-id-complete\open-logic-complete-id-footer-fixed.txt`
 
 - Bytes: 2,288,540.
 - Lines: 47,036.

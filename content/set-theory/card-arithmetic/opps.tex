@@ -64,6 +64,37 @@ $\cardeq{(\cardfont{a} \times \cardfont{b})}{(\cardfont{b} \times
 Buktikan bahwa $\cardplus$ dan $\cardtimes$ bersifat asosiatif.
 \end{prob}
 
+\begin{prop}\ollabel{cardopsmonotone}
+Misalkan $\cardfont{a}, \cardfont{b}, \cardfont{c}$ merupakan kardinal.
+\begin{enumerate}
+	\item\ollabel{cardopsmonotone1} Jika $\cardfont{b} \leq \cardfont{c}$,
+	maka $\cardfont{a} \cardplus \cardfont{b} \leq \cardfont{a}
+	\cardplus \cardfont{c}$ dan $\cardfont{a} \cardtimes \cardfont{b}
+	\leq \cardfont{a} \cardtimes \cardfont{c}$.
+	\item\ollabel{cardopsmonotone2} Jika $2 \leq \cardfont{b} \leq
+	\cardfont{a}$, maka $\cardfont{a} \cardplus \cardfont{b} \leq
+	\cardfont{a} \cardtimes \cardfont{b}$.
+\end{enumerate}
+\end{prop}
+
+\begin{proof}
+Untuk \olref{cardopsmonotone1}, andaikan $\cardfont{b} \leq
+\cardfont{c}$. Karena kardinal merupakan ordinal, $\cardfont{b} \subseteq
+\cardfont{c}$, sehingga $\cardfont{a} \disjointsum \cardfont{b}
+\subseteq \cardfont{a} \disjointsum \cardfont{c}$ dan $\cardfont{a}
+\times \cardfont{b} \subseteq \cardfont{a} \times \cardfont{c}$. Pernyataan
+tersebut mengikuti dari
+\olref[cardinals][cardsasords]{lem:CardinalsBehaveRight}.
+
+Untuk \olref{cardopsmonotone2}, andaikan $2 \leq \cardfont{b} \leq
+\cardfont{a}$. Berdasarkan \olref{cardopsmonotone1}, $\cardfont{a} \cardplus
+\cardfont{b} \leq \cardfont{a} \cardplus \cardfont{a}$. Karena
+$2 = \{0, 1\}$, kita mempunyai $\cardfont{a} \disjointsum \cardfont{a} =
+\cardfont{a} \times 2$, sehingga $\cardfont{a} \cardplus \cardfont{a} =
+\cardfont{a} \cardtimes 2$. Terakhir, $\cardfont{a} \cardtimes 2 \leq \cardfont{a} \cardtimes
+\cardfont{b}$, berdasarkan \olref{cardopsmonotone1} lagi.
+\end{proof}
+
 \begin{prop}
 $A$ bersifat tak hingga jika dan hanya jika
 $\card{A} \cardplus 1 = 1 \cardplus \card{A} = \card{A}$.

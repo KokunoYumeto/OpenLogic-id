@@ -61,18 +61,18 @@ definisikan:
 	g(0) &= f(A)\\
 	g(\alpha) &=
 		\begin{cases}
-			\text{berhenti!{}} &\text{jika }A = \funimage{g}{\alpha}\\
+			\text{berhenti!{}} &\text{jika }A \subseteq \funimage{g}{\alpha}\\
 			f(A \setminus \funimage{g}{\alpha}) & \text{jika tidak}\\
 		\end{cases}
 \end{align*}
 Instruksi untuk ``berhenti!'' hanya merupakan singkatan bagi definisi
-yang lebih panjang: rekursi dilanjutkan selama
-$A\neq\funimage{g}{\alpha}$, lalu $g$ diambil sebagai pembatasannya pada
-ordinal terkecil $\alpha$ dengan $A=\funimage{g}{\alpha}$. Pada mulanya, kita
-hanya dapat memastikan bahwa hal ini mendefinisikan suatu \emph{suku}
-(lihat catatan sesudah
+lain yang lebih panjang. Artinya, ketika $A=\funimage{g}{\alpha}$ untuk
+pertama kalinya, tetapkan $g(\delta)=A$ bagi semua $\delta\geq\alpha$.
+Pada mulanya, kita hanya dapat memastikan bahwa hal ini mendefinisikan
+suatu \emph{suku} (lihat catatan sesudah
 \olref[sth][spine][recursion]{transrecursionschema}); tetapi kita akan
-menunjukkan bahwa kita memang memperoleh suatu fungsi.
+menunjukkan bahwa pembatasannya pada tahap-tahap sebelum penghentian
+pertama merupakan suatu fungsi himpunan.
 
 Karena $f$ merupakan fungsi pilihan, bagi setiap $\alpha$ sebelum konstruksi
 berhenti berlaku
@@ -81,17 +81,17 @@ A\setminus\funimage{g}{\alpha}$; yakni
 $g(\alpha)\notin\funimage{g}{\alpha}$. Jadi, jika
 $g(\alpha)=g(\beta)$, maka $g(\beta)\notin\funimage{g}{\alpha}$, yakni
 $\beta\notin\alpha$, dan secara serupa $\alpha\notin\beta$. Berdasarkan
-Trikotomi, $\alpha=\beta$. Jadi, $g$ bersifat !!{injective}.
+Trikotomi, $\alpha=\beta$. Jadi, $g$ bersifat !!{injective} sebelum konstruksi berhenti.
 
 Selanjutnya, perhatikan bahwa konstruksi memang berhenti; yakni terdapat
 suatu ordinal terkecil $\alpha$ sedemikian sehingga
 $A=\funimage{g}{\alpha}$. Andaikan sebaliknya. Karena $g$ bersifat
-!!{injective}, kita akan memperoleh $\cardless{\alpha}{A}$ bagi setiap
+!!{injective}, kita akan memperoleh $\cardle{\alpha}{A}$ bagi setiap
 ordinal $\alpha$, bertentangan dengan \olref[hartogs]{HartogsLemma}. Karena
-itu, $\ran{g}=A$.
+itu, fungsi himpunan $h=\funrestrictionto{g}{\alpha}$ memenuhi $\ran{h}=A$.
 
-Dengan menggabungkan fakta-fakta ini, $g$ merupakan !!a{bijection} dari
-suatu ordinal ke~$A$. Sekarang $g$ dapat digunakan untuk mengurutkan
+Dengan menggabungkan fakta-fakta ini, $h$ merupakan !!a{bijection} dari
+ordinal $\alpha$ ke~$A$. Sekarang $h$ dapat digunakan untuk mengurutkan
 baik~$A$.
 \end{proof}
 

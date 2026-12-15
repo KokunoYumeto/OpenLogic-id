@@ -20,7 +20,7 @@ Title and metadata retain the earlier translator/exporter credits and add the No
 - Composer stopped because its historical malformed-formula adapter asserted exactly 16 old !!^a spellings in the supplement induction unit. The November source already uses corrected !A. The adapter now permits either the historical 16 or the current 0 occurrences, retaining strict rejection of other unexpected counts.
 - Chapter 57 now has the corrected chapter-end hook and its exercise in the November AUX. The historical source-recovery branch only runs if that number is absent, and the expected recovery count is derived from the actual hook.
 - Environment: Python 3.11+, lxml 6.1.1, Node.js with vendored MathJax 3.2.2, exact Pandoc 3.9.0.2, Java 21, EPUBCheck 5.3.0. No Pandoc version relaxation was needed.
-- First full build command: `PATH=/workspace/scratch/8ed9947e73a0/work/tools/pandoc-3.9.0.2/bin:$PATH python -X utf8 work/id/tools/rebuild_reader.py`.
+- First full build command: `PATH=recorded-workspace/work/tools/pandoc-3.9.0.2/bin:$PATH python -X utf8 work/id/tools/rebuild_reader.py`.
 - Full build, final checks, timings, and reproducibility results are appended as they complete.
 
 ### Conversion attempt 1
@@ -67,7 +67,7 @@ The pipeline writes the candidate XHTML and EPUB in its original locations and n
 For this run, the first package was extracted afresh into `work/id_rebuild2` and rebuilt without render caches:
 
 ```sh
-PATH=/workspace/scratch/8ed9947e73a0/work/tools/pandoc-3.9.0.2/bin:$PATH python -X utf8 work/id_rebuild2/tools/rebuild_reader.py
+PATH=recorded-workspace/work/tools/pandoc-3.9.0.2/bin:$PATH python -X utf8 work/id_rebuild2/tools/rebuild_reader.py
 python final/id/epub-build/audit_reader.py work/id inputs/id/sources_20261130 final/id/09c_OPENLOGIC_id_REFLOWABLE_722_20261130.epub final/id/records/INDEPENDENT_AUDIT.json
 python final/id/epub-build/verify_changed_passages.py work/id inputs/id final/id/09c_OPENLOGIC_id_REFLOWABLE_722_20261130.epub final/id/records/INDEPENDENT_AUDIT.json final/id/records
 java -jar work/tools/epubcheck-5.3.0/epubcheck.jar final/id/09c_OPENLOGIC_id_REFLOWABLE_722_20261130.epub --json final/id/09c_OPENLOGIC_id_REFLOWABLE_722_20261130.epub.epubcheck.json

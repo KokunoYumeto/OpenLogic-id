@@ -35,7 +35,7 @@
   membangun model berhingga~$\Struct M'$ dengan cara serupa. Andaikan $M$ yang
   dijalankan pada masukan~$w$ berhenti setelah~$k$ langkah. Ambil sebagai
   domain~$\Domain{M'}$ himpunan $\{0, \dots, n\}$, dengan
-  $n = \max(k+1,\len{w}) + 1$, lalu tetapkan
+  $n = \max(k,\len{w}) + 1$, lalu tetapkan
   \[
     \Assign{\prime}{M'}(x) =
     \begin{cases}
@@ -186,7 +186,7 @@ Turing~$M$ dan masukan~$w$.
     \tuple{x,y} \in \Assign{<}{M'} &\text{ jika dan hanya jika
       $x < y$ atau $x = y = n$,}
   \end{align*}
-  dengan $n = \max(k+1,\len{w}) + 1$ dan $k$ adalah bilangan terkecil sedemikian
+  dengan $n = \max(k,\len{w}) + 1$ dan $k$ adalah bilangan terkecil sedemikian
   sehingga $M$ yang dijalankan pada masukan~$w$ telah berhenti setelah~$k$
   langkah. Verifikasi bahwa $\Sat{M'}{!T'(M,w) \land !E(M,w)}$ kita serahkan
   sebagai latihan.

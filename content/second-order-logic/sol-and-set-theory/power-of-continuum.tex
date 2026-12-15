@@ -86,8 +86,8 @@ relasi yang mengodekan himpunan kuasa dari~$X$ ke~$X$ sendiri.
 Kalimat
 \begin{multline*}
   \lforall[X][\lforall[Y][\lforall[R][(\fn{Pow}(Y, R, X) \lif \\
-      \lnot \lexists[u][(\lforall[x][\lforall[y][((Y(x) \land Y(y) \land
-            \eq[u(x)][u(y)]) \lif \eq[x][y])]] \land {}\\
+      \lnot \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif
+            \eq[x][y])]] \land {}\\
         \lforall[x][(Y(x) \lif X(u(x)))])])]]]
 \end{multline*}
 valid.

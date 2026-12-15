@@ -10,11 +10,11 @@ Translate the complete 722-file English Open Logic Project closure into
 independent Bahasa Indonesia (`id-ID`). The frozen English authority is
 commit `9620cc73f9c8e0ad003c514a5d3748f29611c4c0`. The closure authority is:
 
-`C:\Users\user\Documents\interlanguage\04_mirrors\id\_control\OPENLOGIC_CLOSURE_MANIFEST_20260812.csv`
+`recorded-workspace/04_mirrors\id\_control\OPENLOGIC_CLOSURE_MANIFEST_20260812.csv`
 
 The source and target tree is:
 
-`C:\Users\user\Documents\interlanguage\04_mirrors\id\openlogic`
+`recorded-workspace/04_mirrors\id\openlogic`
 
 No Lean, mathlib, MATLAB, OpenStax, LibreTexts/Austin, DOI, Git, publication,
 or cross-session management belongs to the current production loop.
@@ -30,7 +30,7 @@ English source-hash mismatches. The source closure contains 3,051,826 bytes
 and 75,578 physical lines; the Indonesian closure contains 3,222,301 bytes
 and 77,789 physical lines. The exact 722-row source/target inventory is:
 
-`C:\Users\user\Documents\interlanguage\04_mirrors\id\_control\OPENLOGIC_ID_COMPLETE_SOURCE_INVENTORY_20260814.csv`
+`recorded-workspace/04_mirrors\id\_control\OPENLOGIC_ID_COMPLETE_SOURCE_INVENTORY_20260814.csv`
 
 Inventory SHA-256:
 `964a274b418c06c99130ad33e8326629d5c35bf677d7c9a6166c19a6f91a033b`.
@@ -39,7 +39,7 @@ The deterministic live-target aggregate is
 
 The final closure replay is:
 
-`C:\Users\user\Documents\interlanguage\04_mirrors\id\_control\OPENLOGIC_ID_COMPLETE_CLOSURE_REPLAY_20260814.json`
+`recorded-workspace/04_mirrors\id\_control\OPENLOGIC_ID_COMPLETE_CLOSURE_REPLAY_20260814.json`
 
 Replay SHA-256:
 `a55c8a7ffed61531d1d90f606e8ef50ea0e21c41cbddfe5117bd4419bb3cba59`.
@@ -51,14 +51,14 @@ difference lists are preserved review surfaces, not silent omissions.
 
 Driver:
 
-`C:\Users\user\Documents\interlanguage\04_mirrors\id\openlogic\locale\id\open-logic-complete-id.tex`
+`recorded-workspace/04_mirrors\id\openlogic\locale\id\open-logic-complete-id.tex`
 
 Driver SHA-256:
 `0eed9355caa7b96ffb6a6ad00e50db8aaa955e23fc5e5e98d56f772efa529c0a`.
 
 Final PDF:
 
-`C:\Users\user\Documents\interlanguage\04_mirrors\id\openlogic\locale\id\open-logic-complete-id.pdf`
+`recorded-workspace/04_mirrors\id\openlogic\locale\id\open-logic-complete-id.pdf`
 
 - 1,116 pages; 5,591,857 bytes.
 - SHA-256:
@@ -79,7 +79,7 @@ Final PDF:
 
 The controlling completion receipt is:
 
-`C:\Users\user\Documents\interlanguage\04_mirrors\id\_control\OPENLOGIC_ID_COMPLETE_CHECKPOINT_20260814.md`
+`recorded-workspace/04_mirrors\id\_control\OPENLOGIC_ID_COMPLETE_CHECKPOINT_20260814.md`
 
 Receipt SHA-256:
 `205b82ec8f4f44fc10cefab6680fb254f1c63bf9037e5a7b37815e1e084607d2`.

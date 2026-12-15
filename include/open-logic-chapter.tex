@@ -27,6 +27,15 @@
 
 \pagestyle{openlogic}
 
+% Standalone chapter identifiers must exist before the printed heading.
+% New code MIT; existing text and optional chapter titles pass unchanged.
+\NewCommandCopy\OLPIDStandaloneChapter\olchapter
+\RenewDocumentCommand\olchapter{o m m m}{%
+ \olchapterid[id]{#2}{#3}%
+ \IfNoValueTF{#1}{\OLPIDStandaloneChapter{#2}{#3}{#4}}%
+                 {\OLPIDStandaloneChapter[#1]{#2}{#3}{#4}}}
+
+\input{\olpath/locale/\ollangid/open-logic-standalone-footer-url.sty}
 \begin{document}
 
 This file should not be compiled on its own. It is merely a template to
