@@ -1,23 +1,25 @@
 cff-version: 1.2.0
-message: "Sitasilah rilis yang tepat dari edisi lengkap bahasa Indonesia ini."
-title: "Open Logic Project — Complete Indonesian Edition: source, evidence, and build repository"
+message: "Untuk mengutip terjemahan ini, sebutkan Open Logic Project sebagai penulis dan versi yang dipakai."
+title: "Open Logic Text dalam bahasa Indonesia"
 type: software
 authors:
   - name: "Open Logic Project"
 repository-code: "https://github.com/KokunoYumeto/OpenLogic-id"
-version: "id-olp-0722-a699128f-20261214"
-date-released: "2026-12-14"
-abstract: "Edisi lengkap bahasa Indonesia untuk seluruh 722/722 modul isi yang dibekukan. Terjemahan awal naskah utama oleh AI: OpenAI 5.6 Sol, Ultra mode. Penyelarasan dengan a699128f dan paket rilis lokal: GPT-6 Astra (ChatGPT Pro mode)."
+license: CC-BY-4.0
+abstract: >-
+  Terjemahan bahasa Indonesia dari Open Logic Text dalam tata letak pelokalan OpenLogic. Terjemahan, revisi, dan penataan huruf oleh kecerdasan artifisial; belum ditinjau oleh manusia.
 preferred-citation:
   type: book
-  title: "Open Logic Project — Edisi Lengkap Bahasa Indonesia / Complete Indonesian Edition (OLP-0722, 722/722)"
+  title: "Open Logic Text dalam bahasa Indonesia"
   authors:
     - name: "Open Logic Project"
   translators:
     - name: "OpenAI 5.6 Sol, Ultra mode"
-  languages:
-    - "ind"
-  version: "id-olp-0722-a699128f-20261214"
   year: 2026
-  date-published: "2026-12-14"
-  url: "https://github.com/KokunoYumeto/OpenLogic-id/releases/tag/id-olp-0722-a699128f-20261214"
+  url: "https://github.com/KokunoYumeto/OpenLogic-id"
+references:
+  - type: book
+    title: "Open Logic Text"
+    authors:
+      - name: "Open Logic Project"
+    url: "https://openlogicproject.org/"

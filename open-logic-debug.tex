@@ -16,14 +16,17 @@
 % babel language name of your translation
 \newcommand*{\ollangid}{id}
 \newcommand*{\ollanguage}{indonesian}
+% cleveref has no names for Indonesian. They are in open-logic-locale.sty.
+\newcommand*{\olreferencelanguage}{english}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+\newcommand*{\oljobname}{open-logic-debug}
 
 \usepackage{gitinfo2}
 
-\newcommand*{\olreferencelanguage}{english}
-\input{\olpath/locale/\ollangid/open-logic-layout-preamble.tex}
-\providecommand*{\oljobname}{open-logic-debug}
 \input{\olpath/sty/open-logic.sty}
-\input{\olpath/locale/\ollangid/open-logic-page-layout.sty}
 \input{\olpath/sty/open-logic-debug.sty}
 
 % all sections have filename & link to GitHub printed
@@ -49,15 +52,15 @@
 \MakeUppercase{\OLTname}
 \vskip 3ex
 \normalfont\huge
-Bahasa Indonesia — Versi debug
+Versi Debug
 \ifdefined\ollangid
-  \quad (\texttt{\ollangid})
+  \quad (bahasa Indonesia~/ \ollangid)
 \fi
 \vskip 4ex
 \textbf{\href{http://openlogicproject.org/}{\OLPname}}
 \vskip 4ex
 \Large
-Revisi~\gitDescribe{} (\gitBranch)\\
+Revisi\gitRel: \gitAbbrevHash{} (\gitBranch)\\
 \gitAuthorDate
 
 \end{raggedleft}
@@ -71,7 +74,7 @@ Revisi~\gitDescribe{} (\gitBranch)\\
 % make links red green
 \hypersetup{urlcolor=[rgb]{0.5,0,0}}
 
-\pagestyle{headings}
+\pagestyle{giheadings}
 
 \tableofcontents*
 

@@ -1,8 +1,4 @@
-% Berkas pelokalan Bahasa Indonesia untuk Open Logic Project
-
-% Nama lingkungan dan teks baku. Argumen pertama adalah nama bahasa
-% Babel; kunci internal LaTeX dipertahankan agar rujukan lintas bahasa
-% tetap stabil.
+% Teks tetap terjemahan bahasa Indonesia.
 
 \setlocalecaption{indonesian}{photocredits}{Kredit Foto}
 \setlocalecaption{indonesian}{history}{Catatan Historis}
@@ -33,89 +29,206 @@
 \setlocalecaption{indonesian}{editorialboard}{Dewan Editorial}
 \setlocalecaption{indonesian}{contributors}{Kontributor}
 
-% Nama yang ditambahkan cleveref secara otomatis pada rujukan.
-
-\addto\extrasindonesian{%
-\Crefname{page}{hlm.}{hlm.}%
-\Crefname{part}{Bagian}{Bagian}%
-\Crefname{chapter}{Bab}{Bab}%
-\Crefname{section}{Bagian}{Bagian}%
-\Crefname{thm}{Teorema}{Teorema}%
-\Crefname{ex}{Contoh}{Contoh}%
-\Crefname{defn}{Definisi}{Definisi}%
-\Crefname{lem}{Lema}{Lema}%
-\Crefname{prop}{Proposisi}{Proposisi}%
-\Crefname{prob}{Soal}{Soal}%
-\Crefname{rem}{Catatan}{Catatan}%
-\Crefname{cor}{Akibat}{Akibat}%
-\Crefname{axiom}{Aksioma}{Aksioma}%
-\Crefname{note}{Catatan}{Catatan}%
-\Crefname{case}{Kasus}{Kasus}%
-\Crefname{conv}{Konvensi}{Konvensi}%
-\Crefname{figure}{Gambar}{Gambar}%
-\Crefname{table}{Tabel}{Tabel}%
-\Crefname{equation}{Pers.}{Pers.}%
-\renewcommand{\crefrangeconjunction}{--}%
-\renewcommand{\crefpairconjunction}{ dan\nobreakspace}%
-\renewcommand{\crefmiddleconjunction}{, }%
-\renewcommand{\creflastconjunction}{, dan\nobreakspace}%
-\renewcommand{\crefpairgroupconjunction}{; dan\nobreakspace}%
-\renewcommand{\crefmiddlegroupconjunction}{; }%
-\renewcommand{\creflastgroupconjunction}{; dan\nobreakspace}%
+% Names for cross-references. The texts use \zcref and \zcpageref.
+\ifdefined\zcsetup
+% sty/open-logic.sty loads zref-clever.
+% Examples, lemmas, propositions, corollaries and definitions share the theorem
+% counter, and exercises restart in every chapter. Without this line, lists of
+% references to several chapters come out in the wrong order.
+\zcsetup{counterresetby={ex=chapter,lem=chapter,prop=chapter,cor=chapter,defn=chapter,probd=chapter}}
+% In an appendix, a section keeps the name of a section.
+\AddToHook{cmd/appendix/after}{\zcsetup{countertype={section=section,subsection=section,subsubsection=section}}}
+\zcDeclareLanguage{indonesian}
+\zcsetup{cap=false,lang=indonesian}
+\zcLanguageSetup{indonesian}{
+  namesep={\nobreakspace},
+  rangesep={--},
+  pairsep={ dan\nobreakspace},
+  listsep={, },
+  lastsep={, dan\nobreakspace},
+  tpairsep={; dan\nobreakspace},
+  tlistsep={; },
+  tlastsep={; dan\nobreakspace},
+  type=appendix,
+    name-sg={Lampiran},
+    name-pl={Lampiran},
+    Name-sg={Lampiran},
+    Name-pl={Lampiran},
+  type=axiom,
+    name-sg={Aksioma},
+    name-pl={Aksioma},
+    Name-sg={Aksioma},
+    Name-pl={Aksioma},
+  type=case,
+    name-sg={Kasus},
+    name-pl={Kasus},
+    Name-sg={Kasus},
+    Name-pl={Kasus},
+  type=chapter,
+    name-sg={Bab},
+    name-pl={Bab},
+    Name-sg={Bab},
+    Name-pl={Bab},
+  type=conv,
+    name-sg={Konvensi},
+    name-pl={Konvensi},
+    Name-sg={Konvensi},
+    Name-pl={Konvensi},
+  type=corollary,
+    name-sg={Akibat},
+    name-pl={Akibat},
+    Name-sg={Akibat},
+    Name-pl={Akibat},
+  type=definition,
+    name-sg={Definisi},
+    name-pl={Definisi},
+    Name-sg={Definisi},
+    Name-pl={Definisi},
+  type=equation,
+    name-sg={Pers.},
+    name-pl={Pers.},
+    Name-sg={Pers.},
+    Name-pl={Pers.},
+    refbounds-first-sg={,(,),},
+    refbounds={(,,,)},
+  type=example,
+    name-sg={Contoh},
+    name-pl={Contoh},
+    Name-sg={Contoh},
+    Name-pl={Contoh},
+  type=figure,
+    name-sg={Gambar},
+    name-pl={Gambar},
+    Name-sg={Gambar},
+    Name-pl={Gambar},
+  type=lemma,
+    name-sg={Lema},
+    name-pl={Lema},
+    Name-sg={Lema},
+    Name-pl={Lema},
+  type=note,
+    name-sg={Catatan},
+    name-pl={Catatan},
+    Name-sg={Catatan},
+    Name-pl={Catatan},
+  type=page,
+    name-sg={hlm.},
+    name-pl={hlm.},
+    Name-sg={hlm.},
+    Name-pl={hlm.},
+  type=part,
+    name-sg={Bagian},
+    name-pl={Bagian},
+    Name-sg={Bagian},
+    Name-pl={Bagian},
+  type=problem,
+    name-sg={Soal},
+    name-pl={Soal},
+    Name-sg={Soal},
+    Name-pl={Soal},
+  type=proposition,
+    name-sg={Proposisi},
+    name-pl={Proposisi},
+    Name-sg={Proposisi},
+    Name-pl={Proposisi},
+  type=remark,
+    name-sg={Catatan},
+    name-pl={Catatan},
+    Name-sg={Catatan},
+    Name-pl={Catatan},
+  type=section,
+    name-sg={Bagian},
+    name-pl={Bagian},
+    Name-sg={Bagian},
+    Name-pl={Bagian},
+  type=table,
+    name-sg={Tabel},
+    name-pl={Tabel},
+    Name-sg={Tabel},
+    Name-pl={Tabel},
+  type=theorem,
+    name-sg={Teorema},
+    name-pl={Teorema},
+    Name-sg={Teorema},
+    Name-pl={Teorema},
 }
+% keep the names declared here for the types that the style files set up without a name
+\AddToHook{begindocument/end}[olp-locale-reference-names]{%
+ \zcRefTypeSetup{equation}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{axiom}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{case}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{conv}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{note}{name-sg,name-pl,Name-sg,Name-pl}%
+}
+\else
+% sty/open-logic.sty loads cleveref: pass \zcref on to it.
+\makeatletter
+\DeclareRobustCommand*\zcref[2][]{%
+  \def\olzcreftype{#1}\def\olzcrefS{S}\def\olzcrefrange{range}%
+  \ifx\olzcreftype\olzcrefS \Cref{#2}%
+  \else\ifx\olzcreftype\olzcrefrange \olzcrefranges#2\@nil
+  \else \cref{#2}\fi\fi}
+\def\olzcrefranges#1,#2\@nil{\crefrange{#1}{#2}}
+\DeclareRobustCommand*\zcpageref[1]{\cpageref{#1}}
+\makeatother
+\newcommand*\olreferencenames{%
+  \Crefname{axiom}{Aksioma}{Aksioma}%
+  \Crefname{case}{Kasus}{Kasus}%
+  \Crefname{chapter}{Bab}{Bab}%
+  \Crefname{conv}{Konvensi}{Konvensi}%
+  \Crefname{cor}{Akibat}{Akibat}%
+  \Crefname{defn}{Definisi}{Definisi}%
+  \Crefname{equation}{Pers.}{Pers.}%
+  \Crefname{ex}{Contoh}{Contoh}%
+  \Crefname{figure}{Gambar}{Gambar}%
+  \Crefname{lem}{Lema}{Lema}%
+  \Crefname{note}{Catatan}{Catatan}%
+  \Crefname{page}{hlm.}{hlm.}%
+  \Crefname{part}{Bagian}{Bagian}%
+  \Crefname{prob}{Soal}{Soal}%
+  \Crefname{probd}{Soal}{Soal}%
+  \Crefname{prop}{Proposisi}{Proposisi}%
+  \Crefname{rem}{Catatan}{Catatan}%
+  \Crefname{section}{Bagian}{Bagian}%
+  \Crefname{table}{Tabel}{Tabel}%
+  \Crefname{thm}{Teorema}{Teorema}%
+  \crefname{axiom}{Aksioma}{Aksioma}%
+  \crefname{case}{Kasus}{Kasus}%
+  \crefname{chapter}{Bab}{Bab}%
+  \crefname{conv}{Konvensi}{Konvensi}%
+  \crefname{cor}{Akibat}{Akibat}%
+  \crefname{defn}{Definisi}{Definisi}%
+  \crefname{equation}{Pers.}{Pers.}%
+  \crefname{ex}{Contoh}{Contoh}%
+  \crefname{figure}{Gambar}{Gambar}%
+  \crefname{lem}{Lema}{Lema}%
+  \crefname{note}{Catatan}{Catatan}%
+  \crefname{page}{hlm.}{hlm.}%
+  \crefname{part}{Bagian}{Bagian}%
+  \crefname{prob}{Soal}{Soal}%
+  \crefname{probd}{Soal}{Soal}%
+  \crefname{prop}{Proposisi}{Proposisi}%
+  \crefname{rem}{Catatan}{Catatan}%
+  \crefname{section}{Bagian}{Bagian}%
+  \crefname{table}{Tabel}{Tabel}%
+  \crefname{thm}{Teorema}{Teorema}%
+  \def\crefpairconjunction{ dan\nobreakspace}%
+  \def\crefmiddleconjunction{, }%
+  \def\creflastconjunction{, dan\nobreakspace}%
+  \def\crefpairgroupconjunction{; dan\nobreakspace}%
+  \def\crefmiddlegroupconjunction{; }%
+  \def\creflastgroupconjunction{; dan\nobreakspace}%
+  \def\crefrangeconjunction{--}%
+  \crefname{appendix}{Lampiran}{Lampiran}\Crefname{appendix}{Lampiran}{Lampiran}%
+  \crefname{subappendix}{Lampiran}{Lampiran}\Crefname{subappendix}{Lampiran}{Lampiran}%
+}
+% here, so that cleveref prepares its formats for lists, and again after babel
+% has switched the language
+\olreferencenames
+\AddToHook{begindocument/end}{\olreferencenames}
+\fi
 
-% cleveref tidak menyediakan modul bahasa Indonesian. Tetapkan nama
-% rujukan secara langsung selain memasangnya pada hook Babel di atas.
-% Bentuk huruf kecil dan huruf besar sengaja sama karena opsi Open Logic
-% `capitalize` selalu mengawali nama rujukan dengan huruf besar.
-\crefname{page}{hlm.}{hlm.}
-\crefname{part}{Bagian}{Bagian}
-\crefname{chapter}{Bab}{Bab}
-\crefname{section}{Bagian}{Bagian}
-\crefname{thm}{Teorema}{Teorema}
-\crefname{ex}{Contoh}{Contoh}
-\crefname{defn}{Definisi}{Definisi}
-\crefname{lem}{Lema}{Lema}
-\crefname{prop}{Proposisi}{Proposisi}
-\crefname{prob}{Soal}{Soal}
-\crefname{rem}{Catatan}{Catatan}
-\crefname{cor}{Akibat}{Akibat}
-\crefname{axiom}{Aksioma}{Aksioma}
-\crefname{note}{Catatan}{Catatan}
-\crefname{case}{Kasus}{Kasus}
-\crefname{conv}{Konvensi}{Konvensi}
-\crefname{figure}{Gambar}{Gambar}
-\crefname{table}{Tabel}{Tabel}
-\crefname{equation}{Pers.}{Pers.}
-\Crefname{page}{hlm.}{hlm.}
-\Crefname{part}{Bagian}{Bagian}
-\Crefname{chapter}{Bab}{Bab}
-\Crefname{section}{Bagian}{Bagian}
-\Crefname{thm}{Teorema}{Teorema}
-\Crefname{ex}{Contoh}{Contoh}
-\Crefname{defn}{Definisi}{Definisi}
-\Crefname{lem}{Lema}{Lema}
-\Crefname{prop}{Proposisi}{Proposisi}
-\Crefname{prob}{Soal}{Soal}
-\Crefname{rem}{Catatan}{Catatan}
-\Crefname{cor}{Akibat}{Akibat}
-\Crefname{axiom}{Aksioma}{Aksioma}
-\Crefname{note}{Catatan}{Catatan}
-\Crefname{case}{Kasus}{Kasus}
-\Crefname{conv}{Konvensi}{Konvensi}
-\Crefname{figure}{Gambar}{Gambar}
-\Crefname{table}{Tabel}{Tabel}
-\Crefname{equation}{Pers.}{Pers.}
-\def\crefrangeconjunction{--}
-\def\crefpairconjunction{ dan\nobreakspace}
-\def\crefmiddleconjunction{, }
-\def\creflastconjunction{, dan\nobreakspace}
-\def\crefpairgroupconjunction{; dan\nobreakspace}
-\def\crefmiddlegroupconjunction{; }
-\def\creflastgroupconjunction{; dan\nobreakspace}
-
-% Teks lisensi dan atribusi. Perintah ini sudah didefinisikan oleh
-% berkas lokal Inggris, sehingga pelokalan harus memperbaruinya.
+% Teks lisensi dan atribusi
 
 \renewcommand*{\ollicensetext}[3]
   {\textit{#1}
@@ -141,7 +254,7 @@
   \href{http://openlogicproject.org/}{OLP} /
   \href{http://creativecommons.org/licenses/by/4.0/}{CC--BY}.}
 
-% Teks baku untuk sampul dan halaman awal open-logic-book.
+% Teks untuk sampul dan halaman awal buku
 
 \renewcommand*{\olremixedby}
   {Diolah ulang oleh \OLPauthor}
@@ -159,12 +272,9 @@
 \renewcommand*{\olcolophon}
   {Ditata huruf dalam Baskervald X dan Nimbus Sans dengan \LaTeX.}
 \renewcommand*{\olbookrevision}
-  {Versi \emph{\OLPbooktitle} ini adalah revisi \gitAbbrevHash{}
-  (\gitAuthorDate), dengan isi yang dihasilkan dari revisi
-  \emph{Open Logic Text} \OLPrevision. Unduh gratis di:\\[.5ex]
+  {Versi \emph{\OLPbooktitle} ini dihasilkan dari revisi
+  \gitAbbrevHash{} (\gitAuthorDate) terjemahan bahasa Indonesia. Unduh gratis
+  di:\\[.5ex]
   \url{\OLPsourcelink}}
 
-% Keep the repository URL directly expandable in footer hyperlinks.
 \usetikzlibrary{babel}
-\AddToHook{begindocument/end}{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
-\expandafter\addto\csname extrasindonesian\endcsname{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}

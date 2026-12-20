@@ -1,67 +1,42 @@
-# Open Logic — Bahasa Indonesia
+# Open Logic Text dalam bahasa Indonesia
 
-## Kompilasi dan koreksi
+Terjemahan bahasa Indonesia dari [Open Logic Text](https://openlogicproject.org/), buku logika yang bebas dan modular untuk mahasiswa yang sudah mengikuti kuliah pengantar logika formal. Isinya: himpunan, relasi, dan fungsi; logika proposisional dan logika orde pertama; teori model; komputabilitas; mesin Turing; ketaklengkapan; logika orde kedua; kalkulus lambda; logika bernilai banyak, modal, intuisionistik, dan kontrafaktual; teori bukti; teori himpunan; metode pembuktian; dan sejarah logika.
 
-Klon repositori ini sebagai locale/id di dalam OpenLogic. Perintah di bawah membangun teks lengkap, versi debug, dan satu bab. Kirim pull request untuk berkas di content/. Untuk usulan istilah, lihat TERMS.tsv dan buat isu “istilah X sebaiknya diterjemahkan sebagai Y”.
+**[Unduh teks lengkap (PDF)](https://github.com/KokunoYumeto/OpenLogic-id/releases/latest/download/open-logic-complete-id.pdf)**
 
-```sh
-latexmk open-logic-complete
-latexmk open-logic-debug
-cd content/sets-functions-relations/sets
-latexmk -pdf sets
-latexmk -pdf basics
-```
+## Mengompilasi
 
-
-# Open Logic — Indonesian
-
-Check out upstream OpenLogic at `a699128f`, then clone this repository as `OpenLogic/locale/id`. Start the following commands in `locale/id`. The root `latexmkrc` selects pdf; a command started in a content subdirectory names its engine explicitly. Install TeX Live with the packages and fonts in BUILD.md.
+Repositori ini mengikuti tata letak pelokalan OpenLogic ([LOCALIZATION.md](https://github.com/OpenLogicProject/OpenLogic/blob/master/locale/LOCALIZATION.md)): klonlah sebagai `locale/id` di dalam repositori OpenLogic. Diperlukan distribusi TeX yang mutakhir dengan latexmk. Berkas `latexmkrc` memilih pdfLaTeX dan menambahkan `-id` pada nama PDF.
 
 ```sh
+git clone https://github.com/OpenLogicProject/OpenLogic
+cd OpenLogic/assets
+git clone https://github.com/OpenLogicProject/photos
+git clone https://github.com/OpenLogicProject/portraits
+cd ../locale
+git clone https://github.com/KokunoYumeto/OpenLogic-id id
+cd id
 latexmk open-logic-complete
-latexmk open-logic-debug
-cd content/sets-functions-relations/sets
-latexmk -pdf sets
-latexmk -pdf basics
+cd content/first-order-logic/completeness
+latexmk -r ../../../latexmkrc completeness
 ```
 
-Use the corresponding filename for any part, chapter, or standalone section. The files in `include/` are templates loaded by content files.
+Dua baris terakhir mengompilasi satu bab. Subbab atau bagian dikompilasi dengan cara yang sama.
 
-Send a pull request changing a file under `content/`. For a terminology correction, consult `TERMS.tsv`, identify the token and its `set_in` location, and open an issue saying “term X should be translated as Y”. `STATUS.tsv` records the source revision and hashes. The accepted English is `a699128f273f258ed289b7219c29db3a037c4877`. Retained proposals under upstream review are listed individually in [PROPOSED_CORRECTIONS_CARRIED.tsv](PROPOSED_CORRECTIONS_CARRIED.tsv).
+*In English:* this repository has the layout of an OpenLogic localization. Clone it as `locale/id` of an OpenLogic checkout and run `latexmk` (pdfLaTeX) as above, on the complete text or on any section, chapter or part. It compiles with the version of OpenLogic that uses `cleveref` and with the one that uses `zref-clever`. Corrections are welcome as pull requests to the files in `content/`, or as remarks on a term (“X should be translated as Y”) in an issue. This text still contains corrections of ours that the English text does not have yet (pull requests 470 to 484 and others). They are being taken out; [list](https://github.com/KokunoYumeto/OpenLogic-id/blob/archive/edition-2026-12/PROPOSED_CORRECTIONS_CARRIED.tsv).
 
-The original credits and licenses remain in this repository. This migration and its added documentation are AI-produced by GPT-6 Astra (ChatGPT Pro mode). No human review is claimed.
+## Mengoreksi
 
-## Provenance and earlier instructions
+Kirimkan koreksi teks sebagai *pull request* untuk berkas di `content/`. Jika suatu istilah sebaiknya diterjemahkan dengan kata lain, bukalah sebuah *issue*: “X sebaiknya diterjemahkan sebagai Y”. Istilah-istilah terdapat dalam `open-logic-config.sty` dan [TERMS.tsv](TERMS.tsv).
 
-The supplied release instructions and credits are preserved byte for byte:
+Teks ini masih memuat koreksi yang kami usulkan untuk teks Inggris dan belum ada di sana (antara lain *pull request* 470–484). Koreksi itu sedang dikeluarkan; [daftarnya](https://github.com/KokunoYumeto/OpenLogic-id/blob/archive/edition-2026-12/PROPOSED_CORRECTIONS_CARRIED.tsv) ada di cabang arsip.
 
-- [README.md](edition/README.original.md)
+## Kredit dan lisensi
 
-The commands above use the current common layout. Historical release and packaging commands remain in those linked originals.
+Teks asli adalah karya [Open Logic Project](https://openlogicproject.org/) dan para kontributornya. Asal setiap bagian dicantumkan dalam berkas di `content/`.
 
-[Contribution guide](CONTRIBUTING.md) · [Terminology](TERMS.tsv) · [Source status](STATUS.tsv) · [Exact migration record](README_MIGRATION.json)
+Penerjemahan, revisi, dan penataan huruf dikerjakan oleh kecerdasan artifisial (koleksi KokunoYumeto) dan belum ditinjau oleh manusia. Terjemahan awal: OpenAI 5.6 Sol, mode Ultra. Penyelarasan dengan teks Inggris Desember 2026: GPT-6 Astra (mode Pro ChatGPT). Tata letak sekarang: Claude Opus 5.5 (Anthropic, effort max). Versi terdahulu beserta catatan dan rekamannya ada di cabang [archive/edition-2026-12](https://github.com/KokunoYumeto/OpenLogic-id/tree/archive/edition-2026-12) dan di halaman [rilis](https://github.com/KokunoYumeto/OpenLogic-id/releases).
 
-[Published editions](EDITIONS.tsv)
+Teks ini diedarkan dengan [lisensi Creative Commons Atribusi 4.0 Internasional](https://creativecommons.org/licenses/by/4.0/deed.id). [Foto-foto](https://github.com/OpenLogicProject/photos) mempunyai ketentuan masing-masing, yang disebutkan dalam kredit foto di akhir buku.
 
-[CITATION.cff](CITATION.cff) · [LICENSE](LICENSE)
-
-[Earlier migrated README, preserved exactly](edition/README.before-instruction-migration.md)
-
-This documentation was finalized by GPT-6 Astra (ChatGPT Pro mode) in OLP_WHOLE_FINISH. AI-produced; no human review is claimed. New documentation: CC BY 4.0.
-
-
-## Berkas keluaran / Output filenames (26.12)
-
-- `open-logic-complete-id.pdf`
-- `open-logic-debug-id.pdf`
-
-The source filenames stay unchanged. `latexmk` writes `<source>-id.pdf`, including commands run in `content/`. The matching auxiliary files use the same suffix. Each driver supplies its original basename as `\oljobname`, so the complete-text tags are loaded.
-
-
-## Atribusi dan sumber saat ini / Credits and current source
-
-Terjemahan awal naskah utama: OpenAI 5.6 Sol, Ultra mode, sebagaimana dicatat dalam riwayat edisi bahasa Indonesia ini. Koreksi dan pengemasan sumber pada Oktober 2026: OpenAI Codex — GPT-6 Astra, Ultra effort. Pemindahan perubahan teks Inggris pada 30 November: GPT-6.0 Astra (ChatGPT Pro mode); integrasi, kompilasi, pemeriksaan, dan publikasi: Claude Opus 5.5 (Anthropic), effort max. Migrasi 26.12: GPT-6 Astra (ChatGPT Pro mode), dengan penerapan, kompilasi, pemeriksaan, dan publikasi oleh Claude Opus 5.5 (Anthropic), effort max. Penyelarasan a699128f, pemeriksaan, dan paket rilis lokal saat ini: GPT-6 Astra (ChatGPT Pro mode). Atribusi asli pelengkap tetap tersedia dalam [catatan edisi asli](edition/README.original.md#keterangan-penggunaan-ai).
-
-Original main-text translation: OpenAI 5.6 Sol, Ultra mode, using this Indonesian edition's own wording. The October 2026 corrections and source packaging were by OpenAI Codex — GPT-6 Astra, Ultra effort. The 30 November English synchronization was by GPT-6.0 Astra (ChatGPT Pro mode), with integration, compilation, checks and publication by Claude Opus 5.5 (Anthropic), effort max. The 26.12 migration was by GPT-6 Astra (ChatGPT Pro mode), with application, compilation, checks and publication by Claude Opus 5.5 (Anthropic), effort max. The present a699128f synchronization, checks and local release package are by GPT-6 Astra (ChatGPT Pro mode). The supplement's original attribution is retained in the [edition's original record](edition/README.original.md#keterangan-penggunaan-ai).
-
-Sources: [this edition's original README](edition/README.original.md), [the August release](https://github.com/KokunoYumeto/OpenLogic-id/releases/tag/id-olp-0722-20260814), [the November synchronization](https://github.com/KokunoYumeto/OpenLogic-id/releases/tag/id-olp-0722-english-errata-20261130), and [the 26.12 release](https://github.com/KokunoYumeto/OpenLogic-id/releases/tag/id-olp-0722-26.12-20261206). The original textbook is by the Open Logic Project and its contributors. Original notices and historical credits are preserved. No human review is claimed.
+[Terjemahan lain](https://kokunoyumeto.github.io/OpenLogic-translations/)

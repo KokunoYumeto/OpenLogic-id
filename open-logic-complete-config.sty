@@ -6,25 +6,3 @@
 % I'll leave cases for conditional, universal quantifier, diamond as exercises
 
 \tagtrue{probAnd,probIf,probAll,probDiamond}
-
-% Locale complete-build configuration.
-
-% Keep the two observed complete-reader section/subheading pairs with the
-% first conjunction-rule frame. New code MIT; all heading arguments pass intact.
-\AddToHook{begindocument/end}{%
- \NewCommandCopy\OLPIDCompleteOriginalSection\olsection
- \RenewDocumentCommand\olsection{o m}{%
-  \ifboolexpr{test {\ifdefstring{\theolpart}{pl}} or
-   test {\ifdefstring{\theolpart}{fol}}}{%
-   \ifboolexpr{test {\ifdefstring{\theolchapter}{ntd}} and
-    test {\ifdefstring{\theolsection}{prl}}}{%
-    \ifstrequal{#2}{Aturan Proposisional}{%
-     \typeout{OLP-ID-C3-COMPLETE-HEADING \theolpart/ntd/prl reserve=12baselines}%
-     \Needspace{12\baselineskip}%
-    }{}%
-   }{}%
-  }{}%
-  \IfNoValueTF{#1}{\OLPIDCompleteOriginalSection{#2}}%
-                  {\OLPIDCompleteOriginalSection[#1]{#2}}%
- }%
-}
