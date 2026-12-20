@@ -15,22 +15,6 @@
 
 \olsection{Sifat-Sifat \usetoken{S}{derivability}}
 
-\begin{editorial}
-Bagian ini menggunakan penyajian aksioma klasik yang terpisah. Ax0
-terdiri atas semua instans tautologi proposisional. Ax1 terdiri atas
-$\lforall[x][!A] \lif \Subst{!A}{t}{x}$, dengan $t$ !!{free for} $x$;
-Ax2 adalah $\lforall[x][(!A \lif !B)] \lif (\lforall[x][!A] \lif \lforall[x][!B])$;
-dan Ax3 adalah $!A \lif \lforall[x][!A]$ apabila $x$ tidak bebas dalam
-$!A$. Semua penutupan universal berhingga dari aksioma-aksioma ini juga
-merupakan aksioma. Jika kuantor eksistensial primitif, sertakan pula
-semua penutupan universal berhingga dari
-$\lexists[x][!A] \liff \lnot\lforall[x][\lnot !A]$. Satu-satunya aturan
-inferensi adalah modus ponens. Di sini $\mathsf{Thm}_\Gamma$ adalah
-himpunan yang diperoleh dari aksioma-aksioma dan $\Gamma$ melalui aturan
-itu, sehingga setiap !!{derivation} hanya menggunakan sejumlah berhingga
-premis. Nama Ax0--Ax3 dan pembuktian-pembuktian berikut mengacu pada
-penyajian ini, bukan pada aturan kuantor dalam \olref[qua]{sec}.
-\end{editorial}
 
 \begin{prop}[Monotonisitas] Jika $\Gamma \subseteq \Delta$ dan
 $\Gamma \Proves !A$, maka $\Delta \Proves !A$ juga.
