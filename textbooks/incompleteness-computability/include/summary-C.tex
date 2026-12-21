@@ -1,0 +1,31 @@
+\emph{Sistem bukti} menyediakan metode yang murni sintaktis untuk
+mencirikan konsekuensi dan kompatibilitas antarkalimat.
+\emph{Deduksi alami} adalah salah satu sistem !!{derivation} semacam itu. Suatu \emph{derivasi}
+di dalamnya terdiri atas pohon formula. Formula teratas !!a{derivation}
+adalah \emph{asumsi}. Semua formula lainnya, agar !!{derivation} itu
+benar, harus dijustifikasi dengan benar oleh salah satu dari sejumlah
+\emph{aturan inferensi}. Aturan-aturan ini berpasangan; aturan introduksi dan
+aturan eliminasi untuk setiap konektif dan kuantor. Misalnya, jika
+suatu formula~$!A$ dijustifikasi oleh aturan $\Elim{\lif}$, formula-formula
+sebelumnya (\emph{premis-premis}) haruslah $!B \lif !A$ dan $!B$ (untuk
+suatu~$!B$). Beberapa aturan inferensi juga memungkinkan asumsi
+\emph{dilepaskan}. Misalnya, jika $!A \lif !B$ disimpulkan dari $!B$
+dengan menggunakan $\Intro{\lif}$, setiap kemunculan~$!A$ sebagai asumsi dalam
+!!{derivation} yang menuju ke premis~$!B$ boleh dilepaskan, dengan diberi
+label yang juga dicatat pada inferensi tersebut.
+
+Jika terdapat !!a{derivation} dengan formula akhir~$!A$ dan semua asumsi
+telah dilepaskan, kita mengatakan $!A$ adalah teorema dan menulis~$\Proves !A$. Jika semua
+asumsi yang belum dilepaskan berada dalam suatu himpunan~$\Gamma$, kita mengatakan $!A$
+\emph{dapat diturunkan dari}~$\Gamma$ dan menulis $\Gamma \Proves !A$. Jika
+$\Gamma \Proves \lfalse$, kita mengatakan $\Gamma$ \emph{tak konsisten},
+dan jika tidak, \emph{konsisten}. Pengertian-pengertian ini saling berkaitan, misalnya,
+$\Gamma \Proves !A$ jika dan hanya jika $\Gamma \cup \{\lnot !A\} \Proves
+\lfalse$. Pengertian-pengertian itu juga berkaitan dengan pengertian semantis yang bersesuaian,
+misalnya, jika $\Gamma \Proves !A$ maka $\Gamma \Entails !A$. Sifat
+deduksi alami ini---apa yang dapat diturunkan dari $\Gamma$ dijamin
+diperikutkan oleh~$\Gamma$---disebut \emph{kesahihan}.
+\emph{Teorema kesahihan} dibuktikan dengan induksi pada panjang
+derivasi, dengan menunjukkan bahwa setiap inferensi individual mempertahankan
+perikutan kesimpulannya dari asumsi-asumsi terbuka asalkan premis-premisnya
+diperikutkan oleh asumsi-asumsi terbukanya.

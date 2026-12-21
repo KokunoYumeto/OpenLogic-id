@@ -1,0 +1,53 @@
+Suatu \textbf{model aritmetika} adalah !!a{structure} untuk
+bahasa aritmetika~$\Lang{L_A}$.  Terdapat satu model istimewa semacam itu,
+yaitu \textbf{model standar}~$\Struct{N}$, dengan $\Domain{N}
+= \Nat$ dan interpretasi dari $\Obj 0$, $\prime$, $+$, $\times$, dan
+$<$ yang diberikan oleh $0$, fungsi penerus, penjumlahan, dan perkalian
+pada~$\Nat$, serta relasi kurang-dari. $\Struct{N}$ merupakan
+model dari teori-teori $\Th{Q}$ dan~$\Th{PA}$.
+
+Secara lebih umum, !!a{structure} untuk $\Lang{L_A}$
+disebut \textbf{standar} jika dan hanya jika struktur itu isomorfik dengan~$\Struct{N}$. Dua
+!!{structure}s isomorfik jika terdapat suatu \textbf{isomorfisme}
+di antara keduanya, yakni, fungsi !!a{bijective} yang mempertahankan
+interpretasi !!{constant}s, !!{function}s, dan !!{predicate}s.
+Menurut \textbf{teorema isomorfisme}, struktur-struktur yang isomorfik
+\textbf{ekuivalen secara elementer}, yakni, struktur-struktur itu membuat kalimat-kalimat
+yang sama benar.  Dalam model standar, domainnya tidak lain adalah himpunan
+nilai semua numeral~$\num{n}$.
+
+Model-model dari $\Th{Q}$ dan $\Th{PA}$ yang tidak isomorfik
+dengan~$\Struct{N}$ disebut \textbf{nonstandar}. Dalam model
+nonstandar, domainnya tidak habis oleh nilai-nilai numeral.  Suatu
+unsur $x \in \Domain{M}$ dengan $x \neq \Value{\num{n}}{M}$ untuk
+semua~$n \in \Nat$ disebut \textbf{unsur nonstandar}
+dari~$\Struct{M}$.  Jika $\Sat{M}{\Th{Q}}$, unsur-unsur nonstandar harus
+mematuhi aksioma-aksioma~$\Th{Q}$, misalnya, unsur-unsur itu memiliki penerus yang tunggal,
+dapat dijumlahkan dan dikalikan, serta dibandingkan dengan menggunakan~$<$. Unsur-unsur
+standar dari~$\Struct{M}$ semuanya $\Assign{<}{M}$ semua unsur
+nonstandar.  Model-model nonstandar ada karena teorema
+kekompakan, dan untuk $\Th{Q}$ model-model itu dapat secara relatif mudah diberikan
+secara eksplisit. Model-model semacam itu dapat digunakan untuk menunjukkan bahwa, misalnya, $\Th{Q}$
+tidak cukup kuat untuk membuktikan !!{sentence}s tertentu, misalnya,
+$\Th{Q} \Proves/ \lforall[x][\lforall[y][\eq[(x+y)][(y+x)]]]$. Hal ini
+dilakukan dengan mendefinisikan suatu $\Struct{M}$ nonstandar yang unsur-unsur nonstandarnya
+tidak mematuhi hukum komutativitas.
+
+Model-model nonstandar dari~$\Struct{PA}$ tidak dapat ditentukan secara eksplisit
+semudah itu. Dengan menunjukkan bahwa $\Th{PA}$ membuktikan kalimat-kalimat tertentu, kita dapat
+menyelidiki struktur bagian nonstandar dari suatu model
+nonstandar dari~$\Th{PA}$. Jika suatu model nonstandar~$\Struct{M}$ dari~$\Th{PA}$
+!!{enumerable}, setiap unsur nonstandar merupakan bagian dari suatu ``blok''
+unsur-unsur nonstandar yang terurut seperti~$\Int$
+oleh~$\Assign{<}{M}$.  Blok-blok ini sendiri tersusun seperti~$\Rat$,
+yakni, tidak ada blok terkecil atau terbesar, dan selalu ada
+blok di antara sebarang dua blok.
+
+Setiap model !!{enumerable} isomorfik dengan model yang berdomain~$\Nat$. Jika
+interpretasi dari $\prime$, $+$, $\times$, dan $<$ dalam model
+semacam itu merupakan fungsi-fungsi dapat dihitung, kita mengatakan bahwa model itu adalah \textbf{model
+yang dapat dihitung}. Model standar~$\Struct{N}$ dapat dihitung, karena fungsi
+penerus, penjumlahan, dan perkalian serta relasi kurang-dari
+pada~$\Nat$ dapat dihitung. Dimungkinkan untuk mendefinisikan model-model
+nonstandar yang dapat dihitung dari~$\Th{Q}$, tetapi $\Struct{N}$ adalah satu-satunya
+model yang dapat dihitung dari~$\Th{PA}$. Inilah \textbf{Teorema Tannenbaum}.

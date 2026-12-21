@@ -1,0 +1,47 @@
+Suatu \emph{bahasa orde pertama} terdiri atas simbol \emph{konstanta},
+\emph{fungsi}, dan \emph{predikat}. Simbol fungsi dan konstanta
+menerima sejumlah argumen yang ditentukan. Dalam \emph{bahasa
+  aritmetika}, misalnya, kita memiliki satu simbol konstanta~$\Obj 0$, satu
+simbol fungsi 1-tempat $\prime$, dua simbol fungsi 2-tempat~$+$ dan
+$\times$, serta satu simbol predikat 2-tempat~$<$. Dari \emph{variabel}
+serta simbol konstanta dan fungsi, kita membentuk \emph{suku-suku} suatu
+bahasa. Dari suku-suku suatu bahasa bersama dengan simbol
+predikatnya, serta \emph{simbol identitas}~$\eq$, kita membentuk
+  \emph{formula-formula atomik}. Dan selanjutnya dari formula-formula itu, dengan menggunakan konektif
+  logis $\lnot$, $\lor$, $\land$, $\lif$, $\liff$ dan
+  kuantor $\lforall$ dan $\lexists$, kita membentuk formula-formulanya. Karena
+  kita berhati-hati untuk selalu menyertakan tanda kurung yang diperlukan dalam
+  proses pembentukan suku dan formula, selalu ada tepat satu
+  cara membaca suatu formula. Hal ini memungkinkan kita mendefinisikan berbagai hal dengan
+  induksi pada struktur formula.
+
+Kemunculan variabel dalam formula kadang-kadang dikuasai oleh
+kuantor yang bersesuaian: jika suatu variabel muncul dalam \emph{cakupan}
+suatu kuantor, variabel itu dianggap \emph{terikat}, jika tidak, variabel itu
+\emph{bebas}. Semua konsep ini memiliki definisi induktif, dan kita
+juga mendefinisikan secara induktif operasi \emph{substitusi} suatu suku
+untuk suatu variabel dalam suatu formula. Formula tanpa kemunculan variabel
+bebas disebut \emph{kalimat}.
+
+\emph{Semantik} bagi suatu bahasa orde pertama diberikan oleh suatu
+\emph{struktur} untuk bahasa itu. Struktur itu terdiri atas suatu \emph{domain} dan
+anggota-anggota domain itu ditetapkan bagi setiap simbol konstanta. Simbol
+fungsi diinterpretasikan oleh fungsi dan simbol relasi oleh relasi
+pada domain. Fungsi dari himpunan variabel ke domain disebut
+\emph{penetapan variabel}. Relasi \emph{pemenuhan}
+menghubungkan struktur, penetapan variabel, dan formula;
+$\Sat{M}{!A}[s]$ didefinisikan dengan induksi pada struktur~$!A$.
+$\Sat{M}{!A}[s]$ hanya bergantung pada interpretasi simbol-simbol
+yang benar-benar muncul dalam~$!A$, dan khususnya tidak bergantung pada $s$
+jika $!A$ tidak memuat variabel bebas. Jadi, jika $!A$ adalah kalimat,
+$\Sat{M}{!A}$ jika $\Sat{M}{!A}[s]$ untuk sebarang (atau semua)~$s$.
+
+Relasi pemenuhan merupakan dasar bagi semua pengertian semantis. Suatu
+kalimat \emph{valid}, $\Sat{{}}{!A}$, jika kalimat itu dipenuhi dalam setiap
+struktur. Suatu kalimat $!A$ \emph{diperikutkan} oleh himpunan
+kalimat~$\Gamma$, $\Gamma \Entails !A$, jika dan hanya jika $\Sat{M}{!A}$ untuk semua
+$\Struct{M}$ yang memenuhi setiap kalimat dalam~$\Gamma$. Suatu himpunan~$\Gamma$
+\emph{dapat dipenuhi} jika dan hanya jika terdapat suatu struktur yang memenuhi setiap
+kalimat dalam~$\Gamma$, dan jika tidak, tak dapat dipenuhi. Pengertian-pengertian ini
+saling berkaitan, misalnya, $\Gamma \Entails !A$ jika dan hanya jika $\Gamma \cup \{\lnot
+!A\}$ tak dapat dipenuhi.

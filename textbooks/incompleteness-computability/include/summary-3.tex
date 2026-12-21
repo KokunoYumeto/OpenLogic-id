@@ -1,0 +1,31 @@
+Pembuktian teorema-teorema ketaklengkapan menuntut agar kita memiliki cara
+untuk membicarakan keterbuktian dalam suatu teori (seperti $\Th{PA}$) dalam
+bahasa teori itu sendiri, yakni, dalam bahasa
+aritmetika. Namun, bahasa aritmetika hanya berurusan dengan bilangan,
+bukan dengan formula atau !!{derivation}s.  Pemecahan masalah ini adalah
+mendefinisikan suatu pemetaan sistematis dari !!{formula}s dan !!{derivation}s ke
+bilangan. Bilangan yang dikaitkan dengan !!a{formula} atau !!a{derivation}
+disebut \textbf{bilangan G\"odel}-nya.  Jika $!A$ adalah !!a{formula},
+$\Gn{!A}$ adalah bilangan G\"odel-nya. Kita telah menunjukkan bahwa operasi-operasi penting pada
+!!{formula}s berubah menjadi fungsi-fungsi
+rekursif primitif pada bilangan-bilangan G\"odel
+yang bersesuaian. Misalnya, $\Subst{!A}{t}{x}$, yakni operasi
+menyubstitusikan suatu suku~$t$ untuk setiap kemunculan bebas dari~$x$ dalam~$!A$,
+bersesuaian dengan fungsi aritmetika $\fn{subst}(n,m,k)$ yang, jika
+diterapkan pada bilangan-bilangan G\"odel dari $!A$, $t$, dan $x$, menghasilkan
+bilangan G\"odel dari~$\Subst{!A}{t}{x}$. Dengan kata lain,
+$\fn{subst}(\Gn{!A}, \Gn{t}, \Gn{x}) = \Gn{\Subst{!A}{t}{x}}$.
+Demikian pula, sifat-sifat !!{derivation}s
+berubah menjadi relasi-relasi rekursif primitif pada bilangan-bilangan G\"odel
+yang bersesuaian.  Secara khusus, sifat $\fn{Deriv}(n)$ yang berlaku
+bagi~$n$ jika bilangan itu adalah bilangan G\"odel dari suatu !!{derivation} yang benar dalam
+deduksi alami, bersifat rekursif primitif.  Menunjukkan bahwa semua ini
+rekursif primitif memerlukan cukup banyak kerja, dan kadang-kadang sedikit
+kecerdikan, dan pada hakikatnya bergantung pada kenyataan bahwa beroperasi dengan
+barisan bersifat rekursif primitif.  Jika suatu teori~$\Th{T}$
+!!{decidable}, maka kita dapat menggunakan $\fn{Deriv}$ untuk mendefinisikan relasi !!a{decidable}
+$\Prf[\Th{T}](n, m)$ yang berlaku jika $n$ adalah bilangan G\"odel
+dari !!a{derivation} atas !!{sentence} dengan bilangan G\"odel~$m$
+dari~$\Th{T}$.  Relasi ini rekursif primitif jika himpunan
+aksioma~$\Th{T}$ demikian, dan hanya rekursif umum jika aksioma-aksioma
+dari~$\Th{T}$ !!{decidable} tetapi tidak rekursif primitif.

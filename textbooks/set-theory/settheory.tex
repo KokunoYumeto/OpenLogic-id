@@ -1,0 +1,347 @@
+% !TeX root = ./settheory-screen.tex
+% settheory.tex
+%
+% driver file settheory.tex to produce text
+
+\preto\OLEndChapterHook{\IfFileExists{include/summary-\thechapter}
+        {\section*{Ringkasan}\addcontentsline{toc}{section}{Ringkasan}
+        \let\emph\textbf\input{include/summary-\thechapter}\let\emph\textit}{}}
+
+\problemsperchapter
+
+\allowdisplaybreaks
+
+\frontmatter
+
+\OLPfrontmatter
+
+\input{include/preface}
+
+\mainmatter
+
+\part{Pembuka}
+
+\olchapter{his}{set}{Sejarah dan Mitologi}
+
+Untuk memahami arti penting filosofis teori himpunan, akan
+membantu jika kita memiliki gambaran mengapa teori himpunan muncul sama sekali. Untuk memahami
+hal itu, akan membantu jika kita sedikit memikirkan sejarah dan
+mitologi matematika. Jadi, sebelum kita mulai membahas teori
+himpunan, kita akan memulai dengan ``sejarah'' yang sangat singkat. Tetapi kita menaruh
+kata ini dalam tanda kutip peringatan, karena sejarah ini sangat singkat, sangat selektif,
+dan agak dapat diperdebatkan.
+
+\olimport*[history/set-theory]{infinitesimals}
+\olimport*[history/set-theory]{limits}
+\olimport*[history/set-theory]{pathologies}
+\olimport*[history/set-theory]{mythology}
+
+\section{Peta Jalan}
+
+Sebagian pelajaran dari bagian sebelumnya adalah bahwa sejarah
+matematika sebagian besar ditulis oleh para pemenang. Mereka memiliki kapak untuk
+diasah; kapak-kapak filosofis dan matematis. Kajian yang serius atas
+sejarah matematika sungguh sulit (dan bermanfaat), dan
+Burung Hantu Minerva baru terbang saat senja.
+
+Meskipun demikian, tidak dapat dibantah bahwa hasil-hasil ``patologis''
+melibatkan pengembangan perangkat matematis baru yang memikat, serta
+pemikiran ulang atas standar ketelitian matematis. Misalnya, hasil-hasil itu
+menuntut pemikiran tentang kontinuum (``garis real'') dengan cara
+tertentu, dan pemikiran tentang fungsi sebagai pemetaan titik demi titik. Dan, pada
+akhirnya, pengembangan penuh semua perangkat ini menuntut pengembangan
+teori himpunan yang teliti. Sisa buku ini akan menjelaskan sebagian
+dari pengembangan itu.
+
+\Olref[sfr][][]{part} akan menyajikan suatu versi teori himpunan \emph{naif},
+yang dengan mudah mencukupi untuk mengembangkan seluruh matematika
+yang baru saja dideskripsikan. Hal ini akan memakan waktu. Tetapi, pada akhir
+\olref[sfr][][]{part} kita akan berada dalam posisi untuk memahami cara
+memperlakukan bilangan real sebagai himpunan tertentu, dan cara memperlakukan fungsi pada
+bilangan-bilangan itu---termasuk kurva pengisi ruang---sebagai himpunan \emph{lebih lanjut}. 
+
+Tetapi \emph{kenaifan} teori himpunan ini akan tampak dalam
+\olref[sth][][]{part}, ketika kita menjumpai paradoks-paradoks teori himpunan, dan
+kebutuhan yang terasa untuk mendeskripsikan berbagai hal dengan jauh lebih tepat. Pada titik ini,
+kita perlu mengembangkan perlakuan aksiomatik atas himpunan, yang dapat kita
+gunakan untuk memperoleh kembali semua hasil naif kita, sambil (semoga)
+menghindari paradoks. (Burung Hantu ketelitian matematis juga baru terbang
+saat senja.)
+
+\OLEndChapterHook
+
+\olpart{sfr}{Teori Himpunan Naif}
+
+\section*{Pengantar \Olref[sfr][][]{part}}
+
+Dalam \olref[sfr][][]{part}, kita akan meninjau himpunan secara naif dan informal.
+\Olref[sfr][set][]{chap} akan memperkenalkan gagasan dasarnya, yaitu bahwa himpunan
+adalah kumpulan yang dipandang secara ekstensional, dan akan memperkenalkan beberapa operasi yang sangat
+dasar. Kemudian \zcref[range]{sfr:rel::chap,sfr:fun::chap} akan
+menjelaskan bagaimana teori himpunan memungkinkan kita membicarakan relasi dan
+(karenanya) fungsi. 
+
+\zcref[S,range]{sfr:siz::chap,sfr:infinite::chap} kemudian akan meninjau sebagian
+pencapaian awal teori himpunan naif. Dalam
+\olref[sfr][siz][]{chap}, kita menjelajahi cara membandingkan himpunan berkenaan
+dengan ukurannya. Dalam \olref[sfr][arith][]{chap}, kita menjelajahi bagaimana orang
+dapat mereduksi bilangan bulat, bilangan rasional, dan bilangan real menjadi teori himpunan ditambah
+aritmetika dasar. Dalam \olref[sfr][infinite][]{chap}, kita meninjau bagaimana orang
+dapat mengimplementasikan aritmetika dasar di dalam teori himpunan. 
+
+Sekali lagi, semua ini akan dilakukan secara \emph{naif}. Tetapi segala sesuatu
+yang kita lakukan dalam \olref[sfr][][]{part} dapat dilakukan dengan sepenuhnya teliti, dalam
+teori himpunan formal yang kita perkenalkan dalam \olref[sth][][]{part}.
+
+\olchapter{sfr}{set}{Memulai}
+
+\olimport*[sets-functions-relations/sets]{basics}
+\olimport*[sets-functions-relations/sets]{subsets}
+\olimport*[sets-functions-relations/sets]{important-sets}
+\olimport*[sets-functions-relations/sets]{unions-and-intersections}
+\olimport*[sets-functions-relations/sets]{pairs-and-products}
+\olimport*[sets-functions-relations/sets]{russells-paradox}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{rel}{Relasi}
+
+\olimport*[sets-functions-relations/relations]{relations-as-sets}
+\olimport*[sets-functions-relations/relations]{reflections}
+\olimport*[sets-functions-relations/relations]{special-properties}
+\olimport*[sets-functions-relations/relations]{equivalence-relations}
+\olimport*[sets-functions-relations/relations]{orders}
+\olimport*[sets-functions-relations/relations]{operations}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{fun}{Fungsi}
+
+\olimport*[sets-functions-relations/functions]{function-basics}
+\olimport*[sets-functions-relations/functions]{function-kinds}
+\olimport*[sets-functions-relations/functions]{functions-relations}
+\olimport*[sets-functions-relations/functions]{inverses}
+\olimport*[sets-functions-relations/functions]{composition}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{siz}{Ukuran Himpunan}
+
+\olimport*[sets-functions-relations/size-of-sets]{introduction}
+\olimport*[sets-functions-relations/size-of-sets]{enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{zig-zag}
+\olimport*[sets-functions-relations/size-of-sets]{pairing}
+\olimport*[sets-functions-relations/size-of-sets]{non-enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{reduction-alt}
+\olimport*[sets-functions-relations/size-of-sets]{equinumerous-sets}
+\olimport*[sets-functions-relations/size-of-sets]{comparing-size}
+\olimport*[sets-functions-relations/size-of-sets]{schroder-bernstein}
+\olimport*[history/set-theory]{cantor-plane}
+\olimport*[history/set-theory]{hilbert-curve}
+
+\OLEndChapterHook
+
+\olsetchapter{nosection}
+\chapter{Aritmetisasi}
+
+Dalam \olref[his][set][]{chap}, kita meninjau sebagian latar belakang
+historis, tentang \emph{mengapa} kita bahkan memiliki teori himpunan.
+\zcref[range]{sfr:set::chap,sfr:siz::chap} kemudian menelusuri menelusuri
+beberapa prinsip teori himpunan naif. Jadi, kini kita memahami,
+secara naif, cara mengonstruksi relasi dan fungsi serta membandingkan
+ukuran himpunan, dan \emph{hal-hal semacam itu}. 
+
+Dengan bekal ini, kita dapat mendekati sebagian pencapaian awal
+teori himpunan, dalam mereduksi (dalam arti tertentu) sebagian besar
+matematika menjadi teori himpunan dan aritmetika. Itulah tujuan bab
+ini.
+
+\olimport*[sets-functions-relations/arithmetization]{arithmetization}
+
+\chapter{Himpunan Tak Hingga}
+
+Dalam bab sebelumnya, kita telah menunjukkan cara mengonstruksi sejumlah
+hal---bilangan bulat, bilangan rasional, dan bilangan real---dengan mengasumsikan sedikit teori himpunan
+naif dan bilangan asli. Pertanyaan untuk bab ini adalah: Dapatkah
+kita mengonstruksi himpunan bilangan asli \emph{itu sendiri} dengan menggunakan teori
+himpunan?
+
+\olimport*[sets-functions-relations/infinite]{infinite}
+\olresetchapter
+
+\OLEndPartHook
+
+\olpart{sth}{Konsepsi Iteratif}
+
+\section*{Pengantar \Olref[sth][][]{part}}
+
+\Olref[sfr][][]{part} membahas himpunan secara naif dan informal.
+Kini saatnya untuk memperketat hal ini, dan memberikan teori himpunan formal.
+Itulah tujuan \olref[sth][][]{part}. 
+
+Teori formal kita adalah teori orde pertama dengan hanya satu predikat
+dua-tempat, $\in$. Kita akan menetapkan beberapa aksioma yang mengatur
+perilaku relasi keanggotaan. Akan tetapi, kita akan memperkenalkan aksioma-aksioma
+ini hanya ketika kita memerlukannya, dan meninjau bagaimana kita dapat menjustifikasinya ketika
+kita menjumpainya. Akibatnya, kita akan memperkenalkan aksioma-aksioma kita
+\emph{di sepanjang} bab-bab berikutnya.
+
+Namun, mungkin akan membantu bagi pembaca untuk memiliki daftar semua
+aksioma di satu tempat. Jadi, berikut adalah \emph{semua} aksioma yang akan kita
+tinjau dalam \olref[sth][][]{part}. Seperti dalam \olref[sfr][][]{part},
+pilihan huruf kecil dan huruf besar hanya dipandu oleh
+keterbacaan:
+
+\begin{defish}
+\emph{Ekstensionalitas.} 
+\[\forall A \forall B(\forall x(x \in A \liff x \in B) \lif A = B)\]
+\end{defish}
+
+\begin{defish}
+\emph{Gabungan.} 
+\[
+\forall A \exists U \forall x(x \in U \liff (\exists b \in A)x \in b),
+\]
+yakni, $\bigcup A$ ada untuk sebarang himpunan~$A$.
+\end{defish}
+
+\begin{defish}
+\emph{Pasangan.} 
+\[
+\forall a \forall b \exists P \forall x (x \in P \liff
+(x = a \lor x = b)),
+\]
+yakni, $\{a, b\}$ ada untuk sebarang $a$ dan~$b$.
+\end{defish}
+
+\begin{defish}
+\emph{Himpunan Kuasa.}
+\[
+\forall A \exists P \forall x(x \in P \liff (\forall z \in x)z \in A),
+\]
+yakni, $\Pow{A}$ ada untuk sebarang himpunan~$A$.
+\end{defish}
+
+\begin{defish}
+\emph{Ketakhinggaan.}
+\begin{multline*}
+\exists I((\exists o \in I)\forall x(x \notin o) \land {}\\
+(\forall x \in I)(\exists s \in I)\forall z(z \in s \liff (z \in x \lor z = x))),
+\end{multline*}
+yakni, terdapat suatu himpunan dengan $\emptyset$ sebagai !!a{element} dan yang 
+tertutup terhadap $x \mapsto x \cup \{x\}$.
+\end{defish}
+
+\begin{defish}
+\emph{Fondasi.}
+\[
+\forall A(\forall x\, x \notin A \lor (\exists b \in A)(\forall x \in A)x \notin b),
+\]
+yakni, $A = \emptyset$ atau $(\exists b \in A)A\cap b = \emptyset$.
+\end{defish}
+
+\begin{defish}
+\emph{Pengurutan Baik.} 
+Untuk setiap himpunan $A$, terdapat suatu relasi yang membuat $A$ terurut baik.
+(Menuliskan aksioma ini dalam logika orde pertama terlalu merepotkan untuk dilakukan.)
+\end{defish}
+
+\begin{defish}
+\emph{Skema Pemisahan.}
+Untuk sebarang formula $\phi(x)$ yang tidak memuat~``$S$'':
+\[
+\forall A \exists S \forall x(x \in S \liff (\phi(x) \land x \in A)),
+\]
+yakni, $\Setabs{x \in A}{\phi(x)}$ ada untuk sebarang himpunan~$A$.
+\end{defish}
+
+\begin{defish}
+\emph{Skema Penggantian.} Untuk sebarang formula $\phi(x, y)$ yang tidak memuat~``$B$'':
+\[
+\forall A((\forall x \in A)\lexists![y][\phi(x,y)] \lif \exists B \forall y (y \in B \liff (\exists x \in A)\phi(x,y))),
+\]
+yakni, $\Setabs{y}{(\exists x \in A)\phi(x,y)}$ ada untuk sebarang $A$, jika $\phi$ bersifat ``fungsional.''
+\end{defish}
+
+Dalam kedua skema, formula-formulanya boleh memuat parameter. Bahkan,
+di sepanjang \olref[sth][][]{part}, kita mengikuti konvensi bahwa setiap
+formula dapat memuat parameter. (Lihat
+\olref[sfr][infinite][induction]{sec} untuk mengingat kembali apa artinya
+mengatakan bahwa suatu formula boleh memuat parameter.)
+
+\begin{description}
+\item[$\Zminus$] adalah Ekstensionalitas, Gabungan, Pasangan, Himpunan Kuasa, Ketakhinggaan, Pemisahan.
+\item[$\Z$] adalah $\Zminus$ ditambah Fondasi.
+\item[$\ZFminus$] adalah $\Z$ ditambah Penggantian.
+\item[$\ZF$] adalah $\ZFminus$ ditambah Fondasi.
+\item[$\ZFC$] adalah $\ZF$ ditambah Pengurutan Baik.
+\end{description}
+
+\olimport*[set-theory/story]{story}
+
+\chapter{Langkah-Langkah Menuju $\Z$}
+
+Dalam bab sebelumnya, kita meninjau konsepsi iteratif tentang
+himpunan. Dalam bab ini, kita akan berupaya menyarikan sebagian besar aksioma
+teori himpunan Zermelo, yakni,~$\Z$. Pendekatan ini \emph{sepenuhnya}
+diilhami oleh \citet{Boolos1971},  \citet{Scott1974}, dan
+\citet{Shoenfield:AST}. 
+
+\olsetchapter{nosection}
+\olimport*[set-theory/z]{z}
+\olresetchapter
+
+\olimport*[set-theory/ordinals]{ordinals}
+
+\olimport*[set-theory/spine]{spine}
+
+\olimport*[set-theory/replacement]{replacement}
+
+\olimport*[set-theory/ord-arithmetic]{ord-arithmetic}
+
+\olimport*[set-theory/cardinals]{cardinals}
+
+\chapter{Aritmetika Kardinal}
+
+Dalam \olref[sth][cardinals][]{chap}, kita telah mengembangkan teori kardinal.
+Langkah kita berikutnya adalah menguraikan garis besar teori aritmetika kardinal. Bab
+ini secara singkat merangkum beberapa fakta elementer, lalu
+menunjukkan beberapa kesulitannya, yang ternyata memikat
+dan kaya secara filosofis.
+
+\olsetchapter{nosection}
+\olimport*[set-theory/card-arithmetic]{card-arithmetic}
+\olresetchapter
+
+\olimport*[set-theory/choice]{choice}
+
+\stopproblems
+\def\ifproblems#1{}
+
+\appendix
+\part*{Lampiran}\addcontentsline{toc}{part}{Lampiran}
+\def\figurename{Gbr.}
+\setlength{\olphotowidth}{.45\textwidth}
+
+\chapter{Biografi}
+
+\olimport*[history/biographies]{georg-cantor}
+
+\olimport*[history/biographies]{kurt-goedel}
+
+\olimport*[history/biographies]{bertrand-russell}
+
+\olimport*[history/biographies]{alfred-tarski}
+
+\olimport*[history/biographies]{ernst-zermelo}
+
+\backmatter
+
+\clearpage
+
+\photocredits
+
+\bibliographystyle{\olpath/bib/natbib-oup}
+\bibliography{\olpath/bib/open-logic}
+
+\olimport*{\olpath/locale/\ollangid/content/open-logic-about}

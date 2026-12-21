@@ -1,0 +1,25 @@
+Suatu \emph{bahasa orde pertama} terdiri atas simbol \emph{konstanta},
+simbol \emph{fungsi}, dan simbol \emph{predikat}. Simbol fungsi dan
+simbol konstanta menerima jumlah argumen tertentu. Dalam \emph{bahasa
+aritmetika}, misalnya, kita memiliki satu simbol konstanta~$\Obj 0$,
+satu simbol fungsi satu-tempat~$\prime$, dua simbol fungsi
+dua-tempat~$+$ dan $\times$, serta satu simbol predikat dua-tempat~$<$.
+Dari \emph{variabel} serta simbol konstanta dan simbol fungsi, kita
+membentuk \emph{suku-suku} suatu bahasa. Dari suku-suku suatu bahasa
+bersama simbol-simbol predikatnya, serta \emph{simbol identitas}~$\eq$,
+kita membentuk \emph{formula-formula atomik}. Selanjutnya, dari
+formula-formula atomik tersebut, dengan menggunakan penghubung logis
+$\lnot$, $\lor$, $\land$, $\lif$, $\liff$ serta kuantor $\lforall$ dan
+$\lexists$, kita membentuk formula-formulanya. Karena kita berhati-hati
+untuk selalu menyertakan tanda kurung yang diperlukan dalam proses
+pembentukan suku dan formula, selalu ada tepat satu cara untuk membaca
+suatu formula. Hal ini memungkinkan kita mendefinisikan berbagai hal
+melalui induksi pada struktur formula.
+
+Kemunculan variabel dalam formula kadang-kadang diatur oleh kuantor yang
+bersesuaian: jika suatu variabel muncul dalam \emph{lingkup} suatu
+kuantor, kemunculan itu dianggap \emph{terikat}, sedangkan jika tidak,
+dianggap \emph{bebas}. Semua konsep ini memiliki definisi induktif, dan
+kita juga mendefinisikan secara induktif operasi \emph{substitusi} suatu
+suku untuk suatu variabel dalam sebuah formula. Formula tanpa kemunculan
+variabel bebas disebut \emph{kalimat}.

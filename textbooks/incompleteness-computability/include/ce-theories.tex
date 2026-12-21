@@ -1,0 +1,134 @@
+% Part: incompleteness
+% Chapter: computability-incompleteness
+% Section: introduction
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[id]{inc}{cpi}{int}
+\olsection{Keterenumerasian secara Komputabel dan Teori yang Dapat Diaksiomatisasi}
+
+Terdapat hubungan erat antara teorema-teorema ketaklengkapan dan
+komputabilitas. Hal ini seharusnya tampak dari kenyataan bahwa untuk
+memperoleh versi teori-bukti dari teorema ketaklengkapan pertama dan
+kedua, kita terlebih dahulu harus mengembangkan cukup banyak
+teori fungsi dapat dihitung. Kita harus mendefinisikan fungsi-fungsi rekursif
+primitif, menunjukkan bahwa kita dapat mengaritmetisasi keterbuktian dengan fungsi-fungsi
+rekursif primitif, dan menunjukkan bahwa $\Th{Q}$ merepresentasikan semua fungsi
+dan relasi rekursif primitif, khususnya relasi
+bukti~$\Prf[\Th{T}]$ dari sebarang teori yang dapat diaksiomatisasi~$\Th{T}$. Dua dari
+asumsi teorema ketaklengkapan pada hakikatnya merupakan asumsi
+tentang komputabilitas. Asumsi bahwa $\Th{T}$ dapat diaksiomatisasi
+berarti bahwa $\Th{T}$ diaksiomatisasi oleh suatu himpunan aksioma yang \emph{dapat diputuskan}.
+Asumsi bahwa $\Th{T}$ memperluas $\Th{Q}$ diperlukan untuk
+menjamin bahwa $\Th{T}$ merepresentasikan semua fungsi
+dan relasi rekursif primitif.
+
+Sesungguhnya, kita dapat menggeneralisasi teorema-teorema ketaklengkapan dengan memanfaatkan
+gagasan-gagasan dari teori komputabilitas. Hal ini hanya menuntut agar model
+komputasi kita dapat menangani !!{formula}s dan bukti. Aritmetisasi
+keterbuktian menunjukkan bahwa model-model komputasi yang secara langsung hanya berlaku
+pada bilangan dapat melakukan hal ini---melalui penomoran G\"odel. Model-model
+komputabilitas lain mungkin tidak memerlukan kerja sebanyak itu, dan dapat menghindari segala
+kerepotan mengodekan barisan, !!{formula}s, dan !!{derivation}s yang telah kita jalani
+untuk menunjukkan bahwa $\Prf[\Th{T}]$ rekursif primitif. Misalnya, suatu
+pengertian mesin Turing yang cukup umum akan memungkinkan kita merepresentasikan
+!!{formula}s dan bukti secara langsung sebagai barisan simbol dengan menyertakan
+simbol-simbol untuk konektif logis dan kuantor, !!{variable}s,
+!!{predicate}s, dsb., sebagai simbol yang diizinkan pada pita.
+\emph{Sebagian} pengodean tetap diperlukan, karena mesin Turing hanya
+mengizinkan berhingga banyak simbol dalam alfabetnya, padahal terdapat
+tak terhingga banyak !!{variable}s, !!{constant}s, dsb. Sesungguhnya, memverifikasi
+semua rincian yang diperlukan untuk menunjukkan bahwa terdapat mesin Turing
+yang memutuskan relasi bukti akan jauh lebih rumit daripada
+menunjukkan bahwa relasi itu (dipahami sebagai relasi antarbilangan G\"odel)
+rekursif primitif.
+
+Asumsi bahwa $\Th{T}$ dapat diaksiomatisasi dapat digeneralisasi menjadi
+asumsi bahwa himpunan teorema dari~$\Th{T}$ bersifat !!{computably
+enumerable}. Jika model komputabilitas kita memerlukan penomoran G\"odel
+(misalnya, fungsi-fungsi rekursif parsial), maka hal ini sama dengan mengatakan
+bahwa 
+\[
+  \Gn{\Th{T}} = \Setabs{\Gn{!A}}{\Th{T} \Proves !A}
+\]
+bersifat !!{c.e.} Hal ini diimplikasikan oleh asumsi bahwa $\Th{T}$
+dapat diaksiomatisasi.
+
+\begin{prop}\ollabel{prop:ax-theory-ce} Andaikan $\Th{T}$
+diaksiomatisasi oleh suatu himpunan aksioma~$\Gamma$ yang dapat diputuskan. Maka $\Th{T}$ bersifat
+!!{c.e.}
+\end{prop}
+
+\begin{proof}
+  Secara informal, kita dapat mengenumerasi secara komputabel semua teorema dari~$\Th{T}$ dengan
+  menelusuri semua bukti yang mungkin dalam bahasa
+  dari~$\Th{T}$ dalam sistem bukti apa pun yang kita sukai. Sistem bukti
+  yang dapat diterima memiliki sifat bahwa dapat diputuskan apakah suatu susunan
+  simbol dan !!{formula}s merupakan bukti yang benar, misalnya, menguji apakah
+  suatu penerapan aturan inferensi yang diduga dalam deduksi alami
+  benar merupakan hal yang dapat diputuskan. Asumsi bahwa $\Gamma$ dapat diputuskan
+  memungkinkan kita memeriksa apakah suatu !!{derivation} yang benar merupakan !!a{derivation}
+  \emph{dari}~$\Gamma$. Misalnya, kita dapat memeriksa, untuk setiap asumsi terbuka
+  dari suatu !!{derivation} deduksi alami, bahwa asumsi itu merupakan aksioma dalam~$\Gamma$.
+  Jika !!a{derivation} lolos dari pemeriksaan ini, kita mengeluarkan !!{formula}-akhirnya, yang
+  merupakan teorema dari~$\Th{T}$.
+
+  Secara lebih formal, kita dapat melanjutkan sebagai berikut. Jika $\Gn{\Gamma}$
+  rekursif primitif, \tagrefs{prfAX/{inc:art:pax:prop:prf-prim-rec},
+  prfSC/{inc:art:plk:prop:prf-prim-rec},
+  prfND/{inc:art:pnd:prop:prf-prim-rec}} menunjukkan
+  bahwa predikat bukti $\Prf[\Gamma]$ rekursif primitif.
+  Tidak sulit untuk memverifikasi bahwa bukti yang sama menunjukkan bahwa jika
+  $\Gn{\Gamma}$ dapat dihitung, maka $\Prf[\Gamma]$ dapat dihitung. Misalkan
+  $f(y) = \umin{x}{\Prf[\Gamma](x,y)}$. Jelas, $f(y)\fdefined$ jika dan hanya jika
+  $y$ merupakan bilangan G\"odel dari suatu teorema dari~$\Th{T}$. Jadi,
+  $\Gn{\Th{T}}$ merupakan domain dari suatu fungsi dapat dihitung parsial sehingga
+  bersifat !!{c.e.} menurut \olref[cmp][thy][eqc]{thm:ce-equiv}.
+\end{proof}
+
+Mungkin mengejutkan bahwa konvers dari
+\olref{prop:ax-theory-ce} juga benar: setiap teori !!{c.e.}
+dapat diaksiomatisasi. Hal ini dibuktikan dengan apa yang dikenal sebagai ``trik Craig.''
+
+\begin{prop}\ollabel{prop:ce-ax}
+Jika\/ $\Th{T}$ merupakan teori !!a{c.e.}, maka $\Th{T}$ dapat diaksiomatisasi oleh suatu
+himpunan aksioma yang dapat diputuskan (bahkan, rekursif primitif).
+\end{prop}
+
+\begin{proof}
+  Karena $\Th{T}$ bersifat !!{c.e.}, terdapat suatu enumerasi yang dapat dihitung~$f$ atas
+  teori itu. Kita boleh mengasumsikan bahwa enumerasi tersebut rekursif primitif menurut
+  \olref[cmp][thy][eqc]{thm:ce-equiv},
+  kasus~\olref[cmp][thy][eqc]{case:ran-prim}. Misalkan $!A_n$ adalah anggota ke-$n$
+  dari enumerasi ini. Perhatikan
+  himpunan
+  \[
+  \Gamma = \{!A_0, !A_1 \land !A_1, !A_2 \land (!A_2 \land !A_2), \dots\}
+  \]
+  $\Gamma$ jelas mengaksiomatisasi~$\Th{T}$, karena setiap teorema
+  dari~$\Th{T}$ muncul sebagai suatu $!A_n$ dalam enumerasi tersebut, dan mengikuti
+  dari $!A_n \land \dots \land !A_n$ ($n+1$ salinan $!A_n$), yang
+  merupakan anggota ke-$(n+1)$ dari $\Gamma$. $\Gamma$ juga dapat diputuskan: untuk
+  menguji apakah $!A \in \Gamma$, tentukan apakah formula itu berbentuk $!B \land
+  (!B \land \dots \land !B)\dots)$, dan jika demikian, berapa banyak konjung
+  $!B$ yang dimuatnya. Misalkan $n$ adalah bilangan itu. Jika $!A$ bukan
+  konjungsi dari konjung-konjung yang identik, misalkan $n=0$ dan $!B \ident !A$.
+  Maka $!A \in \Gamma$ jika dan hanya jika $!B \ident !A_{n}$
+
+  Secara lebih formal, kita dapat melanjutkan sebagai berikut. Misalkan  $f(n) = \Gn{!A_n}$
+  merupakan suatu enumerasi rekursif primitif atas~$\Th{T}$. Verifikasilah bahwa
+  fungsi-fungsi~$i$ dan $b$ sedemikian sehingga $i(\Gn{A}) = n$ dan $b(\Gn{A}) =
+  \Gn{B}$ merupakan fungsi rekursif primitif. $!A \in \Gamma$ jika dan hanya jika $b(\Gn{A}) =
+  f(i(\Gn{A}))$. Ekspresi terakhir ini mendefinisikan suatu predikat
+  rekursif primitif.
+\end{proof}
+
+\begin{prob}
+  Asumsikan $f$ merupakan suatu enumerasi rekursif primitif atas suatu himpunan
+  bilangan G\"odel dari !!{formula}s~$\Gamma$. Verifikasilah bahwa fungsi-fungsi $b$
+  dan~$i$ dalam bukti \olref{prop:ce-ax} rekursif primitif.
+\end{prob}
+
+\end{document}

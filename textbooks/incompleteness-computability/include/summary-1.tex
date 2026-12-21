@@ -1,0 +1,34 @@
+Program Hilbert bertujuan untuk menunjukkan bahwa seluruh matematika dapat
+diformalkan dalam suatu teori yang diaksiomatisasi dalam suatu bahasa formal, seperti
+bahasa aritmetika atau bahasa teori himpunan.  Ia meyakini bahwa teori
+semacam itu bersifat \textbf{!!{complete}}. Artinya, untuk setiap !!{sentence}~$!A$,
+berlaku $\Th{T} \Proves !A$ atau $\Th{T} \Proves \lnot !A$. Dalam pengertian ini,
+$\Th{T}$ akan menuntaskan setiap pertanyaan matematika: teori itu
+akan membuktikan bahwa hal itu benar atau bahwa hal itu salah. Jika Hilbert
+benar, akan ternyata pula bahwa matematika
+\textbf{!!{decidable}}. Hal itu karena setiap teori yang !!{axiomatizable}
+bersifat \textbf{!!{computably enumerable}}, yakni, terdapat suatu fungsi
+dapat dihitung yang mendaftar semua teoremanya. Kita dapat menguji apakah suatu
+!!{sentence}~$!A$ merupakan teorema dengan mendaftar semua teorema itu sampai kita
+menemukan~$!A$ (yang dalamnya kalimat itu merupakan teorema) atau $\lnot !A$ (yang dalam kasus itu kalimat itu
+bukan teorema). Sayangnya, Hilbert keliru. G\"odel membuktikan bahwa tidak ada
+teori yang !!{axiomatizable} dan konsisten serta ``cukup kuat'' yang
+!!{complete}. Itulah \textbf{teorema ketaklengkapan pertama}.
+Syarat bahwa teori itu ``cukup kuat'' sama dengan bahwa teori itu
+merepresentasikan semua fungsi dan relasi yang dapat dihitung.  Secara khusus,
+teori $\Th{Q}$ yang sangat lemah memenuhi sifat ini, dan setiap teori
+yang setidaknya sekuat~$\Th{Q}$ juga memenuhinya. Ia juga
+menunjukkan---itulah \textbf{teorema ketaklengkapan kedua}---bahwa
+kalimat yang mengungkapkan konsistensi teori itu sendiri
+tak terputuskan di dalamnya, yakni, teori itu tidak membuktikan kalimat itu maupun
+negasinya. Jadi, tujuan Hilbert yang lebih jauh, yaitu menemukan bukti konsistensi ``finiter''
+bagi seluruh matematika, tidak dapat diwujudkan. Sebab, setiap bukti konsistensi
+finiter, barangkali, dapat diformalkan dalam suatu teori yang
+menangkap seluruh matematika. Akhirnya, kita telah memastikan bahwa teori-teori
+yang merepresentasikan semua fungsi dan relasi yang dapat dihitung
+tidak \textbf{!!{decidable}}. Perhatikan bahwa meskipun keteraksiomatisasian dan
+kelengkapan mengimplikasikan keterputusan, ketaklengkapan tidak mengimplikasikan
+ketakterputusan.  Jadi, hasil ini menunjukkan bahwa tujuan kedua Hilbert,
+yaitu agar ada suatu prosedur yang memutuskan apakah
+$\Th{T} \Proves !A$ atau tidak, juga tidak dapat dicapai, setidaknya tidak untuk
+teori-teori yang setidaknya sekuat~$\Th{Q}$.

@@ -237,3 +237,7 @@
 
 % Tata letak: baris yang lebih lentur
 \setlength{\emergencystretch}{3em}
+
+% Judul bab: kata pertama judul dapat dipenggal menurut pola bahasa Indonesia;
+% tanpa ini, «Representabilitas» (44pt) keluar dari margin kanan.
+\ifdefined\chaptitlefont\expandafter\def\expandafter\chaptitlefont\expandafter{\chaptitlefont\hskip 0pt\relax}\fi

@@ -1,0 +1,146 @@
+% !TeX root = ../wi-screen.tex
+
+\chapter{Pendahuluan}
+
+Logika klasik sangat berguna, digunakan secara luas, memiliki sejarah
+yang panjang, dan relatif sederhana.  Tetapi logika klasik memiliki keterbatasan: misalnya,
+logika klasik tidak (dan tidak dapat) menangani dengan baik ungkapan-ungkapan tertentu dalam
+bahasa alami seperti kala dan modus subjungtif, maupun konstruksi-konstruksi
+tertentu seperti ``Audrey tahu bahwa $p$.'' Logika klasik membuat asumsi-asumsi
+tertentu, misalnya bahwa setiap kalimat benar atau salah
+dan tidak pernah keduanya.  Logika klasik menyatakan beberapa formula sebagai tautologi dan beberapa
+argumen sebagai valid, meskipun tautologi dan argumen ini
+memformalkan argumen-argumen dalam bahasa Inggris yang oleh sebagian orang tidak dianggap benar atau
+valid, setidaknya tidak secara jelas.  Jadi, tampaknya ada contoh-contoh di mana
+logika klasik tidak cukup ekspresif, atau bahkan di mana logika
+klasik keliru.
+
+Buku ini membahas beberapa logika alternatif yang \emph{nonklasik}.
+Logika-logika nonklasik ini entah lebih ekspresif daripada
+logika klasik atau memiliki tautologi atau argumen valid yang berbeda. Sebagai
+contoh, logika temporal memperluas logika klasik dengan operator-operator yang
+mengungkapkan kala; logika-logika kondisional memiliki kondisional tambahan yang berbeda
+(``jika---maka'') yang tidak mengalami apa yang disebut
+paradoks-paradoks kondisional material.  Semua logika ini
+\emph{memperluas} logika klasik dengan operator atau konektif baru, dan
+termasuk dalam kategori luas logika intensional. Logika-logika lain seperti
+logika bernilai banyak, intuisionistik, dan parakonsisten memiliki
+konektif dasar yang sama dengan logika klasik, tetapi inferensi-inferensi yang berbeda
+yang dianggap valid.  Dalam logika bernilai banyak dan intuisionistik, misalnya,
+hukum tiada jalan tengah $!A \lor \lnot !A$ tidak berlaku; dalam
+logika parakonsisten, inferensi \emph{ex contradictione quodlibet},
+$\lfalse \Entails !A$ untuk sebarang~$!A$.
+
+Setelah kita meninjau dasar-dasar logika proposisional klasik dalam
+\zcref{part:classical}, kita memulai pembahasan kita tentang logika nonklasik
+dalam \zcref{part:many-valued}. Di sana kita akan melonggarkan satu asumsi yang
+dibuat oleh logika klasik: bahwa segala sesuatu benar atau salah. Ada
+alasan-alasan yang baik untuk berpikir bahwa beberapa kalimat bahasa Inggris
+bukan salah satu dari keduanya---kalimat-kalimat itu memiliki suatu nilai kebenaran antara. Contohnya
+adalah kalimat-kalimat yang melibatkan kekaburan (``Mary kaya''), kalimat-kalimat yang
+kebenarannya belum ditentukan (``Akan ada pertempuran laut
+besok''), dan---suatu kasus penting bagi para filsuf---kalimat-kalimat yang
+paradoksal seperti ``Kalimat ini salah.'' Salah satu
+logika nonklasik paling awal memungkinkan nilai-nilai kebenaran selain
+``benar'' dan ``salah'' klasik; logika-logika itu disebut \emph{bernilai banyak}.
+Kita membahasnya dalam \zcref{part:many-valued}.
+
+Logika modal adalah perluasan logika klasik dengan operator-operator $\Box$
+(``kotak'') dan $\Diamond$ (``wajik''), yang dilekatkan pada !!{formula}s.
+Secara intuitif, $\Box$ dapat dibaca sebagai ``secara niscaya'' dan $\Diamond$ sebagai
+``mungkin,'' sehingga $\Box p$ berarti ``$p$ benar secara niscaya'' dan $\Diamond
+p$ berarti ``$p$ mungkin benar.'' Karena keniscayaan dan kemungkinan adalah
+pengertian-pengertian metafisis yang fundamental, logika modal jelas sangat
+menarik secara filosofis. Logika modal memungkinkan formalisasi prinsip-prinsip
+metafisis seperti ``$\Box p \lif p$'' (jika $p$ niscaya, maka ia
+benar) atau ``$\Diamond p \lif \Box\Diamond p$'' (jika $p$ mungkin, maka ia
+mungkin secara niscaya).
+
+Untuk logika yang berkorespondensi dengan interpretasi $\Box$ sebagai
+``secara niscaya,'' semantik ini relatif sederhana: alih-alih
+menetapkan nilai kebenaran pada !!{propositional variable}s, suatu
+interpretasi~$\mModel{M}$ menetapkan suatu himpunan ``dunia'' kepada
+masing-masing---secara intuitif, dunia-dunia~$w$ tempat $p$ ditafsirkan sebagai
+benar. Atas dasar interpretasi semacam itu, kita dapat mendefinisikan suatu
+relasi pemenuhan. Definisi relasi pemenuhan ini
+membuat $\Box !A$ dipenuhi pada suatu dunia~$w$ jika dan hanya jika $!A$ dipenuhi pada
+\emph{semua} dunia: $\mSat{M}{\Box !A}[w]$ jika dan hanya jika $\mSat{M}{!A}[v]$ untuk
+semua dunia~$v$. Hal ini berkorespondensi dengan gagasan Leibniz bahwa apa yang
+benar secara niscaya adalah apa yang benar di setiap dunia mungkin.
+
+``Secara niscaya'' bukan satu-satunya cara untuk menafsirkan operator $\Box$,
+tetapi itulah cara yang standar---``secara niscaya'' dan ``mungkin'' adalah
+apa yang disebut modalitas \emph{aletik}. Interpretasi-interpretasi lain membaca $\Box$
+sebagai ``diketahui (oleh seseorang~$A$) bahwa,'' sebagai ``seseorang $A$
+percaya bahwa,'' ``seharusnya demikian halnya bahwa,'' atau ``akan selalu
+benar bahwa.'' Ini berturut-turut adalah modalitas epistemik, doksastik, deontik, dan
+temporal. Interpretasi-interpretasi $\Box$ yang berbeda akan
+membuat !!{formula}s yang berbeda benar secara logis, dan menyatakan inferensi-inferensi
+yang berbeda sebagai valid. Misalnya, segala sesuatu yang niscaya dan segala sesuatu yang
+diketahui adalah benar, sehingga $\Box !A \lif !A$ merupakan kebenaran logis pada interpretasi aletik
+dan epistemik. Sebaliknya, tidak semua yang dipercayai
+maupun semua yang seharusnya demikian halnya memang demikian halnya, sehingga
+$\Box !A \lif !A$ bukan kebenaran logis pada interpretasi doksastik atau
+deontik. Kita membahas logika modal secara umum dalam
+\zcref{part:modal1,part:modal2} dan logika epistemik secara khusus dalam
+\zcref{part:epistemic}.
+
+Untuk menangani interpretasi-interpretasi yang berbeda atas operator-operator
+modal, semantiknya diperluas dengan suatu relasi antardunia, yang
+disebut relasi aksesibilitas.  Maka $\mSat{M}{\Box !A}[w]$ jika
+$\mSat{M}{!A}[v]$ untuk semua dunia~$v$ yang dapat diakses dari~$w$.
+Semantik yang dihasilkan sangat serbaguna dan andal, dan gagasan
+dasarnya dapat digunakan untuk memberikan interpretasi semantik bagi logika-logika yang didasarkan
+pada operator-operator intensional lain. Salah satu logika semacam itu adalah kerabat dekat
+logika modal yang disebut logika temporal. Alih-alih hanya memiliki satu modalitas
+$\Box$ (ditambah dualnya $\Diamond$), logika ini memiliki \emph{operator temporal}
+seperti ``selalu $P$,'' ``$p$ akan benar'', dsb. Kita mempelajarinya dalam
+\zcref{part:temporal}.
+
+Sementara kondisional material paling baik dibaca sebagai kondisional indikatif bahasa
+Inggris (``Jika $p$ benar maka $q$ benar''), kondisional
+subjungtif berada dalam modus subjungtif: ``seandainya $p$ benar maka $q$
+akan benar.'' Sementara kondisional material dengan anteseden yang salah
+adalah benar, kondisional subjungtif belum tentu demikian, misalnya, ``seandainya manusia memiliki
+ekor, mereka akan dapat terbang.'' Dalam \zcref{part:counterfactuals}, kita
+membahas logika kondisional kontrafaktual.
+
+Logika intuisionistik adalah logika konstruktif yang didasarkan pada cabang matematika
+konstruktif L. E. J. Brouwer. Logika intuisionistik
+menarik secara filosofis karena alasan ini---logika ini memainkan peran
+penting dalam penjelasan-penjelasan konstruktif tentang matematika---tetapi juga diajukan
+sebagai logika yang lebih unggul daripada logika klasik oleh filsuf Inggris yang
+berpengaruh, Michael Dummett, pada abad ke-20. Sebagaimana disebutkan di atas,
+logika intuisionistik bersifat nonklasik karena memiliki lebih sedikit inferensi
+dan teorema yang valid, misalnya, $!A \lor \lnot !A$ dan $\lnot\lnot !A
+\lif !A$ secara umum tidak berlaku. Secara intuitif, hal ini merupakan akibat dari
+prinsip intuisionis bahwa sesuatu tidak semestinya dianggap benar---Anda
+tidak semestinya menegaskannya---kecuali Anda memiliki bukti untuknya. Dan
+jelas ada kasus-kasus di mana kita tidak memiliki bukti untuk~$!A$ maupun
+bukti untuk~$\lnot !A$. Logika intuisionistik dapat diberi semantik
+relasional yang sangat mirip dengan logika modal. Kita membahasnya dalam
+\zcref{part:intuitionistic}.
+
+Salah satu ciri paling aneh dari logika klasik adalah prinsip
+ledakan: dari suatu kontradiksi, apa pun mengikuti. Prinsip ini
+berasal dari cara kita menyusun semantik logika klasik, tetapi prinsip itu
+\emph{sangat} kontraintuitif dan bertentangan dengan apa yang sebenarnya kita lakukan
+ketika kita bernalar. Bagaimanapun juga, begitu Anda menemukan bahwa beberapa hal yang Anda
+percayai saling bertentangan, Anda tidak (biasanya) lalu menyimpulkan
+klaim-klaim sebarang karena klaim-klaim itu mengikuti dari keyakinan Anda!{} Hal ini telah mendorong
+para ahli logika untuk mengembangkan sistem-sistem logika di mana inferensi \emph{ex
+contradictione, quodlibet} diblokir. Sebagian dari sistem ini hanyalah
+pelemahan lebih lanjut dari logika klasik, yang dirancang hanya untuk menyingkirkan
+ledakan. Sebagian lagi lebih bermotivasi filosofis. Sebagian dari apa yang membuat
+prinsip ledakan aneh adalah bahwa ketika prinsip itu menyatakan bahwa $!A$
+dan $\lnot !A$ bersama-sama memperikutkan $!B$, sama sekali tidak ada hubungan
+antara premis-premis dan kesimpulan.  Dan bukankah seharusnya ada hubungan
+semacam itu dalam setiap argumen yang valid? Bukankah premis-premis seharusnya
+\emph{relevan} dengan kesimpulan?  Hal ini mengarah pada apa yang disebut logika
+\emph{relevan} (atau \emph{relevansi}). Motivasi lainnya adalah
+posisi filosofis yang disebut \emph{dialeteisme:} keyakinan bahwa
+dapat ada kontradiksi yang benar.  (Jika Anda percaya bahwa kontradiksi
+dapat benar, maka Anda tidak akan ingin kontradiksi itu memperikutkan apa pun
+sama sekali, misalnya, sesuatu yang salah.) Semua logika ini termasuk dalam
+istilah payung \emph{parakonsisten}. Kita membahas logika parakonsisten
+dalam \zcref{part:paraconsistent}.

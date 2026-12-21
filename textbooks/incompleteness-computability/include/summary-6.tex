@@ -1,0 +1,38 @@
+\textbf{Fungsi-fungsi rekursif parsial} adalah fungsi-fungsi yang dapat didefinisikan
+dari fungsi-fungsi dasar $\Zero$, $\Succ$, $\Proj{i}{j}$ dengan menggunakan
+komposisi, rekursi primitif, dan pencarian tak terbatas. Definisi-definisi
+semacam itu sendiri dapat dikodekan sebagai bilangan. Apabila suatu
+pengodean yang sesuai telah ditetapkan dan suatu fungsi rekursif parsial~$f$ memiliki kode~$e$, kita
+menyebut $e$ sebagai suatu \textbf{indeks} dari~$f$ dan menyatakan $f$ juga dengan~$\cfind{e}$.
+Tidak hanya definisi fungsi, tetapi juga komputasi fungsi
+yang diterapkan pada argumen dapat dikodekan sebagai bilangan. Sifat yang memutuskan
+apakah $s$ mengodekan komputasi $\cfind{e}$ yang diterapkan pada argumen
+$x$, $T(e, x, s)$, dan fungsi yang, jika diberi kode~$s$ dari suatu
+komputasi sebagai masukan, mengembalikan keluaran komputasi itu, $U(s)$,
+keduanya rekursif primitif. Jadi, kita memperoleh $\cfind{e}(x) \simeq
+U(\umin{s}{T(e,x,s)})$. Inilah \textbf{teorema bentuk normal
+Kleene}.
+
+Teorema bentuk normal Kleene sebenarnya berlaku tidak hanya untuk fungsi-fungsi
+rekursif parsial, tetapi untuk setiap model komputabilitas yang dikenal. Misalnya,
+juga benar bagi mesin Turing bahwa definisi dan
+komputasinya dapat dikodekan sebagai bilangan sedemikian rupa sehingga teorema
+bentuk normal Kleene berlaku. Pengindeksan fungsi-fungsi dapat dihitung
+parsial melalui teorema bentuk normal Kleene dengan demikian memungkinkan suatu
+penyelidikan yang sangat umum atas fungsi-fungsi dapat dihitung. Bidang penelitian ini
+disebut \textbf{teori komputabilitas}. Di antara hasil-hasilnya adalah bahwa terdapat
+suatu fungsi rekursif parsial universal dua-tempat~$\fn{Un}$ sedemikian
+sehingga $\fn{Un}(e,x) \simeq \cfind{e}(x)$, bahwa tidak ada fungsi dapat dihitung
+universal yang total, dan bahwa pertanyaan apakah
+$\cfind{e}(x)$ terdefinisi tidak dapat diputuskan (\textbf{masalah
+penghentian}). \textbf{Himpunan penghentian-diri}~$K = \Setabs{e}{\cfind{e}(e)
+\text{ terdefinisi}}$ adalah contoh lain dari himpunan bilangan asli
+yang tidak dapat diputuskan. Akan tetapi, himpunan itu \textbf{terenumerasi secara komputabel},
+yakni, himpunan itu merupakan daerah hasil suatu fungsi dapat dihitung.
+
+Melalui penomoran G\"odel, teori komputabilitas dapat digunakan untuk memberikan
+rumusan yang sangat umum bagi teorema-teorema G\"odel tentang ketakterputusan dan
+ketaklengkapan teori. Kita dapat membuktikan, dengan menggunakan hasil-hasil dari
+teori komputabilitas, bahwa setiap teori $\omega$-konsisten yang
+merepresentasikan semua relasi rekursif primitif tidak dapat diputuskan, dan bahwa
+jika teori semacam itu terenumerasi secara komputabel, teori itu pasti tak lengkap.

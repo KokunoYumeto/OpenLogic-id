@@ -1,0 +1,26 @@
+Untuk menunjukkan bagaimana teori-teori seperti~$\Th{Q}$ dapat ``berbicara'' tentang
+fungsi-fungsi yang dapat dihitung---dan terutama tentang keterbuktian (melalui bilangan G\"odel)---kita
+telah memastikan bahwa $\Th{Q}$ \textbf{merepresentasikan} semua
+fungsi yang dapat dihitung. Dengan ``$\Th{Q}$ merepresentasikan $f(n)$'' kita memaksudkan bahwa
+terdapat !!a{formula}~$!A_f(x, y)$ dalam~$\Lang{L_A}$ yang mengungkapkan
+bahwa $f(x) = y$, dan $\Th{Q}$ dapat membuktikan bahwa formula itu memang demikian.  Hal ini, pada gilirannya,
+berarti bahwa setiap kali $f(n) = m$, maka $\Th{Q} \Proves !A_f(\num{n},
+\num{m})$ dan $\Th{Q} \Proves \lforall[y][(!A_f(\num{n}, y) \lif y =
+\num{m})]$. (Di sini, $\num{n}$ adalah \textbf{numeral standar} untuk~$n$,
+yakni, suku $\Obj 0^{\prime\dots\prime}$ dengan $n$~buah $\prime$.
+Suku~$\num{n}$ menunjuk bilangan~$n$ dalam model
+standar~$\Struct{N}$, sehingga suku itu merupakan cara yang praktis untuk merepresentasikan
+bilangan~$n$ dalam $\Lang{L_A}$.) Untuk membuktikan bahwa $\Th{Q}$ merepresentasikan semua
+fungsi yang dapat dihitung, kita kembali pada pencirian fungsi-fungsi yang dapat dihitung
+sebagai fungsi-fungsi yang dapat didefinisikan dari $\Zero$, $\Succ$, dan
+fungsi-fungsi proyeksi, melalui komposisi, rekursi primitif, dan minimisasi
+reguler. Meskipun relatif mudah untuk membuktikan bahwa fungsi-fungsi
+dasar dapat direpresentasikan dan bahwa fungsi-fungsi yang didefinisikan melalui komposisi
+dan minimisasi reguler dari fungsi-fungsi yang dapat direpresentasikan juga
+dapat direpresentasikan, rekursi primitif lebih sulit. Kita telah menunjukkan bahwa kita dapat
+sebenarnya menghindari definisi melalui rekursi primitif, jika kita mengizinkan beberapa
+fungsi dasar tambahan (yaitu, penjumlahan, perkalian, dan
+fungsi karakteristik dari~$=$). Hal ini memerlukan suatu \textbf{fungsi
+beta} yang memungkinkan kita menangani barisan bilangan dengan cara
+yang sederhana, dan yang dapat didefinisikan tanpa menggunakan rekursi
+primitif.

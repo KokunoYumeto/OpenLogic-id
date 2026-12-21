@@ -1,0 +1,56 @@
+\textbf{Teorema ketaklengkapan pertama} menyatakan bahwa untuk sebarang
+teori~$\Th{T}$ yang konsisten dan !!{axiomatizable} serta memperluas $\Th{Q}$,
+terdapat !!a{sentence}~$!G_\Th{T}$ sedemikian sehingga $\Th{T} \Proves/
+!G_\Th{T}$. $!G_\Th{T}$ dikonstruksi sedemikian rupa sehingga $!G_\Th{T}$,
+secara tidak langsung, mengatakan ``$\Th{T}$ tidak membuktikan~$!G_\Th{T}$.''
+Karena $\Th{T}$ memang tidak membuktikannya, apa yang dikatakannya benar. Jika
+$\Sat{N}{\Th{T}}$, maka $\Th{T}$ tidak membuktikan klaim salah apa pun, sehingga
+$\Th{T} \Proves/ \lnot !G_\Th{T}$. !!a{sentence} semacam itu
+\textbf{independen} atau \textbf{tak terputuskan} dalam~$\Th{T}$.  Pembuktian asli G\"odel
+memastikan bahwa $!G_\Th{T}$ independen dengan
+asumsi bahwa $\Th{T}$ bersifat \textbf{$\omega$-konsisten}. Rosser
+memperbaiki hasil tersebut dengan menemukan kalimat lain~$!R_\Th{T}$ dengan
+tidak dapat dibuktikan maupun disangkal dalam~$\Th{T}$ asalkan $\Th{T}$
+sekadar konsisten.
+
+Konstruksi~$!G_\Th{T}$ bersifat efektif: jika diberikan suatu aksiomatisasi
+dari~$\Th{T}$, pada prinsipnya kita dapat menuliskan~$!G_\Th{T}$.
+``Cara tidak langsung'' yang dengannya $!G_\Th{T}$ menyatakan ketakterbuktiannya sendiri
+merupakan kasus khusus dari suatu hasil umum, yaitu \textbf{lema titik
+  tetap}. Lema itu menyatakan bahwa untuk sebarang !!{formula}~$!B(y)$ dalam~$\Lang{L_A}$,
+terdapat !!a{sentence}~$!A$ sedemikian sehingga $\Th{Q} \Proves !A \liff
+!B(\gn{!A})$. (Di sini, $\gn{!A}$ adalah numeral standar untuk bilangan G\"odel
+dari~$!A$, yakni, $\num{\Gn{!A}}$.)  Untuk memperoleh $!G_\Th{T}$, kita menggunakan
+!!{formula}~$\lnot\OProv[\Th{T}](y)$ sebagai~$!B(y)$.  Kita memperoleh
+$\OProv[\Th{T}]$ sebagai puncak usaha-usaha kita sebelumnya: Kita tahu
+bahwa $\Prf[\Th{T}](n, m)$, yang berlaku jika $n$ adalah bilangan G\"odel dari
+!!a{derivation} atas !!{sentence} dengan bilangan G\"odel~$m$
+dari~$\Th{T}$, bersifat rekursif primitif. Kita juga tahu bahwa $\Th{Q}$
+merepresentasikan semua relasi rekursif primitif, sehingga terdapat suatu
+!!{formula} $\OPrf[\Th{T}](x,y)$ yang merepresentasikan~$\Prf[\Th{T}]$
+dalam~$\Th{Q}$.  \textbf{Predikat keterbuktian} untuk $\Th{T}$ adalah
+$\Prov[\Th{T}](y)$ adalah $\lexists[x][\Prf[\Th{T}](x, y)]$ kemudian mengungkapkan
+keterbuktian dalam~$\Th{T}$. (Namun, predikat itu tidak merepresentasikannya: jika $\Th{T}
+\Proves !A$, maka $\Th{Q} \Proves \OProv[\Th{T}](\gn{!A})$; tetapi jika
+$\Th{T} \Proves/ !A$, maka $\Th{Q}$ pada umumnya tidak membuktikan $\lnot
+\OProv[\Th{T}](\gn{!A})$.)
+
+\textbf{Teorema ketaklengkapan kedua} memastikan bahwa $\Th{T}$
+juga tidak membuktikan !!{sentence}~$\OCon[\Th{T}]$ yang mengungkapkan
+bahwa $\Th{T}$ konsisten, yakni, $\Th{T}$~tidak membuktikan $\lnot
+\OProv[\Th{T}](\gn{\lfalse})$.  Pembuktian teorema ketaklengkapan kedua
+memerlukan beberapa syarat tambahan pada~$\Th{T}$, yaitu
+\textbf{syarat-syarat keterbuktian}. $\Th{PA}$ memenuhinya,
+meskipun~$\Th{Q}$ tidak. Teori-teori yang memenuhi syarat-syarat
+keterbuktian juga memenuhi \textbf{teorema L\"ob}: $\Th{T} \Proves
+\OProv[\Th{T}](\gn{!A}) \lif !A$ jika dan hanya jika $\Th{T} \Proves !A$.
+
+Teorema titik tetap juga memiliki konsekuensi penting lainnya. Kita mengatakan
+suatu relasi $R(n)$ \textbf{dapat didefinisikan} dalam $\Lang{L_A}$ jika terdapat
+!!a{formula}~$!A_R(x)$ sedemikian sehingga $\Sat{N}{!A_R(\num{n})}$ jika dan hanya jika $R(n)$
+berlaku. Misalnya, $\Prov[\Th{T}]$ dapat didefinisikan, karena
+$\OProv[\Th{T}]$ mendefinisikannya. Sifat sebagai bilangan G\"odel
+dari suatu !!{sentence} yang benar (yakni, sifat yang dimiliki $n$ jika dan hanya jika $n = \Gn{!A}$ untuk
+suatu !!{sentence} dan $\Sat{N}{!A}$), akan tetapi, tidak
+dapat didefinisikan. Inilah \textbf{teorema Tarski} tentang ketakterdefinisian
+kebenaran.

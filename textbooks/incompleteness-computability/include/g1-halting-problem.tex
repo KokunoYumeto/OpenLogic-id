@@ -1,0 +1,145 @@
+% Part: incompleteness
+% Chapter: computability-incompleteness
+% Section: g1-halting-problem
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[id]{inc}{cpi}{hal}
+\olsection{Ketaklengkapan melalui Masalah Penghentian}
+
+\begin{thm}\ollabel{thm:undecidable}
+Jika $\Th{T}$ merupakan teori $\omega$-konsisten yang merepresentasikan semua
+relasi rekursif primitif, maka $\Th{T}$~tidak dapat diputuskan.
+\end{thm}
+
+\begin{proof}
+  Karena $\Th{T}$ merepresentasikan semua fungsi rekursif primitif, teori itu
+  khususnya merepresentasikan predikat $T$ Kleene. Artinya, terdapat
+  !!{formula}~$!T(e, x, s)$ sedemikian sehingga:
+  \begin{enumerate}
+    \item\ollabel{case:def} jika $\cfind{e}(n) \fdefined$, terdapat suatu~$k \in \Nat$ sedemikian
+    sehingga $\Th{T} \Proves !T(\num{e}, \num{n}, \num{k})$, dan
+    \item\ollabel{case:undef} jika $\cfind{e}(n) \fundefined$, maka untuk semua $k \in \Nat$,
+    $\Th{T} \Proves \lnot !T(\num{e}, \num{n}, \num{k})$.
+  \end{enumerate}
+  Kita akan menunjukkan bahwa jika $\Th{T}$ bersifat $\omega$-konsisten dan merepresentasikan
+  semua relasi rekursif primitif, kita akan dapat memutuskan
+  himpunan $K = \Setabs{e}{\cfind{e}(e) \fdefined}$, yakni ``masalah
+  penghentian-diri.'' 
+
+  Karena $\Th{T}$ merupakan teori, teori itu tertutup terhadap konsekuensi. Secara
+  khusus, jika $\Th{T} \Proves !T(\num{e}, \num{e}, \num{k})$, maka
+  juga $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$. Bersama
+  dengan~\olref{case:def}, ini berarti bahwa jika $\cfind{e}(e) \fdefined$,
+  maka $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$. Di
+  sisi lain, karena $\Th{T}$ bersifat $\omega$-konsisten, kita tidak mungkin memperoleh sekaligus
+  bahwa $\Th{T} \Proves \lnot !T(\num{e}, \num{e}, \num{k})$ untuk semua $k
+  \in \Nat$ dan juga $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e},
+  z)]$. Jadi, menurut \olref{case:undef}, jika $\cfind{e}(e) \fundefined$, maka $\Th{T} \Proves/
+  \lexists[z][!T(\num{e}, \num{n}, z)]$. Secara keseluruhan, kita memperoleh bahwa
+  $\cfind{e}(e) \fdefined$ jika dan hanya jika $\Th{T} \Proves \lexists[z][!T(\num{e},
+  \num{n}, z)]$.
+
+  Jika $\Th{T}$ dapat diputuskan, maka hal ini akan memungkinkan kita menjawab
+  apakah $\cfind{e}(e)$ terdefinisi, yakni, apakah $e \in K$, dengan memutuskan
+  apakah $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$.
+  Akan tetapi, $K$ tidak dapat diputuskan (\olref[cmp][thy][ncp]{thm:K}).
+\end{proof}
+
+\begin{thm}
+  \ollabel{thm:complete-decidable}
+  Jika\/ $\Th{T}$ merupakan teori !!{c.e.} yang !!a{complete} dan konsisten, maka
+  $\Th{T}$ dapat diputuskan.
+\end{thm}
+
+\begin{proof}
+  Secara informal, kita dapat mengenumerasi secara komputabel semua teorema dari teori !!a{c.e.}
+  Untuk memutuskan apakah $\Th{T} \Proves !A$ untuk suatu $!A$ tertentu, cukup
+  telusuri enumerasi semua teorema ini sampai kita menemukan
+  $!A$ atau~$\lnot !A$. Karena $\Th{T}$ bersifat !!{complete}, hal ini pasti
+  pada akhirnya terjadi. Ketika $!A$ muncul dalam enumerasi, kita
+  tahu bahwa $\Th{T} \Proves !A$. Konsistensi menjamin bahwa hanya salah satu dari $!A$ atau
+  $\lnot !A$ yang merupakan teorema. Ini, ketika $\lnot !A$ muncul dalam enumerasi, kita
+  tahu bahwa $\Th{T} \Proves/ !A$.
+
+  Secara lebih formal, karena $\Th{T}$ lengkap, konsisten, dan
+  dienumerasi oleh suatu fungsi dapat dihitung~$f$,
+  komplemen himpunan bilangan G\"odel dari teorema-teorema $\Th{T}$ adalah
+  \[\Complement{\Gn{\Th{T}}} = \Setabs{n}{\lexists[k][(\lnot
+  \fn{Sent}(n) \lor (\Gn{\lnot} \concat f(k)) = n)]},\] ($\Gn{!A} \in
+  \Nat \setminus \Gn{\Th{T}}$ jika dan hanya jika $!A$ sama sekali bukan kalimat atau
+  negasinya merupakan teorema dari~$\Th{T}$. Menurut
+  \olref[cmp][thy][eqc]{thm:exists-char}, $\Complement{\Gn{\Th{T}}}$
+  bersifat !!{c.e.}, sehingga menurut \olref[cmp][thy][cmp]{thm:ce-comp}, $\Th{T}$
+  dapat diputuskan.
+\end{proof}
+
+\begin{cor}
+  Jika\/ $\Th{T}$ bersifat $\omega$-konsisten, !!{c.e.} dan merepresentasikan semua
+  relasi rekursif primitif, maka teori itu tak lengkap.
+\end{cor}
+
+\begin{proof}
+  Andaikan $\Th{T}$ lengkap. Karena teori-teori $\omega$-konsisten
+  konsisten, $\Th{T}$ konsisten dan dapat diputuskan menurut
+  \olref{thm:complete-decidable}. Hal ini bertentangan dengan
+  \olref{thm:undecidable}.
+\end{proof}
+
+Bukti teorema ketaklengkapan pertama G\"odel ini tidak memberikan
+contoh kalimat yang tidak dapat diputuskan sebagaimana bukti melalui lema
+diagonal memberikannya (lihat \olref[inc][inp][1in]{sec}).
+
+\begin{thm}\ollabel{thm:g1} Andaikan $\Th{T}$ merupakan teori $\omega$-konsisten
+  !!{c.e.} yang merepresentasikan semua relasi rekursif primitif.
+  Maka terdapat !!a{sentence}~$G$ sedemikian sehingga $\Th{T} \Proves/ G$ dan
+  $\Th{T} \Proves/ \lnot G$. $G$~dapat ditentukan secara eksplisit dari
+  enumerasi yang dapat dihitung atas\/~$\Th{T}$.
+\end{thm}
+
+\begin{proof}
+  Misalkan $f$ merupakan suatu enumerasi yang dapat dihitung atas~$\Th{T}$. Perhatikan
+  fungsi~$g(e)$ yang menghasilkan $0$ jika pencarian suatu bukti atas
+  $\lnot\lexists[z][!T(\num{e}, \num{e}, z)]$ dengan menggunakan~$f$ berhasil,
+  dan tidak terdefinisi jika tidak berhasil. Misalkan $k$ adalah indeks dari~$g$, yakni, $g
+  = \cfind{k}$. Maka $g(e) \fdefined$ jika dan hanya jika $\Th{T} \Proves
+  \lnot\lexists[z][!T(\num{e}, \num{e}, z)]$ menurut definisi $g$.
+  Akibatnya, terdapat suatu $m$ sedemikian sehingga $T(k, e, m)$ jika dan hanya jika $\Th{T}
+  \Proves \lnot\lexists[z][!T(\num{e}, \num{e}, z)]$. Dengan mengambil $e = k$,
+  kita memperoleh bahwa terdapat suatu $m$ sedemikian sehingga $T(k, k, m)$ jika dan hanya jika $\Th{T}
+  \Proves \lnot\lexists[z][!T(\num{k}, \num{k}, z)]$.
+
+  Andaikan bahwa $g(k) \fdefined$, yakni, $\cfind{k}(k) \fdefined$, yakni,
+  untuk suatu $m$, $T(k, k, m)$ berlaku. Menurut ekuivalensi sebelumnya, kita
+  memperoleh bahwa $\Th{T} \Proves \lnot\lexists[z][!T(\num{k}, \num{k},
+  z)]$. Di sisi lain, karena $\Th{T}$ merepresentasikan~$T$, kita memperoleh bahwa
+  $\Th{T} \Proves !T(\num{k}, \num{k}, \num{m})$, sehingga juga $\Th{T}
+  \Proves \lexists[z][!T(\num{k}, \num{k}, z)]$. Hal ini bertentangan dengan
+  konsistensi~$\Th{T}$. Kita dapat menyimpulkan bahwa $g(k) \fundefined$,
+  yakni, $\Th{T} \Proves/ \lnot\lexists[z][!T(\num{k}, \num{k}, z)]$.
+
+  Karena $g(k) \fundefined$, $T(k, k, m)$ tidak berlaku untuk~$m$ mana pun. Karena
+  $\Th{T}$ merepresentasikan~$T$, kita memperoleh bahwa $\Th{T} \Proves \lnot
+  !T(\num{k}, \num{k}, \num{m})$ untuk semua~$m$. Karena $\Th{T}$
+  bersifat $\omega$-konsisten, $\Th{T} \Proves/ \lexists[z][!T(\num{k},
+  \num{k}, z)]$.
+
+  Kita telah menunjukkan bahwa kita dapat kalimat $G$ sebagai
+  $\lnot\lexists[z][!T(\num{k}, \num{k}, z)]$. Jika kita memiliki deskripsi eksplisit
+  dari~$g$, kita dapat menentukan indeks~$k$ dari~$g$. Bersama
+  dengan deskripsi eksplisit dari~$T$ dan bukti efektif atas
+  representabilitas~$T$ dalam~$\Th{T}$ sebagai !!a{formula}~$!T$, kita memperoleh
+  bahwa $G$ dapat ditemukan secara efektif dari enumerasi yang dapat dihitung
+  atas~$\Th{T}$.
+\end{proof}
+
+Ingat bahwa $\lexists[z][!T(\num{e}, \num{k}, z)]$ ``mengatakan bahwa''
+$\cfind{e}(k)\fdefined$. Akibatnya, $\lexists[z][!T(\num{k},
+\num{k}, z)]$ ``mengatakan bahwa'' $g(k) = \cfind{k}(k)\fdefined$, atau bahwa
+$g$ berhenti-diri. Dengan kata lain, $g$ mencari bukti
+dalam~$\Th{T}$ atas suatu formula yang mengatakan ``$g$ tidak berhenti-diri'' dan
+berhenti jika bukti semacam itu ada, tetapi tidak berhenti jika tidak ada. 
+
+\end{document}

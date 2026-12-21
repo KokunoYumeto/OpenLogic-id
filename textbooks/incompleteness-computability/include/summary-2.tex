@@ -1,0 +1,46 @@
+Untuk menunjukkan bahwa $\Th{Q}$ merepresentasikan semua fungsi dapat dihitung, kita
+memerlukan suatu model komputabilitas yang tepat yang dapat kita jadikan dasar
+bagi suatu pembuktian.  Tentu saja, ada banyak model komputabilitas, seperti
+mesin Turing. Salah satu model yang memainkan peran penting
+secara historis---model ini termasuk model pertama yang diusulkan, dan juga
+model yang digunakan oleh G\"odel sendiri---adalah model \textbf{fungsi
+rekursif}.  Fungsi-fungsi rekursif adalah suatu kelas fungsi
+aritmetika---yakni, domain dan daerah hasilnya adalah bilangan
+asli---yang dapat didefinisikan dari beberapa fungsi dasar dengan menggunakan beberapa
+operasi. Fungsi-fungsi dasarnya adalah $\Zero$, $\Succ$, dan
+fungsi-fungsi proyeksi. Operasi-operasinya adalah \textbf{komposisi},
+\textbf{rekursi primitif}, dan \textbf{pencarian tak terbatas}.
+Komposisi hanyalah versi umum dari ``merangkaikan''
+fungsi-fungsi: pertama terapkan satu fungsi, lalu terapkan fungsi lainnya pada hasilnya.
+Rekursi primitif mendefinisikan fungsi baru~$f$ dari dua fungsi $g$,
+$h$ yang sudah didefinisikan, dengan menetapkan bahwa nilai $f$ untuk $0$
+diberikan oleh~$g$, dan nilai untuk sebarang bilangan $n+1$ diberikan oleh $h$
+yang diterapkan pada $f(n)$.  Fungsi-fungsi yang dapat didefinisikan hanya dengan kedua
+prinsip ini disebut \textbf{rekursif primitif}. Suatu relasi
+rekursif primitif jika dan hanya jika fungsi karakteristiknya demikian.
+
+Ternyata, sederet panjang fungsi dan relasi yang menarik
+bersifat rekursif primitif (seperti penjumlahan, perkalian,
+eksponensiasi, keterbagian), dan bahwa kita dapat mendefinisikan fungsi dan relasi
+rekursif primitif yang baru dari yang lama dengan menggunakan prinsip-prinsip seperti
+kuantifikasi terbatas dan minimisasi terbatas. Secara khusus,
+hal ini memungkinkan kita menunjukkan bahwa kita dapat menangani \emph{barisan}
+bilangan dengan cara-cara rekursif primitif. Artinya, ada cara untuk
+``mengodekan'' barisan bilangan sebagai bilangan tunggal sedemikian rupa sehingga kita
+dapat menghitung anggota ke-$i$, panjangnya, konkatenasi dua
+barisan, dsb., semuanya dengan menggunakan fungsi-fungsi rekursif primitif yang beroperasi pada
+kode-kode ini.
+
+Untuk memperoleh fungsi-fungsi rekursif parsial, kita akhirnya menambahkan
+definisi melalui \textbf{pencarian tak terbatas} pada komposisi dan rekursi
+primitif. Untuk memperoleh fungsi-fungsi dapat dihitung yang total, kita membatasi
+pencarian tak terbatas pada fungsi-fungsi \textbf{reguler}. Suatu fungsi~$g(x, y)$
+reguler jika dan hanya jika, untuk setiap~$y$, fungsi itu mengambil nilai~$0$ untuk setidaknya
+satu~$x$. Jika $f$ reguler, $x$ terkecil sedemikian sehingga $g(x, y) = 0$
+selalu ada, dan dapat ditemukan hanya dengan menghitung semua nilai
+$g(0, y)$, $g(1, y)$, dsb., sampai salah satunya $= 0$. Fungsi
+yang dihasilkan~$f(y) = \umin{x}{g(x, y) = 0}$ adalah fungsi yang didefinisikan melalui
+pencarian tak terbatas dari~$g$. Fungsi itu selalu total dan dapat dihitung.
+Himpunan fungsi yang dihasilkan disebut \textbf{rekursif umum}. Salah satu
+versi Tesis Church-Turing mengatakan bahwa fungsi-fungsi aritmetika
+yang dapat dihitung tepat merupakan fungsi-fungsi rekursif umum.

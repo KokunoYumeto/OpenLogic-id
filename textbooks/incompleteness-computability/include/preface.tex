@@ -1,0 +1,163 @@
+% !TeX root = ../ic-screen.tex
+
+\chapter{Prakata}
+
+Teorema-teorema ketaklengkapan G\"odel termasuk hasil yang paling termasyhur
+dalam logika matematika, kalau bukan dalam matematika. Teorema pertama di antaranya
+menyatakan, secara kasar, bahwa teori-teori matematika yang diaksiomatisasi dan dapat
+menjalankan sedikit aritmetika bersifat tak konsisten
+(trivial, membuktikan segala sesuatu) atau tak lengkap. Dengan kata lain, jika suatu
+teori matematika dapat dituliskan secara ringkas (telah
+diaksiomatisasi), cukup kuat untuk menyatakan dan membuktikan sejumlah fakta dasar
+tentang bilangan asli, dan tidak memuat kontradiksi yang akan
+membuatnya tak berguna, maka selalu ada pernyataan dalam bahasa
+teori itu yang tidak dituntaskannya, yakni, kalimat-kalimat~$A$ sedemikian sehingga teori itu
+tidak membuktikan $A$ maupun~$\lnot A$. (Inilah teorema ketaklengkapan
+pertama.)
+
+Hasil ini secara historis mengejutkan karena hasil itu dapat
+diartikan bahwa kita tidak akan pernah dapat menuliskan teori aksiomatik yang
+``menangkap'' semua kebenaran matematika---setidaknya jika kita menuntut agar
+apa yang mengikuti dari teori itu harus diverifikasi oleh !!{derivation} berhingga
+atau bukti yang kebenarannya dapat kita uji secara mekanis. Salah satu
+konsekuensi hasil ini adalah bahwa kebenaran matematika tidak dapat diputuskan:
+tidak mungkin ada cara mekanis untuk memutuskan, jika diberikan suatu pernyataan dalam
+suatu teori matematika, apakah pernyataan itu mengikuti dari aksioma-aksiomanya. Konsekuensi
+lainnya adalah bahwa teori-teori matematika yang cukup kuat dan
+konsisten tidak dapat \emph{membuktikan} konsistensinya sendiri---setidaknya untuk
+cara paling lugas memformalkan pernyataan tentang
+konsistensi teori itu di dalam teori itu sendiri. (Inilah teorema ketaklengkapan
+kedua.)
+
+Dengan mengandaikan latar belakang logika formal yang minimal pada pihak
+pembaca, sebenarnya tidak sulit untuk menyatakan dan membuktikan dua yang pertama dari
+hasil-hasil ini. Malahan, kita melakukannya di bawah dalam \zcref{inc:int::chap}. Akan tetapi,
+versi hasil yang kita buktikan membuat asumsi yang lebih kuat bagi
+ketaklengkapan pertama daripada yang sebenarnya diperlukan. Kita juga tidak menunjukkan bahwa
+asumsi-asumsi ini berlaku bagi teori-teori yang dibahas, dan pembuktiannya
+tidak konstruktif: pembuktian itu menunjukkan bahwa teori-teori tersebut tak lengkap, tetapi tidak
+memberikan contoh kalimat yang dibiarkan tak terputuskan oleh teori itu. Untuk melakukan
+hal ini secara rinci, diperlukan lebih banyak latar belakang.
+
+Dalam \zcref{cmp:rec::chap,inc:art::chap,inc:req::chap} kita menyediakan
+latar belakang ini: kita membahas suatu model komputabilitas (fungsi-fungsi
+rekursif primitif), kita menunjukkan bahwa dengan memberikan bilangan kepada simbol-simbol kita
+dapat ``mengaritmetisasi'' sintaksis dan teori bukti dari teori-teori
+aritmetika dengan menggunakan fungsi dan relasi rekursif primitif, dan
+akhirnya bahwa teori aritmetika yang sangat sederhana~$\Th{Q}$
+``merepresentasikan'' semua fungsi dan relasi rekursif primitif.
+
+Dengan latar belakang ini, maka dimungkinkan untuk menyatakan dan membuktikan
+teorema-teorema ketaklengkapan dengan tingkat kerincian yang sama seperti yang akan dicapai oleh
+setiap pemaparan matematis yang cermat atas hasil-hasil ini. Dalam
+\zcref{inc:inp::chap} kita membuktikan versi asli G\"odel dari teorema ketaklengkapan
+pertama, versi Rosser yang diperbaiki, teorema ketaklengkapan
+kedua, serta teorema L\"ob dan teorema Tarski
+tentang ketakterdefinisian kebenaran.
+
+Fenomena ketaklengkapan berkaitan erat dengan pengertian
+komputabilitas. Teorema ketaklengkapan berlaku bagi teori-teori yang dapat
+dibangkitkan secara komputabel dari himpunan aksioma yang dapat dihitung. Mekanika
+aritmetisasi sintaksis memerlukan suatu model komputasi
+(fungsi-fungsi rekursif) untuk menjabarkan rinciannya. Dan hasil itu sendiri
+secara struktural berkaitan dengan suatu hasil terkenal dari teori
+komputabilitas, yaitu teorema bahwa masalah penghentian
+tidak dapat diputuskan, yang berasal dari Church dan Turing. Jadi, wajar untuk memberikan
+deskripsi dan pembuktian alternatif atas teorema ketaklengkapan yang
+memanfaatkan teori komputabilitas. Kita melakukannya dalam \zcref{comp-inc:chap}
+setelah memperkenalkan teori dasar fungsi dapat dihitung parsial
+serta himpunan yang dapat diputuskan dan yang terenumerasi secara komputabel.
+
+Bahwa teori-teori aritmetika tak lengkap berarti bahwa teori-teori itu memiliki model
+yang tidak hanya tidak tampak seperti ``model standar'' bilangan
+asli, tetapi juga membuat salah kalimat-kalimat yang benar dalam model
+standar. Struktur model-model semacam itu sendiri merupakan bidang
+penelitian yang menarik. Kita memberikan sekilas gambarannya dalam \zcref{mod:chap}.
+
+Teorema-teorema ketaklengkapan pertama-tama menyangkut teori-teori yang
+dirumuskan dan diaksiomatisasi dalam bahasa orde pertama, dan yang baginya kita
+mengasumsikan relasi konsekuensi dan keterbuktian orde pertama yang biasa. Berdasarkan
+teorema kelengkapan G\"odel, kita tahu bahwa sistem-sistem bukti yang kita miliki
+untuk logika orde pertama dan teori-teori yang diaksiomatisasi di dalamnya sekuat
+yang kita inginkan: sistem-sistem itu membuktikan segala sesuatu yang mengikuti dari
+aksioma-aksiomanya. Dalam arti tertentu, teorema-teorema ketaklengkapan mengatakan bahwa justru
+ciri logika orde pertama inilah yang mencegah kita menuliskan
+teori-teori matematika yang ``menuntaskan setiap pertanyaan.'' Jalan keluar
+yang wajar adalah menggunakan logika yang lebih kuat dengan relasi konsekuensi
+yang lebih kuat yang mampu melakukannya: logika orde kedua. Kita membahas sifat-sifatnya yang paling penting
+dalam \zcref{sol:chap}: logika ini cukup kuat untuk mencirikan
+kebenaran aritmetika dan jauh lebih ekspresif daripada logika
+orde pertama. Aritmetika orde kedua bersifat lengkap. Namun, banyak hasil yang berlaku
+bagi logika orde pertama (seperti teorema-teorema kekompakan dan L\"owenheim--Skolem)
+tidak berlaku bagi logika orde kedua.
+
+Buku ini memperkenalkan fungsi-fungsi rekursif secara eksplisit sebagai model
+komputabilitas. Representabilitas dalam $\Th{Q}$ juga dapat dipandang sebagai
+model komputabilitas, dan sambil lalu kita (hampir) menunjukkan bahwa model itu
+ekuivalen dengan fungsi-fungsi rekursif. Buku pendamping
+\href{https://slc.openlogicproject.org/}{\emph{Sets, Logic, Computation}}
+membahas model komputasi mesin Turing. Dalam
+\zcref{lambda:chap}, kita memperkenalkan satu lagi model komputabilitas:
+kalkulus lambda (tak bertipe).
+
+\section*{Catatan untuk Pengajar}
+
+Ini adalah buku teks tentang teorema-teorema ketaklengkapan G\"odel dan teori fungsi
+rekursif. Saya menggunakannya sebagai teks utama ketika saya mengajar Philosophy 479
+(Logic III) di University of Calgary. Buku ini didasarkan pada materi dari
+\href{https://openlogicproject.org}{Proyek Logika Terbuka}.
+
+Sesuai namanya, mata kuliah ini adalah yang ketiga dalam suatu rangkaian, sehingga
+mahasiswa (dan dengan demikian pembaca buku ini) diharapkan sudah mengenal
+logika orde pertama. (Logic~I menggunakan teks
+\href{https://forallx.openlogicproject.org}{\emph{forall x: Calgary}},
+dan Logic~II buku teks lain yang didasarkan pada OLP,
+\href{https://slc.openlogicproject.org}{\emph{Sets, Logic,
+Computation}}.) Akan tetapi, materi yang diasumsikan dari Logic~II
+disertakan sebagai \zcref{fol:chap,nd:chap}, dan tidak mutlak
+perlu mengasumsikan lebih dari itu sebagai latar belakang bagi mata kuliah yang didasarkan pada
+buku ini.
+
+Logic III adalah mata kuliah tiga belas minggu, dengan pertemuan tiga jam per minggu.
+Ini biasanya cukup untuk mencakup materi dalam
+\zcref{inc:int::chap,cmp:rec::chap,inc:art::chap,inc:req::chap,inc:inp::chap}
+dan satu atau dua dari \zcref{comp-inc:chap,mod:chap,sol:chap,lambda:chap},
+bergantung pada minat mahasiswa. Anda mungkin ingin meluangkan lebih banyak waktu untuk
+dasar-dasar logika orde pertama dan terutama untuk deduksi alami, jika
+mahasiswa belum mengenalnya. Perhatikan bahwa ketika keterbuktian
+dalam teori-teori aritmetika (seperti $\Th{Q}$ dan $\Th{PA}$) dibahas
+dalam teks utama, pembuktian klaim-klaim keterbuktian tidak diberikan dengan menggunakan
+sistem !!{derivation} tertentu. Sebaliknya, bahwa klaim-klaim tertentu mengikuti
+dari aksioma-aksioma melalui logika orde pertama dijustifikasi secara intuitif.
+Namun, \zcref{deriv:chap} memuat sejumlah contoh
+!!{derivation}s deduksi alami yang sebenarnya dari aksioma-aksioma~$\Th{Q}$.
+\zcref[S]{inc:art::chap} melaksanakan aritmetisasi sintaksis untuk
+deduksi alami. Ini barangkali merupakan ciri khas buku ini; sebagian besar
+tes lain hanya melakukannya untuk !!{derivation}s aksiomatik. Semua itu jauh
+lebih mudah dikodekan, tetapi jauh lebih sulit dipakai untuk memberikan bukti.
+
+\section*{Ucapan Terima Kasih}
+
+Materi dalam OLP yang digunakan dalam
+\zcref{inc:int::chap,cmp:rec::chap,inc:art::chap,inc:req::chap,inc:inp::chap,comp-inc:chap,lambda:chap}
+pada awalnya didasarkan pada catatan kuliah Jeremy Avigad tentang
+``Computability and Incompleteness,'' yang ia sumbangkan kepada OLP.
+Saya telah banyak merevisi dan memperluas materi ini. Catatan kuliah tersebut,
+misalnya, mendasarkan teori-teori aritmetika pada sistem !!{derivation} aksiomatik. Di sini,
+kita menggunakan sistem deduksi alami standar Gentzen (dijelaskan dalam
+\zcref{nd:chap}), yang menuntut penanganan pohon secara rekursif
+primitif (dalam \zcref{cmp:rec:tre:sec}) dan pendekatan yang lebih rumit
+terhadap aritmetisasi !!{derivation}s (dalam
+\zcref{inc:art:pnd:sec}). Materi dalam \zcref{lambda:chap} juga
+diperluas oleh Zesen Qian selama ia tinggal di Calgary sebagai peserta magang
+musim panas Mitacs.
+
+Materi dalam OLP tentang teori model dan model-model aritmetika dalam
+\zcref{mod:chap} pada awalnya diambil dari catatan kuliah Aldo Antonelli
+tentang ``The Completeness of Classical Propositional and Predicate
+Logic,'' yang ia sumbangkan kepada OLP sebelum wafatnya yang terlalu dini pada tahun
+2015.
+
+Biografi para ahli logika dalam \zcref{bios:chap} dan sebagian besar
+materi dalam \zcref{nd:chap} pada awalnya berasal dari Sam Burns.
+Dana H\"agg pada awalnya mengerjakan materi dalam \zcref{fol:chap}.

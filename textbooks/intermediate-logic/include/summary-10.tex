@@ -1,0 +1,36 @@
+\emph{Sistem bukti} menyediakan metode yang sepenuhnya sintaktis untuk
+mencirikan konsekuensi dan kompatibilitas di antara kalimat-kalimat.
+\emph{Kalkulus sekuen} adalah salah satu sistem bukti semacam itu. Suatu
+\emph{derivasi} di dalamnya terdiri atas pohon sekuen (sebuah sekuen
+$\Gamma \Sequent \Delta$ terdiri atas dua barisan formula yang
+dipisahkan oleh~$\Sequent$). Sekuen-sekuen paling atas dalam suatu
+!!a{derivation} adalah \emph{sekuen awal} berbentuk $!A \Sequent !A$.
+Semua sekuen lainnya, agar !!{derivation} itu benar, harus dibenarkan
+secara tepat oleh salah satu dari sejumlah \emph{aturan inferensi}.
+Aturan-aturan ini hadir berpasangan: satu aturan untuk beroperasi di
+sisi kiri dan satu di sisi kanan sekuen bagi setiap penghubung dan
+kuantor. Misalnya, jika suatu sekuen $\Gamma \Sequent \Delta, !A \lif !B$
+dibenarkan oleh aturan $\RightR{\lif}$, sekuen sebelumnya (\emph{premisnya})
+harus berupa $!A, \Gamma \Sequent \Delta, !B$. Beberapa aturan juga
+memungkinkan urutan atau jumlah kalimat dalam suatu sekuen dimanipulasi,
+misalnya aturan \RightR{\Exchange} memungkinkan dua formula di sisi
+kanan suatu sekuen dipertukarkan.
+
+Jika terdapat !!a{derivation} untuk sekuen $\quad \Sequent !A$, kita
+mengatakan bahwa $!A$ adalah \emph{teorema} dan menulis~$\Proves !A$.
+Jika terdapat !!a{derivation} untuk $\Gamma_0 \Sequent !A$ dengan setiap
+$!B$ dalam $\Gamma_0$ berada dalam~$\Gamma$, kita mengatakan bahwa $!A$
+\emph{dapat diturunkan dari}~$\Gamma$ dan menulis $\Gamma \Proves !A$.
+Jika terdapat !!a{derivation} untuk $\Gamma_0 \Sequent \quad$ dengan
+setiap $!B$ dalam $\Gamma_0$ berada dalam~$\Gamma$, kita mengatakan
+bahwa $\Gamma$ \emph{tak konsisten}, sedangkan jika tidak,
+\emph{konsisten}. Gagasan-gagasan ini saling berhubungan, misalnya
+$\Gamma \Proves !A$ jika dan hanya jika $\Gamma \cup \{\lnot !A\}$ tak
+konsisten. Gagasan-gagasan ini juga berhubungan dengan gagasan semantis
+yang bersesuaian, misalnya jika $\Gamma \Proves !A$, maka
+$\Gamma \Entails !A$. Sifat sistem bukti ini---apa yang dapat diturunkan
+dari $\Gamma$ dijamin diakibatkan oleh~$\Gamma$---disebut
+\emph{kesahihan}. \emph{Teorema kesahihan} dibuktikan melalui induksi
+pada panjang !!{derivation}s, dengan menunjukkan bahwa setiap inferensi
+tunggal mempertahankan validitas sekuen kesimpulan asalkan sekuen-sekuen
+premisnya valid.

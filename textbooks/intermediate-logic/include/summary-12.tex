@@ -1,0 +1,39 @@
+\emph{Teorema kelengkapan} merupakan kebalikan dari \emph{teorema
+kesahihan}. Dalam satu bentuk, teorema ini menyatakan bahwa jika
+$\Gamma \Entails !A$, maka $\Gamma \Proves !A$; dalam bentuk lain, bahwa
+jika $\Gamma$ konsisten, maka himpunan itu dapat dipenuhi. Kita telah
+membuktikan bentuk kedua (dan menurunkan bentuk pertama dari bentuk
+kedua). Buktinya rumit dan memerlukan sejumlah langkah. Kita memulai
+dengan suatu himpunan konsisten~$\Gamma$. Pertama, kita menambahkan tak
+hingga banyaknya simbol konstanta baru~$c_i$ serta formula-formula
+berbentuk $\lexists[x][!A(x)] \lif !A(c)$, tempat setiap formula~$!A(x)$
+dengan satu variabel bebas dalam bahasa yang diperluas dipasangkan
+dengan salah satu konstanta baru tersebut. Ini menghasilkan suatu
+himpunan kalimat konsisten yang \emph{jenuh} dan memuat~$\Gamma$.
+Himpunan itu tetap konsisten. Sekarang kita mengambil himpunan tersebut
+dan memperluasnya menjadi suatu \emph{himpunan lengkap dan konsisten}.
+Himpunan lengkap dan konsisten memiliki sifat yang bagus bahwa untuk
+sebarang kalimat~$!A$, entah $!A$ atau $\lnot !A$ berada dalam himpunan
+tersebut (tetapi tidak pernah keduanya). Karena kita memulai dari
+himpunan yang jenuh, kita kini memiliki himpunan kalimat~$\Gamma^*$ yang
+jenuh, lengkap, dan konsisten yang memuat~$\Gamma$. Dari himpunan ini
+kini dimungkinkan untuk mendefinisikan suatu struktur~$\Struct{M}$
+sedemikian sehingga $\Sat{M(\Gamma^*)}{!A}$ jika dan hanya jika
+$!A \in \Gamma^*$. Secara khusus, $\Sat{M(\Gamma^*)}{\Gamma}$, yakni
+$\Gamma$ dapat dipenuhi. Jika $=$ hadir, konstruksinya sedikit lebih
+kompleks.
+
+Dua akibat penting mengikuti dari teorema kelengkapan. \emph{Teorema
+kekompakan} menyatakan bahwa $\Gamma \Entails !A$ jika dan hanya jika
+$\Gamma_0 \Entails !A$ untuk suatu $\Gamma_0 \subseteq \Gamma$ yang
+berhingga. Rumusan yang ekuivalen ialah bahwa $\Gamma$ dapat dipenuhi
+jika dan hanya jika setiap $\Gamma_0 \subseteq \Gamma$ yang berhingga
+dapat dipenuhi. Teorema kekompakan berguna untuk membuktikan keberadaan
+struktur dengan sifat-sifat tertentu. Misalnya, kita dapat menggunakannya
+untuk menunjukkan bahwa ada model tak hingga bagi setiap teori yang
+memiliki model berhingga berukuran besar sebarang. Ini khususnya berarti
+bahwa keberhinggaan tidak dapat diungkapkan dalam logika orde pertama.
+Akibat kedua, \emph{Teorema L\"owenheim--Skolem}, menyatakan bahwa
+setiap $\Gamma$ yang dapat dipenuhi memiliki model yang terhitung. Pada
+gilirannya, ini menunjukkan bahwa ketakterhitungan tidak dapat
+diungkapkan dalam logika orde pertama.

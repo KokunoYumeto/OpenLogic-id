@@ -1,0 +1,41 @@
+\textbf{Kalkulus lambda} adalah suatu model komputasi awal. Sintaksisnya
+sangat sederhana: term-$\lambd$ dibangkitkan secara induktif dari
+variabel $x$, $y$, \dots{} dan konstanta $f$, $g$, \dots{} melalui
+operasi \textbf{aplikasi} dan \textbf{abstraksi lambda}. Jika
+$M$ dan~$N$ adalah term-$\lambd$, maka aplikasi $M$ pada~$N$,
+$(MN)$, adalah suatu term. Dan jika $N$ adalah term dan $x$ suatu variabel, maka
+$\lambd[x][M]$ adalah suatu term. Secara intuitif, term-term kalkulus lambda
+mewakili fungsi. Term aplikasi ($MN)$ mewakili hasil
+penerapan fungsi $M$ pada~$N$. Dan jika $M$ adalah term, maka
+$\lambd[x][M]$ adalah fungsi dari~$x$ yang ditentukan oleh~$M$. Dalam
+$\lambd[x][M]$, setiap kemunculan~$x$ diikat oleh $\lambd[x]$ dengan
+cara yang hampir sama seperti dalam, katakanlah, $\lforall[x][A]$.
+
+Term lambda berbentuk $(\lambd[x][M])N$ dapat disederhanakan menjadi
+$\Subst{M}{N}{x}$ dengan mengganti setiap kemunculan bebas~$x$ dalam~$M$
+dengan~$N$. Langkah-langkah penyederhanaan berturut-turut membangkitkan pengertian
+(\textbf{reduksi-$\beta$}). Kita menulis $M \red N$ untuk menyatakan bahwa $M$
+dapat disederhanakan menjadi~$N$ dalam sejumlah berhingga langkah. Suatu term yang
+tidak dapat direduksi-$\beta$ menjadi term lain disebut \textbf{bentuk normal}.
+\textbf{Bentuk normal} suatu term bersifat tunggal jika ada. (Hal ini
+mengikuti dari \textbf{sifat Church-Rosser}.) Tidak setiap term
+tereduksi menjadi suatu bentuk normal.
+
+Kita dapat mengambil term-$\lambd$ khusus untuk merepresentasikan bilangan asli.
+\textbf{Numeral Church}~$\num{n}$ untuk~$n$ adalah term
+$\lambd[x][f^n(x)]$, dengan $f^n(x)$ menyatakan $(f(f(\dots(f x))))$ yang memiliki
+$n$ kemunculan~$f$. Dengan menggunakan numeral-numeral ini, kita dapat mendefinisikan kapan suatu
+fungsi~$h\colon \Nat \to \Nat$ \textbf{dapat didefinisikan secara $\lambd$},
+yaitu ketika terdapat suatu term~$H$ sedemikian sehingga $(H\, \num{n})$
+tereduksi-$\beta$ menjadi bentuk normal~$\num{m}$, setiap kali $h(n) = m$.
+Dengan menggunakan \textbf{kurisasi}, definisi ini dapat diperluas untuk
+fungsi-fungsi dengan lebih dari satu argumen.
+
+Ternyata fungsi-fungsi yang dapat didefinisikan secara $\lambd$ tepat merupakan
+fungsi-fungsi rekursif parsial. Hal ini dibuktikan dengan menunjukkan bahwa
+fungsi-fungsi awal $\Zero$, $\Succ$, dan~$\Proj{i}{j}$
+dapat didefinisikan secara $\lambd$, dan bahwa lebih jauh bahwa fungsi-fungsi yang dapat didefinisikan secara $\lambd$
+tertutup terhadap komposisi, rekursi primitif, dan
+minimisasi tak terbatas. Hal ini menunjukkan bahwa semua fungsi rekursif parsial
+dapat didefinisikan secara $\lambd$. Dengan menggunakan pengodean term-$\lambd$, seseorang dapat menunjukkan
+konversnya, yaitu bahwa setiap fungsi yang dapat dihitung secara $\lambd$ bersifat rekursif parsial.

@@ -1,0 +1,34 @@
+Himpunan kalimat dalam arti tertentu mendeskripsikan struktur-struktur
+tempat kalimat-kalimat itu bersama-sama benar; struktur-struktur ini
+adalah \emph{model-modelnya}. Sebaliknya, jika kita memulai dari suatu
+struktur atau himpunan struktur, kita mungkin tertarik pada himpunan
+kalimat yang menjadikan struktur-struktur tersebut sebagai modelnya;
+inilah \emph{teori} dari struktur atau himpunan struktur tersebut.
+Setiap himpunan kalimat semacam itu memiliki sifat bahwa setiap kalimat
+yang diakibatkannya sudah berada di dalam himpunan tersebut;
+himpunan-himpunan itu bersifat \emph{tertutup}. Secara lebih umum, kita
+menyebut himpunan $\Gamma$ suatu teori jika himpunan itu tertutup
+terhadap perikutan, dan mengatakan bahwa $\Gamma$ \emph{diaksiomatisasi}
+oleh~$\Delta$ jika $\Gamma$ terdiri atas semua kalimat yang diakibatkan
+oleh~$\Delta$.
+
+Matematika menyajikan banyak contoh teori, misalnya teori urutan linear,
+teori grup, atau teori-teori aritmetika, seperti teori yang
+diaksiomatisasi oleh aksioma-aksioma Peano. Namun, ada pula banyak
+contoh teori penting dalam disiplin lain, misalnya basis data relasional
+dapat dipandang sebagai teori, dan metafisika membahas teori-teori
+relasi bagian-dari yang dapat diaksiomatisasi.
+
+Satu pertanyaan penting ketika merumuskan suatu teori untuk dikaji ialah
+apakah bahasanya cukup ekspresif sehingga memungkinkan kita merumuskan
+segala hal yang ingin dibicarakan oleh teori itu, dan pertanyaan lainnya
+ialah apakah teori itu cukup kuat untuk membuktikan apa yang ingin kita
+buktikan dengannya. Untuk \emph{mengungkapkan} suatu relasi, kita
+memerlukan formula dengan jumlah variabel bebas yang sesuai. Dalam
+\emph{teori himpunan}, kita hanya memiliki $\in$ sebagai simbol relasi,
+tetapi simbol itu memungkinkan kita mengungkapkan $x \subseteq y$ dengan
+menggunakan $\lforall[u][(u \in x \lif u \in y)]$. \emph{Teori himpunan
+Zermelo--Fraenkel}~$\Log{ZFC}$, sesungguhnya, cukup kuat baik untuk
+mengungkapkan (hampir) setiap klaim matematis maupun untuk (hampir)
+membuktikan setiap teorema matematis menggunakan segelintir aksioma dan
+rangkaian definisi yang semakin rumit seperti definisi~$\subseteq$.

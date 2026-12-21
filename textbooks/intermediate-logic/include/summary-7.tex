@@ -1,0 +1,23 @@
+\emph{Semantik} bagi suatu bahasa orde pertama diberikan oleh suatu
+\emph{struktur} bagi bahasa tersebut. Struktur terdiri atas suatu
+\emph{domain}, dan anggota-anggota domain tersebut ditetapkan kepada
+setiap simbol konstanta. Simbol fungsi diinterpretasikan oleh fungsi dan
+simbol relasi oleh relasi pada domain. Suatu fungsi dari himpunan
+variabel ke domain disebut \emph{penugasan variabel}. Relasi
+\emph{keterpenuhan} menghubungkan struktur, penugasan variabel, dan
+formula; $\Sat{M}{!A}[s]$ didefinisikan melalui induksi pada struktur~$!A$.
+$\Sat{M}{!A}[s]$ hanya bergantung pada interpretasi simbol-simbol yang
+benar-benar muncul dalam~$!A$, dan khususnya tidak bergantung pada $s$
+jika $!A$ tidak memuat variabel bebas. Jadi, jika $!A$ adalah kalimat,
+$\Sat{M}{!A}$ jika $\Sat{M}{!A}[s]$ untuk suatu (atau semua)~$s$.
+
+Relasi keterpenuhan merupakan dasar bagi semua gagasan semantis. Suatu
+kalimat \emph{valid}, $\Sat{{}}{!A}$, jika kalimat itu terpenuhi dalam
+setiap struktur. Suatu kalimat $!A$ \emph{diakibatkan} oleh suatu
+himpunan kalimat~$\Gamma$, $\Gamma \Entails !A$, jika dan hanya jika
+$\Sat{M}{!A}$ untuk semua $\Struct{M}$ yang memenuhi setiap kalimat
+dalam~$\Gamma$. Suatu himpunan~$\Gamma$ \emph{dapat dipenuhi} jika dan
+hanya jika ada suatu struktur yang memenuhi setiap kalimat dalam~$\Gamma$,
+sedangkan jika tidak, \emph{tak dapat dipenuhi}. Gagasan-gagasan ini
+saling berhubungan, misalnya $\Gamma \Entails !A$ jika dan hanya jika
+$\Gamma \cup \{\lnot !A\}$ tak dapat dipenuhi.

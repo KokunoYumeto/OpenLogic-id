@@ -1,0 +1,296 @@
+% !TeX root = ../il-screen.tex
+
+\chapter{Tentang Buku Ini}
+
+Buku ini adalah pengantar metalogika, yang ditujukan terutama bagi
+mahasiswa ilmu komputer dan filsafat. ``Metalogika''
+disebut demikian karena merupakan disiplin yang mempelajari logika itu sendiri.
+Logika itu sendiri membahas kaidah-kaidah inferensi yang valid, dan versi
+simbolis atau formalnya menyajikan kaidah-kaidah tersebut dengan menggunakan bahasa
+formal, seperti bahasa logika proposisi dan logika predikat, alias
+logika orde pertama. Metalogika menyelidiki sifat-sifat
+bahasa tersebut serta sifat-sifat kaidah inferensi yang benar yang menggunakannya.
+Disiplin ini mempelajari topik-topik seperti cara memberi makna yang tepat kepada ungkapan-ungkapan
+bahasa formal tersebut, cara membenarkan kaidah-kaidah inferensi
+yang valid, serta apa saja sifat-sifat berbagai sistem !!{derivation}, termasuk
+sifat-sifat komputasionalnya. Pertanyaan-pertanyaan ini penting dan
+menarik pada dirinya sendiri, karena bahasa dan sistem bukti
+yang diselidiki diterapkan di banyak bidang yang berbeda---dalam
+matematika, filsafat, ilmu komputer, dan linguistik,
+khususnya---tetapi juga berfungsi sebagai contoh tentang cara mempelajari sistem
+formal secara umum. Bahasa-bahasa logis yang kita pelajari di sini bukanlah
+satu-satunya yang diminati orang. Sebagai contoh, para ahli linguistik dan
+filsuf tertarik pada bahasa yang jauh lebih
+rumit daripada bahasa logika proposisi dan logika orde pertama, sedangkan
+para ilmuwan komputer tertarik pada \emph{jenis} bahasa lain
+yang sama sekali berbeda, seperti bahasa pemrograman. Dan metode-metode yang kita bahas
+di sini---cara memberikan semantik bagi bahasa formal, cara membuktikan
+hasil tentang bahasa formal, cara menyelidiki sifat-sifat
+bahasa formal---dapat diterapkan dalam kasus-kasus tersebut juga.
+
+Seperti disiplin mana pun, metalogika memiliki sekumpulan hasil atau fakta
+sekaligus khazanah metode dan teknik, dan teks ini mencakup keduanya.
+Sebagian mahasiswa tidak akan perlu mengetahui sebagian hasil yang kita bahas
+di luar mata kuliah ini, tetapi mereka akan membutuhkan dan menggunakan metode yang kita pakai
+untuk menetapkannya. Teorema L\"owenheim-Skolem, misalnya, tidak
+sering muncul dalam ilmu komputer, tetapi metode yang kita gunakan
+untuk membuktikannya sering muncul. Di sisi lain, banyak hasil yang kita bahas memang
+relevan dengan perdebatan tertentu, misalnya dalam filsafat ilmu
+dan metafisika. Mahasiswa filsafat mungkin tidak perlu mampu
+membuktikan hasil-hasil ini di luar mata kuliah ini, tetapi mereka perlu
+memahami apa saja hasil tersebut---dan Anda baru benar-benar
+\emph{memahami} hasil-hasil ini apabila Anda telah memikirkan secara mendalam
+definisi dan bukti yang diperlukan untuk menetapkannya. Sebagian karena
+alasan-alasan inilah, hasil dan metode yang dibahas dalam teks ini
+menjadi kajian yang dianjurkan---dalam beberapa kasus bahkan diwajibkan---bagi mahasiswa
+ilmu komputer dan filsafat.
+
+Materi buku ini dibagi menjadi tiga bagian. \Olref[sfr][][]{part}
+membahas teori himpunan. Logika dan metalogika secara historis
+berkaitan sangat erat dengan apa yang disebut ``dasar-dasar
+matematika.''  Dasar-dasar matematika membahas bagaimana
+objek-objek matematis seperti bilangan bulat, bilangan rasional dan bilangan real,
+fungsi, ruang, dan sebagainya pada akhirnya harus dipahami. Teori himpunan memberikan
+satu jawaban (ada jawaban-jawaban lain), sehingga teori himpunan dan logika telah lama
+dipelajari berdampingan. Himpunan, relasi, dan fungsi juga
+hadir di mana-mana dalam segala bentuk penyelidikan formal, tidak hanya dalam
+matematika, tetapi juga dalam ilmu komputer dan di beberapa sudut
+filsafat yang lebih teknis. Tentu saja, untuk keperluan
+merumuskan dan membuktikan hasil tentang semantik dan teori bukti
+dalam logika serta dasar komputabilitas, sangat penting memiliki suatu
+bahasa yang dapat digunakan untuk itu. Misalnya, kita akan membicarakan himpunan
+ungkapan, relasi konsekuensi dan keterbuktian,
+interpretasi simbol predikat (yang ternyata merupakan relasi),
+fungsi yang dapat dihitung, serta berbagai relasi di antaranya dan konstruksi
+yang menggunakannya. Akan sangat baik jika kita memiliki simbol ringkas untuk
+semua ini, dan memikirkan secara mendalam sifat-sifat umum himpunan, relasi,
+dan fungsi untuk melakukannya. Jika Anda belum terbiasa berpikir
+secara matematis dan merumuskan bukti matematis, anggaplah
+bagian pertama tentang teori himpunan sebagai tempat latihan: semua definisi
+dasar akan diberikan, dan kita akan menyusun bukti yang semakin rumit
+dengan menggunakannya. Perhatikan bahwa memahami bukti-bukti ini---serta
+mampu menemukan dan merumuskannya sendiri---barangkali lebih penting
+daripada memahami hasil-hasilnya, dan terutama pada bagian pertama, dan
+terutama jika cara berpikir matematis merupakan hal baru bagi Anda, penting
+bagi Anda untuk memikirkan contoh-contoh dan soal-soalnya secara mendalam.
+
+Namun demikian, pada bagian pertama kita akan menetapkan satu hasil penting.
+Hasil ini---teorema Cantor---bertumpu pada salah satu contoh
+analisis konseptual paling mencolok yang dapat ditemukan di bidang ilmu mana pun,
+yakni analisis Cantor tentang ketakhinggaan. Ketakhinggaan telah membingungkan
+matematikawan maupun filsuf selama berabad-abad. Tidak seorang pun tahu
+cara memikirkannya dengan tepat. Banyak orang bahkan menganggap keliru
+untuk memikirkannya sama sekali, bahwa gagasan tentang objek tak hingga atau
+kumpulan tak hingga itu sendiri tidak koheren. Cantor menjadikan ketakhinggaan
+suatu pokok bahasan yang dapat kita tangani secara koheren, dan mengembangkan seluruh teori
+tentang kumpulan tak hingga---serta bilangan tak hingga yang dengannya kita dapat
+mengukur ukuran kumpulan tak hingga---dan menunjukkan bahwa terdapat
+tingkat-tingkat ketakhinggaan yang berbeda. Teori bilangan ``transfinit'' ini
+indah dan rumit, dan kita tidak akan membahasnya terlalu jauh; tetapi kita
+akan dapat menunjukkan bahwa ada tingkat-tingkat ketakhinggaan yang berbeda,
+khususnya bahwa ada tingkat-tingkat ketakhinggaan ``terhitung'' dan
+``takterhitung.'' Hasil ini memiliki penerapan penting, tetapi hasil ini
+juga sungguh merupakan jenis hasil yang seharusnya diketahui oleh setiap matematikawan,
+ilmuwan komputer, atau filsuf yang mumpuni.
+
+Dalam \olref[fol][][]{part}, kita beralih ke logika orde pertama. Kita akan mendefinisikan
+bahasa logika orde pertama dan semantiknya, yakni
+apa itu struktur orde pertama dan kapan suatu kalimat logika orde pertama
+benar dalam suatu struktur. Ini akan memungkinkan kita melakukan dua hal penting:
+(1)~Kita dapat mendefinisikan, dengan ketepatan matematis, kapan suatu kalimat merupakan
+konsekuensi logis dari kalimat lain. (2)~Kita juga dapat menelaah bagaimana
+relasi-relasi yang membentuk suatu struktur orde pertama
+dideskripsikan---dicirikan---oleh kalimat-kalimat yang benar di dalamnya.
+Hal ini secara khusus membawa kita pada pembahasan tentang metode aksiomatik,
+yang di dalamnya kalimat-kalimat bahasa orde pertama digunakan untuk mencirikan
+jenis-jenis struktur tertentu. Teori bukti akan menjadi fokus kita berikutnya, dan kita
+akan mempelajari versi asli kalkulus sekuen dan deduksi
+alami sebagaimana didefinisikan pada tahun 1930-an oleh Gerhard Gentzen. (Pengajar Anda
+mungkin memilih untuk hanya membahas salah satunya, maka setiap acuan pada ``derivasi''
+dan ``keterbuktian'' akan berarti sistem mana pun yang dipilihnya.)
+Gagasan semantis tentang konsekuensi dan gagasan sintaktis tentang keterbuktian
+memberi kita dua cara yang sama sekali berbeda untuk memperjelas gagasan bahwa suatu
+kalimat dapat mengikuti dari beberapa kalimat lainnya. Teorema kesahihan dan kelengkapan
+menghubungkan kedua pencirian ini. Secara khusus, kita akan membuktikan
+teorema kelengkapan G\"odel, yang menyatakan bahwa setiap kali suatu kalimat
+merupakan konsekuensi semantis dari beberapa kalimat lainnya, di sana kalimat itu juga dapat dibuktikan
+darinya. Rumusan yang ekuivalen ialah: jika sekumpulan kalimat
+konsisten---dalam arti tidak ada hal kontradiktif yang dapat dibuktikan
+darinya---maka terdapat suatu struktur yang membuat semuanya benar.
+
+Rumusan kedua dari teorema kelengkapan barangkali merupakan yang lebih
+mengejutkan. Sekitar waktu G\"odel membuktikan hasil ini (pada tahun 1929),
+matematikawan Jerman David Hilbert terkenal memegang pandangan (yang dibangun di atas pandangan serupa dari matematikawan Prancis terkemuka Henri Poincar\'e) bahwa
+konsistensi (yakni kebebasan dari kontradiksi) adalah satu-satunya hal yang dituntut
+oleh eksistensi matematis. Dengan kata lain, setiap kali seorang matematikawan dapat
+mendeskripsikan suatu struktur atau kelas struktur secara koheren, maka ia
+seharusnya berhak meyakini keberadaan struktur semacam itu.
+Pada waktu itu, banyak orang menganggap gagasan ini tidak masuk akal: hanya karena Anda dapat
+mendeskripsikan suatu struktur tanpa berkontradiksi dengan diri sendiri, tentu tidak
+berarti bahwa struktur semacam itu benar-benar ada. Namun, tepat itulah
+yang dinyatakan oleh teorema kelengkapan G\"odel. Selain aspek yang
+paradoksal---dan tentu saja menarik secara filosofis---ini,
+teorema kelengkapan juga memiliki dua penerapan penting yang memungkinkan
+kita membuktikan hasil-hasil lebih lanjut tentang keberadaan struktur yang
+membuat kalimat-kalimat tertentu benar. Keduanya adalah teorema kekompakan dan teorema
+L\"owenheim-Skolem.
+
+Dalam \zcref{incompleteness}, kita akan menyajikan (dalam
+\olref[inc][inp][]{chap}) apa yang kemudian disebut
+\emph{Teorema-Teorema Ketaklengkapan G\"odel}, dua hasil yang merupakan
+sumbangan besar kedua G\"odel bagi logika
+matematika.\footnote{Percaya atau tidak, ada sumbangan ketiga, yaitu pembuktian
+konsistensi relatif Aksioma Pilihan dan Hipotesis Kontinuum
+Terampat terhadap aksioma-aksioma standar teori himpunan. Satu saja
+dari sumbangan-sumbangan ini sudah cukup untuk menjadikan G\"odel raksasa dalam
+bidang ini!{}} Kita telah menyebut Hilbert di atas. Salah satu lagi sumbangannya yang sangat
+penting (dari tahun 1890-an) adalah desakannya pada
+metode aksiomatik, terutama untuk mempelajari bukti-bukti independensi dan
+konsistensi relatif, dan melalui hal ini suatu pengertian ketergantungan
+logis yang jauh lebih halus daripada yang mungkin sebelumnya.\footnote{Pengejaran
+metode aksiomatik itulah yang menghasilkan tesis ``konsistensi
+$\Rightarrow$ eksistensi'' yang disebut dalam paragraf sebelumnya.}
+Sebagian gagasan di balik hal ini adalah bahwa teori-teori (seperti teori untuk aritmetika
+bilangan asli atau untuk himpunan) harus dirumuskan melalui sistem aksioma
+yang disajikan secara berhingga yang `berdiri sendiri' dalam arti bahwa
+semua fakta utama aritmetika atau teori himpunan dapat diturunkan dalam
+sistem aksioma tersebut. Hal ini terutama menimbulkan dua pertanyaan:
+\begin{enumerate}
+  \item Bagaimana kita dapat menunjukkan bahwa sistem aksioma yang kita berikan
+  \emph{konsisten}, yakni, tidak mengarah pada pembuktian kontradiksi?
+  (Logika itu sendiri tidak, seperti yang akan kita tunjukkan, tetapi aksioma-aksioma khusus untuk
+  bilangan atau himpunan yang ditambahkan pada sistem logis mungkin saja.)
+  \item Adakah kebenaran, misalnya tentang bilangan, yang tidak dapat diturunkan
+  dari suatu sistem aksioma yang wajar untuk aritmetika? Kita dapat menurunkan beberapa
+  kebenaran, misalnya \[2+2=4\] atau \[\forall m, n (m+n=n+m),\]  tetapi
+  apakah  kita tahu bahwa kita telah menangkap \emph{semuanya}?
+\end{enumerate}
+Karya G\"odel berkaitan langsung dengan pertanyaan-pertanyaan ini. 
+
+\emph{Teorema Ketaklengkapan Pertama} menjawab pertanyaan kedua.
+Yang diciptakan G\"odel adalah suatu metode umum yang sangat ampuh untuk
+mengonstruksi \emph{kalimat-kalimat yang merujuk diri} di dalam
+bahasa-bahasa yang bersangkutan (asalkan bahasa-bahasa itu memiliki mekanisme tertentu),
+misalnya, kalimat-kalimat dalam bahasa aritmetika yang terbatas (lihat
+\olref[inc][art][]{chap}). Lebih spesifiknya, kita akan dapat
+membentuk kalimat-kalimat dalam bahasa aritmetika orde pertama yang khusus itu, yang
+membicarakan dirinya sendiri, dan dapat mendeskripsikan sifat-sifat mendasar yang
+dimilikinya. Hal ini analog dengan kalimat bahasa Inggris berikut:
+`I am a sentence  which  contains four commas, consists of 25 words,
+and, when written and set on Richard Zach's  computer,  appears in
+black type'. Jika kita telah menghitung banyaknya koma dan kata
+dengan benar, kalimat ini cukup jelas \emph{benar}.
+Metode G\"odel memungkinkan perumusan suatu kalimat aritmetika yang sepenuhnya biasa
+(secara logis cukup sederhana, tetapi agak panjang)
+yang mengatakan sesuatu seperti `Saya tidak dapat dideduksi dari sistem
+aksioma untuk aritmetika', dan mudah untuk menunjukkan bahwa (dengan anggapan bahwa
+sistem aksioma untuk aritmetika konsisten ---~dan kita akan berada dalam kesulitan yang cukup
+serius  jika hal itu tidak benar) kalimat ini pasti
+\emph{benar}, dan karena itu apa yang dikatakannya pasti tepat, yang darinya
+mengikuti bahwa kalimat itu memang tidak dapat dideduksi. Perhatikan ini:
+\emph{benar} tetapi \emph{tidak dapat dideduksi}!{} Karena itu, aritmetika
+\emph{tak lengkap}. Prosedur G\"odel memberi kita resep umum untuk
+menghasilkan kalimat-kalimat yang benar tetapi tidak dapat diturunkan bagi beragam
+teori dan bahasanya yang sangat luas. Misalnya, andaikan, karena
+frustrasi,  kita menambahkan kalimat khusus yang tidak dapat diturunkan  yang baru saja
+dideskripsikan itu sebagai aksioma baru untuk memperoleh teori aritmetika yang baru, maka kita
+dapat menggunakan prosedur yang persis sama untuk menghasilkan kalimat \emph{baru} yang
+benar dan tidak dapat diturunkan dari sistem aksioma  yang diperluas itu.
+Sifat \emph{umum} prosedur itulah (yang kini biasanya kita maksudkan
+ketika kita menyebut `Teorema Ketaklengkapan Pertama G\"odel') yang memberi
+hasil G\"odel kekuatannya yang sangat besar, dan memastikan bahwa hasil itu tidak
+sekadar menghadirkan keanehan, tetapi suatu dilema filosofis yang sejati.
+
+Berkaitan erat dengan Teorema Ketaklengkapan Pertama G\"odel adalah
+\emph{Teorema Tarski} tentang ketakterdefinisian kebenaran untuk sistem
+aksioma yang wajar bagi aritmetika dengan menggunakan bahasa yang biasa, dan teorema ini
+juga akan kita telaah. Di atas kita telah menyebut  pentingnya secara krusial
+asumsi konsistensi aritmetika. Yang dilihat Tarski adalah
+bahwa jika kebenaran \emph{memang} dapat didefinisikan di dalam  bahasa
+aritmetika, maka kita dapat menunjukkan bahwa aritmetika sebenarnya akan
+\emph{tak konsisten}, karena pada dasarnya kita dapat menghasilkan dalam bahasa
+aritmetika suatu versi dari apa yang disebut `kalimat Pembohong', yaitu kalimat
+yang kontradiktif karena kalimat itu harus sekaligus benar dan
+salah, persis seperti kalimat bahasa Inggris sehari-hari `This sentence is
+not true'.  (Kesejajaran dengan kalimat G\"odel standar yang
+mengatakan sesuatu seperti `Kalimat ini tidak dapat diturunkan' disadari dan
+disengaja oleh G\"odel. Kalimat G\"odel adalah kalimat dalam
+bahasa aritmetika, sedangkan kalimat Pembohong bukan.)
+
+G\"odel  menghasilkan suatu modifikasi yang cukup lugas (tetapi sulit dilaksanakan)
+atas pembuktian  untuk Teorema Pertama yang ia gunakan untuk menunjukkan
+hal berikut: konsistensi aritmetika hanya dapat ditunjukkan oleh suatu
+teori yang memiliki sumber daya teoretis yang \emph{lebih kuat} daripada yang
+tersedia bagi aritmetika itu sendiri. Hal ini (diungkapkan dalam \emph{Teorema Ketaklengkapan
+Kedua}) menjawab pertanyaan \emph{pertama} yang diajukan
+di atas, sebab dalam arti tertentu teorema itu mengatakan bahwa kita sebenarnya sama sekali tidak dapat membuktikan
+konsistensi aritmetika, setidaknya, tidak  jika kita melakukannya untuk
+menjamin `kesehatan dan keselamatan' aritmetika formal.  (Tentu saja,
+ada alasan-alasan lain untuk mempelajari struktur inferensial
+teori, dan dengan demikian konsistensi, dan alasan-alasan ini telah banyak ditempuh.)
+Sekali lagi, Teorema Ketaklengkapan Kedua G\"odel   memiliki jangkauan
+yang luar biasa, dan berlaku bagi sangat banyak teori biasa yang
+dipakai sehari-hari, termasuk teori himpunan. 
+
+Berkaitan erat dengan baik Teorema Pertama maupun Teorema Kedua adalah suatu
+hasil yang disebut \emph{Teorema L\"ob}, yang juga akan kita telaah
+secara singkat. Kita juga akan menelaah hasil lain yang dalam arti tertentu mengawali
+Teorema Ketaklengkapan Pertama G\"odel, yang sering disebut \emph{Teorema
+Skolem}, yang menyangkut dunia model-model aritmetika nonstandar
+yang keras dan aneh. Model-model ini memuat bilangan asli yang biasa, yang
+berperilaku persis seperti yang kita harapkan, tetapi juga jauh lebih banyak (sangat banyak!{})
+lagi,  yaitu kemajemukan yang sangat besar dari apa yang kita sebut \emph{bilangan
+nonstandar} dengan struktur yang sangat ganjil (lihat \zcref{mod:chap}.) 
+
+Ringkasnya, kita akan melihat bahwa hasil-hasil ini (beberapa teorema terpenting
+dalam  logika abad kedua puluh) memberi tahu kita banyak hal tentang
+kekuatan dan juga keterbatasan logika orde pertama. (Tetapi apa
+alternatif bagi logika orde pertama? Hal ini disinggung dalam
+\olref[fol][byd][]{chap}.) Dari  hasil-hasil sentral ini, yang sangat
+teknis sifatnya, konsekuensi-konsekuensi \emph{filosofis} yang lebih luas mulai
+mengalir, tentu saja konsekuensi penting bagi filsafat
+matematika, misalnya menyangkut  peran bukti dan
+keterbuktian, serta hubungan antara bukti dan kebenaran, dan bagi
+program Hilbert, sebagian di antaranya telah kita singgung di atas, tetapi juga
+konsekuensi bagi filsafat secara lebih umum, misalnya bagi
+teori komputasional tentang pikiran, bagi teori kebenaran (dan dengan demikian
+filsafat bahasa), serta konsekuensi menyangkut hakikat
+teori-teori matematis dan ilmiah. 
+
+\bigskip
+
+\noindent Materi di sini sangat kumulatif, dan hasil-hasilnya
+muncul secara perlahan. Karena itu, penting untuk tetap mengikuti, dan juga untuk
+bersabar. Percayalah, hal itu sepadan!{} Dan ingatlah selalu bahwa
+apa yang kita lakukan sebenarnya adalah membuktikan berbagai hal secara \emph{informal}
+tentang bahasa \emph{formal} dan sistem !!{derivation}, meskipun akan membantu
+jika kita terbiasa melakukan pembuktian \emph{formal} (mengikuti aturan
+pembuktian) dan dengan semantik bahasa orde pertama. 
+
+Logika pada tingkat ini adalah pokok bahasan yang sulit tetapi sangat indah, dan
+sangat berbeda dalam sifat dan pendekatannya dari pokok bahasan logika sebagaimana
+disajikan dalam mata kuliah logika pertama Anda. Mahir dalam hal itu sama sekali
+tidak menjamin Anda akan mahir dalam hal ini. Yang dituntut di sini,
+terutama, bukanlah pengetahuan matematis, atau bahkan kemampuan matematis,
+melainkan sesuatu yang mungkin, secara agak samar, dapat kita sebut
+\emph{bakat matematis}. 
+
+Mari kita mulai.
+
+% \section*{Acknowledgments}
+
+% The material in the OLP used in
+% \zcref{inc:int::chap,cmp:rec::chap,inc:art::chap,inc:req::chap,inc:inp::chap}
+% was based originally on Jeremy Avigad's lecture notes on
+% ``Computability and Incompleteness,'' which he contributed to the OLP.
+% I have heavily revised and expanded this material. The lecture notes,
+% e.g., based theories of arithmetic on an axiomatic proof system. Here,
+% we use Gentzen's standard natural deduction system (described in
+% \zcref{fol:nd:chap}), which requires dealing with trees primitive
+% recursively (in \zcref{cmp:rec:tre:sec}) and a more complicated
+% approach to the arithmetization of !!{derivation}s (in
+% \zcref{inc:art:pnd:sec}).
+
+% The biographies of logicians in \zcref{bios:chap} and much of the
+% material in \zcref{fol:nd:chap} are originally due to Samara Burns.
+% Dana H\"agg originally worked on the material in \zcref{fol:part}.

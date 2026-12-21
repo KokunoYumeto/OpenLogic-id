@@ -1,0 +1,90 @@
+% !TeX root = ../bd-screen.tex
+
+\chapter{Pendahuluan}
+
+Logika modal adalah perluasan logika klasik dengan operator-operator $\Box$
+(``kotak'') dan $\Diamond$ (``wajik''), yang dilekatkan pada !!{formula}s.
+Secara intuitif, $\Box$ dapat dibaca sebagai ``secara niscaya'' dan $\Diamond$ sebagai
+``mungkin,'' sehingga $\Box p$ berarti ``$p$ benar secara niscaya'' dan $\Diamond
+p$ berarti ``$p$ mungkin benar.'' Karena keniscayaan dan kemungkinan adalah
+pengertian-pengertian metafisis yang fundamental, logika modal jelas sangat
+menarik secara filosofis. Logika modal memungkinkan formalisasi prinsip-prinsip
+metafisis seperti ``$\Box p \lif p$'' (jika $p$ niscaya, maka ia
+benar) atau ``$\Diamond p \lif \Box\Diamond p$'' (jika $p$ mungkin, maka ia
+mungkin secara niscaya).
+
+Operator $\Box$ dan $\Diamond$ bersifat \emph{intensional}. Ini berarti
+bahwa berlaku atau tidaknya $\Box !A$ atau $\Diamond !A$ tidak hanya bergantung pada
+apakah $!A$ berlaku atau tidak.  Operator yang tidak intensional
+bersifat \emph{ekstensional}. Negasi bersifat ekstensional: $\lnot !A$ berlaku jika dan hanya jika
+$!A$ tidak berlaku; jadi berlaku atau tidaknya $\lnot !A$ hanya bergantung pada apakah
+$!A$ berlaku atau tidak. $\Box$ dan $\Diamond$ tidak seperti itu:
+berlaku atau tidaknya $\Box !A$ atau $\Diamond !A$ juga bergantung pada makna
+dari~$!A$.  Sementara semantik fungsional-kebenaran biasa sudah cukup untuk menangani
+operator-operator ekstensional, operator-operator intensional seperti $\Box$ dan
+$\Diamond$ memerlukan jenis semantik yang berbeda. Salah satu semantik semacam itu
+yang menjadi pusat perhatian dalam buku ini adalah semantik relasional (juga
+disebut semantik dunia mungkin atau semantik Kripke). 
+
+Untuk logika yang berkorespondensi dengan interpretasi $\Box$ sebagai
+``secara niscaya,'' semantik ini relatif sederhana: alih-alih
+menetapkan nilai kebenaran pada !!{propositional variable}s, suatu
+interpretasi~$\mModel{M}$ menetapkan suatu himpunan ``dunia'' kepada
+masing-masing---secara intuitif, dunia-dunia~$w$ tempat $p$ ditafsirkan sebagai benar.
+Atas dasar interpretasi semacam itu, kita dapat mendefinisikan suatu relasi
+pemenuhan. Definisi relasi pemenuhan ini membuat $\Box !A$ dipenuhi pada suatu dunia~$w$ jika dan hanya jika $!A$
+dipenuhi pada \emph{semua} dunia: $\mSat{M}{\Box !A}[w]$ jika dan hanya jika
+$\mSat{M}{!A}[v]$ untuk semua dunia~$v$. Hal ini berkorespondensi dengan gagasan
+Leibniz bahwa apa yang benar secara niscaya adalah apa yang benar di setiap dunia mungkin.
+
+``Secara niscaya'' bukan satu-satunya cara untuk menafsirkan operator $\Box$,
+tetapi itulah cara yang standar---``secara niscaya'' dan ``mungkin'' adalah
+apa yang disebut modalitas \emph{aletik}. Interpretasi-interpretasi lain membaca $\Box$
+sebagai ``diketahui (oleh seseorang~$A$) bahwa,'' sebagai ``seseorang $A$
+percaya bahwa,'' ``seharusnya demikian halnya bahwa,'' atau ``akan selalu
+benar bahwa.'' Ini berturut-turut adalah modalitas epistemik, doksastik, deontik, dan
+temporal. Interpretasi-interpretasi $\Box$ yang berbeda akan
+membuat !!{formula}s yang berbeda benar secara logis, dan menyatakan inferensi-inferensi
+yang berbeda sebagai valid. Misalnya, segala sesuatu yang niscaya dan segala sesuatu yang
+diketahui adalah benar, sehingga $\Box !A \lif !A$ merupakan kebenaran logis pada interpretasi aletik
+dan epistemik. Sebaliknya, tidak semua yang dipercayai
+maupun semua yang seharusnya demikian halnya memang demikian halnya, sehingga
+$\Box !A \lif !A$ bukan kebenaran logis pada interpretasi doksastik atau
+deontik. 
+
+Untuk menangani interpretasi-interpretasi yang berbeda atas operator-operator
+modal, semantiknya diperluas dengan suatu relasi antardunia, yang
+disebut relasi aksesibilitas.  Maka $\mSat{M}{\Box !A}[w]$ jika dan hanya jika
+$\mSat{M}{!A}[v]$ untuk semua dunia~$v$ yang dapat diakses dari~$w$.
+Semantik yang dihasilkan sangat serbaguna dan andal, dan gagasan
+dasarnya dapat digunakan untuk memberikan interpretasi semantik bagi logika-logika yang didasarkan
+pada operator-operator intensional lain. Salah satu logika semacam itu adalah logika
+intuisionistik, suatu logika konstruktif yang didasarkan pada cabang matematika
+konstruktif L. E. J. Brouwer. Logika intuisionistik menarik secara filosofis
+karena alasan ini---logika ini memainkan peran penting dalam
+penjelasan-penjelasan konstruktif tentang matematika---tetapi juga diajukan sebagai logika
+yang lebih unggul daripada logika klasik oleh filsuf Inggris yang berpengaruh,
+Michael Dummett, pada abad ke-20. Penerapan lain dari model-model
+relasional adalah sebagai semantik bagi kondisional subjungtif, atau kontrafaktual,
+suatu pendekatan yang dirintis oleh Robert Stalnaker dan David K.
+Lewis.
+
+Buku ini merupakan pengantar sintaksis, semantik, dan teori
+bukti logika-logika intensional. Buku ini hanya membahas logika proposisional,
+meskipun edisi-edisi mendatang juga akan membahas logika predikat.  Materi
+ini dibagi menjadi tiga bagian: Bagian pertama membahas logika modal
+normal. Logika-logika ini adalah logika dengan operator $\Box$
+dan~$\Diamond$. Kita membahas sintaksisnya, model-model relasionalnya dan
+pengertian-pengertian semantik yang didasarkan padanya (seperti validitas dan konsekuensi) serta
+sistem !!{derivation} (baik sistem aksiomatik maupun tableau). Kita menetapkan beberapa
+hasil dasar tentang logika-logika ini, seperti kesahihan dan
+kelengkapan sistem-sistem !!{derivation} yang ditinjau, dan membahas beberapa
+konstruksi teori-model seperti filtrasi. Bagian kedua
+membahas logika intuisionistik. Di sini kita membahas deduksi alami dan
+!!{derivation}s aksiomatik, semantik relasional dan topologis, serta
+kesahihan dan kelengkapan sistem-sistem !!{derivation}. Bagian ketiga membahas
+semantik Lewis-Stalnaker untuk kondisional kontrafaktual.
+Lampiran-lampirannya membahas beberapa gagasan dan hasil dari teori himpunan dan
+teori relasi yang krusial bagi semantik relasional, dan
+meninjau sintaksis, semantik, dan teori !!{derivation} logika proposisional
+klasik.

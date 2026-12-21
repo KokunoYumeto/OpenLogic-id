@@ -1,0 +1,365 @@
+
+\section{Teorema Tarski dan Teorema L\"ob}
+
+Teorema Tarski menunjukkan bahwa terdapat kesenjangan antara pengertian
+``\emph{kalimat yang dapat dibuktikan dalam teori}~$\Th{PA}$'' (dengan berfokus pada
+$\Th{PA}$ sebagai teori aritmetika terbaik yang kita miliki dan pengertian
+`kalimat yang benar dalam $N$, struktur standar bilangan asli'.
+Pengertian yang pertama \emph{dapat didefinisikan} dalam $\mathcal{L}_{A}$, dan
+yang kedua \emph{tidak dapat didefinisikan}. Ingatlah, `benar dalam $N$' sebenarnya
+sama dengan `dapat dibuktikan dalam $\Th{TA}$', sehingga perbedaannya, jika Anda ingin
+mengatakannya demikian, adalah antara dua pengertian dapat dibuktikan ini. 
+
+Makalah Tarski ``Truth and proof'' \citep{Tarski1969} memuat
+catatan-catatan menarik berikut, yang menekankan kesenjangan ini, tetapi yang memberinya
+tafsiran yang optimistis:
+
+\begin{quotation}
+Tidak ada yang berkurang dari arti penting hasil ini [hasil-hasil
+ini] oleh kenyataan bahwa implikasi filosofisnya
+pada hakikatnya bersifat negatif. \emph{Hasil itu memang menunjukkan bahwa
+di bidang matematika mana pun, pengertian keterbuktian bukanlah pengganti
+yang sempurna bagi pengertian kebenaran. Keyakinan bahwa bukti formal dapat
+berfungsi sebagai instrumen yang memadai untuk menetapkan kebenaran semua
+pernyataan matematis ternyata tidak berdasar.} Kejayaan
+awal metode-metode formal telah disusul oleh suatu kemunduran yang serius.
+
+Apa pun yang dapat ia dikatakan untuk menutup pembahasan ini pasti akan menjadi
+antiklimaks. Pengertian kebenaran untuk teori-teori yang diformalkan kini dapat
+diperkenalkan melalui suatu definisi yang tepat dan memadai. Pengertian itu dapat
+karena itu digunakan tanpa batasan dan keberatan apa pun dalam
+pembahasan metalogis. Pengertian itu bahkan telah menjadi pengertian metalogis dasar
+yang terlibat dalam masalah-masalah dan hasil-hasil penting. Di sisi lain,
+pengertian bukti juga tidak kehilangan arti pentingnya. \emph{Bukti
+masih merupakan satu-satunya metode yang digunakan untuk memastikan kebenaran kalimat-kalimat
+dalam teori matematika tertentu mana pun. Kini kita menyadari kenyataan,
+akan tetapi, bahwa terdapat kalimat-kalimat yang dirumuskan dalam bahasa
+teori itu yang benar tetapi tidak dapat dibuktikan, dan kita tidak dapat mengabaikan
+kemungkinan bahwa beberapa kalimat semacam itu terdapat di antara kalimat-kalimat yang
+kita minati dan yang kita coba buktikan.} Karena itu, dalam beberapa situasi kita
+mungkin ingin menjajaki kemungkinan untuk memperluas himpunan kalimat
+yang dapat dibuktikan. Untuk tujuan ini kita memperkaya teori yang diberikan dengan menyertakan
+kalimat-kalimat baru dalam sistem aksiomanya atau dengan melengkapinya dengan aturan-aturan
+pembuktian baru. Dalam melakukannya kita menggunakan pengertian kebenaran sebagai pemandu; sebab kita
+tidak ingin menambahkan aksioma baru atau aturan pembuktian baru jika kita memiliki alasan
+untuk meyakini bahwa aksioma baru itu bukan kalimat yang benar, atau bahwa aturan
+pembuktian baru itu, jika diterapkan pada kalimat-kalimat yang benar, dapat menghasilkan kalimat
+yang salah. Proses memperluas suatu teori tentu saja dapat diulang
+sebanyak yang dikehendaki. Dengan demikian, pengertian kalimat yang benar berfungsi
+sebagai batas ideal yang tidak pernah dapat dicapai tetapi yang coba kita
+dekati dengan secara bertahap memperluas himpunan kalimat yang dapat dibuktikan. (Tampaknya
+mungkin, meskipun karena alasan yang berbeda, bahwa pengertian kebenaran
+memainkan peran yang analog dalam ranah pengetahuan empiris.) Tidak ada
+konflik antara pengertian kebenaran dan bukti dalam perkembangan
+matematika; kedua pengertian itu tidak berperang, tetapi hidup dalam
+koeksistensi yang damai. \citep[hlm.~77, penekanan ditambahkan]{Tarski1969}.
+\end{quotation}
+Yang ditonjolkan Tarski di sini adalah kesenjangan antara kebenaran dan bukti, dan
+kenyataan bahwa pada dasarnya harus ada hubungan dialektis
+antara keduanya, barangkali lebih dari apa yang di sini ia sebut `koeksistensi
+yang damai'. Kesenjangan ini ditekankan secara dramatis oleh G\"odel, dalam  suatu
+kuliah pada tahun 1951, dalam suatu komentar yang ia buat tentang Teorema Ketaklengkapan
+Kedua, suatu komentar yang mendukung pendapat Tarski bahwa kita sebaiknya menggunakan
+``kebenaran sebagai pemandu'':
+\begin{quote}
+Teorema \emph{inilah} [teorema kedua] yang membuat
+sifat matematika yang tak-dapat-dilengkapi menjadi sangat jelas. Sebab, \emph{teorema itu
+membuat mustahil bahwa seseorang menyusun suatu sistem aksioma dan aturan tertentu
+yang terdefinisi dengan baik dan secara konsisten membuat pernyataan berikut
+tentangnya: Semua aksioma dan aturan ini saya pahami (dengan
+kepastian matematis) sebagai benar, dan lebih jauh saya percaya bahwa
+semuanya memuat seluruh matematika}. Jika seseorang membuat pernyataan semacam itu, ia
+berkontradiksi dengan dirinya sendiri.\footnote{[Catatan kaki G\"odel:] Jika ia hanya mengatakan
+``Saya percaya bahwa saya akan dapat memahami satu demi satu sebagai
+benar'' (dengan banyaknya diandaikan tak hingga), ia tidak
+berkontradiksi dengan dirinya sendiri.} Sebab jika ia memahami aksioma-aksioma yang sedang
+ditinjau sebagai benar, ia juga memahami (dengan kepastian
+yang sama) bahwa aksioma-aksioma itu konsisten. Karena itu ia memiliki wawasan
+matematis yang tidak dapat diturunkan dari aksioma-aksiomanya. Akan tetapi, orang harus berhati-hati
+untuk memahami dengan jelas makna keadaan ini.
+Apakah ini berarti bahwa tidak ada sistem aksioma benar yang terdefinisi dengan baik yang dapat memuat
+seluruh matematika yang sebenarnya? Ya, jika yang dimaksud dengan matematika yang sebenarnya
+adalah sistem semua proposisi matematis yang benar; tidak,
+akan tetapi, jika orang memahaminya sebagai sistem semua proposisi matematis
+yang dapat didemonstrasikan. \citep[hlm.~309]{Godel1951}
+\end{quote}
+
+Penjajaran Teorema Tarski dan hasil-hasil G\"odel menunjukkan kepada kita
+bahwa kesenjangan antara kebenaran dan keterbuktian itu besar; yang dilakukan oleh Teorema L\"ob
+adalah menekankan betapa besarnya kesenjangan itu sebenarnya, dan
+khususnya betapa berbedanya pengertian bukti dari pengertian kebenaran.
+Terutama, teorema itu menunjukkan bahwa  bukti tidak dapat benar-benar bertindak sebagai pengganti
+kebenaran, bahwa keterbuktian tidak dapat sekadar menjadi suatu bentuk ``superkebenaran'', seperti
+kebenaran logis atau kebenaran niscaya.  
+
+Mari kita tunjukkan bagaimana Teorema L\"ob menonjolkan perbedaan itu. 
+
+Pertama,  jika kita memperlakukan kebenaran dengan cara yang hampir sama seperti yang kita lakukan
+dalam pembuktian Teorema L\"ob, kita akan memperoleh sesuatu yang cukup absurd, yaitu
+bukti keberadaan Santa Claus. Perhatikan bahwa kenyataan bahwa kita memiliki
+``Santa Claus ada'' di sini sama sekali tidak berperan. Kalimat itu bisa saja
+``Pangeran Kegelapan ada'', atau salah satu klaim omong kosong
+kegemaran Anda, misalnya, ``Bulan terbuat dari keju hijau''. Kita telah menyajikan
+salah satu versi argumen ini dalam buku teks. Berikut adalah argumen yang sama
+yang diberikan oleh George Boolos dalam bukunya \emph{The Logic of Provability}:
+\begin{quote} 
+Misalkan Sam adalah kalimat ``jika Sam benar, SC'' [dengan ``SC''
+menyingkat kalimat ``Santa Claus ada'']. Asumsikan bahwa Sam
+benar; maka ``jika Sam benar, SC'' benar; jadi, jika Sam benar, SC;
+dan karenanya SC menurut modus ponens. Jadi, kita telah menunjukkan bahwa SC dengan
+asumsi bahwa Sam benar dan karena itu telah menunjukkan secara langsung bahwa jika
+Sam benar, SC. Tetapi kemudian ``Jika Sam benar, SC'' benar, yakni, Sam
+benar, dan menurut modus ponens lagi, SC. \citep[hlm.~56]{Boolos1993}
+\end{quote}
+Untuk menegaskan kembali,  pernyataan \emph{apa pun} dapat dibuktikan dengan cara ini. Hal ini
+berarti bahwa kita dapat dengan mudah memperoleh kontradiksi, yang berarti bahwa kita
+pasti sedang bekerja dengan asumsi-asumsi yang tak konsisten! Tetapi asumsi
+tak konsisten yang mana? Sebenarnya, argumen di atas hanyalah
+versi rumit dari Paradoks Pembohong, dan kita sebenarnya bekerja
+dengan asumsi tak konsisten yang sama dengan yang ada di balik paradoks itu.
+
+Kita dapat menunjukkan hal ini sebagai berikut. Jika Anda melihat dengan saksama argumen
+yang disajikan Boolos, Anda akan memperhatikan bahwa beberapa kali kita memanfaatkan
+prinsip:
+\begin{equation*}\label{eqn:convention-t}
+\text{``$X$'' benar jika dan hanya jika $X$}\tag{T}
+\end{equation*}
+yang telah kita lihat sebelumnya diilustrasikan melalui contoh khusus
+``\,`Salju itu putih' benar jika dan hanya jika salju itu putih''. Kita menggunakan prinsip itu
+di sini dalam peralihan (dari kiri ke kanan) dari ``{}`Jika Sam benar, SC'
+benar'' ke ``Jika Sam benar, SC''. Kemudian kita memiliki peralihan
+(di sini dari kanan ke kiri) dari ``Jika Sam benar, SC'' ke ``{}`Jika Sam
+benar, SC' benar''. Prinsip (T) (sering disebut sebagai
+``konvensi~(T)'') adalah  prinsip dasar yang harus dipenuhi oleh suatu
+definisi kebenaran yang benar. Lebih jauh, prinsip inilah yang
+dalam bahasa Inggris (yang diambil sebagai metabahasa untuk membahas bahasa Inggris)
+memungkinkan kita mendeduksi kontradiksi dari ``This sentence is false'',
+yakni, pernyataan yang memberi kita Paradoks Pembohong. 
+
+Sekarang mari kita kembali ke Teorema Tarski dalam bentuk yang telah kita buktikan,
+yakni, dengan menunjukkan bahwa tidak ada predikat $1$-tempat dalam bahasa itu yang dapat mendefinisikan
+himpunan bilangan-bilangan G\"odel dari kalimat-kalimat yang benar dalam model standar.
+Asumsikan bahwa ada predikat semacam itu~$!D(x)$. Kita akan memperoleh bahwa
+$n$ adalah bilangan G\"odel dari kalimat $!A$ (jadi $n= \Gn{!A}$) yang benar dalam
+model standar jika, dan hanya jika, $\Sat{N}{!D(\gn{!A})}$. Dari sini
+mengikuti $\Sat{N}{!A}$ jika dan hanya jika $\Sat{N}{!D(\gn{!A})}$. Tetapi ini berarti bahwa
+$\Sat{N}{!A \liff !D(\gn{!A})}$. Dan  ingatlah bahwa mengatakan
+``$\Sat{N}{!X}$'' sama dengan mengatakan ``$\Th{TA} \Proves !X$'. Gabungkan
+semua ini dan kita memperoleh:
+\begin{equation*}\label{eqn:t-for-ta}
+ \Th{TA} \Proves !A \liff !D(\gn{!A}),\tag{T$_{\Th{TA}}$}
+\end{equation*}
+yang, jika kita membaca $!D(x)$ sebagai ``benar'', sebenarnya mengatakan bahwa $\Th{TA}$
+dapat menghasilkan prinsip \zcref{eqn:convention-t} di atas. Kita sering mengatakan
+bahwa prinsip-prinsip seperti  \zcref{eqn:t-for-ta} adalah ``definisi kebenaran'',
+karena prinsip-prinsip itu berlaku untuk semua kalimat dari bahasa yang bersangkutan. Tetapi
+hal ini di sini langsung menimbulkan kontradiksi, sebab kita dapat menerapkan
+Lema Diagonal pada $\lnot !D(x)$ dan memperoleh kalimat~$!L$ sedemikian sehingga
+\begin{align*}
+    \Th{TA} &\Proves !L \liff \lnot !D(\gn{!L}).
+\intertext{Namun, \zcref{eqn:t-for-ta} di atas yang diinstansiasi untuk~$!L$
+akan memberi kita:}
+\Th{TA} & \Proves !L \liff !D(\gn{!L}),
+\end{align*}
+jadi, kontradiksi. 
+
+Mari kita kembali ke perbedaan antara kebenaran dan keterbuktian.
+Pertama, seperti telah kita lihat, apa yang dimungkinkan oleh prinsip \zcref{eqn:convention-t}
+adalah beralih  sesuka kita antara ``{}'$X$' benar''
+dan~``$X$''. Tetapi penalaran yang disajikan dalam pembuktian Teorema L\"ob
+``meniru'' argumen Santa Claus ketika ``benar'' diganti
+dengan ``dapat dibuktikan'', dan ketika peralihan yang diperlukan antara
+``{}'$X$' dapat dibuktikan'' dan ``$X$'' kini disediakan oleh
+syarat-syarat keterderivasian. Tentu saja, kita tidak memperoleh kontradiksi. 
+
+Kedua, kita dapat menggunakan Teorema L\"ob untuk memperoleh Teorema Tarski dalam
+bentuk bahwa kita tidak dapat memiliki definisi kebenaran, yakni, bahwa ``benar dalam
+$\Struct N$'' tidak dapat didefinisikan.  Argumennya kurang lebih seperti
+ini:
+
+Andaikan $\mathrm{Tr}(x)$ adalah predikat kebenaran untuk suatu
+teori $\Th{T}$ yang sesuai, dan definisi kebenaran  
+\begin{equation}\label{eqn:loeb-td}
+\Th{T}\Proves A \liff \mathrm{Tr}(\gn{A})\tag{\textit{Tr}}
+\end{equation}
+berlaku. Maka dengan menggunakan ini jelas bahwa semua syarat
+keterderivasian berlaku untuk $\mathrm{Tr}(x)$, yang berarti bahwa kita pasti memiliki
+Teorema L\"ob untuk $\mathrm{Tr}(x)$. (Ingatlah, dalam pernyataan
+Teorema L\"ob, yang benar-benar perlu kita ketahui tentang predikat keterbuktian
+hanyalah bahwa syarat-syarat keterderivasian berlaku untuknya. Kita tidak tahu
+apa pun lagi tentang ``cara kerja internal'' predikat itu. Jadi, jika
+ada predikat kebenaran, predikat itu akan memenuhi syarat-syarat
+Teorema L\"ob.) Sekarang ambillah kalimat \textit{sebarang}~$!A$. Maka menurut
+\eqref{eqn:loeb-td} kita memperoleh $\Th{T} \Proves \mathrm{Tr}(\gn{!A}) \liff
+!A$, sehingga khususnya $\Th{T} \Proves \mathrm{Tr}(\gn{!A}) \lif !A$.
+Menurut Teorema L\"ob yang diterapkan pada $\mathrm{Tr}(x)$, ini berarti bahwa kita
+memperoleh $\Th{T} \Proves !A$. Jadi, kalimat \emph{apa pun} akan dapat dibuktikan dalam
+$\Th{T}$ jika $\Th{T}$ dilengkapi dengan definisi kebenaran, yang tentu saja
+akan membuat $\Th{T}$ tak konsisten. Jadi, syarat yang cukup agar
+suatu kalimat~$!A$ dapat dibuktikan adalah bahwa $\Th{T} \Proves
+\mathrm{Tr}(\gn{A}) \lif A$, tetapi \eqref{eqn:loeb-td} mengatakan bahwa hal ini
+pasti berlaku untuk kalimat apa pun.
+%\footnote{Part of what we're saying here is that, as far as L\"ob's
+%Theorem goes, the only thing that's really important about
+%`$\OProv(x)$' is that it satisfies the three Hilbert-Bernays
+%derivability conditions , which amounts to saying that we can prove a
+%L\"ob Theorem for any 1-place predicate which satisfies analogous
+%conditions.} 
+Karena itu, dengan menggunakan Teorema L\"ob, kita telah menunjukkan bahwa jika $\Th{T}$
+konsisten, tidak mungkin ada definisi kebenaran untuk~$\Th{T}$. 
+
+Singkatnya, jika kita dapat memperoleh L\"ob untuk kebenaran, kita akan memperoleh kontradiksi,
+tetapi L\"ob untuk keterbuktian \emph{tidak} memberi kita kontradiksi. Tetapi
+jika menelusuri perbandingan itu lebih jauh, kita dapat melihat  betapa lebarnya kesenjangan itu. 
+
+Boolos memiliki beberapa  komentar tentang sifat luar biasa Teorema L\"ob
+yang menyinggung apa yang baru saja kita amati, dan yang menekankan
+betapa besarnya kesenjangan itu sebenarnya. Dalam membaca komentar-komentar ini, pertama-tama anggaplah
+``$\OProv(x)$'' sebagai pengganti alami untuk ``kebenaran$(x)$''; hal itu akan
+menyoroti kejutannya. Boolos berkomentar sebagai berikut:
+\begin{quotation}
+Teorema L\"ob sungguh mencengangkan karena setidaknya lima alasan.
+Pertama, sering kali sulit untuk memahami betapa luasnya
+kesenjangan matematis antara kebenaran dan keterbuktian. Dan bagi orang yang
+tidak memiliki pemahaman itu dan tidak membedakan antara kebenaran dan
+keterbuktian, $\OProv(\gn{S})\lif S$, yang oleh hipotesis
+teorema L\"ob ditegaskan dapat dibuktikan, mungkin tampak benar secara
+trivial dalam semua kasus, entah $S$ benar atau salah, dapat dibuktikan atau
+tidak dapat dibuktikan. Tetapi jika $S$ salah,  $S$ sebaiknya tidak dapat dibuktikan. Jadi,
+tampaknya $S$ tidak seharusnya selalu dapat dibuktikan hanya dengan syarat
+bahwa (yang mungkin tampak trivial) $\OProv(\gn{S})\lif S$
+dapat dibuktikan.
+
+Kedua, $\OProv$ di sini tampaknya bekerja seperti negasi. Bagaimanapun
+juga, jika $\lnot S \lif S$ dapat dibuktikan, maka demikian pula $S$; membuktikan $S$ dengan
+membuktikan $\lnot S\lif S$ disebut \emph{reductio ad absurdum} (atau,
+kadang-kadang, hukum Clavius). Lebih jauh, menyimpulkan $S$ semata-mata atas
+dasar bahwa ($S\lif S$) dapat didemonstrasikan dikenal sebagai mengandaikan apa yang
+hendak dibuktikan, atau penalaran melingkar. Bagi orang yang mencampuradukkan kebenaran dan
+keterbuktian, mungkin kemudian tampak bahwa teorema L\"ob menegaskan bahwa
+mengandaikan apa yang hendak dibuktikan adalah bentuk penalaran yang dapat diterima dalam PA.
+
+Ketiga, orang mungkin mengira bahwa \emph{setidaknya sesekali}, PA
+akan mengklaim sahih berkenaan dengan suatu kalimat $S$ yang tidak dapat dibuktikan,
+yakni, mengklaim bahwa \emph{jika} PA membuktikan $S$, maka $S$ berlaku. Tetapi teorema L\"ob
+memberi tahu kita bahwa PA tidak pernah melakukannya: PA membuat klaim
+$\OProv(\gn{S})\lif S$ bahwa PA sahih berkenaan dengan $S$ hanya
+ketika PA jelas harus melakukannya, yaitu ketika konsekuen $S$ memang dapat dibuktikan.
+Seperti pernah dikatakan Rohit Parikh, ``PA tidak mungkin lebih rendah hati tentang
+kejujurannya sendiri''.
+
+Keempat, orang mungkin dengan sangat wajar mengandaikan bahwa keterbuktian adalah semacam
+keniscayaan, dan karena itu, sebagaimana $\Box(\Box p \lif p)$ selalu
+mengungkapkan suatu kebenaran jika kotak itu ditafsirkan sebagai ``niscaya
+bahwa'' ---~sebab dengan demikian $\Box(\Box p \lif p)$ mengatakan bahwa niscaya
+benar bahwa jika suatu pernyataan niscaya benar, pernyataan itu benar
+---~$\OProv(\gn{\OProv(\gn{S})\lif S})$ juga akan selalu
+benar atau setidaknya benar dalam beberapa kasus di mana $S$ salah dan tidak
+benar hanya dalam kasus-kasus yang agak luar biasa di mana $S$ memang
+dapat dibuktikan.
+
+Akhirnya, tampak sangat ganjil bahwa pernyataan bahwa jika $S$
+dapat dibuktikan, maka $S$ benar, pada umumnya tidak dapat dibuktikan itu sendiri. Sebab,
+bukankah sangat jelas, untuk sebarang $S$, bahwa $S$ benar jika dapat dibuktikan?
+Mengapa kita repot-repot dengan PA jika teorema-teoremanya salah? Dan bagaimana mungkin
+kebenaran yang (tampaknya) jelas semacam itu tidak dapat dibuktikan?
+\citep[hlm.~54--55]{Boolos1993}\footnote{Kita telah mengganti penggunaan
+\textit{Bew} G\"odel oleh Boolos dengan `$\OProv$' milik kita.}
+\end{quotation}
+
+%Here, we can fill out some of these points with the following highly
+%relevant observation. 
+%
+%With the informal argument (for SC), we were implicitly using a
+%truth-definition, for we were constantly going back and forth between
+%`$\varphi$' and `\,``$\varphi$'' is true' (so in effect between
+%$T(\gn{\varphi})$ and $\varphi$).  And in fact, this is what we do in
+%the argument for the various Liar Paradoxes. But notice that L\"ob's
+%Theorem does not use a truth predicate like this, but rather a
+%provability predicate, `$\OProv(x)$'. Indeed, we can use
+%L\"ob's Theorem \emph{to show} that there \emph{cannot} be a
+%truth-definition for $S$ if $S$ is consistent. 
+%
+%The argument goes roughly like this:
+%
+%Suppose $\mathrm{Tr}(x)$ is a truth-predicate for $S$, i.e.,  the
+%truth-definition  
+%
+%\begin{equation}\label{loeb-td} S\Proves \mathrm{Tr}(\gn{\varphi})
+%\liff \varphi \end{equation} holds. Then it's clear using this that
+%all of the derivability conditions hold for $\mathrm{Tr}(x)$, which
+%means that we must have a L\"ob Theorem for $\mathrm{Tr}(x)$. Now
+%take \textit{any} sentence $\varphi$. Then by (\ref{loeb-td}) we have
+%$S\Proves \mathrm{Tr}(\gn{\varphi}) \liff \varphi$, so $S\Proves
+%\mathrm{Tr}(\gn{\varphi}) \lif \varphi$. By L\"ob's Theorem, this
+%means that we have $\Proves \varphi$. So \emph{any} sentence would be
+%provable in $S$ if $S$ were equipped with a truth-definition, which
+%of course would make $S$ inconsistent.\footnote{Part of what we're
+%saying here is that, as far as L\"ob's Theorem goes, the only thing
+%that's really important about `$\OProv(x)$' is that it
+%satisfies the three Hilbert-Bernays provability condition, which
+%amounts to saying that we can prove a L\"ob Theorem for any 1-place
+%predicate which satisfies analogous conditions.} 
+%
+%Hence,  using L\"ob's Theorem, we've shown that  if $S$ is
+%consistent, there can't be a truth-definition for  $S$. 
+
+
+Mari kita uraikan sedikit beberapa poin ini.
+
+Poin pertama. Ambillah contoh seperti ``$2+2=5$''. Kita tentu tidak dapat
+membiarkan $\Th{PA}$ dapat membuktikan $2+2=5$, yang berarti (mengikuti
+Teorema L\"ob) bahwa tidak mungkin terjadi bahwa $\Th{PA} \Proves
+\OProv(\gn{2+2=5}) \to 2+2=5$!{} Dengan kata lain, $\Th{PA}$ tidak dapat
+memberi tahu kita bahwa apa pun yang dibuktikannya benar, atau bahwa pengertian bukti
+yang dikenalinya adalah pengertian yang baik!{} Dan bukankah kita telah merancangnya agar
+predikat keterbuktian formal ``$\OProv(x)$'' (untuk $\Th{PA}$)
+sesuai dengan ``dapat dibuktikan dalam~$\Th{PA}$''?
+
+Poin ketiga memperluas hal ini. Andaikan kita mengambil sesuatu seperti
+Konjektur Goldbach (\textit{GC\/}) atau Konjektur Prima Kembar
+(\textit{TPC\/}), proposisi-proposisi yang tidak kita ketahui dapat dibuktikan
+dalam~$\Th{PA}$. Kita akan berharap bahwa $\Th{PA}$ akan dapat membuktikan tentang
+proposisi-proposisi semacam itu, setidaknya sesekali, bahwa
+$\OProv(\gn{\textit{GC\/}}) \to \textit{GC}$ atau
+$\OProv(\gn{\textit{TPC\/}}) \to \textit{TPC}$, yakni, bahwa ia tahu bahwa suatu
+bukti $\Th{PA}$ atas $\textit{TPC}$ akan menunjukkan bahwa $\textit{TPC}$
+benar. Tetapi Teorema L\"ob memberi tahu kita bahwa ia tidak dapat melakukannya, atau lebih tepatnya bahwa
+ia hanya dapat melakukannya jika \emph{sudah} ada bukti $\Th{PA}$ atas
+\textit{GC} atau~\textit{TPC}!{}
+
+Pikirkan betapa berbedanya hal ini dari kebenaran. Untuk suatu definisi kebenaran
+(jika kita memilikinya), haruslah berlaku bahwa $\mathrm{Tr}(\gn{A})
+\liff A$ berlaku terlepas dari apakah $A$ benar, salah, kontradiktif
+atau konyol: dan karena itu $\mathrm{Tr}(\gn{A}) \lif A$ juga  berlaku,
+terlepas dari apa yang ditegaskan $A$. Dengan kata lain (beralih ke bahasa Inggris)
+``{}`The moon is made of green cheese' is true $\Leftrightarrow$ [atau
+bahkan hanya $\Rightarrow$]  the moon is made of green cheese'', meskipun
+kalimat yang terlibat di sini tidak benar, dan bahkan agak
+menggelikan, kalimat yang hanya bersedia kita renungkan karena
+rumusan sintaktisnya.  Tetapi Teorema L\"ob memberi tahu kita bahwa ``$\Th{T}
+\Proves S$'' tidak dapat menjadi pengganti kebenaran dalam arti ini, sebab kita
+kemudian, tampaknya, dapat  membuktikan bahwa bulan terbuat dari keju hijau (atau
+jenis keju lain apa pun, atau marshmallow atau lumut sfagnum \dots), atau
+beberapa padanan aritmetisnya. Hal itu menunjukkan kepada kita (Teorema Tarski) bahwa kita
+tidak dapat memiliki definisi kebenaran untuk $\Th{PA}$ yang (T$_{\Th{PA}}$)-nya
+dapat dibuktikan dalam $\Th{PA}$. Tetapi jika ``dapat dibuktikan'' merupakan pengganti bagi ``adalah
+benar'', maka kita tentu akan mengharapkan $\Th{PA}$ dapat
+membuktikan ``$\OProv(\gn{A}) \lif A$'' secara umum. Hal ini ditekankan dalam
+Poin 5.
+
+Terakhir, tinjaulah poin kedua. Seperti ditunjukkan Boolos, andaikan kita
+berpikir bahwa ``$\OProv(\gn{S})$'' sebenarnya semacam penegasan kuat
+atas $S$ (``benar dan lebih dari itu''). Dalam kasus ini, maka
+``$\OProv(\gn{S}) \lif S$'' akan menjadi  sesuatu seperti ``$S \lif S$''
+(atau setidaknya hal ini seharusnya mengikuti dari ``$\OProv(\gn{S}) \lif S$'').
+Tetapi kemudian menggunakan ini sebagai \emph{justifikasi} untuk ``$\Th{T}\Proves S$''
+sebenarnya seperti berargumen dengan mengandaikan apa yang hendak dibuktikan!{} Akan tetapi,  jika
+``$\OProv(\gn{S}) \lif S$'' benar-benar bertindak sebagai justifikasi yang sejati
+untuk $S$,  maka tampaknya ``$\OProv(\gn{S})$'' berperilaku,
+sama sekali tidak seperti penegasan, tetapi sebenarnya lebih seperti seperti
+\emph{negasi}, seperti dalam pembuktian~``$S$'' yang diberikan dengan membuktikan ``$\lnot S
+\lif S$''!{} Jadi, tampaknya tidak mungkin terjadi bahwa
+``$\OProv(\gn{S})$'' seperti suatu \emph{penegasan} kuat atas $S$
+(``benar dan lebih dari itu'') sama sekali, dan sebenarnya lebih seperti
+\emph{penyangkalan} atas~$S$.
