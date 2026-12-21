@@ -33,13 +33,11 @@ latexmk -r ../../../latexmkrc completeness
 
 Dua baris terakhir mengompilasi satu bab. Subbab atau bagian dikompilasi dengan cara yang sama.
 
-*In English:* this repository has the layout of an OpenLogic localization. Clone it as `locale/id` of an OpenLogic checkout and run `latexmk` (pdfLaTeX) as above, on the complete text or on any section, chapter or part. It compiles with the version of OpenLogic that uses `cleveref` and with the one that uses `zref-clever`. Corrections are welcome as pull requests to the files in `content/`, or as remarks on a term (“X should be translated as Y”) in an issue. This text still contains corrections of ours that the English text does not have yet (pull requests 470 to 484 and others). They are being taken out; [list](https://github.com/KokunoYumeto/OpenLogic-id/blob/archive/edition-2026-12/PROPOSED_CORRECTIONS_CARRIED.tsv).
+*In English:* this repository has the layout of an OpenLogic localization. Clone it as `locale/id` of an OpenLogic checkout and run `latexmk` (pdfLaTeX) as above, on the complete text or on any section, chapter or part. It compiles with the version of OpenLogic that uses `cleveref` and with the one that uses `zref-clever`. Corrections are welcome as pull requests to the files in `content/`, or as remarks on a term (“X should be translated as Y”) in an issue.
 
 ## Mengoreksi
 
 Kirimkan koreksi teks sebagai *pull request* untuk berkas di `content/`. Jika suatu istilah sebaiknya diterjemahkan dengan kata lain, bukalah sebuah *issue*: “X sebaiknya diterjemahkan sebagai Y”. Istilah-istilah terdapat dalam `open-logic-config.sty` dan [TERMS.tsv](TERMS.tsv).
-
-Teks ini masih memuat koreksi yang kami usulkan untuk teks Inggris dan belum ada di sana (antara lain *pull request* 470–484). Koreksi itu sedang dikeluarkan; [daftarnya](https://github.com/KokunoYumeto/OpenLogic-id/blob/archive/edition-2026-12/PROPOSED_CORRECTIONS_CARRIED.tsv) ada di cabang arsip.
 
 ## Kredit dan lisensi
 
