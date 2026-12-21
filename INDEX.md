@@ -11,6 +11,24 @@ Teks lengkap menghimpun seluruh isi dalam urutan yang wajar, disertai komentar p
 - [Open Logic Text, teks lengkap](open-logic-complete-id.pdf): satu PDF besar berisi seluruh teks, tanpa penanda tambahan.
 - [Open Logic Text, versi debug](open-logic-debug-id.pdf): satu PDF besar dengan penanda yang menunjukkan berkas sumber dan perintah khusus Open Logic Text.
 
+## Buku teks
+
+### [*Himpunan, Logika, Komputasi (Sets, Logic, Computation)*](textbooks/sets-logic-computation/)
+
+[![](textbooks/sets-logic-computation/slc.png)](textbooks/sets-logic-computation/)_Himpunan, Logika, Komputasi_ adalah terjemahan bahasa Indonesia dari
+_[Sets, Logic, Computation](https://slc.openlogicproject.org/)_, buku
+teks pengantar metalogika karya Richard Zach. Buku ini mencakup teori
+himpunan naif, logika orde pertama, kalkulus sekuen dan deduksi alami,
+teorema kelengkapan, kekompakan, dan Löwenheim–Skolem, mesin Turing,
+serta ketakterputusan masalah penghentian dan logika orde pertama. Buku
+ini ditujukan bagi mahasiswa sarjana yang sudah memiliki sedikit latar
+belakang logika formal, misalnya yang dibahas dalam
+_[forall x](https://forallx.openlogicproject.org)_.
+
+- [versi layar (PDF)](textbooks/sets-logic-computation/slc-screen-id.pdf)
+- [versi cetak (PDF)](textbooks/sets-logic-computation/slc-print-id.pdf)
+- [GitHub](https://github.com/KokunoYumeto/OpenLogic-id/tree/main/textbooks/sets-logic-computation): `textbooks/sets-logic-computation`
+
 Terjemahan ini dikerjakan oleh kecerdasan artifisial (koleksi KokunoYumeto).
 
 ---

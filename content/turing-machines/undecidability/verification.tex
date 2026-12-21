@@ -49,7 +49,7 @@ Karena itu, kita akan mendeskripsikan !!a{structure}~$\Struct{M}$ tempat
 $!T(M, w)$ benar: domainnya adalah $\Nat$, sedangkan interpretasi semua
 $\Obj Q_q$ dan $\Obj S_\sigma$ diberikan oleh konfigurasi-konfigurasi~$M$
 selama dijalankan pada masukan~$w$. Sebagai contoh,
-$\Sat{M}{\Obj Q_q(\num{m}, \num{n})}$ berlaku jika dan hanya jika $M$, ketika
+$\Sat{M}{\Obj Q_q(\num{m}, \num{n})}$ berlaku jika dan hanya jika $T$, ketika
 dijalankan pada masukan~$w$ selama $n$ langkah, berada dalam keadaan~$q$ dan
 memindai petak~$m$. Karena berdasarkan hipotesis
 $!T(M, w) \Entails !E(M, w)$, dan berdasarkan konstruksi
@@ -68,9 +68,9 @@ Misalkan $!C(M, w, n)$ adalah !!{sentence}
 \]
 di mana $q$ adalah keadaan $M$ pada saat~$n$, $M$ memindai petak~$m$ pada
 saat~$n$, petak~$i$ memuat simbol~$\sigma_i$ pada saat~$n$ untuk
-$0 \le i \le k$, dan $k$ adalah yang lebih besar di antara panjang seluruh kata
-masukan~$w$ dan indeks petak paling kanan yang pernah dikunjungi kepala pita
-hingga saat~$n$ (termasuk posisi awalnya~$1$).
+$0 \le i \le k$, dan $k$ adalah petak tak kosong paling kanan pada pita pada saat~$0$,
+atau petak paling kanan yang telah dikunjungi kepala pita setelah $n$ langkah,
+mana pun yang lebih besar.
 \end{defn}
 
 \begin{lem}\ollabel{lem:halt-config-implies-halt}
@@ -94,12 +94,12 @@ menyiratkan $!E(M,w)$:
 \lexists[x][\lexists[y][(\bigvee_{\tuple{q, \sigma} \in
       X}(\Obj Q_q(x, y) \land \Obj S_\sigma(x, y)))]]
 \]
-sebab $\Obj Q_q(\num{m}, \num{n}) \land
-\Obj S_\sigma(\num{m}, \num{n}) \Entails
-\bigvee_{\tuple{q', \sigma'} \in X}
-(\Obj Q_{q'}(\num{m}, \num{n}) \land
-\Obj S_{\sigma'}(\num{m}, \num{n}))$, karena
-$\tuple{q,\sigma} \in X$.
+sebab $\Obj Q_{q'}(\num{m}, \num{n}) \land
+S_{\sigma'}(\num{m}, \num{n}) \Entails
+\bigvee_{\tuple{q, \sigma} \in X}
+(\Obj Q_q(\num{m}, \num{n}) \land
+\Obj S_{\sigma}(\num{m}, \num{n}))$, karena
+$\tuple{q',\sigma'} \in X$.
 \end{proof}
 
 \begin{explain}
@@ -110,25 +110,20 @@ setiap saat~$n$, $!T(M, w) \Entails !C(M, w, n)$.
 
 \begin{lem}
 \ollabel{lem:config}
-Untuk setiap $n$ sedemikian sehingga jalannya $M$ pada masukan~$w$ memiliki
-konfigurasi setelah $n$ langkah, $!T(M, w) \Entails !C(M, w, n)$.
+Untuk setiap $n$, jika $M$ belum berhenti setelah $n$ langkah,
+$!T(M, w) \Entails !C(M, w, n)$.
 \end{lem}
 
 \begin{proof}
-Basis induksi: Jika $n = 0$ dan $w$ tidak kosong, konjungsi-konjungsi
-$!C(M, w, 0)$ merupakan konjungsi-konjungsi $!T(M, w)$. Jika $w$ kosong,
-maka $k=1$. Aksioma ekor masukan dan $\num{0}<\num{1}$ memberikan
-$\Obj S_\TMblank(\num{1},\num{0})$. Transitivitas memberikan
-$\num{1}<x\lif\num{0}<x$, sehingga aksioma ekor masukan yang sama juga
-memberikan konjungsi ekor di luar~$\num{1}$. Jadi $!T(M,w)$ memperikutkan
-semua konjungsi dalam kedua kasus.
+Basis induksi: Jika $n = 0$, maka konjungsi-konjungsi dari $!C(M, w, 0)$
+juga merupakan konjungsi-konjungsi dari $!T(M, w)$, sehingga diperikutkan olehnya.
 
-Hipotesis induksi: jika jalannya mesin telah mencapai konfigurasi setelah
+Hipotesis induksi: jika $M$ belum berhenti sebelum
 langkah ke-$n$, maka $!T(M,w) \Entails !C(M, w, n)$. Kita harus menunjukkan
 bahwa, kecuali $!C(M, w, n)$ mendeskripsikan konfigurasi penghentian,
 $!T(M, w) \Entails !C(M, w, n+1)$.
 
-Andaikan setelah $n$ langkah, $M$ yang dijalankan pada~$w$ berada dalam
+Andaikan $n > 0$ dan setelah $n$ langkah, $M$ yang dijalankan pada~$w$ berada dalam
 keadaan~$q$ dan memindai petak~$m$. Karena $M$ tidak berhenti setelah~$n$
 langkah, program~$M$ pasti memuat instruksi dalam salah satu dari tiga bentuk
 berikut:
@@ -171,8 +166,8 @@ Ketiga kasus ini akan kita bahas satu per satu.
 \intertext{Sekarang kita memperoleh}
 & \Obj Q_{q'}(\num{m}', \num{n}') \land \Obj S_{\sigma'}(\num{m},
   \num{n}') \land {}\\
-& \qquad \bigwedge_{\substack{0\le i\le k\\i\ne m}}
-  \Obj S_{\sigma_i}(\num{i}, \num{n}') \land {}\\
+& \qquad \Obj S_{\sigma_0}(\num{0}, \num{n}') \land \dots \land
+  \Obj S_{\sigma_k}(\num{k}, \num{n}') \land {}\\
 & \qquad \lforall[x][(\num{k} < x \lif \Obj S_\TMblank(x, \num{n}'))].
 \end{align*}
 Baris pertama diperoleh langsung dari konsekuen implikasi sebelumnya melalui
@@ -186,7 +181,7 @@ Jika $m < k$, maka $!T(M,w) \Proves \num{m} < \num{k}$
 $\lforall[x][(\num{k} < x \lif \num{m} < x)]$. Jika $m = k$, maka
 $\lforall[x][(\num{k} < x \lif \num{m} < x)]$ berdasarkan logika saja.
 Baris terakhir kemudian diperoleh dari konjungsi terakhir dalam
-$!C(M,w,n)$, implikasi tersebut, dan $!A(\num{m},\num{n})$.
+$!C(M,w,n)$, $\lforall[x][(\num{k} < x \lif \num{m} < x)]$, dan $!A(\num{m},\num{n})$.
 Jika $m<k$, hasil ini sudah merupakan $!C(M, w, n+1)$.
 
 Sekarang andaikan $m=k$. Dalam kasus ini, setelah $n+1$ langkah kepala pita
@@ -203,7 +198,7 @@ Dari aksioma $\lforall[x][x < x']$ diperoleh $\num{k} < \num{k}'$.
 Melalui modus ponens, diperoleh $\Obj S_\TMblank(\num{k}',\num{n}')$.
 
 Selain itu, karena $!T(M,w) \Proves \num{k} < \num{k}'$, aksioma
-transitivitas~$<$ bersama dengan konjungsi pita-kosong di atas memberi kita
+transitivitas~$<$ memberi kita
 $\lforall[x][(\num{k}' < x \lif \Obj S_\TMblank(x, \num{n}'))]$.
 (Verifikasinya kita serahkan sebagai latihan.)
 
@@ -213,27 +208,27 @@ $\lforall[x][(\num{k}' < x \lif \Obj S_\TMblank(x, \num{n}'))]$.
 & \lforall[x][\lforall[y][((\Obj Q_{q}(x', y) \land \Obj
     S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad (\Obj Q_{q'}(x, y') \land \Obj
-  S_{\sigma'}(x', y') \land !A(x', y))) \land {}\\
-& \lforall[y][((\Obj Q_q(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
+  S_{\sigma'}(x', y') \land !A(x, y))) \land {}\\
+& \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
-& \qquad (\Obj Q_{q'}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
+& \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
   \land !A(\num{0}, y)))
 \intertext{merupakan konjungsi $!T(M,w)$. Jika $m>0$, misalkan $l=m-1$
   (yakni $m=l+1$). Konjungsi pertama !!{sentence} di atas memperikutkan:}
 & (\Obj Q_{q}(\num{l}', \num{n}) \land \Obj S_{\sigma}(\num{l}', \num{n}))
 \lif {} \\
 & \qquad (\Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{l}',
-\num{n}') \land !A(\num{l}', \num{n})).
+\num{n}') \land !A(\num{l}, \num{n}))
 \intertext{Jika tidak, misalkan $l=m=0$ dan perhatikan !!{sentence} berikut
   yang diperikutkan oleh konjungsi kedua:}
-& ((\Obj Q_q(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
-& \qquad (\Obj Q_{q'}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
+& ((\Obj Q_{q_i}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
+& \qquad (\Obj Q_{q_j}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
 !A(\num{0}, \num{n}))).
 \intertext{Kedua kalimat itu memperikutkan}
 & \Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{m},
   \num{n}') \land {}\\
-&\qquad \bigwedge_{\substack{0\le i\le k\\i\ne m}}
-  \Obj S_{\sigma_i}(\num{i}, \num{n}') \land {} \\
+&\qquad \Obj S_{\sigma_0}(\num{0}, \num{n}') \land \dots \land
+  \Obj S_{\sigma_k}(\num{k}, \num{n}') \land {} \\
 & \qquad \lforall[x][(\num{k} < x
   \lif \Obj S_\TMblank(x, \num{n}'))].
 \end{align*}
@@ -244,7 +239,7 @@ $!C(M, w, n+1)$.
 
 \item Kasus \olref{stay} diserahkan sebagai latihan.
 \end{enumerate}
-Kita telah menunjukkan bahwa bagi setiap~$n$ yang dicapai oleh jalannya mesin,
+Kita telah menunjukkan bahwa bagi setiap~$n$,
 $!T(M, w) \Entails !C(M, w, n)$.
 \end{proof}
 
@@ -256,7 +251,7 @@ Lengkapilah kasus~\olref[tur][und][ver]{stay} dalam bukti
 \begin{prob}
 Berikan !!a{derivation} bagi $\Obj S_{\sigma_i}(\num{i}, \num{n}')$ dari
 $\Obj S_{\sigma_i}(\num{i}, \num{n})$ dan
-$!A(\num{m}, \num{n})$, bersama dengan aksioma pertumbuhan penerus dan transitivitas untuk $<$ dalam $!T(M,w)$ (dengan mengandaikan $i \neq m$, yakni $i < m$ atau
+$!A(m, n)$ (dengan mengandaikan $i \neq m$, yakni $i < m$ atau
 $m < i$).
 \end{prob}
 
@@ -276,8 +271,8 @@ Jika $M$ berhenti pada masukan~$w$, maka $!T(M, w) \lif
 \end{lem}
 
 \begin{proof}
-Menurut \olref{lem:config}, bagi setiap saat~$n$ yang dicapai oleh jalannya
-mesin, deskripsi~$!C(M, w, n)$ atas konfigurasi $M$ pada saat~$n$
+Menurut \olref{lem:config}, kita tahu bahwa bagi setiap saat~$n$,
+deskripsi~$!C(M, w, n)$ atas konfigurasi $M$ pada saat~$n$
 diperikutkan oleh~$!T(M, w)$. Andaikan $M$ berhenti setelah $k$ langkah.
 Pada saat itu mesin memindai suatu petak~$m$, dengan $m \in \Nat$.
 Maka $!C(M, w, k)$ mendeskripsikan konfigurasi penghentian~$M$, yakni memuat
@@ -323,7 +318,7 @@ Jika $\Entails !T(M, w) \lif !E(M, w)$, maka $\Sat{M}{!E(M, w)}$ pula, yakni
 \Sat{M}{\lexists[x][\lexists[y][(\bigvee_{\tuple{q, \sigma} \in
       X}(\Obj Q_q(x, y) \land \Obj S_\sigma(x, y)))]]}.
 \]
-Karena $\Domain{M} = \Nat$, pasti terdapat $m,n \in \Nat$ sehingga
+Karena $\Domain{M} = \Nat$, pasti terdapat $m$, $n \in \Nat$ sehingga
 $\Sat{M}{\Obj Q_q(\num{m}, \num{n}) \land \Obj S_\sigma(\num{m},
 \num{n})}$ bagi suatu~$q$ dan~$\sigma$ dengan $\delta(q, \sigma)$ tidak
 terdefinisi. Berdasarkan definisi~$\Struct M$, ini berarti bahwa setelah

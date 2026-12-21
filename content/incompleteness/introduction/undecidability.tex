@@ -35,9 +35,9 @@ D = \Setabs{n}{\Gamma \Proves \lnot !A_n(\num{n})}
 Himpunan $D$ !!{decidable}, sebab kita dapat menguji apakah $n \in D$
 dengan mula-mula menghitung $!A_n(x)$, lalu dari situ menghitung $\lnot
 !A_n(\num{n})$. Jelas bahwa menyubstitusikan suku $\num{n}$ bagi setiap
-kemunculan bebas $x$ dalam $!A_n(x)$ dan mengawali $!A_n(\num{n})$ dengan
+kemunculan bebas $x$ dalam $!A_n(x)$ dan mengawali $!A(\num{n})$ dengan
 $\lnot$ merupakan prosedur mekanis. Berdasarkan asumsi, $\Gamma$
-!!{decidable}, sehingga kita dapat menguji apakah $\lnot !A_n(\num{n}) \in
+!!{decidable}, sehingga kita dapat menguji apakah $\lnot !A(\num{n}) \in
 \Gamma$. Jika ya, $n \in D$; jika tidak, $n \notin D$. Jadi $D$ juga
 !!{decidable}.
 
@@ -61,9 +61,8 @@ Teorema sebelumnya menunjukkan bahwa tidak ada teori konsisten yang
 !!{represents} semua relasi !!{decidable} yang sekaligus !!{decidable}.
 Kita akan menunjukkan bahwa $\Th{Q}$ memang !!{represents}s semua relasi
 !!{decidable}; artinya, semua teori yang memuat $\Th{Q}$, seperti $\Th{PA}$
-dan $\Th{TA}$, juga demikian dan karenanya, jika konsisten, tidak !!{decidable}.
-(Karena $\Th{Q}$, $\Th{PA}$, dan $\Th{TA}$ benar dalam model standar,
-ketiganya konsisten.)
+dan $\Th{TA}$, juga demikian dan karenanya juga tidak !!{decidable}.
+(Karena semua teori ini benar dalam model standar, semuanya konsisten.)
 
 Hasil ini juga dapat kita gunakan untuk memperoleh versi lemah teorema
 ketaklengkapan pertama. Setiap teori yang !!{axiomatizable} dan !!{complete}
@@ -88,8 +87,8 @@ yang benar dari aksioma-aksioma~$\Gamma$ dengan suatu fungsi yang dapat
 dihitung. Dari suatu !!{derivation} yang benar, kita dapat menghitung
 !!{sentence} hasilnya karena derivasi tersebut !!{derive}s kalimat itu;
 dengan menggabungkan keduanya, diperoleh fungsi yang
-dapat dihitung yang mengenumerasi semua teorema~$\Gamma$. Untuk suatu
-!!{sentence}~$!A$, kalimat tersebut merupakan teorema~$\Gamma$ jika dan
+dapat dihitung yang mengenumerasi semua teorema~$\Gamma$. Suatu
+!!{sentence} merupakan teorema~$\Gamma$ jika dan
 hanya jika $\lnot !A$ bukan teorema,
 sebab $\Gamma$ konsisten dan !!{complete}. Karena itu, kita dapat memutuskan
 apakah $!A \in \Gamma$ sebagai berikut. Enumerasikan semua teorema

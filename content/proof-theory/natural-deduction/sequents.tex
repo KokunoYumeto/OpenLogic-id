@@ -10,7 +10,7 @@
 
 \olsection{Deduksi Alami dengan Sekuen: \Log{N2c} dan~\Log{N2i}}
 
-!!^a{proof}~$\delta$ dalam \Log{N1c} atau \Log{N1i} menunjukkan bahwa
+!!^a{proof}~$\delta$ dalam \Log{G1c} atau \Log{G1i} menunjukkan bahwa
 !!{formula} akhirnya~$!A$ mengikuti dari asumsi-asumsi terbukanya. Jika
 $\Gamma$ adalah himpunan !!{formula}~$!B$ sedemikian sehingga $!B^x$
 muncul sebagai asumsi terbuka dalam~$\delta$, kita dapat menuliskannya
@@ -45,9 +45,7 @@ bahwa aturan \Intro{\lif}, \Intro{\lnot}, \Elim{\lor}, dan
 asumsi, kita juga mengizinkan penerapan yang benar atas aturan-aturan
 yang bersesuaian dalam \Log{N2c} dan~\Log{N2i} ketika
 !!{formula} konteks $!A$, $!B$, dan $!A(a)$ yang
-bersesuaian tidak terdapat dalam konteks premis terkait. Konvensi yang
-sama berlaku bagi \FalseCl dalam~\Log{N2c}: asumsi negasi yang
-ditunjukkannya boleh tidak terdapat dalam konteks premis.
+bersesuaian tidak terdapat dalam konteks premis terkait.
 
 \begin{prop}
 Jika $\delta$ adalah !!a{proof} dalam~\Log{N1c} atau \Log{N1i}
@@ -125,7 +123,7 @@ terbuka $!B^x$ untuk setiap $x:!B\in\Gamma$.
 
   Jika $n>0$, kita membedakan kasus menurut inferensi terakhir
   dalam~$\delta$. Misalnya, jika inferensi tersebut adalah
-  \Intro{\lif}, maka $\delta$ berakhir pada
+  $\Intro{\lif}$, maka $\delta$ berakhir pada
   \[
   \bottomAlignProof
   \AxiomC{}
@@ -143,14 +141,14 @@ terbuka $!B^x$ untuk setiap $x:!B\in\Gamma$.
   \UnaryInf$\Gamma \fCenter !B \lif !C$
   \DisplayProof
   \]
-  Berdasarkan hipotesis induksi, terdapat !!a{proof}~$\delta_1'$
+  Berdasarkan hipotesis induksi, terdapat !!a{proof}
   dalam~\Log{N1c} (atau \Log{N1i}) atas~$!C$. Dalam kasus pertama,
-  $!B^x$ merupakan asumsi terbuka dari~$\delta_1'$; dalam kasus kedua
+  $!B^x$ merupakan asumsi terbuka dari~$\delta'$; dalam kasus kedua
   tidak. Kita dapat mengambil !!{proof}~$\delta'$ sebagai
   \[
   \bottomAlignProof
   \AxiomC{$\Discharge{!B}{x}$}
-  \RightLabel{$\delta_1'$}
+  \RightLabel{$\delta_1$}
   \DeduceC{$!C$}
   \DischargeRule{\Intro{\lif}}{x}
   \UnaryInfC{$!B \lif !C$}
@@ -158,7 +156,7 @@ terbuka $!B^x$ untuk setiap $x:!B\in\Gamma$.
   \quad\text{ atau }\quad
   \bottomAlignProof
   \AxiomC{}
-  \RightLabel{$\delta_1'$}
+  \RightLabel{$\delta_1$}
   \DeduceC{$!C$}
   \RightLabel{\Intro{\lif}}
   \UnaryInfC{$!B \lif !C$}

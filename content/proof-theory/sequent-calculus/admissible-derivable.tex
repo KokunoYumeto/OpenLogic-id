@@ -113,7 +113,7 @@ singkatan bagi $(!A \lif !B) \land (!B \lif !A)$. Tunjukkan bahwa aturan
 \item \Axiom$\Gamma, !A, !B \fCenter \Delta$
 \Axiom$\Gamma \fCenter \Delta, !A, !B$
 \RightLabel{\LeftR{\liff}}
-\BinaryInf$!A \liff !B, \Gamma \fCenter \Delta$
+\BinaryInf$\Gamma \fCenter \Delta, !A \liff !B$
 \DisplayProof
 \item
 \Axiom$!A, \Gamma \fCenter \Delta, !B$
@@ -122,8 +122,7 @@ singkatan bagi $(!A \lif !B) \land (!B \lif !A)$. Tunjukkan bahwa aturan
 \BinaryInf$\Gamma \fCenter \Delta, !A \liff !B$
 \DisplayProof
 \end{enumerate}
-dapat diturunkan dalam~\Log{G1c}. Dalam~\Log{G3c}, tunjukkan bahwa
-aturan kanan dapat diturunkan dan kedua aturan admisibel.
+dapat diturunkan dalam (a)~\Log{G1c} dan (b)~\Log{G3c}.
 \end{prob}
 
 \begin{ex}\ollabel{ex:weak-adm}
@@ -136,12 +135,9 @@ Aturan $\RightR{\Weakening}$ dari \Log{G1c},
 \]
 bersifat admisibel dalam~\Log{G3c}. Gagasan buktinya sederhana: andaikan
 terdapat !!a{proof}~$\pi$ bagi premis $\Gamma \Sequent \Delta$ dalam
-\Log{G3c}. Mula-mula ganti nama variabel-variabel eigen dari~$\pi$
-agar tidak satu pun muncul dalam~$!A$, tanpa mengubah tinggi bukti.
-Tambahkan !!{formula}~$!A$ pada sukseden setiap sekuen dalam~$\pi$.
+\Log{G3c}. Tambahkan !!{formula}~$!A$ pada sukseden setiap sekuen dalam~$\pi$.
 Aksioma tetap merupakan aksioma; inferensi yang benar tetap merupakan
-inferensi yang benar. Objek akhirnya bukan !!{formula}, melainkan sekuen
-akhir !!{proof} yang baru, yaitu
+inferensi yang benar. !!^{formula} akhir !!{proof} yang baru adalah
 $\Gamma \Sequent \Delta,!A$.
 
 Namun, aturan $\RightR{\Weakening}$ tidak dapat diturunkan dalam~\Log{G3c}.
@@ -196,7 +192,7 @@ Perhatikan bahwa agar suatu aturan bersifat admisibel dengan mempertahankan
 !!{proof}s~$\pi_i$ dengan !!{height}~$h_i=\pheight{\pi_i}$, terdapat
 !!a{proof}~$\pi$ bagi kesimpulan dengan !!{height}~$\pheight{\pi}$ yang
 tidak melebihi maksimum dari~$h_i$. Khususnya, jika hanya ada satu premis
-$S_1$, cukup bahwa $\pheight{\pi}\leq\pheight{\pi_1}$. Dalam kasus
+$S_1$, cukup bahwa $\pheight{\pi}\le\pheight{\pi_1}$. Dalam kasus
 $\RightR{\Weakening}$ dan $\LeftR{\Weakening}$, kita bahkan mempunyai
 $\pheight{\pi}=\pheight{\pi_1}$, tetapi kesamaan ini tidak diperlukan.
 
@@ -211,8 +207,7 @@ bersifat admisibel dengan mempertahankan !!{height} dalam~\Log{G3c}.
   \Log{G3c}-!!{proof}~$\pi'$ bagi $\Gamma\Sequent\Delta,!A$ dengan
   $\pheight{\pi'}=n$. Kita membuktikannya melalui induksi pada~$n$. Jika
   $n=0$, maka $\pi$ hanya berupa aksioma $\Gamma\Sequent\Delta$ (yakni,
-  suatu $!C$ atomik muncul baik dalam $\Gamma$ maupun~$\Delta$, atau
-  $\lfalse$ muncul dalam~$\Gamma$), dan
+  suatu $!C$ atomik muncul baik dalam $\Gamma$ maupun~$\Delta$), dan
   $\Gamma\Sequent\Delta,!A$ juga merupakan aksioma. Jika
   $n=\pheight{\pi}>0$, !!{proof}~$\pi$ mempunyai inferensi terakhir. Kita
   membedakan kasus berdasarkan aturan yang digunakan. Kita berikan satu

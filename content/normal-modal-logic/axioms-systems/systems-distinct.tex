@@ -25,8 +25,8 @@ $\Sigma'\Proves !A$ tetapi formula itu gagal dalam suatu model dari~$\Sigma$.
   refleksif bersifat serial. Untuk menunjukkan
   $\Log{KD}\subseteq\Log{KT}$, kita harus melihat bahwa
   $\Log{KD}\Proves !B$ mengimplikasikan $\Log{KT}\Proves !B$; hal ini
-  mengikuti dari $\Log{KT}\Proves\Ax{D}$, seperti ditunjukkan dalam
-  \olref[prs]{prop:S5facts-KT-D}. Untuk menunjukkan bahwa inklusinya sejati,
+  mengikuti dari $\Log{KT}\Proves\Log{D}$, seperti ditunjukkan dalam
+  \olref[prs]{prop:S5facts}\olref[prs]{prop:S5facts-KT-D}. Untuk menunjukkan bahwa inklusinya sejati,
   menurut Kesahihan (\olref[snd]{thm:soundness}), cukup kita berikan suatu
   model dari~\Log{KD} tempat~\Ax{T}, yakni $\Box p\lif p$, gagal (tugas mudah
   yang ditinggalkan sebagai latihan); sebab menurut Kesahihan diperoleh
@@ -63,7 +63,7 @@ $\Sigma'\Proves !A$ tetapi formula itu gagal dalam suatu model dari~$\Sigma$.
 \end{figure}
 
 \begin{thm}\ollabel{thm:KTBnot45}
-  $\Log{KTB}\Proves/\Ax{4}$ dan $\Log{KTB}\Proves/\Ax{5}$.
+  $\Log{KTB}\Proves/\Log{4}$ dan $\Log{KTB}\Proves/\Log{5}$.
 \end{thm}
 
 \begin{proof}
@@ -74,7 +74,7 @@ $\Sigma'\Proves !A$ tetapi formula itu gagal dalam suatu model dari~$\Sigma$.
   \Ax{4} gagal, dan demikian pula bagi~\Ax{5}. Kita menggunakan model yang
   sama bagi kedua klaim. Perhatikan model simetris dan refleksif dalam
   \olref{fig:KTBnot45}. Maka
-  $\mSat/{M}{\Box p\lif\Box\Box p}[w_1]$, sehingga \Ax{4} gagal pada~$w_1$.
+  $\mSat/{M}{\Box p\to\Box\Box p}[w_1]$, sehingga \Ax{4} gagal pada~$w_1$.
   Dengan cara serupa,
   $\mSat/{M}{\Diamond\lnot p\lif\Box\Diamond\lnot p}[w_2]$, sehingga
   instansiasi~\Ax{5} dengan $!A=\lnot p$ gagal pada~$w_2$.

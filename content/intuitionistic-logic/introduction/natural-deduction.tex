@@ -56,7 +56,7 @@ Andaikan kita mempunyai konstruksi $N_1$, $N_2$ masing-masing bagi $!A_1$
 dan $!A_2$. Dengan demikian, kita juga mempunyai konstruksi bagi $!A_1 \land
 !A_2$, yakni pasangan $\tuple{N_1, N_2}$.
 
-Menurut interpretasi BHK, konstruksi bagi $!A_1 \land !A_2$ ialah pasangan
+Menurut interpretasi BHK, konstruksi bagi $!A_1 \land !A_1$ ialah pasangan
 $\tuple{N_1, N_2}$. Jadi, andaikan kita mempunyai pasangan semacam itu. Kita
 pun mempunyai konstruksi bagi setiap konjung: $N_1$ merupakan konstruksi
 bagi~$!A_1$, dan $N_2$ merupakan konstruksi bagi $!A_2$.
@@ -174,7 +174,7 @@ aturan tersebut berbentuk sebagai berikut:
     \DischargeRule{\Intro\lif}{1}
     \UnaryInfC{$(!A \lif \lfalse)\lif \lfalse$}
     \DischargeRule{\Intro\lif}{2}
-    \UnaryInfC{$!A \lif ((!A \lif \lfalse) \lif \lfalse)$}
+    \UnaryInfC{$!A \lif (!A \lif \lfalse) \lif \lfalse$}
   \end{prooftree}
 
 \item $\Proves ((!A \land !B) \lif !C) \lif (!A \lif (!B \lif !C))$

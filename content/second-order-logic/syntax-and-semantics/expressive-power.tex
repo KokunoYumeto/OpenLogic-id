@@ -68,11 +68,11 @@ $\lif$, bukan~$\liff$!) mendefinisikan $\Id{\Domain{M}}$.
 Jika $R$ merupakan !!{predicate} beraritas dua, $\Assign{R}{M}$ merupakan
 relasi beraritas dua pada~$\Domain{M}$. Barangkali agak membingungkan, kita
 akan menggunakan $R$ baik sebagai !!{predicate}~$R$ maupun sebagai relasi
-$\Assign{R}{M}$ itu sendiri. \emph{Penutupan transitif}~$R^+$ dari~$R$ ialah
+$\Assign{R}{M}$ itu sendiri. \emph{Penutupan transitif}~$R^*$ dari~$R$ ialah
 relasi yang berlaku antara $a$ dan $b$ jika dan hanya jika untuk suatu $c_1$,
 \dots, $c_k$, berlaku $R(a,c_1)$, $R(c_1, c_2)$, \dots, $R(c_k,b)$. Ini
-mencakup kasus ketika $k = 0$, yakni, jika $R(a,b)$ berlaku, maka $R^+(a,b)$
-juga berlaku. Ini berarti $R \subseteq R^+$. Bahkan, $R^+$ merupakan relasi
+mencakup kasus ketika $k = 0$, yakni, jika $R(a,b)$ berlaku, maka $R^*(a,b)$
+juga berlaku. Ini berarti $R \subseteq R^*$. Bahkan, $R^*$ merupakan relasi
 terkecil yang memuat~$R$ dan bersifat transitif. Dalam logika orde kedua kita
 dapat menyatakan bahwa $X$ merupakan relasi transitif yang memuat~$R$:
 \begin{multline*}
@@ -88,10 +88,10 @@ bahwa relasi itu sendiri termuat dalam setiap relasi yang memuat~$R$ dan
 bersifat transitif. Jadi, kita dapat mendefinisikan penutupan transitif
 dari~$R$ dengan !!{formula}
 \[
-R^+(X) \ident !B_R(X) \land \lforall[Y][(!B_R(Y) \lif
+R^*(X) \ident !B_R(X) \land \lforall[Y][(!B_R(Y) \lif
   \lforall[x][\lforall[y][(X(x, y) \lif Y(x,y))]])].
 \]
-Kita mempunyai $\Sat{M}{R^+(X)}[s]$ jika dan hanya jika $s(X) = R^+$.
+Kita mempunyai $\Sat{M}{R^*(X)}[s]$ jika dan hanya jika $s(X) = R^*$.
 Penutupan transitif dari~$R$ tidak dapat diungkapkan dalam logika orde
 pertama.
 \end{ex}

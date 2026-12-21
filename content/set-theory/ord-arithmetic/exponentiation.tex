@@ -10,12 +10,12 @@ sintetis yang \emph{bagus} bagi eksponensiasi ordinal.
 
 Memang, definisi sintetis yang eksplisit \emph{ada}. Berikut salah satunya.
 Misalkan $\text{finfun}(\alpha,\beta)$ himpunan semua fungsi $f \colon
-\beta \to \alpha$ sedemikian sehingga $\Setabs{\gamma \in
-\beta}{f(\gamma) \neq 0}$ sama banyak dengan suatu bilangan asli.
+\alpha \to \beta$ sedemikian sehingga $\Setabs{\gamma \in
+\alpha}{f(\gamma) \neq 0}$ sama banyak dengan suatu bilangan asli.
 Definisikan suatu pengurutan baik pada $\text{finfun}(\alpha,\beta)$ dengan
 $f \sqsubset g$ jika dan hanya jika $f \neq g$ dan $f(\gamma_0) <
 g(\gamma_0)$, dengan $\gamma_0 = \text{max}\Setabs{\gamma \in
-\beta}{f(\gamma) \neq g(\gamma)}$. Kemudian kita dapat mendefinisikan
+\alpha}{f(\gamma) \neq g(\gamma)}$. Kemudian kita dapat mendefinisikan
 $\ordexpo{\alpha}{\beta}$ sebagai $\ordtype{\text{finfun}(\alpha, \beta),
 \sqsubset}$. Potter menggunakan definisi eksplisit ini, lalu langsung
 menjelaskan:
@@ -38,8 +38,7 @@ transfinit, yakni:
 \begin{align*}
 	\ordexpo{\alpha}{0} &= 1\\
 	\ordexpo{\alpha}{\beta\ordplus 1} &=\ordexpo{\alpha}{\beta} \ordtimes \alpha\\
-	\ordexpo{\alpha}{\beta} &= \bigcup_{\delta < \beta}\ordexpo{\alpha}{\delta}& & \text{jika $\beta$ merupakan ordinal limit dan $\alpha \neq 0$}\\
-    \ordexpo{0}{\beta} &= 0 & & \text{jika $\beta$ merupakan ordinal limit}
+	\ordexpo{\alpha}{\beta} &= \bigcup_{\delta < \beta}\ordexpo{\alpha}{\delta}& & \text{jika $\beta$ merupakan ordinal limit}
 \end{align*}
 \end{defn}
 

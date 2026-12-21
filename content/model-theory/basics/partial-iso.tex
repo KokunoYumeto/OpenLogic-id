@@ -24,7 +24,7 @@
     \in \Assign P M$ jika dan hanya jika $\langle p(a_1), \dots,
     p(a_n) \rangle \in \Assign P N$;
   \item bagi setiap !!{function} beraritas-$n$~$f$: jika $a_1$, \dots,
-    $a_n$ dan $\Assign f M (a_1, \dots,a_n)$ berada dalam domain~$p$,
+    $a_n$ berada dalam domain~$p$,
     maka $p(\Assign f M (a_1, \dots,a_n))
     = \Assign f N (p(a_1), \dots, p(a_n))$.
   \end{enumerate}
@@ -65,7 +65,7 @@ parsial antara sembarang dua !!{structure}s.
   \item jika $n+1$ ganjil, sebut $n = 2r$, gunakan sifat Maju untuk
     menemukan $p_{n+1} \in I$ sedemikian sehingga $p_n \subseteq p_{n+1}$
     dan $a_r$ berada dalam domain~$p_{n+1}$;
-  \item jika $n+1$ genap, sebut $n+1 =2r+2$, gunakan sifat Mundur untuk
+  \item jika $n+1$ genap, sebut $n+1 =2r$, gunakan sifat Mundur untuk
     menemukan $p_{n+1} \in I$ sedemikian sehingga $p_n \subseteq p_{n+1}$
     dan $b_r$ berada dalam daerah hasil~$p_{n+1}$.
   \end{enumerate}
@@ -90,12 +90,9 @@ maka $p$ merupakan suatu isomorfisme antara $\Struct{M}$ dan $\Struct{N}$.
 \end{thm}
 
 \begin{proof}
-  Dengan induksi pada !!{formula}s, kita menunjukkan bahwa jika semua variabel
-  bebas formula yang ditinjau termasuk di antara variabel-variabel yang
-  ditampilkan, serta $a_1$,
+  Dengan induksi pada !!{formula}s, kita menunjukkan bahwa jika $a_1$,
   \dots, $a_n$ dan $b_1$, \dots, $b_n$ sedemikian sehingga terdapat suatu
-  isomorfisme parsial $p \in I$ (dengan $I$ seperti dalam
-  \olref{defn:partialisom}) yang memetakan setiap $a_i$ ke $b_i$, serta
+  isomorfisme parsial $p$ yang memetakan setiap $a_i$ ke $b_i$, serta
   $s_1(x_i) =a_i$ dan $s_2(x_i) =b_i$ (bagi $i =1$, \dots,~$n$), maka
   $\Sat{M}{!A}[s_1]$ jika dan hanya jika $\Sat{N}{!A}[s_2]$. Kasus
   $n=0$ menghasilkan $\Struct{M} \elemequiv \Struct{N}$.
@@ -124,7 +121,7 @@ isomorfisme parsial yang relevan dapat diperluas.
 \end{defn}
 
 \begin{prop}\ollabel{prop:qr-finite}
-  Misalkan $\Lang{L}$ suatu !!{language} relasional hingga, yakni suatu
+  Misalkan $\Lang{L}$ suatu !!{language} relasional murni hingga, yakni suatu
   !!{language} yang memuat berhingga banyak !!{predicate}s dan
   !!{constant}s, serta tidak memuat !!{function}s. Bagi setiap
   $n \in \Nat$, hingga ekuivalensi logis hanya terdapat berhingga banyak
@@ -133,8 +130,7 @@ isomorfisme parsial yang relevan dapat diperluas.
 \end{prop}
 
 \begin{proof}
-  Dengan induksi pada~$n$, untuk !!{formula}s yang !!{variable}s bebasnya
-  termasuk dalam suatu himpunan hingga tetap dari !!{variable}s.
+  Dengan induksi pada~$n$.
 \end{proof}
 
 \begin{defn}
@@ -150,13 +146,13 @@ isomorfisme parsial yang relevan dapat diperluas.
   Diberikan !!{structure}s $\Struct{M}$ dan $\Struct{N}$, kita mendefinisikan
   relasi $I_n \subseteq \Domain M^{<\omega} \times \Domain N^{<\omega}$
   antara barisan-barisan yang sama panjang, secara rekursif pada $n$ sebagai
-  berikut. Misalkan kedua barisan tersebut mempunyai panjang~$k$.
+  berikut:
    \begin{enumerate}
    \item $I_0(\mathbf{a},\mathbf{b})$ jika dan hanya jika $\mathbf{a}$ dan
      $\mathbf{b}$ memenuhi !!{formula}s atomik yang sama masing-masing dalam
      $\Struct{M}$ dan $\Struct{N}$; yakni, jika $s_1(x_i) = a_i$ dan
-     $s_2(x_i) = b_i$ bagi setiap indeks yang relevan, serta $!A$ atomik dengan semua
-     !!{variable}snya di antara $x_1$, \dots,~$x_k$, maka
+     $s_2(x_i) = b_i$ dan $!A$ atomik dengan semua
+     !!{variable}snya di antara $x_1$, \dots,~$x_n$, maka
      $\Sat{M}{!A}[s_1]$ jika dan hanya jika~$\Sat{N}{!A}[s_2]$.
    \item $I_{n+1} (\mathbf{a},\mathbf{b})$ jika dan hanya jika bagi setiap
      $a\in \Domain M$ terdapat $b\in \Domain N$ sedemikian sehingga $I_n
@@ -172,8 +168,7 @@ isomorfisme parsial yang relevan dapat diperluas.
 
 \begin{thm}\ollabel{thm:b-n-f}
   Misalkan $\Lang{L}$ suatu !!{language} relasional murni. Maka
-  $I_n(\mathbf{a},\mathbf{b})$ menyiratkan bahwa bagi setiap $!A$ yang semua
-  variabel bebasnya tercantum dalam barisan yang bersesuaian dan sedemikian
+  $I_n(\mathbf{a},\mathbf{b})$ menyiratkan bahwa bagi setiap $!A$ sedemikian
   sehingga $\QuantRank{!A} \le n$, berlaku $\Sat{M}{!A}[\mathbf{a}]$ jika
   dan hanya jika $\Sat{N}{!A}[\mathbf{b}]$ (di sini, sekali lagi,
   $\mathbf{a}$ memenuhi $!A$ jika sembarang $s$ sedemikian sehingga
@@ -206,11 +201,8 @@ isomorfisme parsial yang relevan dapat diperluas.
 
   Diberikan $a \in \Domain M$, misalkan $!T^a_n$ merupakan himpunan
   !!{formula}s $!B(x,\mathbf{y})$ berperingkat tidak lebih besar daripada
-  $n$ yang dipenuhi oleh $\mathbf{a}a$ dalam $\Struct{M}$. Hingga ekuivalensi
-  logis, himpunan ini hanya mempunyai berhingga banyak anggota
-  (\olref{prop:qr-finite}); jadi, dengan
-  memilih wakil-wakil dan mengambil konjungsinya, kita dapat memperlakukan
-  $!T^a_n$ sebagai satu !!{formula} orde pertama. Karena itu,
+  $n$ yang dipenuhi oleh $\mathbf{a}a$ dalam $\Struct{M}$; $!T^a_n$ hingga,
+  sehingga kita dapat menganggapnya sebagai satu !!{formula} orde pertama. Karena itu,
   $\mathbf{a}$ memenuhi $\lexists[x][!T^a_n(x,\mathbf{y})]$, yang mempunyai
   peringkat kuantor tidak lebih besar daripada $n+1$. Menurut hipotesis,
   $\mathbf{b}$ memenuhi !!{formula} yang sama dalam $\Struct{N}$, sehingga

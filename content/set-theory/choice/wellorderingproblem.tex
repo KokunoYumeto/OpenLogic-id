@@ -52,8 +52,7 @@ mengurutkan baik $\bigcup A$. Sekarang tetapkan
 $f(x)=\text{anggota terkecil-$<$ dari }x$. Ini merupakan fungsi pilihan
 bagi~$A$.
 
-\emph{Dari kanan ke kiri.} Tetapkan $A$. Jika $A=\emptyset$, pengurutan
-kosong mengurutkan baik~$A$; jadi, andaikan $A\neq\emptyset$. Berdasarkan
+\emph{Dari kanan ke kiri.} Tetapkan $A$. Berdasarkan
 Pilihan, terdapat suatu fungsi pilihan $f$ bagi
 $\Pow{A} \setminus \{\emptyset\}$. Dengan menggunakan Rekursi Transfinit,
 definisikan:
@@ -61,37 +60,36 @@ definisikan:
 	g(0) &= f(A)\\
 	g(\alpha) &=
 		\begin{cases}
-			\text{berhenti!{}} &\text{jika }A \subseteq \funimage{g}{\alpha}\\
+			\text{berhenti!{}} &\text{jika }A = \funimage{g}{\alpha}\\
 			f(A \setminus \funimage{g}{\alpha}) & \text{jika tidak}\\
 		\end{cases}
 \end{align*}
 Instruksi untuk ``berhenti!'' hanya merupakan singkatan bagi definisi
 lain yang lebih panjang. Artinya, ketika $A=\funimage{g}{\alpha}$ untuk
-pertama kalinya, tetapkan $g(\delta)=A$ bagi semua $\delta\geq\alpha$.
+pertama kalinya, tetapkan $g(\delta)=A$ bagi semua $\delta \leq \alpha$.
 Pada mulanya, kita hanya dapat memastikan bahwa hal ini mendefinisikan
 suatu \emph{suku} (lihat catatan sesudah
 \olref[sth][spine][recursion]{transrecursionschema}); tetapi kita akan
-menunjukkan bahwa pembatasannya pada tahap-tahap sebelum penghentian
-pertama merupakan suatu fungsi himpunan.
+menunjukkan bahwa kita memang mempunyai suatu fungsi.
 
-Karena $f$ merupakan fungsi pilihan, bagi setiap $\alpha$ sebelum konstruksi
-berhenti berlaku
+Karena $f$ merupakan fungsi pilihan, bagi setiap $\alpha$ (ketika
+terdefinisi) berlaku
 $g(\alpha)=f(A\setminus\funimage{g}{\alpha})\in
 A\setminus\funimage{g}{\alpha}$; yakni
 $g(\alpha)\notin\funimage{g}{\alpha}$. Jadi, jika
 $g(\alpha)=g(\beta)$, maka $g(\beta)\notin\funimage{g}{\alpha}$, yakni
 $\beta\notin\alpha$, dan secara serupa $\alpha\notin\beta$. Berdasarkan
-Trikotomi, $\alpha=\beta$. Jadi, $g$ bersifat !!{injective} sebelum konstruksi berhenti.
+Trikotomi, $\alpha=\beta$. Jadi, $g$ bersifat !!{injective}.
 
 Selanjutnya, perhatikan bahwa konstruksi memang berhenti; yakni terdapat
-suatu ordinal terkecil $\alpha$ sedemikian sehingga
-$A=\funimage{g}{\alpha}$. Andaikan sebaliknya. Karena $g$ bersifat
-!!{injective}, kita akan memperoleh $\cardle{\alpha}{A}$ bagi setiap
+suatu ordinal (terkecil) $\alpha$ sedemikian sehingga
+$A = g[\alpha]$. Andaikan sebaliknya; maka karena $g$ bersifat
+!!{injective}, kita akan memperoleh $\cardless{\alpha}{\Pow{A} \setminus \{\emptyset\}}$ bagi setiap
 ordinal $\alpha$, bertentangan dengan \olref[hartogs]{HartogsLemma}. Karena
-itu, fungsi himpunan $h=\funrestrictionto{g}{\alpha}$ memenuhi $\ran{h}=A$.
+itu, $\ran{g} = A$.
 
-Dengan menggabungkan fakta-fakta ini, $h$ merupakan !!a{bijection} dari
-ordinal $\alpha$ ke~$A$. Sekarang $h$ dapat digunakan untuk mengurutkan
+Dengan menggabungkan fakta-fakta ini, $g$ merupakan !!a{bijection} dari
+suatu ordinal ke~$A$. Sekarang $g$ dapat digunakan untuk mengurutkan
 baik~$A$.
 \end{proof}
 

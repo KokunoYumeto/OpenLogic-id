@@ -4,6 +4,8 @@ Terjemahan bahasa Indonesia dari [Open Logic Text](https://openlogicproject.org/
 
 **[Unduh teks lengkap (PDF)](https://github.com/KokunoYumeto/OpenLogic-id/releases/latest/download/open-logic-complete-id.pdf)**
 
+**Buku teks:** _[Himpunan, Logika, Komputasi](textbooks/sets-logic-computation)_, terjemahan dari _Sets, Logic, Computation_ karya Richard Zach: [versi layar (PDF)](https://github.com/KokunoYumeto/OpenLogic-id/releases/latest/download/slc-screen-id.pdf), [versi cetak (PDF)](https://github.com/KokunoYumeto/OpenLogic-id/releases/latest/download/slc-print-id.pdf), [sampul (PDF)](https://github.com/KokunoYumeto/OpenLogic-id/releases/latest/download/slc-print-cover-id.pdf).
+
 ## Mengompilasi
 
 Repositori ini mengikuti tata letak pelokalan OpenLogic ([LOCALIZATION.md](https://github.com/OpenLogicProject/OpenLogic/blob/master/locale/LOCALIZATION.md)): klonlah sebagai `locale/id` di dalam repositori OpenLogic. Diperlukan distribusi TeX yang mutakhir dengan latexmk. Berkas `latexmkrc` memilih pdfLaTeX dan menambahkan `-id` pada nama PDF.
@@ -35,7 +37,7 @@ Teks ini masih memuat koreksi yang kami usulkan untuk teks Inggris dan belum ada
 
 Teks asli adalah karya [Open Logic Project](https://openlogicproject.org/) dan para kontributornya. Asal setiap bagian dicantumkan dalam berkas di `content/`.
 
-Penerjemahan, revisi, dan penataan huruf dikerjakan oleh kecerdasan artifisial (koleksi KokunoYumeto) dan belum ditinjau oleh manusia. Terjemahan awal: OpenAI 5.6 Sol, mode Ultra. Penyelarasan dengan teks Inggris Desember 2026: GPT-6 Astra (mode Pro ChatGPT). Tata letak sekarang: Claude Opus 5.5 (Anthropic, effort max). Versi terdahulu beserta catatan dan rekamannya ada di cabang [archive/edition-2026-12](https://github.com/KokunoYumeto/OpenLogic-id/tree/archive/edition-2026-12) dan di halaman [rilis](https://github.com/KokunoYumeto/OpenLogic-id/releases).
+Penerjemahan, revisi, dan penataan huruf dikerjakan oleh kecerdasan artifisial (koleksi KokunoYumeto) dan belum ditinjau oleh manusia. Terjemahan awal: OpenAI 5.6 Sol, mode Ultra. Penyelarasan dengan teks Inggris Desember 2026: GPT-6 Astra (mode Pro ChatGPT). Tata letak sekarang: Claude Opus 5.5 (Anthropic, effort max). Versi terdahulu beserta catatan dan rekamannya ada di cabang [archive/edition-2026-12](https://github.com/KokunoYumeto/OpenLogic-id/tree/archive/edition-2026-12) dan di halaman [rilis](https://github.com/KokunoYumeto/OpenLogic-id/releases). Pada 21 Desember 2026, Gemini 4 Neon (Google, effort extra high) membandingkan terjemahan dengan teks Inggris (revisi `0c87d6b9`) dan mengeluarkan dari terjemahan koreksi yang kami usulkan untuk teks Inggris, sehingga terjemahan kembali mengikuti teks Inggris; Claude Opus 5.5 (Anthropic, effort max) memeriksa dan menggabungkannya. Prakata, ringkasan bab, dan glosarium buku ajar diterjemahkan oleh Gemini 4 Neon (Google, effort extra high).
 
 Teks ini diedarkan dengan [lisensi Creative Commons Atribusi 4.0 Internasional](https://creativecommons.org/licenses/by/4.0/deed.id). [Foto-foto](https://github.com/OpenLogicProject/photos) mempunyai ketentuan masing-masing, yang disebutkan dalam kredit foto di akhir buku.
 

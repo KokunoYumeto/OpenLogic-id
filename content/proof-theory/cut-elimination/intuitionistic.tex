@@ -1,8 +1,3 @@
-Di sini aturan \LeftR{\lif} yang mempertahankan formula utama dipakai
-sebagai aturan turunan dari~\Log{G3c}: lemahkan premis keduanya dengan
-$!B \lif !C$, terapkan aturan \LeftR{\lif} biasa, lalu kontraksikan kedua
-salinan $!B \lif !C$ dalam kesimpulan.
-
 Jika $!A \ident (!B \lif !C)$, maka $\pi$ berakhir dengan
 \[
 \AxiomC{}
@@ -55,8 +50,8 @@ induksi menghasilkan !!a{proof}~$\pi_1''$ dari $\Gamma, \Pi \fCenter
 \]
 memiliki peringkat potongan maupun !!{height} potongan yang lebih rendah
 daripada peringkat dan !!{height} potongan~$\pi$, sehingga hipotesis induksi
-menghasilkan !!{proof} \Log{G3c}~$\pi_2'''$ dari $!B, \Gamma, \Pi
-\fCenter \Delta, \Lambda$. Sekarang terapkan hipotesis induksi
+menghasilkan !!{proof} \Log{G3c}~$\pi_2'''$ dari $!B, \Gamma, \Pi, \Pi
+\fCenter \Delta, \Lambda, \Lambda$. Sekarang terapkan hipotesis induksi
 pada !!{proof} yang berakhir dengan \Cut,
 \[
 \AxiomC{}
@@ -64,14 +59,14 @@ pada !!{proof} yang berakhir dengan \Cut,
 \Deduce$\Gamma, \Pi \fCenter \Delta, \Lambda, !B$
 \AxiomC{}
 \RightLabel{$\pi_2'''$}
-\Deduce$!B, \Gamma, \Pi \fCenter \Delta, \Lambda$
+\Deduce$!B, \Gamma, \Pi, \Pi \fCenter \Delta, \Lambda,
+\Lambda$
 \RightLabel{\Cut}
-\BinaryInf$\Gamma, \Gamma, \Pi, \Pi \fCenter
-\Delta, \Delta, \Lambda, \Lambda$
+\BinaryInf$!B, \Gamma, \Pi \fCenter \Delta, \Lambda$
 \DisplayProof
 \]
-(peringkat potongannya $< \cutrank{\pi}$) untuk memperoleh !!a{proof} dari
-$\Gamma, \Gamma, \Pi, \Pi \fCenter \Delta, \Delta, \Lambda, \Lambda$.
+(peringkat potongannya $< \cutr{\pi}$) untuk memperoleh !!a{proof} dari
+$\Gamma, \Gamma, \Pi, \Pi, \Pi \fCenter \Delta, \Lambda, \Lambda, \Lambda$.
 Kita memperoleh !!{proof}~$\pi'$ dari $\Gamma, \Pi \fCenter
 \Delta, \Lambda$ dengan menerapkan
 \olref[seq][inv]{prop:G3c-cont-adm}.

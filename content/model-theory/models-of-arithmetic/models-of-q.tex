@@ -107,7 +107,7 @@ rumit. Jika $n$ dan $m$ keduanya standar, kita mempunyai:
   (x \nsplus a)^\nssucc
 \intertext{Kasus yang tersisa ialah ketika $y \in \Domain{K}$ tetapi
   $x = a$. Di sini kita juga harus membedakan kasus menurut apakah
-  $y = n$ standar atau $y = a$:}
+  $y = n$ standar atau $y = b$:}
 (a \nsplus n^\nssucc) & = (a \nsplus (n+1)) = a = a^\nssucc =
   (a \nsplus n)^\nssucc\\
 (a \nsplus a^\nssucc) & = (a \nsplus a) = a = a^\nssucc =
@@ -144,7 +144,7 @@ $\Struct{N}$ tetapi salah dalam~$\Struct{K}$.
 \begin{ex}
 \ollabel{ex:model-L-of-Q} Tinjau !!{structure}~$\Struct{L}$ dengan domain
 $\Domain{L} = \Nat \cup \{a, b\}$ dan interpretasi
-$\Assign{\Obj{0}}{L} = 0$, $\Assign{\prime}{L} = \nssucc$, $\Assign{+}{L} = \nsplus$ yang diberikan
+$\Assign{\prime}{L} = \nssucc$, $\Assign{+}{L} = \nsplus$ yang diberikan
 oleh
 \[
 \begin{array}{c|c}
@@ -176,7 +176,7 @@ kasus:
 \begin{align*}
 &  a \nsplus a^\nssucc  = b = b^\nssucc = (a \nsplus a)^\nssucc\\
 &  b \nsplus b^\nssucc  = a = a^\nssucc = (b \nsplus b)^\nssucc\\
-&  b \nsplus a^\nssucc  = b = b^\nssucc = (b \nsplus a)^\nssucc\\
+&  b \nsplus a^\nssucc  = b = b^\nssucc = (b \nsplus y)^\nssucc\\
 &  a \nsplus b^\nssucc  = a = a^\nssucc = (a \nsplus b)^\nssucc\\
 \intertext{Jika $x$ standar tetapi $y$ nonstandar, kita mempunyai}
 &  n \nsplus a^\nssucc  = n \nsplus a = b = b^\nssucc =

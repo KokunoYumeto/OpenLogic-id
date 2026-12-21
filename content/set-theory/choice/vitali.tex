@@ -25,16 +25,15 @@ teori-himpunan dari bukti Paradoks Vitali dan Paradoks Banach--Tarski sangat
 serupa. Perbedaan mendasar antara kedua hasil itu hanyalah bahwa
 Banach--Tarski mempertimbangkan suatu penguraian \emph{hingga}, sedangkan
 Paradoks Vitali mempertimbangkan suatu penguraian \emph{tak hingga
-terhitung}. Ketika menjelaskan contoh lingkaran dengan ruas-ruas jari-jari,
-\citet[hlm.~2]{Weston2003} menyatakan bahwa contoh itu
+terhitung}. Sebagaimana dinyatakan \citet{Weston2003}, Paradoks Vitali
 ``tentu tidak semencolok paradoks Banach--Tarski, tetapi ia memang
 menunjukkan bahwa paradoks geometris dapat terjadi bahkan dalam situasi
 yang sederhana.''
 
 Paradoks Vitali menyangkut suatu bangun dua dimensi, yakni lingkaran. Jadi,
 kita akan bekerja pada bidang $\Real^2$. Misalkan $\rotationsgroup$ himpunan
-rotasi titik (searah jarum jam) mengelilingi titik asal dengan besar sudut
-$2\pi q$ radian, untuk $q$ \emph{rasional} dengan $0 \leq q < 1$. Berikut beberapa fakta
+rotasi titik (searah jarum jam) mengelilingi titik asal dengan nilai radian
+\emph{rasional} antara $[0,2\pi)$. Berikut beberapa fakta
 aljabar mengenai $\rotationsgroup$ (jika Anda tidak memahami pernyataan
 hasilnya, bukti akan memperjelas maknanya):
 
@@ -50,7 +49,7 @@ $\comp{0_{\rotationsgroup}}{\rho} = \comp{\rho}{0_{\rotationsgroup}} =
 
 Setiap anggota mempunyai invers. Jika $\rho \in \rotationsgroup$ berotasi
 sebesar $r$ radian, maka $\rho^{-1} \in \rotationsgroup$ berotasi sebesar
-$(-r)\bmod 2\pi$ radian, sehingga
+$2\pi - r$ radian, sehingga
 $\rho \circ \rho^{-1} = 0_\rotationsgroup$.
 
 Komposisi bersifat asosiatif:
@@ -73,8 +72,8 @@ merupakan basis bagi $\rotationsgroup$.
 \end{lem}
 
 \begin{proof}
-Misalkan $\rotationsgroup_{1}$ terdiri atas rotasi dengan besar sudut
-$2\pi q$ radian untuk $q$ rasional dengan $0 \leq q < \frac{1}{2}$; misalkan
+Misalkan $\rotationsgroup_{1}$ terdiri atas rotasi dengan nilai radian
+rasional dalam $[0, \pi)$; misalkan
 $\rotationsgroup_{2}=\rotationsgroup\setminus\rotationsgroup_1$. Berdasarkan
 aljabar elementer,
 $\Setabs{\comp{\rho}{\rho}}{\rho\in\rotationsgroup_1}=\rotationsgroup$.
@@ -142,7 +141,7 @@ $s\in\funimage{\rho_{1}}{C}\cap\funimage{\rho_{2}}{C}$. Jadi,
 $s=\rho_{1}(r_{1})=\rho_{2}(r_{2})$ bagi suatu $r_{1},r_{2}\in C$.
 Karena itu, $\rho^{-1}_2(\rho_1(r_1))=r_2$, dan
 $\comp{\rho_1}{\rho^{-1}_2}\in\rotationsgroup$, sehingga
-$r_1\sim r_2$. Jadi, $r_1=r_2$, sebab $C$ memilih tepat satu anggota dari
+$r_{1} \sim r_{2}$. Jadi, $r_1=r_2$, sebab $C$ memilih tepat satu anggota dari
 setiap kelas ekuivalensi di bawah $\sim$. Maka
 $s=\rho_1(r_1)=\rho_2(r_1)$, sehingga $\rho_1=\rho_2$.
 \end{proof}
@@ -167,7 +166,7 @@ Ini merupakan suatu partisi $\onesphere$ berdasarkan
 \olref{vitalicover}, dan $D_1$ serta $D_2$ saling lepas berdasarkan
 \olref{vitalinooverlap}. Berdasarkan konstruksi, $D_1$ dapat dipartisi
 menjadi sejumlah terhitung himpunan $\funimage{\rho}{C}$, satu bagi setiap
-$\rho\in\rotationsgroup_1$. Himpunan-himpunan ini dapat dirotasi untuk
+$\rho \in R_1$. Himpunan-himpunan ini dapat dirotasi untuk
 membentuk suatu salinan $\onesphere$, sebab
 $\onesphere=\bigcup_{\rho\in\rotationsgroup}\funimage{\rho}{C}
 =\bigcup_{\rho\in\rotationsgroup_1}
@@ -195,7 +194,7 @@ membuktikan Paradoks Vitali. Namun, fakta-fakta aljabar tersebut tidak
 berhubungan dengan Pilihan. Kita akan merangkumnya dengan cepat.
 
 Untuk membuktikan Banach--Tarski, kita mulai dengan menetapkan suatu analog
-dari \olref{disjointgroup}: sebarang \emph{grup bebas} dengan dua pembangkit atau lebih dapat dibagi menjadi
+dari \olref{disjointgroup}: sebarang \emph{grup bebas} dapat dibagi menjadi
 empat kepingan yang secara intuitif dapat kita ``gerakkan'' untuk
 memulihkan dua salinan seluruh grup.\footnote{Fakta bahwa kita dapat
 menggunakan \emph{empat} kepingan berasal dari \cite{Robinson1947}. Untuk
@@ -210,16 +209,11 @@ salah satunya dapat diperoleh dari yang lain melalui suatu rotasi dalam~$F$.
 Kemudian kita \emph{menggunakan Pilihan} untuk memilih tepat satu titik dari
 setiap kelas ekuivalensi titik-titik ``serupa''. Dengan menerapkan
 pembagian $F$ pada permukaan bola seperti dalam
-\olref{pseudobanachtarski}, kita membagi permukaan itu (setelah membuang titik-titik yang tetap oleh
-suatu rotasi nontrivial dalam~$F$, yang banyaknya terhitung dan memerlukan
-penanganan tersendiri) menjadi empat
+\olref{pseudobanachtarski}, kita membagi permukaan itu menjadi empat
 kepingan yang dapat kita ``gerakkan'' untuk memperoleh dua salinan
-permukaan bola dengan titik-titik pengecualian itu dibuang. Inilah
-Paradoks Hausdorff \citep{Hausdorff1914}. Suatu argumen terpisah menyerap
-titik-titik itu dan menghasilkan hasil berikut
-\citep[Teorema 5.1]{Weston2003}:
+permukaan bola. Dan ini menetapkan \citep{Hausdorff1914}:
 
-\begin{thm}[Paradoks Banach--Tarski untuk permukaan bola (dalam $\ZFC$)]
+\begin{thm}[Paradoks Hausdorff (dalam $\ZFC$)]
 Permukaan sebarang bola dapat diuraikan menjadi sejumlah hingga kepingan yang
 dapat disusun kembali (melalui rotasi dan translasi) untuk membentuk dua
 salinan saling lepas dari bola tersebut.
@@ -250,30 +244,27 @@ harus menulis dalam tiga dimensi. Kita serahkan hal ini sebagai latihan
 kepada pembaca.
 
 Satu komentar terakhir. Dalam \olref[banach]{sec}, kita menyebutkan bahwa
-kepingan-kepingan bola yang diperoleh tidak mungkin semuanya \emph{terukur}.
-Untuk kepingan-kepingan Vitali tertentu yang digunakan dalam memperoleh
-\olref{pseudobanachtarski}, setiap kepingan tak terukur terhadap ukuran
-panjang yang dinormalisasi dan invarian terhadap rotasi. Hal ini patut
-dijelaskan.
+``kepingan-kepingan'' bola yang diperoleh tidak mungkin \emph{terukur},
+melainkan harus berupa ``hamburan tak hingga'' yang tak dapat digambarkan.
+Hal yang sama berlaku bagi penggunaan Pilihan kita dalam memperoleh
+\olref{pseudobanachtarski}. Dan semua ini patut dijelaskan.
 
 Sekali lagi, kita harus menguraikan sedikit latar belakang (tetapi ini
 \emph{hanya} sebuah uraian ringkas; Anda mungkin ingin membaca entri buku
 teks tentang \emph{ukuran}). Mendefinisikan ukuran bagi suatu himpunan $X$
-berarti menetapkan suatu nilai $\mu(E)\in\Real$, dengan $\mu(E) \geq 0$, kepada setiap $E$ dalam
+berarti menetapkan suatu nilai $\mu(E)\in\Real$ kepada setiap $E$ dalam
 suatu ``aljabar-$\sigma$'' pada~$X$. Perinciannya tidak penting di sini,
 kecuali bahwa fungsi $\mu$ harus memenuhi prinsip aditivitas terhitung:
 ukuran suatu gabungan terhitung dari himpunan-himpunan saling lepas merupakan
 jumlah ukuran masing-masing, yakni
 $\mu(\bigcup_{n < \omega} X_n) = \sum_{n < \omega}\mu(X_n)$ jika
-himpunan-himpunan $X_n$ saling lepas. Mengatakan bahwa suatu himpunan ``tak terukur'' relatif terhadap suatu
-ukuran tertentu berarti himpunan itu berada di luar domain himpunan
-terukur dari ukuran tersebut. Sekarang, dengan menggunakan $\rotationsgroup$ di atas:
+himpunan-himpunan $X_n$ saling lepas. Mengatakan bahwa suatu himpunan
+``tak terukur'' berarti tidak ada ukuran yang dapat ditetapkan secara layak.
+Sekarang, dengan menggunakan $\rotationsgroup$ di atas:
 
 \begin{cor}[Vitali]
-Misalkan $\mu$ suatu ukuran pada aljabar-$\sigma$ himpunan bagian
-$\onesphere$ yang tertutup terhadap rotasi, dengan $\mu(\onesphere)=1$
-dan $\mu(\funimage{\rho}{X})=\mu(X)$ bagi setiap $X$ yang terukur dan
-setiap rotasi $\rho$. Maka
+Misalkan $\mu$ suatu ukuran sedemikian sehingga $\mu(\onesphere)=1$,
+dan sedemikian sehingga $\mu(X)=\mu(Y)$ jika $X$ dan $Y$ kongruen. Maka
 $\funimage{\rho}{C}$ tak terukur bagi semua
 $\rho\in\rotationsgroup$.
 \end{cor}
@@ -282,10 +273,10 @@ $\rho\in\rotationsgroup$.
 Untuk reductio, andaikan sebaliknya. Misalkan
 $\mu(\funimage{\sigma}{C})=r$ bagi suatu
 $\sigma\in\rotationsgroup$ dan suatu $r\in\Real$. Bagi sebarang
-$\rho\in\rotationsgroup$, $\funimage{\rho}{C}$ dan
+$\rho \in C$, $\funimage{\rho}{C}$ dan
 $\funimage{\sigma}{C}$ kongruen; karena itu,
 $\mu(\funimage{\rho}{C})=r$ bagi sebarang
-$\rho\in\rotationsgroup$. Berdasarkan \olref{vitalicover} dan
+$\rho \in C$. Berdasarkan \olref{vitalicover} dan
 \olref{vitalinooverlap},
 $\onesphere=\bigcup_{\rho\in\rotationsgroup}\funimage{\rho}{C}$ merupakan
 suatu gabungan terhitung dari himpunan-himpunan saling lepas berpasangan.

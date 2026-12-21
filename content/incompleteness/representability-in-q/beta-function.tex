@@ -54,14 +54,14 @@ memiliki pembagi bersama lain.
 \end{defn}
 
 \begin{defn}
-Untuk $c>0$, bilangan asli $a$ dan $b$ disebut \emph{kongruen modulo~$c$},
+Bilangan asli $a$ dan $b$ disebut \emph{kongruen modulo~$c$},
 $a \equiv b \mod c$, jika dan hanya jika $c \mid (a-b)$, yakni $a$ dan $b$
 memiliki sisa yang sama ketika dibagi dengan~$c$.
 \end{defn}
 
 Berikut Teorema Sunzi:
 \begin{thm}
-Andaikan $x_0$, \dots,~$x_n$ positif dan relatif prima sepasang-sepasang. Misalkan
+Andaikan $x_0$, \dots,~$x_n$ relatif prima (sepasang-sepasang). Misalkan
 $y_0$, \dots,~$y_n$ sebarang bilangan. Maka terdapat bilangan $z$ sedemikian
 sehingga
 \begin{align*}
@@ -95,7 +95,7 @@ x_n & = 1 + (n+1) \cdot m
 \end{align*}
 Maka dua hal berikut benar:
 \begin{enumerate}
-\item\ollabel{rel-prime} $x_0,\dots,x_n$ relatif prima sepasang-sepasang.
+\item\ollabel{rel-prime} $x_0,\dots,x_n$ relatif prima.
 \item\ollabel{less} Untuk setiap $i$, $y_i < x_i$.
 \end{enumerate}
 Untuk melihat bahwa \olref{rel-prime} benar, perhatikan bahwa jika $p$ adalah
@@ -144,7 +144,7 @@ L(z) & = \bmin{y \leq z}{\bexists{x \leq z}{z = J(x,y)}};
 % \bforall{y \leq x}{(y \mid x \lif y = 1 \lor y = x)}.
 % \]
 \item fungsi $\fn{rem}(x,y)$ yang mengembalikan sisa ketika $y$ dibagi
-  dengan~$x>0$, dan bernilai $\fn{rem}(0,y)=0$.
+  dengan~$x$.
 \end{enumerate}
 Sekarang definisikan
 \begin{align*}
@@ -158,7 +158,7 @@ j = \max(n,a_0+1,\dots,a_n+1),
 \]
 dan misalkan $d_1 = \lcm(1,\dots,j)$. Menurut \olref{rel-prime} di atas,
 kita tahu bahwa $1+d_1$, $1+2 d_1$, \dots, $1+(n+1) d_1$ relatif prima
-sepasang-sepasang, dan menurut~\olref{less} bahwa semuanya lebih besar
+dan menurut~\olref{less} bahwa semuanya lebih besar
 daripada $a_0,\dots,a_n$. Menurut Teorema Sunzi terdapat nilai~$d_0$
 sedemikian sehingga, untuk setiap~$i$,
 \[

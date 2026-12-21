@@ -49,7 +49,7 @@ dengan definisi kebenaran pada suatu dunia bagi
   ke kiri: arah ini menyatakan bahwa jika $!A \in \Delta'$, maka
   $\Diamond!A \in \Delta$, bagi sebarang $!A$ dan $\Delta'$ dengan
   $R^\Sigma\Delta\Delta'$. Jika kita menetapkan bahwa
-  $R^\Sigma\Delta\Delta'$ berlaku jika dan hanya jika $\Diamond!A \in \Delta$ bagi
+  $R^\Sigma\Delta\Delta'$ berlaku bilamana $\Diamond!A \in \Delta$ bagi
   semua $!A \in \Delta'$, maka pernyataan tersebut berlaku. Kita dapat
   menulis syarat di sebelah kanan ``jika dan hanya jika'' secara lebih ringkas
   sebagai: $\Setabs{\Diamond!A}{!A \in \Delta'} \subseteq \Delta$.}
@@ -94,8 +94,8 @@ yang diawali~$\Box$.
 \begin{proof}
   Jika $\Gamma \Proves[\Sigma] !A$, maka terdapat $!B_1$, \dots, $!B_k
   \in \Gamma$ sedemikian sehingga $\Sigma \Proves !B_1 \lif (!B_2 \lif \cdots
-  (!B_k \lif !A)\cdots)$. Karena $\Sigma$ normal, berdasarkan aturan \RK{},
-  $\Sigma \Proves \Box!B_1 \lif (\Box!B_2 \lif \cdots (\Box!B_k \lif
+  (!B_n \lif !A)\cdots)$. Karena $\Sigma$ normal, berdasarkan aturan \RK{},
+  $\Sigma \Proves \Box!B_1 \lif (\Box!B_2 \lif \cdots (\Box!B_n \lif
   \Box!A)\cdots)$, dan jelas bahwa $\Box!B_1$, \dots, $\Box!B_k \in
   \Box\Gamma$. Jadi, berdasarkan definisi, $\Box\Gamma \Proves[\Sigma] \Box
   !A$.
@@ -108,7 +108,7 @@ yang diawali~$\Box$.
 
 \begin{proof}
   Andaikan $\Box^{-1}\Gamma \Proves[\Sigma] !A$; maka berdasarkan
-  \olref{lem:box1}, $\Box\Box^{-1}\Gamma \Proves[\Sigma] \Box!A$. Namun, karena
+  \olref{lem:box1}, $\Box\Box^{-1}\Gamma \Proves \Box!A$. Namun, karena
   $\Box\Box^{-1}\Gamma \subseteq \Gamma$, berdasarkan monotonisitas berlaku
   pula $\Gamma \Proves[\Sigma] \Box!A$.
 \end{proof}

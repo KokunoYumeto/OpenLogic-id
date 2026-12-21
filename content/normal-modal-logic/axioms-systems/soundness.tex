@@ -14,7 +14,7 @@ Suatu sistem !!{derivation} disebut sahih jika semua yang dapat !!{derive}
 bersifat valid. Ketika membahas sistem modal, yakni !!{derivation}s yang
 selain menggunakan~\Ax{K} juga dapat menggunakan instansiasi beberapa
 !!{formula}s $!A_1$, \dots,~$!A_n$, kita menginginkan agar setiap formula
-yang !!{derivable} benar dalam setiap model tempat setiap instansiasi substitusi dari
+yang !!{derivable} benar dalam setiap model tempat
 $!A_1$, \dots, $!A_n$ benar.
 
 \begin{thm}[Teorema Kesahihan]\ollabel{thm:soundness}
@@ -41,8 +41,7 @@ $!A_1$, \dots, $!A_n$ benar.
     $\mClass{C}\subseteq\mClass{C}_i$, $!B$ juga valid dalam~$\mClass{C}$
     menurut \olref[syn][val]{prop:subset-class}.
   \item Langkah induksi: Andaikan $!B$ mempunyai pembuktian dengan panjang
-    $k>1$. Jika $!B$ merupakan instansiasi tautologis, instansiasi
-    \Ax{K},\iftag{prvDiamond}{ instansiasi~\Dual{},}{} atau instansiasi salah
+    $k>1$. Jika $!B$ merupakan instansiasi tautologis atau instansiasi salah
     satu dari $!A_1$, \dots, $!A_n$, kita melanjutkan seperti pada langkah
     sebelumnya. Jadi, andaikan $!B$ diperoleh melalui~\MP{} dari !!{formula}s
     sebelumnya $!C\lif !B$ dan~$!C$. Maka $!C\lif !B$ dan~$!C$ mempunyai

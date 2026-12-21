@@ -35,7 +35,7 @@ Untuk mereduksi masalah mengenumerasi suatu himpunan~$B$ ke masalah
 mengenumerasi suatu himpunan~$A$, kita memberikan cara untuk mengubah suatu
 enumerasi~$A$ menjadi enumerasi~$B$. Cara termudah ialah mendefinisikan
 !!a{surjection} $f\colon A \to B$. Jika $x_1$, $x_2$, \dots{} mengenumerasi
-~$A$, maka $f(x_1)$, $f(x_2)$, \dots{}, setelah pengulangannya dihapus,
+~$A$, maka $f(x_1)$, $f(x_2)$, \dots{}
 akan mengenumerasi~$B$. Dalam kasus
 kita, kita mencari !!a{surjection} $f\colon \Pow{\Nat} \to \Bin^\omega$.
 
@@ -51,8 +51,8 @@ Untuk melakukan reduksi, andaikan $\Pow{\Nat}$ adalah !!{enumerable}, sehingga
 terdapat suatu enumerasi darinya, yaitu $N_{1}$, $N_{2}$, $N_{3}$, \dots
 
 Definisikan fungsi $f \colon \Pow{\Nat} \to \Bin^\omega$ dengan menetapkan
-$f(N)$ sebagai untai $s$ sedemikian sehingga $s(n) = 1$ jika dan hanya jika
-$n \in N$, dan $s(n) = 0$ jika tidak.
+$f(N)$ sebagai untai $s_{k}$ sedemikian sehingga $s_{k}(n) = 1$ jika dan hanya jika
+$n \in N$, dan $s_k(n) = 0$ jika tidak.
 
 Ini jelas mendefinisikan suatu fungsi, karena jika $N \subseteq \Nat$, maka
 setiap $n \in \Nat$ merupakan !!a{element} dari $N$ atau bukan. Sebagai
@@ -88,20 +88,20 @@ Dengan demikian, jika $\Pow{\Nat}$ !!{enumerable}, maka $\Bin^\omega$ juga
 %Sebagai contoh, fungsi !!a{surjective} $g \colon \Bin^\omega \to X$
 %\emph{tidak} membuktikan bahwa $X$ !!{nonenumerable}. (Perhatikan $g
 %\colon \Bin^\omega \to \Bin$ yang didefinisikan oleh $g(s) = s(1)$, yaitu
-%fungsi yang memetakan untai $0$ dan $1$ ke !!{element} keduanya. Fungsi itu
-%surjektif karena beberapa untai mempunyai $0$ sebagai entri kedua dan
-%beberapa lainnya mempunyai $1$. Namun, $\Bin$ hingga.) Perhatikan pula bahwa fungsi $f$ harus
+%fungsi yang memetakan untai $0$ dan $1$ ke !!{element} pertamanya. Fungsi itu
+%surjektif karena beberapa untai dimulai dengan $0$ dan
+%beberapa lainnya dimulai dengan $1$. Namun, $\Bin$ hingga.) Perhatikan pula bahwa fungsi $f$ harus
 %surjektif; jika tidak, argumennya tidak berlaku:
-%$f(x_1)$, $f(x_2)$, \dots{} tidak dijamin memuat semua !!{element}s dari~$B$.
+%$f(x_1)$, $f(x_2)$, \dots{} tidak dijamin memuat semua !!{element}s dari~$Y$.
 %Sebagai contoh, $h\colon \Nat \to
 %\Bin^\omega$ yang didefinisikan oleh
 %\[
-%h(n) = \underbrace{000\dots0}_{\text{$n$ buah $0$}}111\dots
+%h(n) = \underbrace{000\dots0}_{\text{$n$ buah $0$}}
 %\]
 %adalah suatu fungsi, tetapi $\Nat$ adalah !!{enumerable}.
 %\end{explain}
 
-\begin{prob}\label{sfr:siz:red-alt:prob:nat-nat}
+\begin{prob}\label{sfr:siz:red:prob:nat-nat}
   Tunjukkan dengan argumen reduksi bahwa himpunan~$X$ dari semua fungsi
   $f\colon \Nat \to \Nat$ adalah !!{nonenumerable} (Petunjuk: berikan fungsi
   surjektif dari $X$ ke~$\Bin^\omega$.)

@@ -48,7 +48,7 @@ disebut \emph{sukseden}.
 Misalkan $!G$ adalah konjungsi !!{formula}s dalam~$\Gamma$ (dengan konjungsi
 kosong dianggap sebagai~$\ltrue$), dan $!D$ adalah disjungsi !!{formula}s
 dalam~$\Delta$ (dengan disjungsi kosong dianggap sebagai~$\lfalse$). Maka
-sekuen $\Gamma\Sequent\Delta$ benar (dalam suatu struktur~$\Struct{M}$ di bawah penugasan variabel yang tetap) jika
+sekuen $\Gamma\Sequent\Delta$ benar (dalam suatu struktur~$\Struct{M}$) jika
 dan hanya jika $!G\lif !D$ benar. Dalam logika klasik, hal ini sama dengan
 mengatakan bahwa suatu !!{formula} dalam~$\Gamma$ salah atau suatu
 !!{formula} dalam~$\Delta$ benar.
@@ -57,8 +57,8 @@ Jika $\Gamma$ merupakan multihimpunan !!{formula}s, kita menulis
 $\Gamma,!A$ (atau $!A,\Gamma$) bagi hasil penambahan $!A$ ke~$\Gamma$.
 Jika $\Delta$ juga merupakan multihimpunan !!{formula}s, maka
 $\Gamma,\Delta$ adalah gabungan multihimpunan keduanya---jika $\Gamma$
-memuat $!A$ dengan \emph{multiplisitas}~$n$ (yakni, memuat $n$ salinan~$!A$)
-dan $\Delta$ memuat $!A$ dengan multiplisitas~$m$, maka $\Gamma,\Delta$
+memuat $!A$ dengan \emph{multiplisitas}~n (yakni, memuat $n$ salinan~$!A$)
+dan $\Delta$ dengan multiplisitas~$m$, maka $\Gamma,\Delta$
 memuat $!A$ dengan multiplisitas~$n+m$. Jika multihimpunan pada salah satu
 sisi sekuen kosong, biasanya kita membiarkan sisi itu kosong. Misalnya,
 $\Sequent !A$ adalah sekuen dengan anteseden kosong dan sukseden yang memuat
@@ -89,14 +89,8 @@ tambahan yang disebut ``kontraksi''
 (\LeftR{\Contraction}, \RightR{\Contraction}) dan ``pelemahan''
 (\LeftR{\Weakening}, \RightR{\Weakening}).
 
-Dalam kalkulus teori bukti, $\ltrue$ menyingkat $\lnot\lfalse$ dan
-$!A\liff!B$ menyingkat $(!A\lif!B)\land(!B\lif!A)$. Uraikan singkatan
-ini secara rekursif sebelum menerapkan aturan atau menghitung ukuran
-sintaktis maupun subformula.
-
 Sistem \Log{G1c} dan \Log{G3c} sama-sama sahih dan lengkap bagi logika
-orde pertama klasik tanpa identitas, dengan pembatasan pada sekuen dari
-kalimat-kalimat. Dengan kata lain, setiap sekuen demikian yang !!{provable} dalam sistem ini
+klasik. Dengan kata lain, setiap sekuen yang !!{provable} dalam sistem ini
 benar dalam setiap !!{structure}, dan setiap sekuen yang benar dalam setiap
 !!{structure} mempunyai !!a{proof}. Jadi, pertanyaan \emph{apakah} suatu
 sekuen mempunyai !!a{proof} juga dapat dijawab dengan metode logika lain

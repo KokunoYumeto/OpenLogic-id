@@ -18,7 +18,7 @@ bahwa reduksi tersebut mempunyai sifat Church--Rosser.
   berikut:
   \begin{enumerate}
     \item \ollabel{defn:bredpar1} $x \bredpar x$.
-    \item \ollabel{defn:bredpar2} Jika $N \bredpar N'$, maka
+    \item \ollabel{defn:bredpar2} Jika $N \xrightarrow{\beta} N'$, maka
       $\lambd[x][N] \bredpar \lambd[x][N']$.
     \item \ollabel{defn:bredpar3} Jika $P \bredpar P'$ dan $Q \bredpar Q'$,
       maka $PQ \bredpar P'Q'$.
@@ -83,12 +83,12 @@ sendiri.
   \begin{enumerate}
     \item Langkah terakhir adalah \olref{defn:bredpar1}: Latihan.
     \item Langkah terakhir adalah \olref{defn:bredpar2}: Maka
-      $M=\lambd[x][N]$ dan $M'=\lambd[x][N']$, dengan $N\bredpar N'$.
+      $M$ adalah $\lambd[x][N]$ dan $M'$ adalah $\lambd[x][N']$, dengan $N\bredpar N'$.
       Kita ingin membuktikan bahwa
       $\Subst{(\lambd[x][N])}{R}{y}\bredpar
       \Subst{(\lambd[x][N'])}{R'}{y}$, yaitu
       $\lambd[x][\Subst{N}{R}{y}]\bredpar
-      \lambd[x][\Subst{N'}{R'}{y}]$. Hal ini langsung mengikuti
+      \lambd[x][\Subst{N'}{R}{y}]$. Hal ini langsung mengikuti
       \olref{defn:bredpar2} dan hipotesis induksi.
     \item Langkah terakhir adalah \olref{defn:bredpar3}: Latihan.
     \item Langkah terakhir adalah \olref{defn:bredpar4}: $M$ adalah
@@ -125,8 +125,8 @@ sendiri.
       $P\bredpar P'$ dan $Q\bredpar Q'$. Berdasarkan hipotesis induksi,
       $P'\bredpar\bcd{P}$ dan $Q'\bredpar\bcd{Q}$.
       \begin{enumerate}
-        \item Jika $P=\lambd[x][N]$ untuk suatu $x$ dan~$N$, maka
-          $P'=\lambd[x][N']$ untuk suatu $N'$ dengan $N\bredpar N'$.
+        \item Jika $P$ adalah $\lambd[x][N]$ untuk suatu $x$ dan~$N$, maka
+          $P'$ harus berupa $\lambd[x][N']$ untuk suatu $N'$ dengan $N\bredpar N'$.
           Berdasarkan hipotesis induksi, $N'\bredpar\bcd{N}$ dan
           $Q'\bredpar\bcd{Q}$. Maka
           $(\lambd[x][N'])Q'\bredpar\Subst{\bcd{N}}{\bcd{Q}}{x}$ berdasarkan

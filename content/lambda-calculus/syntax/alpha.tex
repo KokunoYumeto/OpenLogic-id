@@ -16,7 +16,7 @@ salah satunya merupakan hasil ``penggantian nama'' variabel terikat dalam suku
 yang lain. Hal ini disebut \emph{konversi-$\alpha$}.
 
 \begin{defn}[Pengubahan variabel terikat, $\aconvone$]
-  Jika suatu suku $M$ memuat kemunculan $\lambd[x][N]$, $x \neq y$,
+  Jika suatu suku $M$ memuat kemunculan $\lambd[x][N]$,
   $y \notin \FV{N}$, dan $\Subst{N}{y}{x}$ terdefinisi, maka penggantian
   kemunculan ini dengan
   \begin{equation*}
@@ -77,7 +77,7 @@ sebagai latihan. Mulai sekarang, kita akan menggunakan definisi induktif.
 \end{defn}
 
 Seperti di atas, ``terkecil'' berarti bahwa relasi tersebut hanya memuat
-pasangan yang disyaratkan oleh refleksivitas, transitivitas, dan $\aconvone$,
+pasangan yang disyaratkan oleh transitivitas, dan $\aconvone$,
 sehingga kita memperoleh definisi ekuivalen berikut:
 
 \begin{defn}[Konversi-$\alpha$, $\aconv$] \ollabel{defn:aconv}
@@ -125,7 +125,7 @@ sehingga kita memperoleh definisi ekuivalen berikut:
     dan $\Subst{N}{y}{x}$ terdefinisi. Kita membedakan kasus menurut apakah
     $x \in \FV{N}$:
     \begin{enumerate}
-    \item Jika $x \in \FV{N}$, maka:
+    \item Jika $x \in FV(N)$, maka:
       \begin{align*}
         \FV{\lambd[y][\Subst{N}{y}{x}]} &=
         \FV{\Subst{N}{y}{x}} \setminus \{y\} \\
@@ -134,7 +134,7 @@ sehingga kita memperoleh definisi ekuivalen berikut:
         & = \FV{N} \setminus \{x\} \\
         & = \FV{\lambd[x][N]}
       \end{align*}
-    \item Jika $x \notin \FV{N}$, maka:
+    \item Jika $x \notin FV(N)$, maka:
       \begin{align*}
         \FV{\lambd[y][\Subst{N}{y}{x}]}
         & = \FV{\Subst{N}{y}{x}} \setminus \{y\} \\
@@ -161,7 +161,7 @@ sehingga kita memperoleh definisi ekuivalen berikut:
   \item Jika aturan terakhir adalah \olref{defn:aconvone4}, maka $P$
     berbentuk $\lambd[x][N]$ dan $Q$ berbentuk
     $\lambd[y][\Subst{N}{y}{x}]$, dengan $x \neq y$, $y \notin \FV{N}$,
-    dan $\Subst{N}{y}{x}$ terdefinisi. Pertama, kita mempunyai $x \notin
+    dan $\Subst{N}{y}{x}$ terdefinisi. Pertama, kita mempunyai $y \notin
     \FV{\Subst{N}{y}{x}}$ menurut \olref[sub]{thm:clr}. Menurut
     \olref[sub]{thm:inv}, $\Subst{\Subst{N}{y}{x}}{x}{y}$ tidak hanya
     terdefinisi, tetapi juga sama dengan~$N$. Maka, berdasarkan
@@ -237,38 +237,38 @@ ditunjukkan dalam teorema berikut:
 \end{thm}
 
 \begin{proof}
-  Representasikan suatu suku dengan pohon pengikatannya: simpul aplikasi dan
-  abstraksi mempertahankan posisinya; setiap daun variabel diberi label berupa
-  nama variabel bebasnya atau penunjuk kepada abstraksi terdekat yang
-  mengikatnya. Setiap pengubahan variabel terikat yang diizinkan
-  mempertahankan pohon ini, sebagaimana langsung mengikuti dari syarat
-  kesegaran dan keterdefinisiannya.
+  Dengan induksi pada pembentukan $M$:
+  \begin{enumerate}
+  \item $M$ adalah suatu variabel~$z$: Latihan.
+  \item Andaikan $M$ berbentuk $\lambd[x][N]$. Pilih suatu variabel
+    $z$ yang berbeda dari $x$ dan $y$ serta sedemikian sehingga
+    $z \notin \FV{N}$ dan $z \notin \FV{R}$. Berdasarkan hipotesis
+    induksi, terdapat $N'$ sedemikian sehingga $N' \aeq N$ dan
+    $\Subst{N'}{z}{x}$ terdefinisi. Maka
+    $\lambd[x][N] \aeq \lambd[x][N']$ juga berlaku, menurut
+    \olref{defn:aconvone}\olref{defn:aconvone1}. Selanjutnya,
+    $\lambd[x][N'] \aeq \lambd[z][\Subst{N'}{z}{x}]$ menurut
+    \olref{defn:aconvone}\olref{defn:aconvone4}. Kita dapat melakukan ini
+    karena $z \ne x$, $z \notin FV(N')$, dan $\Subst{N'}{z}{x}$
+    terdefinisi. Akhirnya, $\Subst{\lambd[z][\Subst{N'}{z}{x}]}{R}{y}$
+    terdefinisi, karena $z \neq y$ dan $z \notin FV(R)$.
 
-  Sebaliknya, suku dengan pohon pengikatan yang sama bersifat
-  $\alpha$-ekuivalen. Untuk semua posisi abstraksinya, pilih nama segar yang
-  berbeda satu sama lain dan tidak memakai nama apa pun dalam kedua suku
-  semula. Pada setiap suku, ganti nama pengikat dari yang terdalam ke yang
-  terluar, dengan nama segar yang sama pada posisi yang bersesuaian. Setiap
-  pengubahan diizinkan: pengikat di bagian dalam telah memakai nama segar
-  yang berbeda, sehingga substitusi parsial yang diperlukan terdefinisi,
-  dan nama baru tidak muncul di mana pun dalam badan. Suku-suku yang
-  dihasilkan identik secara harfiah. Keterbalikan dan transitivitas
-  konversi-$\alpha$ memberikan klaim tersebut.
-
-  Untuk eksistensi, terapkan prosedur pemilihan nama segar ini pada $M$,
-  dengan juga menghindari $y$ dan semua nama dalam $R$. Setiap pengikat pada
-  suku hasil $M'$ berbeda dari $y$ dan tidak termasuk dalam $\FV{R}$.
-  Induksi pada $M'$ dengan klausa-klausa substitusi kemudian menunjukkan
-  bahwa $\Subst{M'}{R}{y}$ terdefinisi.
-
-  Untuk keunikan, substitusi yang terdefinisi mengganti tepat daun-daun
-  bebas-$y$ suatu pohon pengikatan dengan salinan pohon pengikatan suku
-  pengganti. Penunjuk pengikatan internal tetap internal, dan syarat
-  keterdefinisian mencegah tertangkapnya nama bebas dalam suku pengganti.
-  Jika $M''\aeq M$ dan $R''\aeq R$, pohon-pohon pengikatan masing-masing
-  sama. Jadi kedua substitusi terdefinisi dalam teorema mempunyai pohon
-  pengikatan yang sama. Arah sebaliknya dari karakterisasi yang baru
-  dibuktikan memberikan $\Subst{M'}{R}{y}\aeq\Subst{M''}{R''}{y}$.
+    Lebih lanjut, jika terdapat $N''$ dan $R''$ lain yang memenuhi
+    syarat-syarat yang sama,
+    \begin{multline*}
+      \Subst{(\lambd[z][\Subst{N''}{z}{x}])}{R''}{y} =\\
+    \begin{aligned}
+      &= \lambd[z][\Subst{\Subst{N''}{z}{x}}{R''}{y}] \\
+      &= \lambd[z][\Subst{\Subst{N''}{z}{x}}{R}{y}] && \text{menurut
+        \olref{lem:sub:R}}\\
+      &=\lambd[z][\Subst{\Subst{N'}{z}{x}}{R}{y}]
+      && \text{menurut hipotesis
+        induksi}\\
+      &=\Subst{(\lambd[z][\Subst{N'}{z}{x}])}{R}{y}
+    \end{aligned}
+    \end{multline*}
+  \item $M$ berbentuk $(PQ)$: Latihan.
+  \end{enumerate}
 \end{proof}
 
 \begin{prob}
@@ -279,7 +279,7 @@ ditunjukkan dalam teorema berikut:
   Untuk sebarang $M$, $R$, dan~$y$, terdapat pasangan $M'$ dan $R'$
   sedemikian sehingga $M' \aeq M$, $R \aeq R'$, dan $\Subst{M'}{R'}{y}$
   terdefinisi. Lebih lanjut, jika terdapat pasangan lain $M'' \aeq M$ dan
-  $R'' \aeq R$ dengan $\Subst{M''}{R''}{y}$ terdefinisi, maka
+  $R''$ dengan $\Subst{M'}{R'}{y}$ terdefinisi, maka
   $\Subst{M'}{R'}{y} \aeq \Subst{M''}{R''}{y}$.
 \end{cor}
 

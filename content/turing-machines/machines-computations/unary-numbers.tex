@@ -14,7 +14,7 @@ Mesin Turing bekerja pada barisan simbol yang tertulis pada pita. Bergantung
 pada alfabet yang digunakan suatu mesin Turing, barisan simbol ini dapat
 merepresentasikan beragam masukan dan keluaran. Tentu saja, yang paling
 menarik ialah mesin Turing yang menghitung fungsi-fungsi \emph{aritmetis},
-yakni fungsi bilangan asli. Cara sederhana merepresentasikan bilangan asli
+yakni fungsi bilangan asli. Cara sederhana merepresentasikan bilangan bulat positif
 ialah mengodekannya sebagai barisan satu simbol saja, yakni
 $\TMstroke$. Jika $n \in \Nat$, misalkan $\TMstroke^n$ adalah barisan kosong
 jika $n = 0$, dan selain itu merupakan barisan yang tepat terdiri atas $n$
@@ -54,7 +54,7 @@ $\TMstroke$ terakhir.
   \node[state]         (C) [right of=B] {$q_2$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-           edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+           edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge [loop above] node {\TMtrans{\TMstroke}{\TMblank}{\TMstay}} (C);
@@ -232,8 +232,8 @@ $\min(3,5)=3$, $\min(20,16)=16$, dan $\min(4,4)=4$, dan seterusnya.
     \item $M$ berhenti pada masukan $\TMstroke^{n_1}\concat\TMblank\concat
     \dots \concat\TMblank\concat\TMstroke^{n_k}$ dengan keluaran
     $\TMstroke^{m}$ jika $f(n_1, \dots, n_k) = m$,
-    \item $M$ sama sekali tidak berhenti, atau berhenti tanpa keluaran yang
-    berupa satu blok tunggal simbol~$\TMstroke$, jika $f(n_1, \dots, n_k)$ tidak
+    \item $M$ sama sekali tidak berhenti, atau dengan keluaran yang
+    bukan merupakan satu blok tunggal simbol~$\TMstroke$, jika $f(n_1, \dots, n_k)$ tidak
     terdefinisi.
   \end{enumerate}
 \end{defn}

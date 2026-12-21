@@ -64,7 +64,7 @@ Untuk mencakup semua kemungkinan tersebut, kita mendefinisikan jalan
 memutar dengan menggunakan jenis tertentu dari barisan kemunculan
 !!{formula} dalam bukti~\Log{N1i}, yang disebut \emph{segmen}. Dalam contoh
 kita, barisan itu terdiri atas kemunculan~$!A \lif !B$, dengan premis minor
-$\Elim{\lor}$ atau $\Elim{\lexists}$ diikuti oleh kesimpulannya. Dalam
+$\Elim{\lor}$ atau $\Elim{\lexists}$ mengikuti kesimpulannya. Dalam
 contoh tersebut, terdapat dua segmen seperti itu, dan masing-masing memuat
 tiga kemunculan~$!A \lif !B$. Berikut definisi resminya.
 
@@ -94,8 +94,7 @@ Suatu \emph{potongan} adalah segmen dengan $!A_n$ sebagai premis utama
 Perhatikan bahwa segmen potongan tidak harus dimulai dengan kesimpulan
 !!a{introduction}. Yang disyaratkan hanyalah bahwa segmen itu berakhir pada
 premis utama !!a{elimination}. Akan tetapi, agar dihitung sebagai potongan,
-segmen berpanjang~$1$ harus merupakan kesimpulan !!a{introduction} atau
-\FalseInt.
+segmen berpanjang~$1$ harus merupakan kesimpulan aturan !!{introduction}.
 
 \begin{defn}
 \emph{Peringkat} suatu potongan ialah~$\depth{!A}$. \emph{Peringkat
@@ -103,8 +102,7 @@ potongan}~$\cutrank{\delta}$ dari !!a{proof}~$\delta$ adalah peringkat
 maksimum potongan dalam~$\delta$. Suatu potongan \emph{maksimal} dalam
 $\delta$ jika peringkatnya~$\cutrank{\delta}$, yakni jika peringkatnya
 maksimum. \emph{Panjang potongan}~$\delta$ adalah jumlah panjang semua
-potongan maksimalnya. Jika tidak ada potongan, peringkat potongan dan
-panjang potongan keduanya didefinisikan sebagai~$0$.
+potongan maksimalnya.
 \end{defn}
 
 \end{document}

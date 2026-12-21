@@ -11,7 +11,7 @@
 \olsection{Memulihkan \usetoken{P}{derivation} dari Term Bukti}
 
 Sekarang mari kita tinjau arah sebaliknya: menerjemahkan term bukti~$N$
-kembali menjadi !!a{proof} dalam \Log{tN2i}. Secara umum, hal ini hanya dapat
+kembali menjadi !!a{proof} dalam \Log{N2i}. Secara umum, hal ini hanya dapat
 dilakukan relatif terhadap konteks yang memuat pasangan $x:!A$ bagi setiap
 variabel~$x$ yang muncul bebas dalam term bukti tersebut. Namun, kita mulai
 dengan contoh tanpa variabel bebas, yaitu term
@@ -38,8 +38,8 @@ $x:!A \land !B$.
 Term bukti yang terkait dengan premis kini sudah ditentukan, yaitu
 $\pair{\proj{2}{x}}{\proj{1}{x}}$. !!^{proof} yang dikodekannya harus
 berakhir dengan \Intro{\land}. Kita masih belum mengetahui apa itu $!C$,
-tetapi karena $!C$ merupakan kesimpulan \Intro{\land}, kita mengetahui bahwa
-$!C$ harus berupa konjungsi, yakni $!C \ident (!C_1 \land !C_2)$. Kita
+tetapi karena hal itu merupakan kesimpulan \Intro{\land}, kita mengetahui bahwa
+formula tersebut harus berupa konjungsi, yakni $!C \ident (!C_1 \land !C_2)$. Kita
 melanjutkan rekonstruksinya:
   \[
   \Axiom$x : !A\land !B \fCenter \proj{2}{x} : !C_1$
@@ -52,7 +52,7 @@ melanjutkan rekonstruksinya:
   !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!C_1 \land !C_2)$
   \DisplayProof
   \]
-Term bukti $\proj{2}{x}$ berarti bahwa sekuen teratas di sebelah kiri
+Term bukti $\pi_2(x)$ berarti bahwa sekuen teratas di sebelah kiri
 diperoleh dengan \Elim{\land}[2], yakni premisnya berbentuk
 $!D \land !C_1$. Di sebelah kanan, kita dapat menentukan bahwa inferensi
 yang menghasilkan $!C_2$ harus berupa \Elim{\land}[1], dan premisnya

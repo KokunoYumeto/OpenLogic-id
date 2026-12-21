@@ -39,7 +39,7 @@ kerangka~$\mModel{F}$, maka $\mModel{F}$ mempunyai sifat pada sisi kiri.
     $\mModel{M}=\tuple{W,R,V}$ suatu model yang berbasis pada~$\mModel{F}$,
     dan $w\in W$. Kita harus menunjukkan bahwa terdapat suatu~$v$ sedemikian
     sehingga $Rwv$. Andaikan tidak. Maka bagi sebarang~$!A$, termasuk~$p$,
-    berlaku $\mSat{M}{\Box !A}[w]$ dan
+    berlaku $\mSat{M}{\Box !A}$ dan
     $\mSat/{M}{\Diamond !A}[w]$. Namun, hal ini menghasilkan
     $\mSat/{M}{\Box p\lif\Diamond p}[w]$, bertentangan dengan asumsi bahwa
     $\mModel{F}\Entails\Box p\lif\Diamond p$.
@@ -56,7 +56,7 @@ kerangka~$\mModel{F}$, maka $\mModel{F}$ mempunyai sifat pada sisi kiri.
     simetris; kita akan menunjukkan bahwa \Ax{B}, yakni
     $p\lif\Box\Diamond p$, tidak valid pada
     $\mModel{F}=\tuple{W,R}$. Karena $\mModel{F}$ tidak simetris, terdapat
-    $u,v\in W$ sedemikian sehingga $Ruv$ tetapi bukan~$Rvu$. Definisikan~$V$
+    $u$, $v\in W$ sedemikian sehingga $Ruv$ tetapi bukan~$Rvu$. Definisikan~$V$
     sedemikian sehingga $w\in V(p)$ jika dan hanya jika bukan~$Rvw$ (dan
     $V$ dipilih sebarang dalam hal lainnya). Misalkan
     $\mModel{M}=\tuple{W,R,V}$. Menurut definisi~$V$,
@@ -66,10 +66,10 @@ kerangka~$\mModel{F}$, maka $\mModel{F}$ mempunyai sifat pada sisi kiri.
     $Rvw$ dan $\mSat{M}{p}[w]$, sehingga
     $\mSat/{M}{\Diamond p}[v]$. Karena~$Ruv$, kita juga mempunyai
     $\mSat/{M}{\Box\Diamond p}[u]$. Akibatnya,
-    $\mSat/{M}{p\lif\Box\Diamond p}[u]$, sehingga \Ax{B} tidak valid
+    $\mSat/{M}{p\lif\Box\Diamond p}[u]$, sehingga $\Ax{B}$ tidak valid
     pada~$\mModel{F}$.
   \item Andaikan \Ax{4} valid pada $\mModel{F}=\tuple{W,R}$; yakni,
-    $\mModel{F}\Entails\Box p\lif\Box\Box p$. Misalkan $u,v,w\in W$
+    $\mModel{F}\Entails\Box p\lif\Box\Box p$. Misalkan $u$, $v$, $w\in W$
     dunia-dunia sebarang dengan $Ruv$ dan~$Rvw$; kita harus menunjukkan
     $Ruw$. Definisikan~$V$ sedemikian sehingga $z\in V(p)$ jika dan hanya
     jika $Ruz$ (dan $V$ dipilih sebarang dalam hal lainnya). Misalkan
@@ -83,7 +83,7 @@ kerangka~$\mModel{F}$, maka $\mModel{F}$ mempunyai sifat pada sisi kiri.
     $\mModel{F}=\tuple{W,R}$ tidak Euklidean, dan tunjukkan bahwa kerangka itu
     memfalsifikasi~\Ax{5}; yakni,
     $\mModel{F}\Entails/\Diamond p\lif\Box\Diamond p$. Andaikan terdapat
-    dunia $u,v,w\in W$ sedemikian sehingga $Rwu$ dan~$Rwv$, tetapi bukan
+    dunia $u$, $v$, $w\in W$ sedemikian sehingga $Rwu$ dan~$Rwv$, tetapi bukan
     $Ruv$. Definisikan~$V$ sedemikian sehingga bagi semua dunia~$z$,
     $z\in V(p)$ jika dan hanya jika \emph{bukan}~$Ruz$. Misalkan
     $\mModel{M}=\tuple{W,R,V}$. Berdasarkan hipotesis,
@@ -152,13 +152,13 @@ $\mSat{M}{\Ax{D}}[w]$.) Kita mencatat beberapa hubungan semacam itu.
 \begin{prop}\ollabel{prop:relation-facts}
   Misalkan $R$ suatu relasi biner pada himpunan~$W$; maka:
   \begin{enumerate}
-  \item Jika $R$ refleksif, maka $R$ serial.
-  \item Jika $R$ simetris, maka $R$ transitif jika dan hanya jika $R$
+  \item Jika $R$ refleksif, maka relasi itu serial.
+  \item Jika $R$ simetris, maka relasi itu transitif jika dan hanya jika bersifat
     Euklidean.
-  \item Jika $R$ simetris atau Euklidean, maka $R$ terarah lemah (mempunyai
+  \item Jika $R$ simetris atau Euklidean, maka relasi itu terarah lemah (mempunyai
     ``sifat wajik'').
-  \item Jika $R$ Euklidean, maka $R$ terhubung lemah.
-  \item Jika $R$ fungsional, maka $R$ serial.
+  \item Jika $R$ Euklidean, maka relasi itu terhubung lemah.
+  \item Jika $R$ fungsional, maka relasi itu serial.
   \end{enumerate}
 \end{prop}
 

@@ -18,7 +18,7 @@ ternyata bekerja dengan sangat baik.
 \begin{defn}
 Untuk setiap bilangan asli~$n$, definisikan \emph{numeral Church} $\num{n}$
 sebagai suku lambda $\lambd[x][\lambd[y][(x(x(x(\dots x(y)))))]]$, dengan
-tepat $n$ kemunculan~$x$ dalam badannya.
+$n$ kemunculan~$x$ semuanya.
 \end{defn}
 
 Suku-suku $\num{n}$ merupakan ``iterator'': pada masukan~$f$, $\num{n}$
@@ -27,8 +27,8 @@ numeral berbentuk normal. Sekarang kita dapat menyatakan apa artinya suatu suku
 lambda ``menghitung'' fungsi pada bilangan asli.
 
 \begin{defn}
-Misalkan $f(x_0, \dots, x_{k-1})$ adalah fungsi parsial beraritas~$k$ dari
-$\Nat^k$ ke~$\Nat$. Kita mengatakan bahwa suatu suku-$\lambd$~$F$
+Misalkan $f(x_0, \dots, x_{k-1})$ adalah fungsi parsial beraritas~$n$ dari
+$\Nat$ ke~$\Nat$. Kita mengatakan bahwa suatu suku-$\lambd$~$F$
 \emph{!!{lambda define}s}~$f$ jika dan hanya jika, untuk setiap barisan bilangan
 asli $n_0$, \dots,~$n_{k-1}$,
 \[

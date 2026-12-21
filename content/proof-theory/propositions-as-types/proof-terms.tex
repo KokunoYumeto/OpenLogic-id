@@ -10,16 +10,9 @@
 
 \olsection{Term Bukti}
 
-Dalam bab ini, korespondensi term bukti dibatasi pada fragmen
-proposisional dengan $\lif$, $\land$, $\lor$, dan $\lfalse$; negasi
-diperlakukan sebagai singkatan $\lnot !A\equiv(!A\lif\lfalse)$.
-Sistem proposisional berlabel term dalam tabel adalah \Log{tN2ip}
-dan \Log{tN3ip}; dalam uraian kita menyingkat nama-nama ini menjadi
-\Log{tN2i} dan \Log{tN3i}.
-
 Kita memberi asumsi-asumsi dalam \Log{N1i} label variabel (misalnya,
 $!A^x$) sebagai label pengosongan. Dalam \Log{N2i}, setiap sekuen
-$\Gamma \Sequent !A$ mempunyai suatu himpunan kompatibel pasangan
+$\Gamma \Sequent !A$ mempunyai suatu daftar pasangan
 variabel--!!{formula} dalam konteks~$\Gamma$ di sebelah kiri. Jadi, dalam
 \Log{N2i}, setiap sekuen dalam !!a{proof} tidak hanya membawa informasi
 tentang apa yang dicapai !!{proof} tersebut sejauh ini (yakni, bahwa
@@ -48,7 +41,7 @@ berupa $c^\land$ (berargumen dua) dan $d^\land_1$ (berargumen satu). Dalam
 \Axiom$\Gamma_1 \fCenter N: !A$
 \Axiom$\Gamma_2 \fCenter M: !B$
 \RightLabel{\Intro{\land}}
-\BinaryInf$\Gamma_1, \Gamma_2 \fCenter c^\land(N, M) : !A \land !B $
+\BinaryInf$\Gamma_1, \Gamma_2 \fCenter c^\land(N, m) : !A \land !B $
 \DisplayProof
 \quad
 \Axiom$\Gamma \fCenter N: !A \land !B$
@@ -85,7 +78,7 @@ tersebut, misalnya,
 \[
 \Axiom$\Gamma \fCenter N:!A$
 \RightLabel{\Intro{\lor}[1]}
-\UnaryInf$\Gamma \fCenter c^{\lor{!B}}_1(N):!A \lor !B$
+\UnaryInf$\Gamma \fCenter c^{\lor{!B}}_1:!A \lor !B$
 \DisplayProof
 \quad
 \Axiom$\Gamma \fCenter N:\lfalse$
@@ -121,7 +114,7 @@ $\proj{i}{N}$ alih-alih~$d^\land_i(N)$.
   \item Jika $N$ merupakan term bukti, maka $\proj{i}{N}$ juga merupakan
     term bukti, dengan $i$ sama dengan $1$ atau~$2$~(\Elim\land[i]).
   \item Jika $N$ merupakan term bukti dan $!A$ merupakan formula, maka
-    $\inj[!A]{i}{N}$ merupakan term bukti, dengan $i$ sama dengan $1$
+    $\inj[!A]{i}{!M}$ merupakan term bukti, dengan $i$ sama dengan $1$
     atau~$2$~(\Intro\lor[i]).
   \item Jika $M$, $N_1$, dan $N_2$ merupakan term bukti, serta $x_1$ dan
     $x_2$ merupakan variabel, maka

@@ -25,15 +25,15 @@ $\sqrt{2}$---mempunyai \emph{banyak} bukti menarik yang berbeda-beda.
 Dengan menggunakan notasi yang serupa dengan
 \olref[sfr][infinite][dedekind]{Closure}, misalkan
 \[
-\Closureofunder{f}{B} = \bigcap \Setabs{X \subseteq U}{B \subseteq X
+\Closureofunder{f}{B} = \bigcap \Setabs{X}{B \subseteq X
 \text{ dan $X$ bersifat $f$-tertutup}}
 \]
-untuk setiap fungsi $f\colon U \to U$ dan himpunan $B \subseteq U$. Dengan definisi ini,
+untuk setiap himpunan $B$ dan fungsi~$f$. Dengan definisi ini,
 $\Closureofunder{f}{B}$ adalah himpunan $f$-tertutup terkecil yang
 memuat~$B$, dalam arti berikut:
 
 \begin{lem}\ollabel{Closureprops}
-	Untuk sembarang fungsi $f\colon U \to U$ dan sembarang $B \subseteq U$:
+	Untuk sembarang fungsi $f$, dan sembarang $B$:
 	\begin{enumerate}
 		\item\ollabel{Closurehaselem} $B \subseteq \Closureofunder{f}{B}$; dan
 		\item\ollabel{Closureclosed} $\Closureofunder{f}{B}$ bersifat $f$-tertutup; dan
@@ -51,7 +51,7 @@ Kita memerlukan satu fakta terakhir untuk sampai pada teorema
 Schr\"oder--Bernstein:
 
 \begin{prop}\ollabel{sbhelper}
-Jika $A \subseteq B \subseteq C$ dan $\cardeq{A}{C}$, maka $\cardeq{A}{B}$ dan~$\cardeq{B}{C}$.
+Jika $A \subseteq B \subseteq C$ dan $\cardeq{A}{C}$, maka $\cardeq{A}{B}$ dan~$\cardeq{}{C}$.
 \end{prop}
 
 \begin{proof}

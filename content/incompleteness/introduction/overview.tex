@@ -40,9 +40,9 @@ sekurang-kurangnya satu !!{sentence}~$!A$ sedemikian sehingga $\Gamma
 \Proves/ !A$ dan $\Gamma \Proves/ \lnot !A$. !!a{sentence} semacam itu
 disebut \emph{independen} (terhadap~$\Gamma)$. Kita sebenarnya dapat
 membuktikan dengan relatif cepat bahwa kalimat independen pasti ada. Namun,
-kekuatan pembuktian G\"odel terletak pada kenyataan bahwa pembuktian itu, dengan asumsi tambahan $\omega$-konsistensi, menampilkan sebuah \emph{contoh khusus} dari !!{sentence} independen
-tersebut. Penyempurnaan Rosser memberikan kalimat independen yang berbeda
-dengan asumsi konsistensi saja. Konstruksi yang menarik ini menghasilkan !!a{sentence}~$!G_\Gamma$,
+kekuatan pembuktian G\"odel terletak pada kenyataan bahwa pembuktian itu
+menampilkan sebuah \emph{contoh khusus} dari !!{sentence} independen
+tersebut. Konstruksi yang menarik ini menghasilkan !!a{sentence}~$!G_\Gamma$,
 yang disebut \emph{kalimat G\"odel} bagi~$\Gamma$, yang tidak dapat dibuktikan
 karena di dalam $\Gamma$, $!G_\Gamma$ ekuivalen dengan klaim bahwa
 $!G_\Gamma$ tidak dapat dibuktikan dalam~$\Gamma$. Konstruksi tersebut
@@ -64,7 +64,8 @@ oleh sifat !!{decidable} dari bilangan asli dan bahwa operasinya bersesuaian
 dengan fungsi yang dapat dihitung pada bilangan asli. Proses ini disebut
 ``aritmetisasi sintaksis.''
 
-Untuk menerapkan hasil itu, kita juga harus mempertimbangkan syarat bahwa~$\Gamma$ ``cukup kuat,'' yakni !!{represents}
+Namun, sebelum kita menyelidiki bagaimana sintaksis dapat diaritmetisasi,
+kita akan mempertimbangkan syarat bahwa~$\Gamma$ ``cukup kuat,'' yakni !!{represents}
 semua fungsi yang dapat dihitung dan relasi !!{decidable}. Hal ini mengharuskan
 kita memberikan definisi yang tepat bagi ``dapat dihitung.'' Definisi tersebut
 dapat diberikan dengan berbagai cara, misalnya melalui model mesin Turing
@@ -72,8 +73,10 @@ atau sebagai fungsi yang dapat dihitung oleh program dalam suatu bahasa
 pemrograman serbaguna. Akan tetapi, karena tujuan kita ialah
 !!{represents}s fungsi dan relasi tersebut dalam suatu teori berbahasa~$\Lang
 L_A$, sebaiknya kita memilih definisi sederhana tentang keterhitungan fungsi
-numerik saja. Definisi itu ialah gagasan \emph{fungsi rekursif}. Kita menggunakan fungsi rekursif yang telah dibahas sebelumnya. Setelah
-mengaritmetisasi sintaksis, kita akan menunjukkan bahwa $\Th{Q}$ sudah !!{represents} semua fungsi dan relasi rekursif. Hasil ini
+numerik saja. Definisi itu ialah gagasan \emph{fungsi rekursif}. Jadi,
+mula-mula kita akan membahas fungsi rekursif. Kemudian kita akan
+menunjukkan bahwa $\Th{Q}$ sudah !!{represents} semua fungsi dan relasi
+rekursif. Hasil ini
 memungkinkan kita menerapkan teorema ketaklengkapan pada teori tertentu seperti
 $\Th{Q}$ dan $\Th{PA}$, sebab kita telah menetapkan bahwa keduanya merupakan
 contoh teori yang ``cukup kuat.''
@@ -82,10 +85,10 @@ Hasil akhir aritmetisasi sintaksis ialah !!a{formula} $\OProv[\Gamma](x)$
 yang, melalui pengodean !!{formula}s sebagai bilangan, menyatakan
 keterbuktian dari aksioma-aksioma~$\Gamma$. Secara khusus, jika $!A$ dikodekan
 oleh bilangan~$n$ dan $\Gamma \Proves !A$, maka $\Gamma \Proves
-\OProv[\Gamma](\num{n})$. ``Predikat keterbuktian'' bagi $\Gamma$ ini juga
+\Prov[\Gamma](\num{n})$. ``Predikat keterbuktian'' bagi $\Gamma$ ini juga
 memungkinkan kita menyatakan, dalam arti tertentu, konsistensi $\Gamma$
 sebagai !!a{sentence} dalam~$\Lang L_A$: tetapkan ``pernyataan konsistensi''
-bagi~$\Gamma$ sebagai !!{sentence} $\lnot \OProv[\Gamma](\num{n})$, dengan
+bagi~$\Gamma$ sebagai !!{sentence} $\lnot \Prov[\Gamma](\num{n})$, dengan
 $n$ sebagai kode suatu kontradiksi, misalnya~$\lfalse$. Teorema
 ketaklengkapan kedua menyatakan bahwa teori konsisten yang !!{axiomatizable}
 juga tidak membuktikan pernyataan konsistensinya sendiri. Syarat agar teorema

@@ -14,7 +14,7 @@
   Kita mengatakan bahwa $!A$ \emph{benar dalam model
   $\mModel{M}=\tuple{W,R,V}$}, $\mSat{M}{!A}$, jika dan hanya jika
   $\mSat{M}{!A}[w]$ untuk semua $w\in W$. $!A$ disebut \emph{valid},
-  $\Entails !A$, jika dan hanya jika $!A$ benar dalam semua model. Kita
+  $\Entails !A$, jika dan hanya jika formula itu benar dalam semua model. Kita
   mengatakan bahwa suatu himpunan !!{formula}s~$\Gamma$
   \emph{mengikutkan}~$!A$, $\Gamma\Entails !A$, jika dan hanya jika, untuk
   setiap model~$\mModel{M}$ dan setiap~$w$ sedemikian sehingga
@@ -32,12 +32,12 @@
 
 \begin{proof}
   \begin{enumerate}
-  \item Hal ini langsung mengikuti definisi perikutan.
-  \item Andaikan $\mSat{M}{\Gamma}$. Karena $\Gamma\Entails !A$, menurut
-    \olref{prop:sat-entails1}, untuk setiap $w\in W$, jika
-    $\mSat{M}{\Gamma}[w]$, maka $\mSat{M}{!A}[w]$. Karena
-    $\mSat{M}{\Gamma}[w]$ untuk setiap $w\in W$, berlaku
-    $\mSat{M}{!A}[w]$ untuk setiap $w\in W$. Jadi, $\mSat{M}{!A}$.
+  \item Andaikan $\mSat{M}{\Gamma}$. Karena $\Gamma\Entails !A$, kita
+    mengetahui bahwa jika $\mSat{M}{\Gamma}[w]$, maka
+    $\mSat{M}{!A}[w]$. Karena $\mSat{M}{\Gamma}[u]$ untuk setiap
+    $u\in W$, berlaku $\mSat{M}{\Gamma}[w]$. Oleh karena itu,
+    $\mSat{M}{!A}[w]$.
+  \item Langsung mengikuti dari \olref{prop:sat-entails1}.
   \end{enumerate}
 \end{proof}
 

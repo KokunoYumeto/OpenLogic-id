@@ -22,14 +22,14 @@ secara trivial !!{enumerable}. Namun, fakta yang luar biasa ialah bahwa
 terdapat himpunan \emph{!!{nonenumerable}}, yakni himpunan yang tidak
 !!{enumerable} (lihat \olref[sfr][siz][enm-alt]{defn:enumerable}).
 
-Hal ini mungkin mengejutkan. Bagaimanapun, mengatakan bahwa himpunan tak hingga $A$ adalah
+Hal ini mungkin mengejutkan. Bagaimanapun, mengatakan bahwa $A$ adalah
 !!{nonenumerable} berarti mengatakan bahwa \emph{tidak ada} !!{bijection} $f
 \colon \Nat \to A$; yakni, tidak ada fungsi yang memetakan !!{element}s
 $\Nat$ yang tak terhingga banyaknya ke~$A$ dan mencakup seluruh~$A$. Jadi,
 jika $A$ !!{nonenumerable}, terdapat ``lebih banyak'' !!{element}s dari~$A$
 daripada bilangan asli.
 
-Untuk membuktikan bahwa suatu himpunan tak hingga !!{nonenumerable}, Anda harus
+Untuk membuktikan bahwa suatu himpunan !!{nonenumerable}, Anda harus
 menunjukkan bahwa tidak mungkin ada !!{bijection} yang sesuai. Cara terbaik
 untuk melakukannya ialah menunjukkan bahwa setiap upaya mengenumerasi
 !!{element}s~$A$ pasti melewatkan setidaknya satu !!{element}; ini menunjukkan
@@ -57,13 +57,11 @@ $\Bin^\omega$~adalah !!{nonenumerable}.
 \end{thm}
 
 \begin{proof}
-Himpunan $\Bin^\omega$ tak hingga: untai-untai dengan satu digit $1$
-pada setiap posisi yang mungkin saling berbeda.
-Untuk memperoleh kontradiksi, andaikan terdapat enumerasi seluruh
-$\Bin^\omega$. Jadi, kita mempunyai daftar $s_{0}$, $s_{1}$, $s_{2}$,
+Tinjau sebarang enumerasi dari suatu himpunan bagian $\Bin^\omega$.
+Jadi, kita mempunyai daftar $s_{0}$, $s_{1}$, $s_{2}$,
 \dots{} dengan setiap $s_n$
-berupa untai tak hingga dari $0$ dan~$1$. Misalkan $s_n(m)$ adalah digit dalam
-daftar ini dengan indeks untai $n$ dan indeks digit $m$. Dengan demikian, kita dapat memandang
+berupa untai tak hingga dari $0$ dan~$1$. Misalkan $s_n(m)$ adalah digit ke-$n$ dari
+untai ke-$m$ dalam daftar ini. Dengan demikian, kita dapat memandang
 daftar kita sebagai suatu larik, dengan $s_n(m)$ ditempatkan pada baris ke-$n$
 dan kolom ke-$m$:
 \[
@@ -81,7 +79,7 @@ tidak berada dalam daftar ini. Kita melakukannya dengan menentukan setiap
 entri untai tersebut, yakni kita menentukan $d(n)$ untuk semua $n \in \Nat$.
 Secara intuitif, kita membaca diagonal larik di atas dari atas ke bawah
 (karena itulah disebut ``metode diagonalisasi''), lalu mengubah setiap $1$ menjadi
-$0$ dan setiap $0$ menjadi~$1$. Secara lebih abstrak, kita mendefinisikan
+$0$ dan setiap $1$ menjadi~$0$. Secara lebih abstrak, kita mendefinisikan
 $d(n)$ sebagai $0$ atau $1$ menurut apakah !!{element} ke-$n$ pada diagonal,
 $s_n(n)$, bernilai $1$ atau $0$, yaitu:
 \[
@@ -97,7 +95,7 @@ untuk setiap $n \in \Nat$. Artinya, $d$ berbeda dari $s_n$ pada entri ke-$n$.
 Jadi, $d \neq s_n$ untuk setiap $n\in \Nat$. Karena itu, $d$ tidak mungkin
 berada dalam daftar $s_0$, $s_1$, $s_2$, \dots
 
-Kita telah menunjukkan bahwa sebarang enumerasi dari suatu himpunan bagian tak hingga
+Kita telah menunjukkan bahwa sebarang enumerasi dari suatu himpunan bagian
 $\Bin^\omega$ akan melewatkan suatu !!{element} dari $\Bin^\omega$. Jadi,
 tidak terdapat enumerasi dari himpunan $\Bin^\omega$; yakni, $\Bin^\omega$
 adalah !!{nonenumerable}.
@@ -141,10 +139,10 @@ himpunan pertama dalam daftar itu ialah $\{0,1,2,\dots\}$, $\{1, 3, 5,
 berikut:
 \[
 \begin{array}{r@{}rrrrrrr}
-  N_0 = \{ & \mathbf{0}, & 1, & 2, & 3, & 4, & 5, & \dots\}\\
+  N_0 = \{ & \mathbf{0}, & 1, & 2, & & & & \dots\}\\
   N_1 = \{ &  & \mathbf{1}, &  & 3, &  & 5, & \dots\}\\
   N_2 = \{ & 0, & 1, &  &  & 4\phantom{,} &  & \}\\
-  N_3 = \{ &  &  & 2, & \mathbf{3}, & 4, & 5, & \dots\}\\
+  N_3 = \{ &  &  & 2, & \mathbf{3}, & 4, & & \dots\}\\
   &\vdots & & & & & & \ddots\phantom{\}}
   \end{array}
 \]

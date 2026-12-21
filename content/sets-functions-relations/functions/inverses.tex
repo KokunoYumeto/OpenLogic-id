@@ -60,19 +60,19 @@ dilakukan oleh~$h$.
 \end{explain}
 
 \begin{prop}
-Jika $f\colon A \to B$ bersifat !!{injective} dan domainnya tidak kosong, maka
+Jika $f\colon A \to B$ bersifat !!{injective} dan $A \neq \emptyset$, maka
 terdapat \emph{invers kiri}~$g\colon B \to A$ dari~$f$ sehingga
 $g(f(x)) = x$ untuk semua $x \in A$.
 \end{prop}
 
 \begin{proof}
-Andaikan $f\colon A \to B$ bersifat !!{injective} dan domainnya tidak kosong.
+Andaikan $f\colon A \to B$ bersifat !!{injective} dan $A \neq \emptyset$.
 Tinjau suatu $y \in B$.
 Jika $y \in \ran{f}$, terdapat $x \in A$ sehingga $f(x) = y$. Karena $f$
 bersifat !!{injective}, hanya ada satu~$x \in A$ semacam itu. Jadi, kita dapat
 mendefinisikan $g(y) = x$, yaitu $g(y)$ adalah ``satu-satunya'' $x \in A$
-sedemikian sehingga $f(x) = y$. Jika $y \notin \ran{f}$, karena domainnya
-tidak kosong, kita dapat memetakannya ke sembarang~$a \in A$. Jadi, kita dapat
+sedemikian sehingga $f(x) = y$. Jika $y \notin \ran{f}$, kita dapat
+memetakannya ke sembarang~$a \in A$. Jadi, kita dapat
 memilih $a \in A$ dan
 mendefinisikan $g\colon B \to A$ dengan:
 \[
@@ -153,8 +153,8 @@ Ada cara yang sedikit lebih umum untuk memperoleh invers. Dalam
 \olref[kin]{sec}, kita melihat bahwa setiap fungsi $f$ menginduksi
 !!a{surjection} $f' \colon A \to \ran{f}$ dengan menetapkan $f'(x) = f(x)$
 untuk semua $x \in A$. Jelas bahwa jika $f$~bersifat !!{injective}, maka
-$f'$~bersifat !!{bijective}, sehingga mempunyai invers menurut
-\olref{prop:bijection-inverse}, yang unik menurut \olref{prop:inverse-unique}. Dengan sedikit penyalahgunaan notasi, kita
+$f'$~bersifat !!{bijective}, sehingga mempunyai invers unik menurut
+\olref{prop:bijection-inverse}. Dengan sedikit penyalahgunaan notasi, kita
 kadang-kadang menyebut invers dari $f'$ semata-mata sebagai ``invers dari~$f$.''
 \end{explain}
 

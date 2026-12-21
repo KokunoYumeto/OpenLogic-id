@@ -31,7 +31,7 @@
   berprefiks yang
   dapat dipenuhi harus mempunyai sekurang-kurangnya satu cabang terbuka.
 
-  Untuk menerapkan strategi ini dalam kasus intuisionistik, kita harus
+  Untuk menerapkan strategi ini dalam kasus modal, kita harus
   memperluas definisi ``dapat dipenuhi'' agar mencakup model relasional dan
   prefiks. Namun, setelah itu tersedia, buktinya langsung.
 \end{explain}
@@ -41,8 +41,8 @@
   $P \subseteq (\PosInt)^* \setminus \{\emptyseq\}$, dan misalkan
   $\mModel{M}$ suatu model. Fungsi~$f\colon P \to W$ adalah
   \emph{interpretasi atas}~$P$ dalam~$\mModel{M}$ jika, setiap kali
-  $\sigma$ dan $\sigma'$ keduanya berada dalam~$P$ dan $\sigma'$
-  memperpanjang $\sigma$, berlaku $Rf(\sigma)f(\sigma')$.
+  $\sigma$ dan $\sigma.n$ keduanya berada dalam~$P$, berlaku
+  $Rf(\sigma)f(\sigma.n)$.
 
   Secara relatif terhadap interpretasi atas prefiks~$P$, kita dapat
   mendefinisikan:
@@ -54,9 +54,9 @@
   \end{enumerate}
 \end{defn}
 
-Jadi, setiap kali $\sigma$ dan $\sigma.{*}$ berada dalam~$P$,
-berlaku $Rf(\sigma)f(\sigma.{*})$; kasus perpanjangan kosong juga
-mengikuti refleksivitas~$R$.
+Perhatikan bahwa karena $R$ refleksif dan transitif serta $\sigma.{*}$
+menyatakan $\sigma$, $\sigma.n_1$, $\sigma.n_1.n_2$, \dots, kita juga
+mempunyai $Rf(\sigma)f(\sigma.{*})$.
 
 \begin{defn}
   Misalkan $\Gamma$ suatu himpunan !!{formula} berprefiks, dan misalkan
@@ -73,20 +73,20 @@ mengikuti refleksivitas~$R$.
 \begin{prop}
   Jika $\Gamma$ memuat sekaligus $\sFmla{\True}{!A}[\sigma]$ dan
   $\sFmla{\False}{!A}[\sigma.{*}]$ untuk suatu !!{formula}~$!A$ dan
-  prefiks~$\sigma$, atau jika $\Gamma$ memuat
+  prefiks~$\sigma$, atau jika himpunan itu memuat
   $\sFmla{\True}{\lfalse}[\sigma]$, maka $\Gamma$ tidak dapat dipenuhi.
 \end{prop}
 
 \begin{proof}
   Karena selalu $\mSat/{M}{\lfalse}[f(\sigma)]$, suatu $\Gamma$ yang memuat
-  $\sFmla{\True}{\lfalse}[\sigma]$ tidak dapat dipenuhi.
+  $\sFmla{\True}{\lfalse}$ tidak dapat dipenuhi.
 
   Juga tidak mungkin terdapat model~$\mModel{M}$ dan interpretasi~$f$ atas
   $P(\Gamma)$ yang memenuhi kedua formula bertanda tersebut. Jika
   $\mSat{M}{!A}[f(\sigma)]$, maka menurut
   \olref[sem][rel]{prop:true-monotonic}, karena
-  $Rf(\sigma)f(\sigma.{*})$, berlaku
-  $\mSat{M}{!A}[f(\sigma.{*})]$. Jadi, kita tidak dapat mempunyai sekaligus
+  $Rf(\sigma)(\sigma.{*})$, berlaku
+  $\mSat{M}{!A}[f(\sigma)]$. Jadi, kita tidak dapat mempunyai sekaligus
   $\mSat{M}{!A}[f(\sigma)]$ dan $\mSat/{M}{!A}[f(\sigma.{*})]$.
 \end{proof}
 
@@ -150,7 +150,7 @@ sekurang-kurangnya satu dari kedua cabang yang dihasilkan dapat dipenuhi.
   bahwa $\mModel{M}$ memenuhi $\sFmla{\True}{!B}[\sigma]$ dan
   $\sFmla{\True}{!C}[\sigma]$ sekaligus terhadap~$f$.
 \item Cabang diperluas dengan menerapkan $\TRule{\False}{\lor}$ pada
-  $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$: Latihan.
+  $\sFmla{\False}{!B \lor !C} \in \Gamma$: Latihan.
 \item Cabang diperluas dengan menerapkan $\TRule{\False}{\lif}$ pada
   $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$. Penerapan ini
   menghasilkan dua !!{formula} bertanda baru pada cabang tersebut:
@@ -162,34 +162,24 @@ sekurang-kurangnya satu dari kedua cabang yang dihasilkan dapat dipenuhi.
   interpretasi~$f$ atas $P(\Gamma)$ sedemikian sehingga
   $\mSat{M}{\Gamma}[f]$, khususnya
   $\mSat/{M}{!B \lif !C}[f(\sigma)]$. Kita harus menunjukkan bahwa
-  \[
-  \Gamma \cup \{\sFmla{\True}{!B}[\sigma.n],
-                  \sFmla{\False}{!C}[\sigma.n]\}
-  \]
-  dapat dipenuhi. Untuk itu, kita mendefinisikan suatu interpretasi atas
+  $\Gamma \cup \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$ dapat dipenuhi.
+  Untuk itu, kita mendefinisikan suatu interpretasi atas
   $P(\Gamma) \cup \{\sigma.n\}$ sebagai berikut.
 
   Karena $\mSat/{M}{!B \lif !C}[f(\sigma)]$, terdapat suatu $w \in W$
   sedemikian sehingga $Rf(\sigma)w$, $\mSat{M}{!B}[w]$, dan
   $\mSat/{M}{!C}[w]$. Misalkan $f'$ sama seperti $f$, kecuali bahwa
   $f'(\sigma.n) = w$. Karena $f'(\sigma) = f(\sigma)$ dan
-  $Rf(\sigma)w$, berlaku $Rf'(\sigma)f'(\sigma.n)$. Pada cabang yang
-  dibangun dari prefiks awal bersama, setiap prefiks antara muncul.
-  Karena $\sigma.n$ baru, tidak ada perpanjangannya dalam $P(\Gamma)$;
-  para pendahulunya yang lama adalah pendahulu~$\sigma$. Transitivitas~$R$
-  karena itu menunjukkan bahwa $f'$ merupakan interpretasi atas
-  $P(\Gamma) \cup \{\sigma.n\}$. Jelas
+  $Rf(\sigma)w$, berlaku $Rf'(\sigma)f'(\sigma.n)$, sehingga $f'$
+  merupakan interpretasi atas $P(\Gamma) \cup \{\sigma.n\}$. Jelas
   $\mSat{M}{!B}[f'(\sigma.n)]$ dan
   $\mSat/{M}{!C}[f'(\sigma.n)]$. Karena
   $f(\sigma') = f'(\sigma')$ untuk semua prefiks
   $\sigma' \in P(\Gamma)$, berlaku $\mSat{M}{\Gamma}[f']$. Jadi,
   $\mModel{M}, f'$ memenuhi
-  \[
-  \Gamma \cup \{\sFmla{\True}{!B}[\sigma.n],
-                  \sFmla{\False}{!C}[\sigma.n]\}.
-  \]
+  $\Gamma \cup \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$.
 \end{enumerate}
-Sekarang mari kita bahas aturan-aturan yang membelah suatu cabang.
+Sekarang mari kita bahas kemungkinan inferensi dengan dua premis.
 \begin{enumerate}
 \item Cabang diperluas dengan menerapkan $\TRule{\False}{\land}$ pada
   $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$, yang menghasilkan
@@ -231,7 +221,7 @@ Jika $\Gamma \Proves !A$, maka $\Gamma \Entails !A$.
   $P(\Delta)$ dalam~$\mModel{M}$, dan $\mModel{M}$ memenuhi~$\Delta$
   terhadap~$f$. Namun, menurut \olref{thm:tableau-soundness}, $\Delta$
   tidak dapat dipenuhi karena mempunyai !!{tableau} tertutup; ini suatu
-  kontradiksi. Jadi, haruslah $\Gamma \Entails !A$.
+  kontradiksi. Jadi, haruslah $\Gamma \Proves !A$.
 \end{proof}
 
 \begin{cor}

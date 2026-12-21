@@ -78,16 +78,16 @@ Karena $\Gamma_0 \subseteq \Gamma$ dan $\Gamma_1 \subseteq \Gamma$,
 $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$; jadi,
 $\Gamma \Proves \lfalse$.
 
-\item Andaikan $\Gamma_0 \cup\{!A\} \Proves \lfalse$.
+\item Andaikan $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$.
 
 \begin{derivation}
-1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & hip. \\
-2. & $\Gamma_0 \Proves !A \lif \lfalse$ & Teorema Deduksi\\
-3. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0\\
-4. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 3 \\
+1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & hip. \\
+2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & Teorema Deduksi\\
+3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\
+4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\
 \end{derivation}
 
-\item Andaikan $\Gamma_0 \cup \{ !A \} \Proves \lfalse$ dan
+\item Andaikan $\Gamma \cup \{ !A \} \Proves \lfalse$ dan
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$.
 
 \begin{derivation}
@@ -127,7 +127,7 @@ Andaikan $\Gamma_0 \Proves !A \land !B$.
 \begin{derivation}
 1. & $\Gamma_0 \Proves !A \land !B$ & hip. \\
 2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\
-3. & $\Gamma_0 \Proves !A$ & MP 1, 2 \\
+3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
 
 Jadi, $\Gamma \Proves !A$. !!a{derivation} yang serupa menunjukkan bahwa
@@ -138,13 +138,12 @@ $\Gamma \Proves !B$.}}
 
 % prop:provability-mp
 \tagitem{defIf}{}{ \iftag{probIf}{Latihan.}{
-Pilih himpunan bagian berhingga $\Gamma_0,\Gamma_1 \subseteq \Gamma$
-sedemikian sehingga $\Gamma_0 \Proves !A$ dan $\Gamma_1 \Proves !A \lif !B$.
+Kita andaikan bahwa $\Gamma_0 \Proves !A$ dan $\Gamma_0 \Proves !A \lif !B $.
 
 \begin{derivation}
 1. & $\Gamma_0 \Proves !A$ & hip. \\
-2. & $\Gamma_1 \Proves !A \lif !B $ & hip.\\
-3. & $\Gamma_0 \cup \Gamma_1 \Proves !B$ & MP 1, 2\\
+2. & $\Gamma_0 \Proves !A \lif !B $ & hip.\\
+3. & $\Gamma_0 \Proves !B$ & MP 1, 2\\
 \end{derivation}
 
 Karena $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$, ini berarti bahwa
@@ -212,7 +211,7 @@ $\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}$. Barisan semacam itu merupakan
 pembuktian $\Subst{!A}{x}{c}$ dari $\Gamma$. Bahkan, bagi setiap
 $i=1,\ldots,n$:
 \begin{itemize}
-\item jika $!A_i$ merupakan aksioma, maka $\Subst{!A_i}{x}{c}$ juga
+\item jika $!A$ merupakan aksioma, maka $\Subst{!A_i}{x}{c}$ juga
 merupakan aksioma;
 \item jika $!A_i \in \Gamma$, maka, karena $c$ tidak muncul dalam
 $\Gamma$, kita mempunyai $\Subst{!A_i}{x}{c} = !A_i \in \Gamma$;
@@ -247,7 +246,7 @@ $x$ !!{free for} $y$ dalam $\Subst{!A}{y}{c}$.
 \end{lem}
 
 \begin{proof} Jika $x$ tidak !!{free for} $y$ dalam
-$\Subst{!A}{y}{c}$, maka suatu kemunculan bebas $y$ dalam
+$\Subst{!A}{y}{x}$, maka suatu kemunculan bebas $y$ dalam
 $\Subst{!A}{y}{c}$ berada dalam cakupan kuantor~$\lforall[x]$. Namun,
 menurut hipotesis, $y$ tidak bebas dalam $!A$, sehingga semua kemunculan
 semacam itu berasal dari substitusi~$\Subst{}{y}{c}$. Jadi, suatu kemunculan

@@ -27,11 +27,9 @@ yakni $\emptyset$, $a$, $aa$, $aaa$, \dots), dan interpretasi
 \begin{align*}
   \Assign{\Obj{0}}{M} & = \emptyset\\
   \Assign{\prime}{M}(s) & = s \concat a\\
-  \Assign{+}{M}(a^n, a^m) & = a^{n + m}\\
-  \Assign{\times}{M}(a^n, a^m) & = a^{nm}
+  \Assign{+}{M}(n, m) & = a^{n + m}\\
+  \Assign{\times}{M}(n, m) & = a^{nm}
 \end{align*}
-Interpretasikan $<$ dalam $\Struct{M}$ dengan $\tuple{a^n,a^m} \in \Assign{<}{M}$
-jika dan hanya jika $n<m$.
 Kedua struktur ini ``pada hakikatnya sama'' dalam arti bahwa satu-satunya
 perbedaan terletak pada !!{element}s dari !!{domain}snya, bukan pada cara
 !!{element}s dari !!{domain}s tersebut saling berhubungan melalui fungsi-fungsi
@@ -48,11 +46,8 @@ seluruhnya tercakup oleh nilai numeral standar~$\num{n}$, yakni,
 \Domain{N} = \Setabs{\Value{\num{n}}{N}}{n \in \Nat}
 \]
 hal itu tidak berlaku dalam model nonstandar: jika $\Struct{M}$ nonstandar,
-maka, asalkan struktur itu merupakan model aritmetika Robinson Q (termasuk
-model aritmetika Peano atau aritmetika sejati), terdapat sekurang-kurangnya
-satu $x \in \Domain{M}$ sedemikian sehingga $x \neq
-\Value{\num{n}}{M}$ bagi semua~$n$. Untuk struktur sembarang dalam bahasa
-aritmetika, implikasi ini tidak berlaku tanpa syarat tersebut.
+maka terdapat sekurang-kurangnya satu $x \in \Domain{M}$ sedemikian sehingga
+$x \neq \Value{\num{n}}{M}$ bagi semua~$n$.
 
 Unsur-unsur nonstandar ini cukup menarik: unsur-unsur itu merupakan
 ``bilangan asli tak hingga.'' Namun, keberadaannya juga menjelaskan, dalam
@@ -66,7 +61,7 @@ $\Sat/{N}{\lnot \OCon[\Th{PA}]}$. Jadi, $\Struct{N}$ \emph{bukan} model dari
 $\Th{PA} \cup \{\lnot \OCon[\Th{PA}]\}$, dan semua model teori itu harus
 nonstandar. Model-model dari $\Th{PA} \cup \{\lnot \OCon[\Th{PA}]\}$ harus
 memuat suatu !!{element} yang berperan sebagai saksi yang membuat
-$\lexists[x][\OPrf[\Th{PA}](x, \gn{\lfalse})]$ benar, yakni bilangan G\"odel
+$\lexists[x][\OPrf[\Th{PA}](\gn{\lfalse})]$ benar, yakni bilangan G\"odel
 dari !!a{derivation} kontradiksi dari~$\Th{PA}$. !!a{element} semacam itu
 tidak mungkin standar---karena $\Th{PA} \Proves \lnot
 \OPrf[\Th{PA}](\num{n}, \gn{\lfalse})$ bagi setiap~$n$.

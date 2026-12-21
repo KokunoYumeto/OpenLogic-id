@@ -22,7 +22,7 @@ Sebagaimana kita telah mendefinisikan sejumlah gagasan semantik penting
 (validitas, perikutan, keterpenuhan), kini kita mendefinisikan
 \emph{gagasan teori-bukti} yang bersesuaian. Gagasan-gagasan ini tidak
 didefinisikan dengan mengacu pada terpenuhinya !!{sentence} di dalam
-\iftag{FOL}{!!{structure}}{!!{valuation}}, melainkan dengan mengacu pada keberadaan !!{tableau}s
+!!{structure}s, melainkan dengan mengacu pada keberadaan !!{tableau}s
 tertutup tertentu. Penemuan penting menunjukkan bahwa gagasan-gagasan
 ini berimpit. Keberimpitan itu adalah isi \emph{teorema kesahihan} dan
 \emph{teorema kelengkapan}.
@@ -106,7 +106,7 @@ sedemikian sehingga
 \{\sFmla{\False}{!B}, & \sFmla{\True}{!A}, \sFmla{\True}{!C_1},
 \dots, \sFmla{\True}{!C_n}\}
 \intertext{memiliki !!{tableau} tertutup. Jika $\Gamma \Proves !A$,
-  maka terdapat $\{!D_1, \dots, !D_m\} \subseteq \Gamma$ sedemikian
+  maka terdapat $!D_1$, \dots, $!D_m \subseteq \Gamma$ sedemikian
   sehingga}
 \{\sFmla{\False}{!A}, & \sFmla{\True}{!D_1},
 \dots, \sFmla{\True}{!D_m}\}
@@ -126,13 +126,7 @@ $\sFmla{\False}{!A}$. Jadi, pada cabang pertama, semua anggota
 \{\sFmla{\False}{!B}, \sFmla{\True}{!A},
 \sFmla{\True}{!C_1}, \dots, \sFmla{\True}{!C_n}\}
 \]
-tersedia.
-\iftag{FOL}{Sebelum menempelkan salah satu tableau, ganti secara seragam
-konstanta eigennya dengan konstanta baru yang tidak muncul dalam gabungan
-asumsi maupun formula potong. Asumsi-asumsi awal tidak memuat konstanta
-eigen tersebut, sehingga tetap; semua penerapan aturan dan penutupan
-cabang terpelihara.}{}
-Karena terdapat !!{tableau} tertutup untuk asumsi-asumsi ini,
+tersedia. Karena terdapat !!{tableau} tertutup untuk asumsi-asumsi ini,
 kita dapat menempelkannya pada cabang tersebut; setiap cabang yang
 melewati $\sFmla{\True}{!A}$ tertutup. Pada cabang lainnya, semua anggota
 \[
@@ -185,7 +179,7 @@ Buktikan \olref[pl][tab][ptn]{prop:incons}.
 \begin{proof}
   \begin{enumerate}
     \item Jika $\Gamma \Proves !A$, maka terdapat himpunan bagian
-      berhingga $\Gamma_0 = \{!B_1, \dots, !B_n\} \subseteq \Gamma$
+      berhingga $\Gamma_0 = \{!B_1, \dots, !B_n\}$
       dan !!{tableau}
       tertutup untuk
       \[

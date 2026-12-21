@@ -1,0 +1,32 @@
+Mesin Turing ditentukan oleh himpunan instruksinya, yang merupakan
+himpunan berhingga dari tupel-5 (untuk setiap keadaan dan simbol yang
+dibaca, menetapkan keadaan baru, simbol yang ditulis, dan gerakan
+kepala). Himpunan berhingga dari tupel-5 bersifat terhitung, sehingga
+ada cara untuk mengaitkan sebuah bilangan dengan setiap himpunan
+instruksi mesin Turing. \emph{Indeks} suatu mesin Turing adalah bilangan
+yang dikaitkan dengan himpunan instruksinya berdasarkan suatu skema
+tetap semacam itu. Dengan cara ini, kita dapat ``membicarakan'' mesin
+Turing secara tidak langsung---dengan membicarakan indeks-indeksnya.
+
+Satu masalah penting mengenai perilaku mesin Turing adalah apakah mesin
+tersebut pada akhirnya berhenti. Misalkan $h(e, n)$ adalah fungsi yang
+bernilai $1$ jika mesin Turing dengan indeks~$e$ berhenti ketika
+dijalankan pada masukan~$n$, dan bernilai $0$ jika tidak. Fungsi ini
+disebut \emph{fungsi penghentian}. Pertanyaan apakah fungsi penghentian
+itu sendiri dapat dihitung oleh mesin Turing disebut \emph{masalah
+penghentian}. Jawabannya tidak: masalah penghentian tidak dapat
+diselesaikan. Hal ini ditetapkan dengan menggunakan argumen
+diagonalisasi.
+
+Masalah penghentian hanyalah satu contoh dari kelas masalah yang lebih
+luas yang berbentuk ``dapatkah $X$ dicapai menggunakan mesin Turing?''
+Masalah sentral lainnya dalam logika adalah \emph{masalah keputusan bagi
+logika orde pertama}: adakah mesin Turing yang dapat memutuskan apakah
+suatu kalimat yang diberikan valid atau tidak? Masalah terkenal ini juga
+diselesaikan secara negatif: masalah keputusan tidak dapat diselesaikan.
+Hal ini ditetapkan melalui argumen reduksi: kita dapat mengaitkan dengan
+setiap mesin Turing~$M$ dan masukan~$w$ suatu kalimat orde
+pertama~$T(M, w) \lif E(M, w)$ yang valid jika dan hanya jika $M$
+berhenti ketika dijalankan pada masukan~$w$. Seandainya masalah
+keputusan dapat diselesaikan, kita dengan demikian dapat menggunakannya
+untuk menyelesaikan masalah penghentian.

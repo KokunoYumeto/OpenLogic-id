@@ -34,12 +34,11 @@ didefinisikan melalui minimisasi reguler dari suatu fungsi yang
         \fn{IsZero} (f\, \vec{x}\, y)\, y\, (g\, f \vec{x} (\fn{Succ}\, y))]]\\
     H & \ident \lambd[\vec x][(Y \, \fn{Search}) F\, \vec{x}\, \num{0}],
   \end{align*}
-  dengan $Y$ kombinator titik tetap Turing dari \olref[fp]{defn:Turing-Y}.
-  Secara informal, $\fn{Search}$ menjelaskan satu langkah pencarian:
-  mulai dari~$y$, uji apakah $f\,\vec x\,y$ bernilai nol; jika ya,
-  kembalikan~$y$; jika tidak, panggil parameternya $g$ dengan $f$,
-  $\vec x$, dan $\fn{Succ}\,y$. Titik tetap $Y\,\fn{Search}$
-  menyediakan pencarian rekursif. Jadi, $(Y \, \fn{Search}) F
+  dengan $Y$ adalah sebarang kombinator titik tetap. Secara informal,
+  $\fn{Search}$ merupakan fungsi yang mengacu pada dirinya sendiri: mulai
+  dari~$y$, uji apakah $f\,\vec x\,y$ bernilai nol; jika ya,
+  kembalikan~$y$; jika tidak, panggil dirinya sendiri dengan
+  $\fn{Succ}\,y$. Jadi, $(Y \, \fn{Search}) F
   \num{n_1}\dots\num{n_k}\,\num{0}$ mengembalikan $m$ terkecil yang memenuhi
   $f(n_1, \dots, n_k, m) = 0$.
 

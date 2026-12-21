@@ -31,7 +31,7 @@ Dengan menggunakan Penggantian dan
 Berdasarkan \olref[ordinals][basic]{corordtransitiveord}, $\alpha$
 merupakan ordinal karena ia merupakan himpunan transitif ordinal-ordinal.
 Memang, jika $\gamma \in \beta \in \alpha$, maka
-$\beta = \ordtype{B, R}$ bagi suatu $B \subseteq A$. Selanjutnya,
+$\beta = \ordtype{B, R}$ bagi suatu $B \subseteq R$. Selanjutnya,
 $\gamma = \ordtype{B_b, R_b}$ bagi suatu $b \in B$ berdasarkan
 \olref[ordinals][iso]{wellordinitialsegment}, sehingga
 $\gamma \in \alpha$.
@@ -40,8 +40,8 @@ Untuk reductio, andaikan terdapat !!a{injection}
 $f \colon \alpha \to A$. Tetapkan:
 \begin{align*}
 	B &= \ran{f}\\
-	R &= \Setabs{\tuple{f(\gamma), f(\delta)} \in A \times A}
-	{\gamma \in \delta}.
+	R &= \Setabs{\tuple{f(\alpha), f(\beta)} \in A \times A}
+	{\alpha \in \beta}.
 \end{align*}
 Jelas bahwa $\alpha = \ordtype{B, R}$ dan $\tuple{B, R} \in C$. Jadi,
 $\alpha \in \alpha$, suatu kontradiksi.
@@ -85,8 +85,8 @@ Sebagai konsekuensi langsung, jika Pengurutan Baik gagal, beberapa himpunan
 secara \emph{harfiah tidak dapat dibandingkan} menurut ukurannya. Jadi, jika
 Pengurutan Baik gagal, aritmetika kardinal transfinit akan menjadi rumit.
 Sebagai contoh, kita harus meninggalkan gagasan bahwa, jika $A$ dan $B$ tak
-hingga, maka $\cardeq{A \disjointsum B}{M}$ dan
-$\cardeq{A \times B}{M}$, dengan $M$ himpunan yang lebih besar di antara
+hingga, maka $\cardeq{\cardeq{A \disjointsum B}{A \times
+B}}{M}$, dengan $M$ himpunan yang lebih besar di antara
 $A$ dan $B$ (lihat
 \olref[card-arithmetic][simp]{cardplustimesmax}). Masalahnya sederhana: jika
 kita tidak dapat \emph{membandingkan} ukuran $A$ dan $B$, tidak masuk akal

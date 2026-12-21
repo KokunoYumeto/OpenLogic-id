@@ -75,7 +75,7 @@ lingkungan~$y$. Untuk melakukannya dengan benar, pertama-tama kita harus
   \item $M$ berbentuk $\lambd[y][P]$, dan karena
     $\Subst{\lambd[y][P]}{N}{x}$ terdefinisi, substitusi itu pasti berupa
     $\lambd[y][\Subst{P}{N}{x}]$. Maka $\Subst{P}{N}{x}$ pasti terdefinisi;
-    selain itu, $x \neq y$, $y \notin \FV{N}$, dan $x \notin \FV{P}$.
+    selain itu, $x \neq y$ dan $x \notin \FV{Q}$.
     Maka:
     \begin{multline*}
       \FV{\Subst{\lambd[y][P]}{N}{x}} \\
@@ -105,7 +105,7 @@ lingkungan~$y$. Untuk melakukannya dengan benar, pertama-tama kita harus
   Dengan induksi pada pembentukan $M$.
   \begin{enumerate}
   \item $M$ adalah variabel: latihan.
-  \item $M$ berbentuk $PQ$: Karena $\Subst{(PQ)}{N}{x}$ terdefinisi,
+  \item $M$ berbentuk $PQ$: Karena $\Subst{(PQ)}{N}{y}$ terdefinisi,
     substitusi itu pasti berupa
     $(\Subst{P}{N}{x})(\Subst{Q}{N}{x})$, dengan kedua substitusi tersebut
     terdefinisi. Selain itu, karena $x \in \FV{PQ}$, berlaku $x \in \FV{P}$
@@ -113,17 +113,17 @@ lingkungan~$y$. Untuk melakukannya dengan benar, pertama-tama kita harus
   \item $M$ berbentuk $\lambd[y][P]$. Karena
     $\Subst{\lambd[y][P]}{N}{x}$ terdefinisi, substitusi itu pasti berupa
     $\lambd[y][\Subst{P}{N}{x}]$, dengan $\Subst{P}{N}{x}$ terdefinisi,
-    $x \neq y$, dan $y \notin \FV{N}$; selain itu, karena $x \in
-    \FV{\lambd[y][P]}$, kita juga mempunyai $x \in \FV{P}$. Sekarang:
+    $x \neq y$, dan $y \notin \FV{N}$; selain itu, karena $y \in
+    \FV{\lambd[x][P]}$, kita juga mempunyai $y \in \FV{P}$. Sekarang:
     \begin{multline*}
       \FV{\Subst{(\lambd[y][P])}{N}{x}} \\
       \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} \\
       & = \FV{\Subst{P}{N}{x}} \setminus \{y\} \\
-      & = ((\FV{P} \setminus \{x\}) \cup \FV{N}) \setminus \{y\}
+      & = ((\FV{P} \setminus \{y\}) \cup (\FV{N} \setminus \{x\})
        && \text{menurut hipotesis induksi} \\
       & = (\FV{P} \setminus \{x, y\}) \cup \FV{N}
-       && y \notin \FV{N} \\
+       && x \notin \FV{N} \\
       & = (\FV{\lambd[y][P]} \setminus \{x\}) \cup \FV{N}
       \end{aligned}
       \end{multline*}
@@ -135,7 +135,7 @@ lingkungan~$y$. Untuk melakukannya dengan benar, pertama-tama kita harus
 \end{prob}
 
 \begin{thm}\ollabel{thm:clr}
-  $x \notin \FV{\Subst{M}{N}{x}}$, jika $\Subst{M}{N}{x}$ terdefinisi dan
+  $x \notin \FV{\Subst{M}{N}{x}}$, jika ruas kanan terdefinisi dan
   $x \notin \FV{N}$.
 \end{thm}
 
@@ -166,7 +166,7 @@ lingkungan~$y$. Untuk melakukannya dengan benar, pertama-tama kita harus
     \end{align*}
   \item $M$ berbentuk $\lambd[z][N]$. Karena
     $\Subst{\lambd[z][N]}{y}{x}$ terdefinisi, kita mengetahui bahwa
-    $z \neq x$ dan $z \neq y$. Jadi:
+    $z \neq y$. Jadi:
     \begin{align*}
       \Subst{\Subst{(\lambd[z][N])}{y}{x}}{x}{y}\\
       & = \Subst{(\lambd[z][\Subst{N}{y}{x}])}{x}{y} \\

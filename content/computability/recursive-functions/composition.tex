@@ -26,7 +26,7 @@ Jika $f$ dan semua $g_i$ dapat dihitung, maka $h$ juga dapat dihitung. Untuk
 menghitung $h(x_0, \dots, x_{n-1})$, mula-mula hitung nilai
 $y_i = g_i(x_0, \dots, x_{n-1})$ untuk setiap $i = 0$, \dots,~$k-1$.
 Kemudian masukkan nilai-nilai tersebut ke dalam $f$ untuk menghitung
-$h(x_0, \dots, x_{n-1}) = f(y_0, \dots, y_{k-1})$.
+$h(x_0, \dots, x_{k-1}) = f(y_0, \dots, y_{k-1})$.
 
 Pencirian ini mungkin tampak terlalu membatasi apa yang terjadi ketika kita
 menghitung fungsi baru dengan menggunakan beberapa fungsi yang sudah ada.
@@ -37,7 +37,7 @@ diperbolehkan menggunakan fungsi-fungsi berikut:
 \[
 \Proj{n}{i}(x_0, \dots, x_{n-1}) = x_i
 \]
-Fungsi~$\Proj{n}{i}$ disebut fungsi \emph{proyeksi}: $\Proj{n}{i}$ merupakan
+Fungsi~$\Proj{k}{i}$ disebut fungsi \emph{proyeksi}: $\Proj{n}{i}$ merupakan
 fungsi berargumen~$n$. Dengan demikian, $g$ dapat didefinisikan oleh
 \[
 g(x, y, z) = \Succ(\Proj{3}{2}(x, y, z)).

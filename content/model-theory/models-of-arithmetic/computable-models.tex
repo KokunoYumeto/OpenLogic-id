@@ -23,7 +23,7 @@ $\Assign{<}{N}$, juga dapat diputuskan.
 
 Model-model nonstandar dari teori aritmetika seperti $\Th{Q}$ dan $\Th{PA}$
 harus memuat unsur-unsur nonstandar. Karena itu, domainnya biasanya mencakup
-!!{element}s selain~$\Nat$. Namun, setiap !!{structure} tak hingga terhitung dapat
+!!{element}s selain~$\Nat$. Namun, setiap !!{structure} terhitung dapat
 dibangun di atas sembarang himpunan !!{denumerable}, termasuk~$\Nat$. Jadi,
 terdapat pula model-model nonstandar dengan domain~$\Nat$. Dalam model
 semacam itu~$\Struct{M}$, tentu saja setidaknya satu bilangan tidak dapat
@@ -61,11 +61,11 @@ $\Domain{K} = \Nat \cup \{a\}$ dan interpretasinya
   \end{cases}\\
   \Assign{<}{K} & =
   \Setabs{\tuple{x,y}}{x, y \in \Nat \text{ dan } x<y} \cup
-  \Setabs{\tuple{x,a}}{x \in \Domain{K}}.
+  \Setabs{\tuple{x,a}}{n \in \Domain{K}}.
 \end{align*}
 Namun, $\Domain{K}$ !!{denumerable}, sehingga berkardinalitas sama
 dengan~$\Nat$. Misalnya, $g\colon \Nat \to \Domain{K}$ dengan
-$g(0) = a$ dan $g(n) = n-1$ bagi $n>0$ merupakan !!a{bijection}. Kita dapat
+$g(0) = a$ dan $g(n) = n+1$ bagi $n>0$ merupakan !!a{bijection}. Kita dapat
 mengubahnya menjadi suatu isomorfisme antara model baru~$\Struct{K'}$
 dari~$\Th{Q}$ dan $\Struct{K}$. Dalam $\Struct{K'}$, kita harus menetapkan
 fungsi dan relasi yang berbeda kepada simbol-simbol dari~$\Lang{L_A}$, karena
@@ -116,7 +116,7 @@ karena itu juga bagi model-model dari~$\Th{TA}$).
 \end{explain}
 
 \begin{thm}[Teorema Tennenbaum]
-Hingga isomorfisme, $\Struct{N}$ merupakan satu-satunya model dari~$\Th{PA}$
+$\Struct{N}$ merupakan satu-satunya model dari~$\Th{PA}$
 yang dapat dihitung.
 \end{thm}
 

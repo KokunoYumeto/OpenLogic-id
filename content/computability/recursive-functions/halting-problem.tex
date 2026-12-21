@@ -10,11 +10,11 @@
 \olsection{Masalah Penghentian}
 
 Secara umum, \emph{masalah penghentian} ialah masalah memutuskan, apabila
-diberikan spesifikasi~$e$ (misalnya, program) dari suatu prosedur komputasi
-yang mungkin hanya mendefinisikan fungsi parsial dan suatu bilangan~$n$, apakah
-komputasi itu pada masukan~$n$ berhenti, yakni menghasilkan suatu keluaran.
-Alan Turing membuktikan hasil terkenal bahwa masalah ini sendiri tidak dapat
-diselesaikan oleh suatu prosedur yang dapat dihitung;
+diberikan spesifikasi~$e$ (misalnya, program) dari suatu fungsi dapat dihitung
+dan suatu bilangan~$n$, apakah komputasi fungsi itu pada masukan~$n$
+berhenti, yakni menghasilkan suatu keluaran. Alan Turing membuktikan hasil
+terkenal bahwa masalah ini sendiri tidak dapat diselesaikan oleh suatu fungsi
+dapat dihitung;
 dengan kata lain, fungsi
 \[
 h(e, n) =
@@ -45,8 +45,8 @@ h(e, x) =
 0 & \text{selain itu.}
 \end{cases}
 \]
-Perhatikan bahwa $h(e,x)=0$ jika dan hanya jika
-$\cfind{e}(x)\fundefined$.
+Perhatikan bahwa $h(e,x)=0$ jika $\cfind{e}(x)\fundefined$, tetapi juga
+ketika~$e$ sama sekali bukan indeks suatu fungsi rekursif parsial.
 
 \begin{thm}
 \ollabel{thm:halting-problem}
@@ -66,23 +66,27 @@ Karena tidak ada bilangan $x$ yang memenuhi $x\neq x$, tidak ada
 $\umin{x}{x\neq x}$, sehingga $d(y)\fundefined$ jika dan hanya jika
 $h(y,y)\neq0$. Dari definisi ini diperoleh
 \begin{enumerate}
-\item $d(y)\fdefined$ jika dan hanya jika
-  $\cfind{y}(y)\fundefined$.
+\item $d(y)\fdefined$ jika dan hanya jika $\cfind{y}(y)\fundefined$ atau $y$
+  bukan indeks suatu fungsi rekursif parsial.
 \item $d(y)\fundefined$ jika dan hanya jika
   $\cfind{y}(y)\fdefined$.
 \end{enumerate}
 Jika $h$ bersifat rekursif parsial, maka $d$ juga bersifat rekursif parsial.
-Jadi, menurut teorema bentuk normal Kleene, $d$ mempunyai suatu indeks~$e_d$.
+Jadi, menurut teorema bentuk normal Kleene, fungsi itu mempunyai suatu indeks~$e_d$.
 Tinjau nilai $h(e_d,e_d)$. Ada dua kemungkinan, yaitu $0$ dan~$1$.
 \begin{enumerate}
 \item Jika $h(e_d,e_d)=1$, maka $\cfind{e_d}(e_d)\fdefined$. Namun,
   $\cfind{e_d}\simeq d$, sedangkan $d(e_d)$ terdefinisi jika dan hanya jika
-  $h(e_d,e_d)=0$. Ini suatu kontradiksi.
-\item Jika $h(e_d,e_d)=0$, maka $\cfind{e_d}(e_d)\fundefined$. Namun,
-  $\cfind{e_d}\simeq d$, sedangkan $d(e_d)$ terdefinisi jika dan hanya jika
-  $h(e_d,e_d)=0$. Ini juga suatu kontradiksi.
+  $h(e_d,e_d)=0$. Jadi, $h(e_d, e_d) \neq 1$.
+\item Jika $h(e_d,e_d)=0$, maka $e_d$ bukan indeks suatu fungsi rekursif
+  parsial, atau memang merupakan indeks dan $\cfind{e_d}(e_d)\fundefined$.
+  Namun, sekali lagi, $\cfind{e_d}\simeq d$, sedangkan $d(e_d)$ tidak
+  terdefinisi jika dan hanya jika $\cfind{e_d}(e_d) \fdefined$.
 \end{enumerate}
-Kedua kemungkinan menghasilkan kontradiksi. Maka, $h$ tidak mungkin bersifat
+Hasilnya ialah bahwa $e_d$ ternyata tidak dapat menjadi indeks suatu fungsi
+rekursif parsial. Namun, jika $h$ bersifat rekursif parsial, $d$ juga
+bersifat demikian, sehingga pendefinisian $e_d$ sebagai indeksnya dapat
+diterima. Kita harus menyimpulkan bahwa $h$ tidak mungkin bersifat
 rekursif parsial.
 \end{proof}
 

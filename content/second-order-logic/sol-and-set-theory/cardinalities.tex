@@ -20,10 +20,9 @@ himpunan bagian dari~$\Domain{M}$ sebagai berhingga atau tak hingga,
 \begin{prop}
 Formula $\fn{Inf}(X) \ident$
 \begin{multline*}
-\lexists[u][(\lforall[x][\lforall[y][((X(x) \land X(y) \land
-      \eq[u(x)][u(y)]) \lif \eq[x][y])]] \land {}
-      \\ \lforall[x][(X(x) \lif X(u(x)))] \land {}
-      \\\lexists[y][(X(y) \land \lforall[x][(X(x) \lif \eq/[y][u(x)])])])]
+\lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif 
+      \eq[x][y])]] \land {} \\\lexists[y][(X(y) \land \lforall[x][(X(x)
+      \lif \eq/[y][u(x)])]])]
 \end{multline*}
 dipenuhi relatif terhadap suatu penugasan variabel~$s$ jika dan hanya jika
 $s(X)$ tak hingga.
@@ -32,10 +31,9 @@ $s(X)$ tak hingga.
 \begin{prop}
 Formula $\fn{Count}(X) \ident $
 \begin{multline*}
-\lnot\lexists[x][X(x)] \lor {} \\
-\lexists[z][\lexists[u][(X(z) \land
+\lexists[z][\lexists[u][(X(z) \land 
     \lforall[x][(X(x) \lif X(u(x)))] \land {} \\ \lforall[Y][((Y(z) \land
-      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X \subseteq Y)])]]
+      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X = Y])]])
 \end{multline*}
 dipenuhi relatif terhadap suatu penugasan variabel~$s$ jika dan hanya jika
 $s(X)$ !!{enumerable}.
@@ -52,12 +50,10 @@ berikutnya ialah~$\aleph_1$. Ini adalah ukuran terkecil yang dapat dimiliki
 suatu himpunan tanpa menjadi terhitung (yakni, tanpa berukuran~$\aleph_0$).
 Kita dapat mendefinisikan ``$X$ berukuran $\aleph_0$'' sebagai
 $\fn{Aleph}_0(X) \liff \fn{Inf}(X) \land \fn{Count}(X)$. $X$ berukuran
-$\aleph_1$ jika dan hanya jika $X$ tak hingga, tidak berukuran~$\aleph_0$,
-dan setiap himpunan bagiannya yang tidak berkardinalitas sama dengan~$X$
-berhingga atau berukuran~$\aleph_0$. Oleh karena itu, kita dapat mengungkapkan hal ini dengan
-formula
-$\fn{Aleph_1}(X) \ident \fn{Inf}(X) \land
-  \lforall[Y][((Y \subseteq X \land \lnot\cardeq{X}{Y}) \lif
+$\aleph_1$ jika dan hanya jika semua himpunan bagiannya berhingga atau
+berukuran~$\aleph_0$, tetapi dirinya sendiri tidak berukuran~$\aleph_0$. Oleh
+karena itu, kita dapat mengungkapkan hal ini dengan formula
+$\fn{Aleph_1}(X) \ident \lforall[Y][(Y \subseteq X \lif
   (\lnot\fn{Inf}(Y) \lor \fn{Aleph}_0(Y)))] \land \lnot
 \fn{Aleph}_0(X)$. Sifat berukuran $\aleph_2$ didefinisikan secara serupa,
 dan seterusnya.

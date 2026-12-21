@@ -13,17 +13,14 @@
 Pendekatan dalam \olref[acc]{sec} tidak berhasil bagi model Euklidean ataupun
 model serial dan Euklidean. Tinjau model pada bagian atas
 \olref{fig:ser-eucl}, yang sekaligus Euklidean dan serial. Misalkan
-$\Gamma$ merupakan himpunan semua subformula dari $\{p,\Box p\}$,
-dengan menguraikan konektif terdefinisi terlebih dahulu. Jika $\Box$
-primitif, himpunan ini tepat $\{p,\Box p\}$; jika tidak, formula tambahan
-$\lnot p$ dan $\Diamond\lnot p$ tidak mengubah kelas-kelas ekuivalensi. Ketika kita mengambil filtrasi melalui $\Gamma$,
+$\Gamma = \{p, \Box p \}$. Ketika kita mengambil filtrasi melalui $\Gamma$,
 berlaku $[w_1] = [w_3]$ sebab $w_1$ dan $w_3$ merupakan satu-satunya dunia yang
 bersepakat pada~$\Gamma$. Setiap filtrasi juga akan mempunyai panah yang
 diwarisi dari $\mModel{M}$, seperti digambarkan dalam
 \olref{fig:ser-eucl2}. Model itu tidak Euklidean. Selain itu, kita tidak dapat
 menambahkan panah kepada model tersebut untuk membuatnya Euklidean. Kita
 harus menambahkan panah ganda antara $[w_2]$ dan $[w_4]$, lalu juga antara
-$[w_2]$ dan~$[w_5]$. Namun, $\Box p$ seharusnya bernilai benar pada~$w_2$,
+$w_2$ dan~$w_5$. Namun, $\Box p$ seharusnya bernilai benar pada~$w_2$,
 sedangkan $p$ bernilai salah pada~$w_5$.
 
 \begin{figure}[htpb]
@@ -71,7 +68,6 @@ sedangkan $p$ bernilai salah pada~$w_5$.
          [label={right: \mTrue{p}},
            label = {below: $\mSat{{}}{\Box p}$},
            right=of w1, yshift=1.5cm] {$[w_2]$};
-    \draw[reflexive above] (w2) to (w2);
     \draw[->] (w1) to (w2);
     \node[world] (w4)
          [label={right:\mTrue{p}},
@@ -95,7 +91,7 @@ Secara khusus, untuk memperoleh filtrasi Euklidean, tidaklah cukup meninjau
 filtrasi melalui sebarang $\Gamma$ yang tertutup terhadap sub-!!{formula}s.
 Sebagai gantinya, kita perlu meninjau himpunan $\Gamma$ yang
 \emph{tertutup secara modal} (lihat
-\olref[pre]{defn:modallyclosed}). Himpunan formula semacam itu yang tak kosong adalah tak berhingga,
+\olref[pre]{defn:modallyclosed}). Himpunan formula semacam itu adalah tak berhingga,
 sehingga tidak langsung menghasilkan sifat model berhingga ataupun
 keterputusan sistem yang bersesuaian.
 
@@ -105,9 +101,9 @@ keterputusan sistem yang bersesuaian.
   $\mModel{M^*} = \tuple{W^*,R^*,V^*}$ merupakan filtrasi terkasar
   dari~$\mModel{M}$.
   \begin{enumerate}
+  \item Jika $\mModel{M}$ simetris, demikian pula $\mModel{M^*}$.
   \item Jika $\mModel{M}$ transitif, demikian pula $\mModel{M^*}$.
   \item Jika $\mModel{M}$ Euklidean, demikian pula $\mModel{M^*}$.
-  \item Jika $\mModel{M}$ simetris, demikian pula $\mModel{M^*}$.
   \end{enumerate}
 \end{thm}
 
@@ -116,8 +112,8 @@ keterputusan sistem yang bersesuaian.
   \item Latihan. Gunakan fakta bahwa \Ax{B} dan $\Ax{B_\Diamond}$ valid dalam
     semua model simetris.
   \item Jika $\mModel{M^*}$ merupakan filtrasi terkasar, maka menurut definisi
-    $R^*[u][v]$ berlaku jika dan hanya jika $C_1(u,v)$. Andaikan model semula
-    transitif. Untuk transitivitas, andaikan $C_1(u,v)$ dan
+    $R^*[u][v]$ berlaku jika dan hanya jika $C_1(u,v)$. Untuk transitivitas,
+    andaikan $C_1(u,v)$ dan
     $C_1(v,w)$; kita harus menunjukkan $C_1(u,w)$.
     \iftag{prvBox}{Andaikan $\mSat{M}{\Box !A}[u]$; maka
       $\mSat{M}{\Box\Box!A}[u]$ sebab \Ax{4} valid dalam semua model

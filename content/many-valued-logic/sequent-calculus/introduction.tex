@@ -19,7 +19,7 @@ inferensi dalam kasus klasik.
 
 Ingat kembali bahwa suatu sekuen
 \begin{align*}
-    !A_1, \dots, !A_m & \Sequent !B_1, \dots, !B_n
+    !A_1, \dots, !A_n & \Sequent !B_1, \dots, !B_n
 \intertext{dapat ditafsirkan sebagai !!{formula}}
     (!A_1 \land \cdots \land !A_m) & \lif (!B_1 \lor \cdots \lor
 !B_n).
@@ -28,7 +28,7 @@ Dengan kata lain, !!^a{valuation}~$\pAssign{v}$ \emph{memenuhi} suatu sekuen
 $\Gamma\Sequent\Delta$ jika dan hanya jika $\pValue{v}(!A)=\False$ bagi
 suatu $!A\in\Gamma$ atau $\pValue{v}(!A)=\True$ bagi suatu
 $!A\in\Delta$. Dalam penafsiran ini, sekuen awal $!A\Sequent !A$ selalu
-dipenuhi, sebab $\pValue v(!A)=\True$ atau $\pValue v(!A)=\False$.
+dipenuhi, sebab $\pValue v(!A)=\True$ atau $\pValue(!A)=\False$.
 
 Berikut adalah aturan inferensi bagi implikasi dalam~$\Log{LK}$, dengan
 formula samping $\Gamma$, $\Delta$ dihilangkan:

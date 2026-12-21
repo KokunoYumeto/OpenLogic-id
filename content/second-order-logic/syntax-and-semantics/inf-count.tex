@@ -58,7 +58,7 @@ $\ran{f} \neq \Domain{M}$, maka suatu penugasan variabel dengan
 $s(u) = f$ menjadi saksi yang diperlukan.
 \end{proof}
 
-Suatu himpunan tak kosong $M$ bersifat !!{enumerable} jika terdapat suatu
+Suatu himpunan $M$ bersifat !!{enumerable} jika terdapat suatu
 enumerasi
 \[
 m_0, m_1, m_2, \dots
@@ -70,11 +70,11 @@ fungsi $f\colon M \to M$ sedemikian sehingga $z$, $f(z)$, $f(f(z))$, \dots,
 mencakup semua !!{element}s dari~$M$. Sebab, jika enumerasi itu ada, ambil
 $z = m_0$ dan $f(m_k) = m_{k+1}$ (atau $f(m_k) = m_k$ jika $m_k$ merupakan
 !!{element} terakhir dari enumerasi); itulah !!{element} dan fungsi yang
-diperlukan. Sebaliknya, jika $z$ dan $f$ semacam itu ada, maka dengan
-menghapus pengulangan dari $z$, $f(z)$, $f(f(z))$, \dots{} diperoleh suatu
-enumerasi atas~$M$, sehingga $M$ bersifat !!{enumerable}. Kita dapat
+diperlukan. Sebaliknya, jika $z$ dan $f$ semacam itu ada, maka
+$z$, $f(z)$, $f(f(z))$, \dots, merupakan suatu
+enumerasi atas~$M$, dan $M$ bersifat !!{enumerable}. Kita dapat
 mengungkapkan keberadaan $z$ dan~$f$ dalam logika orde kedua untuk menghasilkan
-suatu !!{sentence} yang benar dalam !!a{structure} jika dan hanya jika domain
+suatu !!{sentence} yang benar dalam !!a{structure} jika dan hanya jika
 !!{structure} tersebut !!{enumerable}:
 \[
 \fn{Count} \ident
@@ -90,23 +90,21 @@ $\Sat{M}{\fn{Count}}$ jika dan hanya jika $\Domain{M}$ !!{enumerable}.
 Andaikan $\Domain{M}$ !!{enumerable}, dan misalkan $m_0$, $m_1$, \dots,
 merupakan suatu enumerasi. Dengan menghapus pengulangan, kita dapat menjamin
 bahwa tidak ada $m_k$ yang muncul dua kali. Definisikan
-$f(m_k) = m_{k+1}$ bagi setiap anggota yang bukan anggota terakhir; jika
-enumerasinya berhingga, petakan anggota terakhir itu ke dirinya sendiri.
-Lalu, tetapkan $s(z) = m_0$ dan $s(u) = f$. Kita tunjukkan bahwa
+$f(m_k) = m_{k+1}$ dan tetapkan $s(z) = m_0$ serta $s(u) = f$. Kita tunjukkan bahwa
 \[
 \Sat{M}{\lforall[X][((X(z) \land \lforall[x][(X(x) \lif X(u(x)))])
     \lif \lforall[x][X(x)])]}[s]
 \]
-Misalkan $N \subseteq \Domain{M}$ sebarang. Andaikan pula bahwa
+Misalkan $M \subseteq \Domain{M}$ sebarang. Andaikan pula bahwa
 $\Sat{M}{(X(z) \land \lforall[x][(X(x) \lif
-X(u(x)))])}[\Subst{s}{N}{X}]$. Maka $\Subst{s}{N}{X}(z) \in N$, dan setiap
-kali $a \in N$, berlaku pula $(\Subst{s}{N}{X}(u))(a) \in N$. Dengan kata
-lain, karena $\varAssign{\Subst{s}{N}{X}}{s}{X}$, $m_0 \in N$ dan jika
-$a \in N$, maka $f(a) \in N$; jadi $m_0 \in N$,
-$m_1 = f(m_0) \in N$, $m_2 = f(f(m_0)) \in N$, dan seterusnya. Dengan
-demikian, $N = \Domain{M}$, sehingga
-$\Sat{M}{\lforall[x][X(x)]}[\Subst{s}{N}{X}]$. Karena
-$N \subseteq \Domain{M}$ dipilih secara sebarang, kita selesai:
+X(u(x)))])}[\Subst{s}{M}{X}]$. Maka $\Subst{s}{M}{X}(z) \in M$, dan setiap
+kali $x \in M$, berlaku pula $(\Subst{s}{M}{X}(u))(x) \in M$. Dengan kata
+lain, karena $\varAssign{\Subst{s}{M}{X}}{s}{X}$, $m_0 \in M$ dan jika
+$x \in M$, maka $f(x) \in M$; jadi $m_0 \in M$,
+$m_1 = f(m_0) \in M$, $m_2 = f(f(m_0)) \in M$, dan seterusnya. Dengan
+demikian, $M = \Domain{M}$, sehingga
+$\Sat{M}{\lforall[x][X(x)]}[\Subst{s}{M}{X}]$. Karena
+$M \subseteq \Domain{M}$ dipilih secara sebarang, kita selesai:
 $\Sat{M}{\fn{Count}}$.
 
 Sekarang andaikan $\Sat{M}{\fn{Count}}$, yakni,
@@ -115,20 +113,20 @@ Sekarang andaikan $\Sat{M}{\fn{Count}}$, yakni,
     \lif \lforall[x][X(x)])]}[s]
 \]
 bagi suatu~$s$. Misalkan $m = s(z)$ dan $f = s(u)$, lalu perhatikan
-$N = \{m, f(m), f(f(m)), \dots\}$. Himpunan $N$ yang didefinisikan demikian
+$M = \{m, f(m), f(f(m)), \dots\}$. Himpunan $M$ yang didefinisikan demikian
 jelas !!{enumerable}. Berdasarkan asumsi,
 \[
 \Sat{M}{(X(z) \land \lforall[x][(X(x) \lif X(u(x)))])
-    \lif \lforall[x][X(x)]}[\Subst{s}{N}{X}]
+    \lif \lforall[x][X(x)]}[\Subst{s}{M}{X}]
 \]
-Selain itu, $\Sat{M}{X(z)}[\Subst{s}{N}{X}]$, karena
-$N \ni m = \Subst{s}{N}{X}(z)$, dan juga
-$\Sat{M}{\lforall[x][(X(x) \lif X(u(x)))]}[\Subst{s}{N}{X}]$, karena setiap
-kali $a \in N$, berlaku pula $f(a) \in N$. Jadi, karena anteseden maupun
+Selain itu, $\Sat{M}{X(z)}[\Subst{s}{M}{X}]$, karena
+$M \ni m = \Subst{s}{M}{X}(z)$, dan juga
+$\Sat{M}{\lforall[x][(X(x) \lif X(u(x)))]}[\Subst{s}{M}{X}]$, karena setiap
+kali $x \in M$, berlaku pula $f(x) \in M$. Jadi, karena anteseden maupun
 kondisional tersebut terpenuhi, konsekuennya juga harus terpenuhi:
-$\Sat{M}{\lforall[x][X(x)]}[\Subst{s}{N}{X}]$. Namun, ini berarti bahwa
-$N = \Domain{M}$, sehingga $\Domain{M}$ !!{enumerable}, sebab berdasarkan
-definisi $N$ bersifat demikian.
+$\Sat{M}{\lforall[x][X(x)]}[\Subst{s}{M}{X}]$. Namun, ini berarti bahwa
+$M = \Domain{M}$, sehingga $\Domain{M}$ !!{enumerable}, sebab berdasarkan
+definisi $M$ bersifat demikian.
 \end{proof}
 
 \begin{prob}

@@ -34,8 +34,8 @@ $2^{n^2}$).
 Jika yang kita minati bukan logika~\Log{K}, melainkan logika yang didefinisikan
 oleh suatu kelas model (misalnya, model refleksif dan transitif), kita juga
 harus dapat menguji apakah relasi aksesibilitasnya merupakan jenis yang tepat. Kita dapat
-melakukannya apabila kerangka yang kita minati didefinisikan oleh daftar berhingga
-!!{formula}s modal yang diberikan secara eksplisit (misalnya, dengan menguji apakah \Ax{T} dan \Ax{4} valid
+melakukannya apabila kerangka yang kita minati didefinisikan oleh
+!!{formula}s modal (misalnya, dengan menguji apakah \Ax{T} dan \Ax{4} valid
 pada kerangka itu). Jadi, gagasannya ialah menelusuri semua kerangka berhingga,
 menguji setiap kerangka untuk menentukan apakah kerangka itu termasuk dalam
 kelas yang kita minati, lalu mendaftar semua model yang mungkin pada kerangka
@@ -63,7 +63,7 @@ akhirnya kita akan menentukan, bagi setiap formula yang tidak valid, bahwa
 formula itu memang tidak valid. Prosedur kita tidak akan berhenti jika formula
 tersebut valid. Jika selain itu kita dapat menunjukkan bahwa terdapat suatu
 ukuran maksimum bagi model berhingga yang dihasilkan prosedur kita, dan bahwa
-ukuran maksimum tersebut dapat dihitung dari !!{formula}~$!A$, kita akan
+ukuran maksimum tersebut hanya bergantung pada !!{formula}~$!A$, kita akan
 mempunyai batas ukuran model berhingga yang perlu diuji dalam pencarian model
 tandingan. Jika sampai batas itu kita belum menemukan model tandingan, berarti
 tidak ada model tandingan. Dengan demikian, prosedur kita benar-benar akan
@@ -76,7 +76,7 @@ banyak dunia dalam~$\mModel{M}$ yang berperilaku sama dalam segi-segi yang
 relevan, kita mungkin dapat mengumpulkan \emph{semua} dunia ke dalam berhingga
 banyak ``kelas'' dunia semacam itu (yang mungkin saja tak berhingga). Dengan
 kata lain, kita dapat mencoba mempartisi himpunan dunia dengan cara yang tepat, yakni
-sedemikian rupa sehingga setiap blok partisi mungkin memuat tak berhingga
+sedemikian rupa sehingga setiap blok partisi memuat tak berhingga
 banyak dunia, tetapi hanya terdapat berhingga banyak blok. Kemudian kita
 mendefinisikan model baru~$\mModel{M^*}$ yang dunia-dunianya adalah blok-blok
 partisi tersebut. Berhingga banyak blok partisi dalam model lama memberi kita
@@ -87,24 +87,23 @@ menghendaki model baru menjadi model tandingan bagi~$!A$ jika model lama
 demikian. Hal ini menuntut kita mendefinisikan partisi dan relasi aksesibilitas
 dari~$\mModel{M^*}$ dengan cara yang tepat.
 
-Untuk melihat bagaimana cara ini berjalan, pertama-tama bayangkan bahwa relasi
-aksesibilitasnya universal. $\mSat{M}{\Box !B}[w]$ jika dan
-hanya jika untuk setiap $v \in W$, $\mSat{M}{!B}[v]$, dan hal yang sama
+Untuk melihat bagaimana cara ini berjalan, pertama-tama bayangkan bahwa kita
+tidak mempunyai relasi aksesibilitas. $\mSat{M}{\Box !B}[w]$ jika dan
+hanya jika untuk suatu $v \in W$, $\mSat{M}{\Box !B}[v]$, dan hal yang sama
 berlaku bagi $\mModel{M^*}$, hanya saja dengan $[w]$ dan $[v]$. Sebagai
 gagasan awal, katakanlah bahwa dua dunia $u$ dan $v$ ekuivalen (termasuk dalam
 blok partisi yang sama) jika keduanya bersepakat mengenai semua
-!!{propositional variable}s yang muncul dalam formula tetap~$!A$,
-yakni $\mSat{M}{p}[u]$ jika dan hanya jika $\mSat{M}{p}[v]$ untuk setiap $p$
-tersebut. Misalkan
+!!{propositional variable}s dalam~$\mModel{M}$,
+yakni $\mSat{M}{p}[u]$ jika dan hanya jika $\mSat{M}{p}[v]$. Misalkan
 $V^*(p) = \Setabs{[w]}{\mSat{M}{p}[w]}$. Tujuan kita ialah menunjukkan bahwa
 $\mSat{M}{!A}[w]$ jika dan hanya jika $\mSat{M^*}{!A}[{[w]}]$. Jelas bahwa
 kita akan membuktikannya melalui induksi: kasus dasarnya ialah $!A \equiv p$.
-Pertama-tama, andaikan $\mSat{M}{p}[w]$. Maka $[w] \in V^*(p)$ menurut
+Pertama-tama, andaikan $\mSat{M}{p}[w]$. Maka $[w] \in V^*$ menurut
 definisi, sehingga $\mSat{M^*}{p}[{[w]}]$. Sekarang andaikan
 $\mSat{M^*}{p}[{[w]}]$. Ini berarti bahwa $[w] \in V^*(p)$, yakni bagi suatu
 $v$ yang ekuivalen dengan~$w$, $\mSat{M}{p}[v]$. Namun, ``$w$ ekuivalen
 dengan $v$'' berarti ``$w$ dan $v$ membuat !!{propositional variable}s yang
-sama yang muncul dalam~$!A$ bernilai benar,'' sehingga $\mSat{M}{p}[w]$. Sekarang, untuk langkah
+sama bernilai benar,'' sehingga $\mSat{M}{p}[w]$. Sekarang, untuk langkah
 induktif, misalnya $!A \ident \lnot !B$. Maka
 $\mSat{M}{\lnot !B}[w]$ jika dan hanya jika $\mSat/{M}{!B}[w]$, jika dan
 hanya jika $\mSat/{M^*}{!B}[{[w]}]$ (menurut hipotesis induksi), jika dan
@@ -124,8 +123,8 @@ $\mModel{M}$ membuat $!A$ bernilai benar pada~$w$. Namun, sekarang kita juga
 harus menunjukkan bahwa filtrasi \emph{memang ada}, yakni bahwa kita dapat
 mendefinisikan~$R^*$ sehingga memenuhi syarat-syarat yang diperlukan. Agar
 hal ini berhasil, kita harus mensyaratkan agar dunia $u$ dan~$v$ dianggap
-ekuivalen tepat ketika keduanya bersepakat mengenai semua sub-!!{formula}s
-dari~$!A$ (termasuk !!{propositional variable}s yang muncul dalam~$!A$). Karena $!A$ hanya mempunyai berhingga banyak sub-!!{formula}s,
+ekuivalen bukan hanya ketika keduanya bersepakat mengenai semua !!{propositional variable}s,
+melainkan juga mengenai semua sub-!!{formula}s dari~$!A$. Karena $!A$ hanya mempunyai berhingga banyak sub-!!{formula}s,
 hal ini tetap menjamin bahwa filtrasi tersebut berhingga. Ada lebih dari satu
 cara untuk mendefinisikan filtrasi, dan untuk memastikan bahwa relasi
 aksesibilitas filtrasi mempunyai sifat-sifat yang diperlukan (misalnya

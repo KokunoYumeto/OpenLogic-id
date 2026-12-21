@@ -41,18 +41,12 @@
   \olref[pis]{thm:p-isom1}.
 
   Untuk menunjukkan bahwa $\PIso{I}$ memenuhi sifat Maju, misalkan
-  $p \in \PIso{I}$. Apabila fungsi parsial ini tidak kosong, tulis
-  $p(a_i) = b_i$ bagi $i = 1$, \dots,~$n$. Tanpa mengurangi keumuman,
-  andaikan $a_1 <_1 a_2 <_1 \cdots <_1 a_n$.
-  Diberikan $a \in \Domain{M_1}$, kita memperoleh perluasan yang diinginkan
-  sebagai berikut. Jika unsur yang diberikan sudah berada dalam domain
-  fungsi parsial itu, fungsi tersebut sendiri merupakan perluasan yang
-  diinginkan. Jika fungsi parsial itu kosong, pasangan tunggal apa pun dengan
-  unsur yang diberikan sebagai komponen pertama dan suatu anggota struktur
-  kedua sebagai komponen kedua memberikan perluasan yang diinginkan. Dalam
-  semua kasus lainnya, unsur yang diberikan tidak berada dalam domain fungsi
-  parsial itu dan kita menemukan $b \in \Domain{M_2}$ sebagai berikut:
+  $p \in \PIso{I}$ dan misalkan $p(a_i) = b_i$ bagi $i = 1$, \dots,~$n$,
+  serta tanpa mengurangi keumuman andaikan $a_1 <_1 a_2 <_1 \cdots <_1 a_n$.
+  Diberikan $a \in \Domain{M_1}$, jika $a = a_i$ bagi suatu~$i$, maka $q = p$
+  sudah memadai. Jika tidak, temukan $b \in \Domain{M_2}$ sebagai berikut:
   \begin{enumerate}
+  \item jika $p = \emptyset$, ambil $b \in \Domain{M_2}$ sembarang;
   \item jika $a <_1 a_1$, ambil $b \in \Domain{M_2}$ sedemikian sehingga
     $b <_2 b_1$;
   \item jika $a_n <_1 a$, ambil $b \in \Domain{M_2}$ sedemikian sehingga
@@ -61,8 +55,8 @@
     $b \in \Domain{M_2}$ sedemikian sehingga $b_i <_2 b <_2 b_{i+1}$.
   \end{enumerate}
   Selalu mungkin menemukan $b$ dengan sifat yang diinginkan karena
-  $\Struct{M_2}$ merupakan urutan linear rapat tanpa titik ujung. Dalam
-  kasus-kasus terakhir ini, tetapkan $q = p \cup \{ \langle a, b \rangle
+  $\Struct{M_2}$ merupakan urutan linear rapat tanpa titik ujung. Tetapkan
+  $q = p \cup \{ \langle a, b \rangle
   \}$; maka $q \in \PIso{I}$ merupakan perluasan $p$ yang diinginkan. Ini
   menetapkan sifat Maju. Sifat Mundur dibuktikan dengan cara serupa. Jadi,
   $\Struct{M_1} \iso[p] \Struct{M_2}$; menurut

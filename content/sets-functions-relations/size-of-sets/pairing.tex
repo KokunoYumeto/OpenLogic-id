@@ -27,11 +27,11 @@ Fungsi ini akan memungkinkan kita menghitung tepat di posisi mana
 $\tuple{n, m}$ muncul dalam enumerasi kita.
 
 Sebenarnya, kita dapat mendefinisikan $g$ secara langsung dengan membuat dua
-pengamatan. Pertama: jika $m > 0$ dan baris ke-$n$ dan kolom ke-$m$ memuat nilai~$v$,
+pengamatan. Pertama: jika baris ke-$n$ dan kolom ke-$m$ memuat nilai~$v$,
 maka baris ke-$(n+1)$ dan kolom ke-$(m-1)$ memuat nilai $v + 1$. Kedua: baris
 pertama enumerasi kita terdiri atas bilangan segitiga, dimulai dengan $0$,
 $1$, $3$, $6$, dan seterusnya. Bilangan segitiga ke-$k$ adalah jumlah bilangan
-bulat positif hingga dan termasuk $k$, yang dapat dihitung sebagai
+asli $< k$, yang dapat dihitung sebagai
 $k(k+1)/2$. Dengan
 menggabungkan kedua pengamatan tersebut, perhatikan fungsi berikut:
 \[
@@ -89,7 +89,7 @@ tak hingga yang !!{enumerable} adalah !!{enumerable}.
 
 \begin{prob}
 Suatu himpunan bagian dari $\Nat$ disebut \emph{kofinit} jika dan hanya jika
-himpunan itu merupakan komplemen dalam $\Nat$ dari suatu himpunan hingga;
+himpunan itu merupakan komplemen dari suatu himpunan hingga $\Nat$;
 yakni, $A \subseteq \Nat$ kofinit jika dan hanya jika $\Nat\setminus A$
 hingga. Misalkan $I$ adalah himpunan yang !!{element}snya tepat semua himpunan
 bagian hingga dan kofinit dari $\Nat$. Tunjukkan bahwa $I$ adalah
@@ -105,7 +105,7 @@ dari semuanya juga !!{enumerable}. [Catatan: ini sulit!]
 
 \begin{prob}
 Misalkan $f \colon A \times B \to \Nat$ adalah sebarang fungsi pemasangan.
-Tunjukkan bahwa invers parsial dari $f$ pada daerah hasilnya menentukan suatu
+Tunjukkan bahwa invers dari $f$ adalah suatu
 enumerasi untuk $A \times B$.
 \end{prob}
 

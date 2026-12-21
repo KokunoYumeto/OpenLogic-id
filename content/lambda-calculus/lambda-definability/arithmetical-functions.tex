@@ -27,8 +27,8 @@ Suku yang !!{lambda define}s fungsi penerus ialah
     numeral Church. Perhatikan:}
    (\lambd[a][\lambd[fx][f ({a} f x)]])\,\num{n} & \redone
    \lambd[fx][f ({\num{n}} f x)].
-   \intertext{Suku tertanam $\num{n}fx$ memuat suatu redex karena
-     $\num{n}$ adalah $\lambd[fx][f^nx]$. Jadi, $\num{n}fx \red f^nx$;
+   \intertext{Suku tertanam $\num{n}fx$ adalah suatu redex karena
+     $\num{n}$ adalah $\lambd[fx][f^nx]$. Jadi, $\num{n}fx \redone f^nx$;
      karena itu, untuk keseluruhan suku kita memperoleh}
    \fn{Succ}\, \num n & \red \lambd[fx][f(f^n(x))],
 \end{align*}
@@ -72,15 +72,15 @@ Suku-suku berikut !!{lambda define} penjumlahan:
   dan $b$ adalah numeral Church $\num{n}$ dan $\num{m}$, suku ini tereduksi
   menjadi $f^{n+m}(x)$, yang identik dengan $f^{n}(f^{m}(x))$. Atau, secara
   bertahap:}
-  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \red
+  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \redone
   \lambd[fx][\num{n}\, f (\num {m}\, f x)] \\
-  & \red \lambd[fx][\num{n}\, f (f^m x)] \\
-  & \red \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
+  & \redone \lambd[fx][\num{n}\, f (f^m x)] \\
+  & \redone \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
 \intertext{Representasi penjumlahan yang kedua, $\fn{Add'}$, bekerja dengan
   cara berbeda. Jika diterapkan pada dua numeral Church $\num{n}$ dan
   $\num{m}$,}
 \fn{Add}' \num n \,\num m
-& \red \num{n}\, \fn{Succ}\, \num{m}.
+& \redone \num{n}\, \fn{Succ}\, \num{m}.
 \intertext{Namun, $\num{n} f x$ selalu tereduksi menjadi $f^n(x)$. Jadi,}
   \num{n}\,  \fn{Succ}\, \num{m} & \red \fn{Succ}^n(\num{m}).
 \end{align*}

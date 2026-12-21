@@ -1,0 +1,231 @@
+\chapter{Prakata}
+
+Buku ini adalah pengantar metalogika, yang ditujukan terutama bagi
+mahasiswa ilmu komputer dan filsafat. ``Metalogika'' disebut demikian
+karena merupakan disiplin yang mempelajari logika itu sendiri. Logika
+itu sendiri membahas kaidah-kaidah inferensi yang valid, dan versi
+simbolis atau formalnya menyajikan kaidah-kaidah tersebut dengan
+menggunakan bahasa formal, seperti bahasa logika proposisi dan logika
+orde pertama. Metalogika menyelidiki sifat-sifat bahasa-bahasa tersebut
+serta sifat-sifat kaidah inferensi yang benar yang menggunakannya.
+Disiplin ini mempelajari topik-topik seperti cara memberi makna yang
+tepat kepada ungkapan-ungkapan bahasa formal tersebut, cara membenarkan
+kaidah-kaidah inferensi yang valid, serta apa saja sifat-sifat berbagai
+sistem !!{derivation}, termasuk sifat-sifat komputasionalnya.
+Pertanyaan-pertanyaan ini penting dan menarik pada dirinya sendiri,
+karena bahasa dan sistem !!{derivation} yang diselidiki diterapkan di
+banyak bidang yang berbeda---terutama dalam matematika, filsafat, ilmu
+komputer, dan linguistik---tetapi juga berfungsi sebagai contoh tentang
+cara mempelajari sistem formal secara umum. Bahasa-bahasa logis yang
+kita pelajari di sini bukanlah satu-satunya yang diminati orang. Sebagai
+contoh, para ahli linguistik dan filsuf tertarik pada bahasa yang jauh
+lebih rumit daripada bahasa logika proposisi dan logika orde pertama,
+sedangkan para ilmuwan komputer tertarik pada \emph{jenis} bahasa lain
+yang sama sekali berbeda, seperti bahasa pemrograman. Dan metode-metode yang
+kita bahas---cara memberikan semantik bagi bahasa formal, cara
+membuktikan hasil tentang bahasa formal, cara menyelidiki sifat-sifat
+bahasa formal---dapat diterapkan dalam kasus-kasus tersebut juga.
+
+Seperti disiplin mana pun, metalogika memiliki sekumpulan hasil atau
+fakta sekaligus khazanah metode dan teknik, dan teks ini mencakup
+keduanya. Banyak mahasiswa tidak akan perlu mengetahui semua hasil yang
+kita bahas di luar mata kuliah ini, tetapi mereka akan membutuhkan dan
+menggunakan metode yang kita pakai untuk menetapkannya. Teorema
+L\"owenheim--Skolem, misalnya, tidak sering muncul dalam ilmu komputer,
+tetapi metode yang kita gunakan untuk membuktikannya sering muncul. Di
+sisi lain, banyak hasil yang kita bahas memang relevan dengan perdebatan
+tertentu, misalnya dalam filsafat ilmu dan metafisika. Mahasiswa
+filsafat mungkin tidak perlu mampu membuktikan hasil-hasil ini di luar
+mata kuliah ini, tetapi mereka perlu memahami apa saja hasil tersebut---dan
+Anda baru benar-benar \emph{memahami} hasil-hasil ini apabila Anda telah
+memikirkan secara mendalam definisi dan bukti yang diperlukan untuk
+menetapkannya. Sebagian karena alasan-alasan inilah, hasil dan metode
+yang dibahas dalam teks ini menjadi kajian yang dianjurkan---dalam
+beberapa kasus bahkan diwajibkan---bagi mahasiswa ilmu komputer dan
+filsafat.
+
+Materi buku ini dibagi menjadi tiga bagian. \Olref[sfr][][]{part}
+membahas teori himpunan. Logika dan metalogika secara historis berkaitan
+sangat erat dengan apa yang disebut ``dasar-dasar matematika.''
+Dasar-dasar matematika membahas bagaimana objek-objek matematis seperti
+bilangan bulat, bilangan rasional dan bilangan real, fungsi, ruang, dan
+sebagainya pada akhirnya harus dipahami. Teori himpunan memberikan satu
+jawaban (ada jawaban-jawaban lain), sehingga teori himpunan dan logika
+telah lama dipelajari berdampingan. Himpunan, relasi, dan fungsi juga
+hadir di mana-mana dalam segala bentuk penyelidikan formal, tidak hanya
+dalam matematika, tetapi juga dalam ilmu komputer dan di beberapa sudut
+filsafat yang lebih teknis. Tentu saja, untuk merumuskan dan membuktikan
+hasil tentang semantik dan teori bukti dalam logika serta dasar
+komputabilitas, sangat penting memiliki terminologi yang dapat digunakan
+untuk itu. Misalnya, kita akan membicarakan himpunan ungkapan, relasi
+konsekuensi dan keterbuktian, interpretasi simbol predikat (yang
+ternyata merupakan relasi), fungsi yang dapat dihitung, serta berbagai
+relasi di antaranya dan konstruksi yang menggunakannya. Akan sangat baik
+jika kita memiliki simbol ringkas untuk semua ini serta memikirkan
+secara mendalam sifat-sifat umum himpunan, relasi, dan fungsi. Jika Anda
+belum terbiasa berpikir secara matematis dan merumuskan bukti matematis,
+anggaplah bagian pertama tentang teori himpunan sebagai tempat latihan:
+semua definisi dasar akan diberikan, dan kita akan menyusun bukti yang
+semakin rumit dengan menggunakannya. Perhatikan bahwa memahami
+bukti-bukti ini---serta mampu menemukan dan merumuskannya sendiri---barangkali
+lebih penting daripada memahami hasil-hasilnya, terutama pada bagian
+pertama. Jika cara berpikir matematis merupakan hal baru bagi Anda,
+penting bagi Anda untuk memikirkan contoh-contoh dan soal-soalnya secara
+mendalam.
+
+Namun demikian, pada bagian pertama kita akan menetapkan satu hasil
+penting. Hasil ini---Teorema Cantor---bertumpu pada salah satu contoh
+analisis konseptual paling mencolok yang dapat ditemukan di bidang ilmu
+mana pun, yakni analisis Cantor tentang ketakhinggaan. Ketakhinggaan
+telah membingungkan matematikawan maupun filsuf selama berabad-abad.
+Hingga masa Cantor, tidak seorang pun tahu cara memikirkannya dengan
+tepat. Banyak orang bahkan menganggap keliru untuk memikirkannya sama
+sekali, dan meyakini bahwa gagasan tentang kumpulan tak hingga itu
+sendiri tidak koheren. Cantor menjadikan ketakhinggaan suatu pokok
+bahasan yang dapat kita tangani secara koheren, dan mengembangkan
+seluruh teori tentang kumpulan tak hingga---serta bilangan tak hingga
+yang dengannya kita dapat mengukur ukuran kumpulan tak hingga. Ia
+menunjukkan bahwa terdapat tingkat-tingkat ketakhinggaan yang berbeda.
+Teori bilangan ``transfinit'' ini indah dan rumit, dan kita tidak akan
+membahasnya terlalu jauh; tetapi kita akan dapat menunjukkan bahwa ada
+tingkat-tingkat ketakhinggaan yang berbeda, khususnya bahwa ada tingkat
+ketakhinggaan ``terhitung'' dan ``takterhitung.'' Hasil ini memiliki
+penerapan penting, tetapi juga sungguh merupakan jenis hasil yang
+seharusnya diketahui oleh setiap matematikawan, ilmuwan komputer, dan
+filsuf yang mumpuni.
+
+Dalam \olref[fol][][]{part}, kita beralih ke logika orde pertama. Kita
+akan mendefinisikan bahasa logika orde pertama dan semantiknya, yakni
+apa itu struktur orde pertama dan kapan suatu kalimat logika orde
+pertama benar dalam suatu struktur. Ini akan memungkinkan kita melakukan
+dua hal penting: (1)~Kita dapat mendefinisikan, dengan ketepatan
+matematis, kapan suatu kalimat merupakan konsekuensi logis dari kalimat
+lain. (2)~Kita juga dapat menelaah bagaimana relasi-relasi yang
+membentuk suatu struktur orde pertama dideskripsikan---dicirikan---oleh
+kalimat-kalimat yang benar di dalamnya. Hal ini secara khusus membawa
+kita pada pembahasan tentang metode aksiomatik, yaitu penggunaan
+kalimat-kalimat bahasa orde pertama untuk mencirikan jenis-jenis
+struktur tertentu. Teori bukti akan menjadi fokus kita berikutnya, dan
+kita akan mempelajari versi asli kalkulus sekuen dan deduksi alami
+sebagaimana didefinisikan pada tahun 1930-an oleh Gerhard Gentzen.
+(Pengajar Anda mungkin memilih untuk hanya membahas salah satunya; dalam
+hal itu setiap acuan pada ``!!{derivation}s'' dan ``!!{derivability}''
+mengacu pada sistem mana pun yang dipilihnya.) Gagasan semantis tentang
+konsekuensi dan gagasan sintaktis tentang !!{derivability} memberi kita
+dua cara yang sama sekali berbeda untuk memperjelas gagasan bahwa suatu
+kalimat dapat mengikuti dari beberapa kalimat lainnya. Teorema kesahihan
+dan kelengkapan menghubungkan kedua pencirian ini. Secara khusus, kita
+akan membuktikan teorema kelengkapan G\"odel, yang menyatakan bahwa
+setiap kali suatu kalimat merupakan konsekuensi semantis dari beberapa
+kalimat lainnya, kalimat itu juga !!{derivable} darinya. Rumusan yang
+ekuivalen ialah: jika sekumpulan kalimat konsisten---dalam arti tidak
+ada hal kontradiktif yang dapat dibuktikan darinya---maka terdapat suatu
+struktur yang membuat semuanya benar.
+
+Rumusan kedua dari teorema kelengkapan barangkali merupakan yang lebih
+mengejutkan. Sekitar waktu G\"odel membuktikan hasil ini (pada tahun
+1929), matematikawan Jerman David Hilbert terkenal memegang pandangan
+bahwa konsistensi (yakni kebebasan dari kontradiksi) adalah satu-satunya
+hal yang dituntut oleh eksistensi matematis. Dengan kata lain, setiap
+kali seorang matematikawan dapat mendeskripsikan suatu struktur atau
+kelas struktur secara koheren, ia berhak meyakini keberadaan struktur
+semacam itu. Pada waktu itu, banyak orang menganggap gagasan ini tidak
+masuk akal: hanya karena Anda dapat mendeskripsikan suatu struktur tanpa
+berkontradiksi dengan diri sendiri, tentu tidak otomatis berarti bahwa
+struktur semacam itu benar-benar ada. Namun, tepat itulah yang
+dinyatakan oleh teorema kelengkapan G\"odel. Selain aspek yang
+paradoksal---dan tentu saja menarik secara filosofis---ini, teorema
+kelengkapan juga memiliki dua penerapan penting yang memungkinkan kita
+membuktikan hasil-hasil lebih lanjut tentang keberadaan struktur yang
+membuat kalimat-kalimat tertentu benar. Keduanya adalah teorema
+kekompakan dan teorema L\"owenheim--Skolem.
+
+Dalam \olref[tur][][]{part}, kita menghubungkan logika dengan
+komputabilitas. Di sini pun ada kaitan historis: David Hilbert telah
+mengajukan sebagai masalah mendasar dalam logika untuk menemukan suatu
+metode mekanis yang dapat memutuskan, bagi suatu kalimat logika yang
+diberikan, apakah kalimat itu memiliki bukti. Metode semacam itu tentu
+saja ada untuk logika proposisi: kita cukup memeriksa semua tabel
+kebenaran, dan karena jumlahnya hanya berhingga, metode tersebut pada
+akhirnya menghasilkan jawaban yang benar. Metode langsung semacam itu
+tidak mungkin dilakukan untuk logika orde pertama, karena jumlah
+struktur yang mungkin tak hingga (dan struktur itu sendiri dapat tak
+hingga). Para ahli logika bekerja selama bertahun-tahun untuk menemukan
+metode yang lebih cerdik. Alonzo Church dan Alan Turing akhirnya
+menetapkan bahwa tidak ada metode semacam itu. Untuk melakukan ini,
+pertama-tama perlu diberikan definisi yang tepat tentang apa itu metode
+mekanis secara umum. Seandainya suatu prosedur keputusan telah diusulkan,
+kemungkinan besar prosedur itu akan dikenali sebagai metode efektif.
+Untuk membuktikan bahwa tidak terdapat metode efektif, Anda harus
+terlebih dahulu mendefinisikan ``metode efektif'' dan memberikan bukti
+ketakmungkinan berdasarkan definisi tersebut. Inilah yang dilakukan
+Turing: ia mengusulkan gagasan mesin Turing\footnote{Turing tentu saja
+tidak menamainya demikian sendiri.} sebagai model matematis tentang apa
+yang pada prinsipnya dapat dilakukan oleh suatu prosedur mekanis. Ini
+adalah contoh lain dari \emph{analisis konseptual} atas suatu konsep
+informal menggunakan perangkat matematis; dan bagi ilmu komputer,
+barangkali ini memiliki tingkat kepentingan yang sama dengan analisis
+Cantor tentang ketakhinggaan bagi matematika. Tugas besar terakhir kita
+adalah pembuktian dua teorema ketakmungkinan: kita akan menunjukkan
+bahwa apa yang disebut ``masalah penghentian'' tidak dapat diselesaikan
+oleh mesin Turing, dan akhirnya bahwa ``masalah keputusan'' Hilbert
+(untuk logika) juga tidak dapat diselesaikan.
+
+Teks ini bersifat matematis dalam arti bahwa kita membahas definisi
+matematis dan membuktikan hasil-hasil kita secara matematis. Namun, teks
+ini tidak bersifat matematis dalam arti bahwa Anda memerlukan latar
+belakang pengetahuan matematika yang luas. Tidak ada bagian dalam teks
+ini yang memerlukan pengetahuan aljabar, trigonometri, atau kalkulus.
+Kami juga telah berusaha secara khusus untuk tidak mensyaratkan
+keakraban dengan cara kerja matematika: sesungguhnya, sebagian dari
+tujuan buku ini adalah \emph{mengembangkan} jenis penalaran dan
+keterampilan pembuktian yang diperlukan untuk memahami dan membuktikan
+hasil-hasil kita. Susunan teks ini mengikuti konvensi matematika karena
+satu alasan: konvensi tersebut dikembangkan karena kejelasan dan
+ketepatan sangatlah penting, sehingga, misalnya, sangat penting untuk
+mengetahui kapan sesuatu ditegaskan sebagai kesimpulan suatu argumen,
+diajukan sebagai alasan bagi hal lain, atau dimaksudkan untuk
+memperkenalkan kosakata baru. Karena itu, kita mengikuti konvensi
+matematika dan melabeli bagian-bagian teks sebagai ``definisi'' jika
+digunakan untuk memperkenalkan terminologi atau simbol baru; dan sebagai
+``teorema,'' ``proposisi,'' ``lema,'' atau ``akibat'' ketika kita
+mencatat suatu hasil atau temuan. Di luar konvensi-konvensi ini, kita
+akan menggunakan metode pembuktian logis yang mungkin sudah akrab dari
+mata kuliah logika pertama, dan kita juga akan menggunakan secara luas
+metode \emph{induksi} untuk membuktikan hasil-hasil. Dua bab dalam
+lampiran dikhususkan untuk metode-metode pembuktian ini.
+
+\paragraph{Catatan bagi pengajar} Materi dalam buku ini cocok untuk mata
+kuliah kedua satu semester dalam logika formal. Saya membahasnya dalam
+12 minggu pada mata kuliah Logic~II yang diajarkan di University of
+Calgary, meskipun saya tidak membahas semuanya serinci yang ada dalam
+buku ini. Misalnya, saya biasanya hanya membahas deduksi alami, dan
+melewatkan bukti terperinci kelengkapan untuk identitas. Mahasiswa telah
+mengambil Logic~I, yang biasanya diajarkan menggunakan
+\emph{\href{https://forallx.openlogicproject.org}{forall x: Calgary}},
+yang memakai aturan deduksi alami yang sama, hanya saja dalam format
+Fitch.
+
+Versi terbaru buku ini tersedia dalam bentuk PDF di
+\href{https://slc.openlogicproject.org}{slc.openlogicproject.org},
+tetapi sering berubah. Lisensi CC BY memberi Anda hak untuk mengunduh
+dan mendistribusikan buku ini sendiri. Untuk memastikan bahwa semua
+mahasiswa Anda memiliki versi buku yang sama selama semester Anda
+menggunakannya, Anda sebaiknya melakukannya: unggah PDF yang Anda
+putuskan untuk dipakai ke LMS Anda alih-alih sekadar memberi mahasiswa
+tautannya. Anda juga bebas mencetak PDF tersebut melalui toko buku
+kampus Anda, meskipun sebagian toko buku dapat membeli dan menyediakan
+stok buku sampul tipis yang tersedia di Amazon.
+
+Sintaksis, semantik, dan sistem bukti bagi logika orde pertama didukung
+oleh aplikasi perangkat lunak pengajaran logika daring gratis karya
+Graham Leach-Krouse, yaitu \emph{Carnap}
+(\href{https://carnap.io}{carnap.io}). Aplikasi ini memungkinkan
+pengumpulan dan penilaian otomatis atas latihan-latihan seperti
+!!{derivation}s deduksi alami dan kalkulus sekuen, penyediaan struktur
+bagi teori-teori sederhana, serta latihan penyimbolan. Tersedia pula
+simulator mesin Turing di
+\href{https://turing.openlogicproject.org}{turing.openlogicproject.org}
+yang dapat digunakan untuk mengilustrasikan materi dalam
+\olref[tur][][]{part}. Contoh-contoh di sana sudah tersedia dan dimuat
+sebelumnya di dalam simulator tersebut.

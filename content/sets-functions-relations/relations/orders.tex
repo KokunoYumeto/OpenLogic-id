@@ -76,7 +76,7 @@ kosong), $s = s'$, atau $s = \tuple{s_1, \dots, s_n}$ dan
 $s' = \tuple{s_1, \dots, s_n, s_{n+1}, \dots, s_m}$. Jika
 $s \sqsubseteq s'$, kita juga mengatakan bahwa $s$ merupakan \emph{segmen
 awal} dari~$s'$. Relasi perluasan pada $A^*$ merupakan urutan parsial, tetapi
-secara umum bukan urutan linear. Sebagai contoh, jika $a \neq b$, maka
+bukan urutan linear. Sebagai contoh, jika $a \neq b$, maka
 $ab \not\sqsubseteq ba$ dan $ba \not\sqsubseteq ab$.
 \end{ex}
 
@@ -103,38 +103,38 @@ dengan memulai dari suatu urutan parsial, kita dapat memperoleh urutan ketat
 dengan menghapus~$\Id{A}$. Dua hasil berikut memperjelas pernyataan ini.
 
 \begin{prop}\ollabel{prop:stricttopartial}
-Jika $R$ merupakan urutan ketat pada~$A$, maka $S = R \cup \Id{A}$ merupakan
-urutan parsial. Selain itu, jika $R$ merupakan urutan linear ketat, maka $S$
+Jika $R$ merupakan urutan ketat pada~$A$, maka $R^+ = R \cup \Id{A}$ merupakan
+urutan parsial. Selain itu, jika $R$ merupakan urutan linear ketat, maka $R^+$
 merupakan urutan linear.
 \end{prop}
 
 \begin{proof}
 Andaikan $R$ merupakan urutan ketat, yakni $R \subseteq A^2$ serta $R$
-irefleksif, asimetris, dan transitif. Misalkan $S = R \cup \Id{A}$. Kita
-harus menunjukkan bahwa $S$ refleksif, antisimetris, dan transitif.
+irefleksif, asimetris, dan transitif. Misalkan $R^+ = R \cup \Id{A}$. Kita
+harus menunjukkan bahwa $R^+$ refleksif, antisimetris, dan transitif.
 
-$S$ jelas refleksif karena $\tuple{x, x} \in \Id{A} \subseteq S$ untuk
+$R^+$ jelas refleksif karena $\tuple{x, x} \in \Id{A} \subseteq R^+$ untuk
 semua $x \in A$.
 
-Untuk menunjukkan bahwa $S$ antisimetris, andaikan demi reductio bahwa
-$Sxy$ dan $Syx$, tetapi $x \neq y$. Karena
+Untuk menunjukkan bahwa $R^+$ antisimetris, andaikan demi reductio bahwa
+$R^+xy$ dan $R^+yx$, tetapi $x \neq y$. Karena
 $\tuple{x,y} \in R \cup \Id{A}$, sedangkan
 $\tuple{x, y} \notin \Id{A}$, harus berlaku $\tuple{x, y} \in R$, yakni
 $Rxy$. Dengan cara yang sama, berlaku~$Ryx$. Namun, hal ini bertentangan
 dengan asumsi bahwa $R$ asimetris.
 
-Untuk transitivitas, andaikan $Sxy$ dan $Syz$. Jika
+Untuk transitivitas, andaikan $R^+xy$ dan $R^+yz$. Jika
 $\tuple{x, y} \in R$ dan $\tuple{y,z} \in R$, maka
 $\tuple{x, z} \in R$ karena $R$ transitif. Jika tidak, maka
 $\tuple{x, y} \in \Id{A}$, yakni $x = y$, atau
 $\tuple{y, z} \in \Id{A}$, yakni $y = z$. Dalam kasus pertama, menurut asumsi
-berlaku $Syz$ dan $x = y$, sehingga $Sxz$. Kasus kedua serupa. Dalam kedua
-kasus, $Sxz$; jadi, $S$ juga transitif.
+berlaku $R^+yz$ dan $x = y$, sehingga $R^+xz$. Kasus kedua serupa. Dalam kedua
+kasus, $R^+xz$; jadi, $R^+$ juga transitif.
 
 Untuk klausa ``selain itu'', andaikan bahwa $R$ juga terhubung. Jadi, untuk
 semua $x \neq y$, berlaku $Rxy$ atau~$Ryx$, yakni
-$\tuple{x, y} \in R$ atau $\tuple{y, x} \in R$. Karena $R \subseteq S$,
-pernyataan ini tetap berlaku untuk $S$; jadi, $S$ juga terhubung.
+$\tuple{x, y} \in R$ atau $\tuple{y, x} \in R$. Karena $R \subseteq R^+$,
+pernyataan ini tetap berlaku untuk $R^+$; jadi, $R^+$ juga terhubung.
 \end{proof}
 
 \begin{prop}\ollabel{prop:partialtostrict}

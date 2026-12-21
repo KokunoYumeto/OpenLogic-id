@@ -38,7 +38,7 @@ lakukan langkah-langkah berikut:
     \item Fungsi transisinya ialah fungsi $\delta''$ yang diberikan oleh:
     \[\delta''(q,\sigma) =
     \begin{cases}
-      \delta(q,\sigma) & \text{jika $q \in Q$ dan $\delta(q,\sigma)$ terdefinisi}\\
+      \delta(q,\sigma) & \text{jika $q \in Q$}\\
       \delta'(q,\sigma) & \text{jika $q \in Q'$}\\
       \tuple{q_0', \sigma, \TMstay} & \text{jika $q \in Q$ dan
       $\delta(q,\sigma)$ tidak terdefinisi.}
@@ -74,17 +74,17 @@ keadaan mesin penjumlahan.
   \node[state]         (C) [right of=B] {$q_2$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge [loop above] node {\TMtrans{\TMstroke}{\TMblank}{\TMstay}} (C);
 \end{tikzpicture}
 \]
 Alih-alih berhenti dalam keadaan~$q_2$, kita ingin melanjutkan operasi untuk
-  menggandakan keluarannya. Ingatlah bahwa mesin pengganda menghapus simbol
-  $\TMstroke$ pertama dalam masukan dan menuliskan dua simbol~$\TMstroke$ pada
+  menggandakan keluarannya. Ingatlah bahwa mesin pengganda menghapus goresan
+  pertama dalam masukan dan menuliskan dua goresan pada
   keluaran yang terpisah. Mari kita tambahkan instruksi untuk memastikan bahwa
-  kepala pita membaca simbol~$\TMstroke$ pertama keluaran mesin penjumlahan.
+  kepala pita membaca goresan pertama keluaran mesin penjumlahan.
 \[
 \begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
                     semithick]
@@ -97,7 +97,7 @@ Alih-alih berhenti dalam keadaan~$q_2$, kita ingin melanjutkan operasi untuk
   \node[state]         (E) [below left of=D] {$q_4$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge node {\TMtrans{\TMstroke}{\TMblank}{\TMleft}} (D)
@@ -127,7 +127,7 @@ dalam \olref{fig:combined}.
   \node[state]         (6) [left of=5]  {$q_9$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge node {\TMtrans{\TMstroke}{\TMblank}{\TMleft}} (D)
@@ -154,14 +154,14 @@ dalam \olref{fig:combined}.
 \begin{prop}
     Jika $M$ dan $M'$ bersifat disiplin dan masing-masing menghitung fungsi
     $f\colon \Nat^k \to \Nat$ dan $f'\colon \Nat \to \Nat$, maka
-    $M \frown M'$ menghitung~$\comp{f}{f'}$. Jika $M$ dan $M'$ memiliki alfabet pita yang sama, $M \frown M'$ juga bersifat disiplin.
+    $M \frown M'$ bersifat disiplin dan menghitung~$\comp{f}{f'}$.
 \end{prop}
 
 \begin{proof}
     Karena $M$ bersifat disiplin, ketika mesin itu berhenti dengan keluaran
     $f(n_1,\dots,n_k) = m$, kepalanya sedang memindai petak~$1$. Jika kita
     kemudian memasuki keadaan awal~$M'$, mesin akan berhenti dengan keluaran
-    $f'(m)$ dan kembali memindai petak~$1$. Jika alfabet pitanya sama, syarat-syarat lain dalam
+    $f'(m)$ dan kembali memindai petak~$1$. Syarat-syarat lain dalam
     \olref[dis]{defn:disciplined} juga terpenuhi.
 \end{proof}
 

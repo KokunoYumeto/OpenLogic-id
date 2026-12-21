@@ -29,16 +29,15 @@ fungsi yang memetakan setiap
   beraritas~$n$ pada~$\Domain{M}$, yakni,
   $s(\Obj{V_i^n}) \subseteq \Domain{M}^n$;
 \item variabel fungsi beraritas~$n$~$\Obj{u_i^n}$ ke suatu fungsi
-  beraritas~$n$ dari $\Domain{M}^n$ ke~$\Domain{M}$, yakni,
+  beraritas~$n$ dari $\Domain{M}$ ke~$\Domain{M}$, yakni,
   $s(\Obj{u_i^n})\colon \Domain{M}^n \to \Domain{M}$.
 \end{enumerate}
 \end{defn}
 
 \begin{explain}
-!!^a{structure} menetapkan !!a{value} kepada setiap !!{constant}, fungsi
-kepada setiap !!{function}, dan relasi kepada setiap !!{predicate}; sedangkan
-penugasan variabel orde kedua menetapkan objek, relasi, dan fungsi kepada
-masing-masing variabel objek, relasi, dan fungsi. Bersama-sama, keduanya
+!!^a{structure} menetapkan !!a{value} kepada setiap !!{constant} dan
+!!{function}, sedangkan penugasan variabel orde kedua menetapkan objek
+dan fungsi kepada setiap variabel objek dan fungsi. Bersama-sama, keduanya
 memungkinkan kita menetapkan suatu nilai kepada setiap suku.
 \end{explain}
 
@@ -70,21 +69,21 @@ atau~$u$.)
   Jika $s$ merupakan penugasan !!a{variable} bagi !!a{structure}~$\Struct M$
   dan $m \in \Domain{M}$, maka penugasan~$\Subst{s}{m}{x}$ ialah penugasan
   !!{variable} yang didefinisikan oleh
-  \[\Subst{s}{m}{x}(y) = \begin{cases}
+  \[\Subst{s}{m}{y} = \begin{cases}
     m & \text{jika } y \ident x\\
-    s(y) & \text{jika tidak}.
+    s(y) & \text{jika tidak},
   \end{cases}\]
-  Jika $X$ merupakan !!{variable} relasi beraritas~$n$ dan $R \subseteq
-  \Domain{M}^n$, maka $\Subst{s}{R}{X}$ ialah penugasan !!{variable} yang
+  Jika $X$ merupakan !!{variable} relasi beraritas~$n$ dan $M \subseteq
+  \Domain{M}^n$, maka $\Subst{s}{M}{X}$ ialah penugasan !!{variable} yang
   didefinisikan oleh
-  \[\Subst{s}{R}{X}(y) = \begin{cases}
-    R & \text{jika } y \ident X\\
+  \[\Subst{s}{M}{y} = \begin{cases}
+    M & \text{jika } y \ident X\\
     s(y) & \text{jika tidak}.
   \end{cases}\]
   Jika $u$ merupakan !!{variable} fungsi beraritas~$n$ dan
   $f\colon \Domain{M}^n \to \Domain{M}$, maka $\Subst{s}{f}{u}$ ialah
   penugasan !!{variable} yang didefinisikan oleh
-  \[\Subst{s}{f}{u}(y) = \begin{cases}
+  \[\Subst{s}{f}{y} = \begin{cases}
     f & \text{jika } y \ident u\\
     s(y) & \text{jika tidak}.
   \end{cases}\]
@@ -96,18 +95,18 @@ atau~$u$.)
 Bagi !!{formula}s orde kedua~$!A$, definisi keterpenuhan sama seperti
 \olref[fol][syn][sat]{defn:satisfaction}, dengan penambahan berikut:
 \begin{enumerate}
-\item \indcase{!A}{\Atom{X}{t_1, \dots, t_n}}{$\Sat{M}{\indfrm}[s]$
+\item \indcase{!A}{\Atom{X^n}{t_1, \dots, t_n}}{$\Sat{M}{\indfrm}[s]$
   jika dan hanya jika $\langle \Value{t_1}{M}[s], \dots,
-  \Value{t_n}{M}[s] \rangle \in s(X)$.}
+  \Value{t_n}{M}[s] \rangle \in s(X^n)$.}
 \tagitem{prvAll}{%
   \indcase{!A}{\lforall[X][!B]}{$\Sat{M}{\indfrm}[s]$ jika dan hanya jika
-  bagi setiap $R \subseteq \Domain{M}^n$,
-  $\Sat{M}{!B}[\Subst{s}{R}{X}]$.}}{}
+  bagi setiap $M \subseteq \Domain{M}^n$,
+  $\Sat{M}{!B}[\Subst{s}{M}{X}]$.}}{}
 
 \tagitem{prvEx}{%
   \indcase{!A}{\lexists[X][!B]}{$\Sat{M}{\indfrm}[s]$ jika dan hanya jika
-  bagi setidaknya satu $R \subseteq \Domain{M}^n$ berlaku
-  $\Sat{M}{!B}[\Subst{s}{R}{X}]$.}}{}
+  bagi setidaknya satu $M \subseteq \Domain{M}^n$ berlaku
+  $\Sat{M}{!B}[\Subst{s}{M}{X}]$.}}{}
 
 \tagitem{prvAll}{%
   \indcase{!A}{\lforall[u][!B]}{$\Sat{M}{\indfrm}[s]$ jika dan hanya jika
@@ -127,8 +126,8 @@ Bagi !!{formula}s orde kedua~$!A$, definisi keterpenuhan sama seperti
   memuat !!{variable}s orde kedua $X$ dan~$Y$ (di sini dipahami beraritas
   satu). !!{sentence} orde pertama yang bersesuaian,
   $\lforall[z][(\Atom{P}{z} \liff \lnot \Atom{R}{z})]$, menyatakan bahwa
-  setiap objek termasuk dalam interpretasi~$P$ jika dan hanya jika
-  objek itu tidak termasuk dalam interpretasi~$R$. Dalam !!a{structure}, interpretasi
+  apa pun yang termasuk dalam interpretasi~$P$ tidak termasuk dalam
+  interpretasi~$R$, dan demikian pula sebaliknya. Dalam !!a{structure}, interpretasi
   !!a{predicate}~$P$ diberikan oleh interpretasi~$\Assign{P}{M}$. Namun,
   bagi !!{variable}s orde kedua seperti $X$ dan~$Y$, interpretasinya diberikan
   bukan oleh !!{structure} itu sendiri, melainkan oleh suatu penugasan
@@ -138,8 +137,8 @@ Bagi !!{formula}s orde kedua~$!A$, definisi keterpenuhan sama seperti
   suatu penugasan !!a{variable}~$s$.
 
   $\Sat{M}{\lforall[z][(\Atom{X}{z} \liff \lnot \Atom{Y}{z})]}[s]$
-  berlaku tepat ketika setiap objek termasuk dalam tepat satu dari
-  $s(X)$ dan~$s(Y)$, yakni, jika dan hanya jika
+  setiap kali !!{element}s dari~$s(X)$ bukan !!{element}s dari~$s(Y)$,
+  dan demikian pula sebaliknya, yakni, jika dan hanya jika
   $s(Y) = \Domain{M} \setminus s(X)$. Misalnya, ambil
   $\Domain{M} = \{1, 2, 3\}$. Karena tidak ada !!{predicate}s,
   !!{function}s, ataupun !!{constant}s yang terlibat, hanya domain
@@ -188,8 +187,8 @@ Bagi !!{formula}s orde kedua~$!A$, definisi keterpenuhan sama seperti
       \lforall[z][(\Atom{X}{z} \liff \lnot \Atom{Y}{z})])]]
   \]
   terpenuhi relatif terhadap setiap penugasan~$s$, karena kita selalu dapat
-  menemukan $N \subseteq \Domain{M}$ dengan $N \neq \Domain{M}$ (misalnya,
-  $N = \emptyset$).
+  menemukan $M \subseteq \Domain{M}$ dengan $M \neq \Domain{M}$ (misalnya,
+  $M = \emptyset$).
 \end{ex}
 
 \begin{ex}
@@ -211,7 +210,7 @@ Bagi !!{formula}s orde kedua~$!A$, definisi keterpenuhan sama seperti
   \begin{enumerate}
     \item Buktikan bahwa dalam logika orde kedua $!A \land !B$ ekuivalen
     dengan $\lforall[X][(!A \lif (!B \lif \lforall[x][X(x)])\lif
-    \lforall[x][X(x)])]$, dengan $X$ suatu variabel relasi satu-tempat yang tidak muncul bebas dalam $!A$ atau~$!B$.
+    \lforall[x][X(x)])]$.
     \item Temukan suatu formula orde kedua yang hanya menggunakan $\lforall$
     dan~$\lif$ serta ekuivalen dengan $!A \lor !B$.
   \end{enumerate}

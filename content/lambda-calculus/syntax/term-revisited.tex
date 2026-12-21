@@ -23,7 +23,7 @@ menjadi objek kajian kita selanjutnya. Huruf seperti $x, y$ tetap menyatakan
 variabel.
 
 Kita juga menggunakan notasi $\rep{M}$ untuk menyatakan sebarang
-!!{element} dari kelas~$M$, serta $\rep{M}[0], \rep{M}[1]$, dan seterusnya,
+!!{element} dari kelas~$M$, serta $\rep{M}[0], \rep{M}[1], etc. $
 jika kita memerlukan lebih dari satu.
 
 Kita menggunakan kembali notasi suku untuk menyederhanakan perumusan. Kita
@@ -41,16 +41,16 @@ konversi-$\alpha$ kompatibel.
 
 \begin{defn} \ollabel{def:fv}
   \emph{Variabel bebas} dari suatu kelas ekuivalensi-$\alpha$~$M$, atau
-  $\FV{M}$, didefinisikan sebagai $\FV{\rep{M}}$.
+  $FV(M)$, didefinisikan sebagai $FV(\rep{M})$.
 \end{defn}
 
-Definisi ini terdefinisi dengan baik karena $\FV{\rep{M}[0]} =
-\FV{\rep{M}[1]}$, sebagaimana ditunjukkan dalam \olref[alp]{thm:fv}.
+Definisi ini terdefinisi dengan baik karena $FV(\rep{M}[0]) =
+FV(\rep{M}[1])$, sebagaimana ditunjukkan dalam \olref[alp]{thm:fv}.
 
 Kita juga menggunakan kembali notasi substitusi pada kelas-kelas:
 \begin{defn} \ollabel{def:sub}
   \emph{Substitusi} $R$ bagi $y$ dalam $M$, atau $\Subst{M}{R}{y}$,
-  didefinisikan sebagai kelas ekuivalensi-$\alpha$ yang memuat $\Subst{\rep{M}}{\rep{R}}{y}$, untuk sebarang
+  didefinisikan sebagai $\Subst{\rep{M}}{\rep{R}}{y}$, untuk sebarang
   $\rep{M}$ dan $\rep{R}$ yang membuat substitusi tersebut terdefinisi.
 \end{defn}
 
@@ -76,7 +76,7 @@ Atas alasan yang sama, mulai sekarang kita akan mengandaikan bahwa wakil yang
 kita pilih selalu memenuhi syarat yang diperlukan bagi substitusi. Sebagai
 contoh, ketika melihat $\Subst{\lambd[x][N]}{R}{y}$, kita akan mengandaikan
 bahwa wakil $\lambd[x][N]$ dipilih sedemikian sehingga $x \neq y$ dan
-$x \notin \FV{R}$.
+$x \notin FV(R)$.
 
 Karena agak janggal menyebut $\lambd[x][x]$ sebuah ``kelas'', mulai sekarang
 mari kita menyebut objek-objek tersebut suku-$\Lambda$ (atau cukup ``suku''

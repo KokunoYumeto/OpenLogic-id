@@ -12,20 +12,15 @@
 
 Sifat Church--Rosser berlaku bagi reduksi-$\beta\eta$ ($\bered$).
 
-Tulis $M\beredone N$ jika $M\bredone N$ atau $M\eredone N$;
-jadi $\beredone$ adalah gabungan kedua relasi kontraksi satu-langkah yang
-kompatibel.
-
 \begin{lem}\ollabel{lem:one-par}
   Jika $M \beredone M'$, maka $M \beredpar M'$.
 \end{lem}
 
 \begin{proof}
-  Gunakan induksi pada derivasi kontraksi satu-langkah yang kompatibel.
-  Untuk kontraksi-$\eta$ pada akar, $M=\lambd[x][Nx]$, $M'=N$, dan
-  $x\notin\FV{N}$. Gunakan $N\beredpar N$ dari \olref[pbe]{thm:refl},
-  lalu \olref[pbe]{defn:beredpar5}. Kasus $\beta$ pada akar serta konteks
-  abstraksi dan aplikasi sama seperti dalam \olref[b]{lem:one-par}.
+  Dengan induksi pada !!{derivation} $M \beredone M'$. Jika $M \bredone
+  M'$ melalui konversi-$\eta$ (yaitu, \olref[syn][eta]{defn:beredone}), kita
+  menggunakan \olref[pbe]{thm:refl}. Kasus-kasus lainnya sama seperti dalam
+  \olref[b]{lem:one-par}.
 \end{proof}
 
 \begin{lem}\ollabel{lem:par-red}
@@ -35,8 +30,8 @@ kompatibel.
 \begin{proof} Dengan induksi pada !!{derivation} $M \beredpar M'$.
 
   Jika aturan terakhir adalah \olref[pbe]{defn:beredpar5}, maka
-  $M=\lambd[x][Nx]$ dan $M'=N'$ untuk suatu $x$, $N$, dan~$N'$ dengan
-  $x\notin\FV{N}$ serta $N\beredpar N'$. Kita dapat terlebih dahulu mereduksi
+  $M$ adalah $\lambd[x][Nx]$ dan $M'$ adalah $N'$ untuk suatu $x$, $N$, dan~$N'$ dengan
+  $x \notin FV(N)$ serta $N\beredpar N'$. Kita dapat terlebih dahulu mereduksi
   $\lambd[x][Nx]$ menjadi $N$ melalui konversi-$\eta$, lalu mengikuti
   rangkaian langkah $\beredone$ yang menunjukkan $N\bered N'$, yang berlaku
   berdasarkan hipotesis induksi.

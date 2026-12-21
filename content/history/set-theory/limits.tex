@@ -15,9 +15,9 @@ infinitesimal. Berikut caranya.
 
 Kita melihat bahwa ketika $\beta$ semakin kecil, kita memperoleh hampiran
 gradien yang semakin baik. Bahkan, ketika $\beta$ mendekati $0$ sedekat apa
-pun, nilai hasil bagi selisih $(f(c+\beta)-f(c))/\beta$ mendekati gradien yang
+pun, nilai $f'(c)$ ``cenderung tanpa batas'' menuju gradien yang
 kita inginkan. Jadi, alih-alih mempertimbangkan apa yang terjadi \emph{pada}
-$\beta=0$, kita hanya perlu mempertimbangkan \emph{kecenderungan} hasil bagi ini
+$\beta=0$, kita hanya perlu mempertimbangkan \emph{kecenderungan} $f'(c)$
 ketika $\beta$ mendekati~$0$.
 
 Dengan ungkapan ini, tantangan umumnya ialah memahami klaim berbentuk:
@@ -35,7 +35,7 @@ dengan~$\ell$ dengan membuat $x$ cukup dekat dengan~$c$. Lebih tepatnya,
 kita menetapkan bahwa $\lim_{x \rightarrow c}g(x)=\ell$ berarti:
 \[
 (\forall\epsilon > 0)(\exists \delta > 0)\forall x
-\left(0 < |x - c| < \delta \lif |g(x) - \ell| < \epsilon \right).
+\left(|x - c| < \delta \lif |g(x) - \ell| < \epsilon \right).
 \]
 Garis vertikal di sini menyatakan nilai mutlak. Artinya, $|x|=x$ jika
 $x\geq0$, dan $|x|=-x$ jika $x<0$; fungsi \emph{tersebut} dapat digambarkan
@@ -45,7 +45,7 @@ sebagai berikut:
 	\draw[->, gray] (-2.5,0) -- (2.5,0) node[right] {$x$};
 	\draw[->, gray] (0,-.2) -- (0,2.5) node[above] {$|x|$};
 
-	\foreach \x/\xtext in {-2/-2, -1/-1, 1/1, 2/2}
+	\foreach \x/\xtext in {-2/-2, -1,1, 1/1, 2/2}
 	\draw[shift={(\x,0)}] (0pt,2pt) -- (0pt,-2pt) node[below] {{$\xtext$}};
 
 	\foreach \y/\ytext in {1/1, 2/2}
@@ -56,9 +56,9 @@ sebagai berikut:
 \end{center}
 Jadi, secara kasar definisi itu mengatakan: Anda dapat membuat
 ``galat'' lebih kecil daripada $\epsilon$ (yakni
-$|g(x)-\ell|<\epsilon$) dengan memilih argumen yang tidak sama dengan $c$
-dan berjarak kurang dari $\delta$ dari~$c$ (yakni
-$0<|x-c|<\delta$).
+$|g(x)-\ell|<\epsilon$) dengan memilih argumen yang berjarak tidak lebih
+dari $\delta$ dari~$c$ (yakni
+$|x-c|<\delta$).
 
 Setelah mendefinisikan pengertian limit, kita dapat menggunakannya untuk
 sepenuhnya menghindari infinitesimal dengan menetapkan bahwa gradien $f$

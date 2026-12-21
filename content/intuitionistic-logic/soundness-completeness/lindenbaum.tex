@@ -55,7 +55,7 @@ prima formula:
   Misalkan $!B_1 \lor !C_1$, $!B_2 \lor !C_2$, \dots, merupakan enumerasi
   semua !!{formula}s berbentuk~$!B \lor !C$. Kita akan mendefinisikan suatu
   barisan menaik himpunan !!{formula}s~$\Gamma_n$, dengan setiap
-  $\Gamma_{n+1}$ didefinisikan sebagai $\Gamma_n$ bersama paling banyak satu !!{formula}
+  $\Gamma_{n+1}$ didefinisikan sebagai $\Gamma_n$ bersama satu !!{formula}
   baru. $\Gamma^*$ akan menjadi gabungan semua~$\Gamma_n$. !!^{formula}s
   baru dipilih sedemikian sehingga $\Gamma^*$ prima dan tetap memenuhi
   $\Gamma^* \Proves/ !A$. Ini berarti bahwa pada setiap tahap kita harus
@@ -87,7 +87,7 @@ prima formula:
   Pertama, kita menunjukkan bahwa untuk semua $n$,
   $\Gamma_n \Proves/ !A$. Kita melakukan induksi pada~$n$. Untuk $n=0$,
   klaim berlaku berdasarkan hipotesis teorema, yakni
-  $\Gamma \Proves/ !A$. Untuk $n \ge 0$, kita harus menunjukkan bahwa jika
+  $\Gamma \Proves/ !A$. Jika $n>0$, kita harus menunjukkan bahwa jika
   $\Gamma_n \Proves/ !A$, maka $\Gamma_{n+1} \Proves/ !A$. Jika $i(n)$
   tidak terdefinisi, $\Gamma_{n+1}=\Gamma_n$ dan tidak ada yang perlu
   dibuktikan. Jadi, andaikan $i(n)$ terdefinisi. Agar ringkas, tetapkan
@@ -108,8 +108,7 @@ prima formula:
 
   Jika $\Gamma^*\Proves !A$, terdapat suatu himpunan bagian berhingga
   $\Gamma'\subseteq\Gamma^*$ sedemikian sehingga $\Gamma'\Proves !A$.
-  Jika $\Gamma'=\emptyset$, maka $\Gamma_0\Proves !A$, yang langsung
-  bertentangan dengan hasil di atas. Jika $\Gamma'\ne\emptyset$, setiap
+  Setiap
   $!D\in\Gamma'$ harus termuat dalam $\Gamma_i$ untuk suatu~$i$. Misalkan
   $n$ merupakan indeks terbesar di antara indeks-indeks tersebut. Karena
   $\Gamma_i\subseteq\Gamma_n$ jika $i\le n$, berlaku
@@ -134,11 +133,11 @@ prima formula:
   enumerasi semua disjungsi, katakanlah sebagai $!B_j\lor !C_j$.
   $!B_j\lor !C_j$ memenuhi sifat-sifat dalam definisi $i(n)$: kita
   mempunyai $\Gamma_n\Proves !B_j\lor !C_j$, sedangkan
-  $!B_j\notin\Gamma_n$ dan $!C_j\notin\Gamma_n$. Pada setiap tahap selama
-  disjungsi ke-$j$ belum diproses, satu disjungsi yang memenuhi syarat dan
-  berindeks tidak lebih dari~$j$ tersingkir karena kita menambahkan salah satu
-  disjungennya. Hanya ada berhingga banyak indeks demikian. Karena itu, pada
-  suatu tahap~$m$ akan berlaku $j=i(m)$. Namun, kemudian
+  $!B_j\notin\Gamma_n$ dan $!C_j\notin\Gamma_n$. Pada setiap tahap,
+  sekurang-kurangnya satu disjungsi $!B_i \lor !C_i$ lebih sedikit yang
+  memenuhi syarat-syarat tersebut (sebab pada setiap tahap kita menambahkan
+  $!B_i$ atau $!C_i$), sehingga pada suatu tahap~$m$ akan berlaku $j=i(m)$.
+  Namun, kemudian
   $!B\in\Gamma_{m+1}$ atau
   $!C\in\Gamma_{m+1}$, bertentangan dengan asumsi bahwa
   $!B\notin\Gamma^*$ dan $!C\notin\Gamma^*$.

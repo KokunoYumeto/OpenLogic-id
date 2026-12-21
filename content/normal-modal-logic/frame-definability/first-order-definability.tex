@@ -52,22 +52,21 @@ $w_2$, \dots{} sedemikian sehingga $Rw_1w_2$, $Rw_2w_3$, \dots.
 Akan tetapi, tidak ada !!{formula} orde pertama yang mendefinisikan relasi
 transitif yang berfondasi baik secara konvers. Andaikan sebaliknya,
 $\Sat{M}{!F}$ jika dan hanya jika $R=\Assign{Q}{M}$ transitif dan berfondasi
-baik secara konvers. Bagi setiap $n\geq 2$, misalkan $!A_n$ ialah !!{formula}
+baik secara konvers. Misalkan $!A_n$ ialah !!{formula}
 \[
 (\Atom{Q}{a_1,a_2} \land \dots \land
     \Atom{Q}{a_{n-1},a_{n}}).
 \]
 Sekarang perhatikan himpunan !!{formula}s
 \[
-\Gamma=\{!F,!A_2,!A_3,\dots\}.
+\Gamma=\{!F,!A_1,!A_2,\dots\}.
 \]
-Setiap himpunan bagian berhingga dari~$\Gamma$ dapat dipenuhi. Jika himpunan
-bagian itu memuat suatu~$!A_n$, misalkan $k$ indeks terbesar yang muncul;
-jika tidak, tetapkan $k=1$. Ambil $\Domain{M_k}=\{1,\dots,k\}$,
-$\Assign{a_i}{M_k}=i$ untuk $i\leq k$ (dan tetapkan konstanta lainnya secara
-sebarang), serta $\Assign{Q}{M_k}=<$. Karena $<$ pada $\{1,\dots,k\}$
+Setiap himpunan bagian berhingga dari~$\Gamma$ dapat dipenuhi: misalkan $k$
+indeks terbesar sedemikian sehingga $!A_k$ berada dalam himpunan bagian itu,
+$\Domain{M_k}=\{1,\dots,k\}$, $\Assign{a_i}{M_k}=i$, dan
+$\Assign{Q}{M_k}=<$. Karena $<$ pada $\{1,\dots,k\}$
 transitif dan berfondasi baik secara konvers, $\Sat{M_k}{!F}$.
-$\Sat{M_k}{!A_i}$ menurut konstruksi bagi semua $2\leq i\leq k$. Menurut
+$\Sat{M_k}{!A_i}$ menurut konstruksi bagi semua $i \le k$. Menurut
 Teorema Kekompakan bagi logika orde pertama, $\Gamma$ dapat dipenuhi dalam
 suatu !!{structure}~$\Struct{M}$. Berdasarkan hipotesis, karena
 $\Sat{M}{!F}$, relasi $\Assign{Q}{M}$ berfondasi baik secara konvers. Namun,

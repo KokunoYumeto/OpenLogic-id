@@ -120,15 +120,13 @@ menunjukkan kepada !!{formula} bertanda mana aturan itu diterapkan (yakni
 
 Pencarian bukti mudah dilakukan dalam tableau. Kita menghasilkan tableau
 secara bertahap. Pada tahap~$0$, tuliskan saja !!{formula}s awal di bagian
-atas. Pada tahap~$n+1$, lakukan hal berikut untuk setiap simpul daun terbuka.
-Jika ada formula bertanda nonatomik yang belum diperluas pada cabang itu,
-selain yang berbentuk $\sFmla{\True}{\lforall}$ atau
-$\sFmla{\False}{\lexists}$, pilih yang pertama (paling atas) dan terapkan
-aturan perluasan cabangnya. Catat perluasan itu pada cabang tersebut.
-Jika tidak ada, lewati langkah ini dan lanjutkan ke kuantor yang dapat
-digunakan kembali di bawah. Setelah aturan diterapkan pada setiap cabang
-terbuka di bawah kemunculan bertanda itu, beri kemunculan tersebut tanda
-centang. (Contoh di atas dihasilkan dengan algoritma ini.)
+atas. Pada tahap~$n+1$, lakukan hal berikut untuk setiap simpul daun:
+temukan formula bertanda nonatomik pertama (paling atas) yang belum dicentang
+dan tidak berbentuk $\sFmla{\True}{\lforall}$ atau
+$\sFmla{\False}{\lexists}$. Terapkan aturan perluasan cabang pada formula
+tersebut. Setelah aturan diterapkan pada setiap cabang yang memuat formula
+bertanda itu, beri tanda centang padanya. (Contoh di atas dihasilkan dengan
+algoritma ini.)
 
 !!{formula}s bertanda yang berbentuk $\sFmla{\True}{\lforall}$ dan
 $\sFmla{\False}{\lexists}$ tidak pernah dicentang, sehingga harus
@@ -143,9 +141,7 @@ yang sudah muncul pada cabang (atau $\Obj c_0$ jika tidak ada
 !!{constant} yang muncul) dan !!{function}s yang muncul dalam
 !!{formula}s awal, sedemikian rupa sehingga !!{formula} bertanda yang
 bersesuaian, $\sFmla{\True}{!B(t)}$ atau~$\sFmla{\False}{!B(t)}$, belum
-muncul pada cabang. Jika tidak ada suku semacam itu, jangan tambahkan
-simpul bagi formula tersebut pada tahap ini; tinjau kembali pada tahap
-berikutnya ketika konstanta atau instans baru mungkin tersedia.
+muncul pada cabang.
 
 Jika pencarian bukti ini tidak menghasilkan tableau tertutup, tableau itu
 memuat cabang terbuka berhingga tempat semua !!{formula} nonatomiknya telah
@@ -160,45 +156,40 @@ $\Sat/{M}{!A}$. (Ambil $\Theta =
 \Setabs{!A}{\sFmla{\True}{!A} \text{ pada cabang}}$ dan $\Xi =
 \Setabs{!A}{\sFmla{\False}{!A} \text{ pada cabang}}$.)
 
-Tableau tertutup yang dihasilkan metode pencarian bukti ini dapat
-diterjemahkan menjadi bukti \Log{G3c} dengan mempertahankan semua formula
-yang terkumpul pada cabang dalam konteks sekuen: formula benar di kiri,
-formula salah di kanan. Perlakukan simpul-simpul berturutan hasil satu
-perluasan sebagai satu kelompok. Pertahankan formula utama yang telah
-diperluas dalam konteks, sebab penutupan tableau yang kemudian mungkin
-masih merujuk kepadanya. Mulai dari cabang-cabang tertutup. Cabang yang tertutup oleh $\sFmla{\True}{\lfalse}$
-memberikan aksioma kepalsuan kiri. Pasangan dengan tanda berlawanan
-memberikan sekuen $!A,\Pi\Sequent\Lambda,!A$; ini merupakan aksioma
-identitas jika $!A$ atomik, dan jika tidak, mempunyai bukti identitas
-umum dari \olref[seq][ex]{prop:G3c-axioms}. Untuk setiap kelompok
-perluasan, gunakan aturan \LeftR{\star} atau \RightR{\star} yang
-bersesuaian dengan konteks cabang yang dipertahankan. Jika mempertahankan
-formula utama menghasilkan salinan tambahan dalam kesimpulan, hilangkan
-salinan itu dengan kontraksi yang admisibel. Aturan universal kiri dan
-eksistensial kanan sudah mempertahankan formula utamanya. Dengan demikian
-kita memperoleh bukti sekuen awal. Untuk contoh di atas, pola aturan yang
-sama memberikan bukti berikut; keempat sekuen paling atas menggunakan
-identitas umum ketika formula skematisnya tidak atomik:
+Tableau yang dihasilkan metode pencarian bukti ini dapat dengan mudah
+diterjemahkan menjadi bukti \Log{G3c} dengan menetapkan sebuah sekuen pada
+setiap simpul. Jika formula-formula awal bersesuaian dengan suatu sekuen
+$\Gamma \Sequent \Delta$, beri setiap formula awal label
+$\Gamma \Sequent \Delta$. Jika suatu cabang diperluas dengan menerapkan
+aturan perluasan cabang pada !!{formula} bertanda $\sFmla{\True}{!A}$,
+maka daunnya diberi label $!A, \Pi \Sequent \Lambda$, dan jika diterapkan
+pada !!{formula} bertanda $\sFmla{\False}{!A}$, daunnya diberi label
+$\Pi \Sequent \Lambda, !A$. Di tempat tableau menerapkan aturan
+\TRule{\True}{\star}, terapkan aturan \LeftR{\star} pada sekuen (dengan
+$!A$ prinsipal); di tempat tableau menerapkan aturan
+\TRule{\False}{\star}, terapkan aturan \RightR{\star}. Premis-premis
+aturan tersebut adalah sekuen-sekuen yang melabeli simpul bersesuaian yang
+ditambahkan ke tableau. Setelah tableau tertutup oleh $\sFmla{\True}{!A}$
+dan $\sFmla{\False}{!A}$, label simpul daun terakhir akan berupa sekuen
+berbentuk $!A, \Pi \Sequent \Lambda, !A$. Beberapa simpul berurutan dalam
+tableau akan diberi sekuen yang sama; hapus duplikatnya. Misalnya, tableau
+di atas diterjemahkan menjadi !!{proof}:
 \begin{maxwidth}
 $
-\AxiomC{}
-\Deduce$!A \fCenter !A, !B$
+\Axiom$!A \fCenter !A, !B$
 \RightLabel{\RightR{\lor}}
 \UnaryInf$!A \fCenter !A \lor !B$
-\AxiomC{}
-\Deduce$!A \fCenter !A, !C$
+\Axiom$!A \fCenter !A, !C$
 \RightLabel{\RightR{\lor}}
 \UnaryInf$!A \fCenter !A \lor !C$
 \RightLabel{\RightR{\land}}
 \BinaryInf$!A \fCenter (!A \lor !B) \land (!A \lor !C)$
-\AxiomC{}
-\Deduce$!B, !C \fCenter !A, !B$
+\Axiom$!B, !C \fCenter !A, !B$
 \RightLabel{\RightR{\lor}}
 \UnaryInf$!B, !C \fCenter !A \lor !B$
 \RightLabel{\LeftR{\land}}
 \UnaryInf$!B \land !C \fCenter !A \lor !B$
-\AxiomC{}
-\Deduce$!B, !C \fCenter !A, !C$
+\Axiom$!B, !C \fCenter !A, !C$
 \RightLabel{\RightR{\lor}}
 \UnaryInf$!B, !C \fCenter !A \lor !C$
 \RightLabel{\LeftR{\land}}

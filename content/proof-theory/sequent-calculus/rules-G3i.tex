@@ -39,14 +39,14 @@ $!C, \Gamma \Sequent !C$ & $\lfalse, \Gamma \Sequent \Delta$
 \DisplayProof
 &
 \begin{tabular}[t]{@{}r@{}}
-\Axiom$\Gamma \fCenter !A$
+\Axiom$\Gamma \fCenter \Delta, !A$
 \RightLabel{\RightR{\lor}}
-\UnaryInf$ \Gamma \fCenter !A \lor !B$
+\UnaryInf$ \Gamma \fCenter \Delta, !A \lor !B$
 \DisplayProof
 \\[3ex]
-\Axiom$\Gamma \fCenter !B$
+\Axiom$ \Gamma \fCenter \Delta, !B$
 \RightLabel{\RightR{\lor}}
-\UnaryInf$ \Gamma \fCenter !A \lor !B$
+\UnaryInf$ \Gamma \fCenter \Delta, !A \lor !B$
 \DisplayProof\\[3ex]
 \end{tabular}
 \\[4ex]
@@ -86,10 +86,8 @@ $\RightR{\forall}$ dan $\LeftR{\exists}$, !!{constant}~$a$ tidak boleh
 muncul dalam sekuen kesimpulan. $\Gamma$ merupakan multihimpunan
 !!{formula}s, sedangkan $\Delta$ boleh kosong atau memuat satu
 !!a{formula}. Dalam aksioma, !!{formula}~$!C$ harus atomik.
-Kalkulus minimal \Log{G3m} menggunakan fragmen \Log{G3i} dengan
-sukseden tak kosong, memperlakukan $\lnot !A$ sebagai
-$!A\lif\lfalse$, serta menghapus aturan negasi primitif dan
-aksioma kepalsuan $\lfalse,\Gamma\Sequent\Delta$.}
+\Log{G1m} adalah \Log{G1i} tanpa aksioma $\lfalse, \Gamma \Sequent
+\Delta$.}
 \ollabel{tab:G3i}
 \end{table}
 

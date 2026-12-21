@@ -29,7 +29,7 @@ pernah digunakan kembali. Mari kita perkenalkan definisi berikut.
 
 \begin{lem}\ollabel{lem:subst-regular} Jika $\pi$ reguler dan berakhir pada
 $\Gamma \Sequent \Delta$, $c$ adalah !!a{constant} yang tidak digunakan
-sebagai variabel eigen dalam~$\pi$, dan $t$~adalah term tertutup yang tidak memuat
+sebagai variabel eigen dalam~$\pi$, dan $t$~adalah term yang tidak memuat
 variabel eigen apa pun dari~$\pi$, maka $\Subst{\pi}{t}{c}$ yang dihasilkan
 dari~$\pi$ dengan mengganti setiap kemunculan~$c$ oleh~$t$ merupakan
 !!a{proof} reguler. Sekuen akhir $\Subst{\pi}{t}{c}$ ialah
@@ -78,7 +78,7 @@ $\Subst{\Gamma}{t}{c} = \Setabs{!A(t)}{!A(c) \in \Gamma}$.
     \AxiomC{}
     \RightLabel{$\pi'$}
     \Deduce$!A(s(c),c), \lforall[x][!A(x,c)], \Gamma(c) \fCenter \Delta'(c)$
-    \RightLabel{\LeftR{\lforall}}
+    \RightLabel{\RightR{\lforall}}
     \UnaryInf$\lforall[x][!A(x,c)], \Gamma(c) \fCenter \Delta'(c)$
     \DisplayProof
     \]
@@ -90,7 +90,7 @@ $\Subst{\Gamma}{t}{c} = \Setabs{!A(t)}{!A(c) \in \Gamma}$.
     \AxiomC{}
     \RightLabel{$\Subst{\pi'}{t}{c}$}
     \Deduce$!A(s(t),t), \lforall[x][!A(x,t)], \Gamma(t) \fCenter \Delta'(t)$
-    \RightLabel{\LeftR{\lforall}}
+    \RightLabel{\RightR{\lforall}}
     \UnaryInf$\lforall[x][!A(x,t)], \Gamma(t) \fCenter \Delta'(t)$
     \DisplayProof
     \]
@@ -121,11 +121,11 @@ dalam~$\pi$ \emph{bersih} jika variabel eigennya bukan variabel eigen bagi
 inferensi lain dan tidak muncul di mana pun dalam~$\pi$ kecuali dalam
 sub-!!{proof} langsung dari inferensi tersebut; jika tidak, sebut inferensi
 itu \emph{kotor}. Misalkan $n$ adalah banyaknya inferensi kotor dengan variabel
-eigen dalam~$\pi$. Kita menunjukkan, dengan induksi kuat pada~$n$, bahwa
+eigen dalam~$\pi$. Kita menunjukkan, dengan induksi pada~$n$, bahwa
 $\pi$~dapat diubah menjadi !!{proof} reguler~$\pi'$ yang diperlukan. Jika
 $n=0$, semua inferensi dengan variabel eigen dalam~$\pi$ bersih, sehingga $\pi$
 reguler dan tidak ada lagi yang harus dibuktikan. Jika tidak, pilih suatu
-inferensi kotor dengan variabel eigen yang posisinya paling tinggi, misalnya
+inferensi dengan variabel eigen yang posisinya paling tinggi, misalnya
 \RightR{\lforall}. Sub-!!{proof}~$\pi_1$ dari~$\pi$ yang berakhir padanya
 berbentuk
     \[
@@ -138,7 +138,7 @@ berbentuk
     \]
 Perhatikan bahwa karena $c$ merupakan variabel eigen, variabel tersebut tidak
 muncul dalam~$\Gamma$, $\Delta$, ataupun $\lforall[x][!A(x)]$. Bukti $\pi_2$
-reguler karena tidak memuat inferensi kotor dengan variabel eigen. Ambil
+reguler karena sama sekali tidak memuat inferensi dengan variabel eigen. Ambil
 !!a{constant}~$a$ yang tidak muncul dalam~$\pi$. Menurut
 \olref{lem:subst-regular}, $\Subst{\pi_2}{a}{c}$ merupakan bukti reguler
 atas $\Gamma \fCenter \Delta, !A(a)$, dan kita dapat menerapkan
@@ -154,7 +154,7 @@ bukti $\pi_1'$,
     \]
 kita telah mengganti satu inferensi kotor yang menggunakan variabel eigen dengan inferensi
 bersih, dan satu-satunya perbedaan ialah penggantian variabel eigen $c$
-dengan~$a$. Bukti yang dihasilkan mempunyai paling banyak $n-1$ inferensi kotor dengan
+dengan~$a$. Bukti yang dihasilkan mempunyai $n-1$ inferensi kotor dengan
 variabel eigen, dan hasilnya mengikuti dari hipotesis induksi.
 \end{proof}
 

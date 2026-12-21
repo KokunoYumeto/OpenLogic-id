@@ -16,7 +16,7 @@ ditambahkan. Dalam setiap kasus, aturan yang diterapkan pada !!{formula}
 bertanda $\sFmla{S}{!A}[\sigma]$ menghasilkan !!{formula} baru yang juga
 berprefiks~$\sigma$. Hal ini seharusnya jelas secara intuitif: misalnya, jika
 $!A \land !B$ benar pada (dunia yang dinamai oleh)~$\sigma$, maka $!A$ dan
-$!B$ benar pada~$\sigma$; aturan ini mempertahankan prefiks yang sama. Kita menghimpun aturan
+$!B$ benar pada~$\sigma$ (dan tidak pada dunia lain mana pun). Kita menghimpun aturan
 untuk $\land$ dan $\lor$ dalam \olref{tab:prop-rules}.
 
 \begin{table}
@@ -90,19 +90,19 @@ jika dan hanya jika terdapat tableau tertutup untuk asumsi-asumsi
 \]
 
 Untuk kondisional~$\lif$, aturannya berbeda dari kasus klasik dan modal.
-Aturan $\TRule{\True}{\lif}$ memperluas suatu cabang yang memuat
+Aturan $\TRule{\lif}{\True}$ memperluas suatu cabang yang memuat
 $\sFmla{\True}{!A \lif !B}[\sigma]$ dengan
-$\sFmla{\False}{!A}[\sigma.{*}]$ dan
-$\sFmla{\True}{!B}[\sigma.{*}]$ pada dua cabang yang berbeda. Aturan ini
+$\sFmla{\True}{!A}[\sigma.{*}]$ dan
+$\sFmla{\False}{!B}[\sigma.{*}]$ pada dua cabang yang berbeda. Aturan ini
 hanya dapat diterapkan untuk prefiks~$\sigma.{*}$ yang \emph{sudah} muncul
 pada cabang tempat aturan tersebut diterapkan. Mari kita sebut prefiks
 semacam itu ``sudah digunakan'' (pada cabang tersebut). (Karena
 $\sigma.{*}$ mencakup $\sigma$ sendiri, aturan itu selalu dapat diterapkan
 dengan menambahkan formula bertanda berprefiks
-$\sFmla{\False}{!A}[\sigma]$ dan $\sFmla{\True}{!B}[\sigma]$ pada cabang
+$\sFmla{\True}{!A}[\sigma]$ dan $\sFmla{\False}{!B}[\sigma]$ pada cabang
 yang terpisah.)
 
-Aturan $\TRule{\False}{\lif}$ memperluas suatu cabang yang memuat
+Aturan $\TRule{\lif}{\False}$ memperluas suatu cabang yang memuat
 $\sFmla{\False}{!A \lif !B}[\sigma]$ dengan
 $\sFmla{\True}{!A}[\sigma.n]$ dan $\sFmla{\False}{!B}[\sigma.n]$ pada
 cabang yang sama, dengan $\sigma.n$ sebagai prefiks yang baru pada cabang

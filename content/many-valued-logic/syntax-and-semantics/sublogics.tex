@@ -34,10 +34,7 @@ pada $\{\True,\False\}$, persis sama dengan fungsi kebenaran klasik.
     jika $x,y\in\{\True,\False\}$.
   \end{enumerate}
   Maka, bagi setiap valuasi~$\pAssign v$ ke dalam~$V$ sedemikian sehingga
-  $\pAssign v(p)\in\{\True,\False\}$ bagi setiap !!{propositional variable}~$p$,
-  dan bagi setiap formula dalam
-  fragmen klasik yang dibangun dari variabel proposisional hanya dengan
-  keempat konektif dalam hipotesis, berlaku
+  $\pAssign v(p)\in\{\True,\False\}$,
   $\pValue v[\Log L](!A)=\pValue v[\LogCL](!A)$.
 \end{prop}
 
@@ -70,11 +67,10 @@ Kasus $!A\ident(!B\lor !C)$ dan $!A\ident(!B\lif !C)$ serupa.
 
 \begin{cor}
   Jika suatu logika bernilai banyak memenuhi syarat-syarat dalam
-  \olref{prop:mvl-cl}, $\True\in V^+$, dan $\False\notin V^+$, maka pada
-  fragmen klasik bersama berlaku
+  \olref{prop:mvl-cl}, $\True\in V^+$, dan $\False\notin V^+$, maka
   ${\Entails[\Log L]}\subseteq{\Entails[\LogCL]}$; yakni, jika
   $\Gamma\Entails[\Log L]!B$, maka $\Gamma\Entails[\LogCL]!B$. Secara
-  khusus, setiap tautologi dari~$\Log L$ dalam fragmen tersebut juga
+  khusus, setiap tautologi dari~$\Log L$ juga
   merupakan tautologi klasik.
 \end{cor}
 
@@ -88,7 +84,7 @@ Kasus $!A\ident(!B\lor !C)$ dan $!A\ident(!B\lif !C)$ serupa.
   Berdasarkan \olref{prop:mvl-cl}, $\pValue v[\Log L](!A)=\True$ bagi setiap
   $!A\in\Gamma$ dan $\pValue v[\Log L](!B)=\False$. Karena
   $\True\in V^+$ dan $\False\notin V^+$, berarti
-  $\pSat{v}{\Gamma}[\Log L]$ dan $\pSat/{v}{!B}[\Log L]$; dengan kata lain,
+  $\pAssign v \Entails[\Log L] \Gamma$ dan $\pAssign v \Entails/[\Log L] !B$; dengan kata lain,
   $\Gamma\Entails/[\Log L]!B$.
 \end{proof}
 \end{document}

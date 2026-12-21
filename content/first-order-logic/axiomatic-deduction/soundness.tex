@@ -56,32 +56,18 @@ suatu sistem !!{derivation} sangatlah penting.
 
 \begin{thm}[Kesahihan]
 \ollabel{thm:soundness}
-\iftag{FOL}{Misalkan $\Gamma$ adalah himpunan kalimat dan $!A$ suatu
-kalimat. }{}Jika $\Gamma \Proves !A$, maka $\Gamma \Entails !A$.
+Jika $\Gamma \Proves !A$, maka $\Gamma \Entails !A$.
 \end{thm}
 
 \begin{proof}
-\iftag{FOL}{Pilih himpunan premis berhingga. Ganti setiap variabel bebas
-dalam !!{derivation} berhingganya dengan konstanta baru yang berbeda,
-dengan penggantian yang sama pada setiap kemunculan bebas. Premis-premis
-dan kesimpulan yang berupa kalimat tetap, dan semua formula antara
-menjadi kalimat. Penggantian ini mempertahankan instans aksioma, modus
-ponens, dan aturan kuantor: konstanta-konstanta baru berbeda dari setiap
-konstanta eigen yang sudah ada dalam !!{derivation}. Setiap struktur untuk
-bahasa semula memiliki perluasan yang menafsirkan sejumlah berhingga
-konstanta baru tersebut. Jadi, cukup membuktikan kesahihan !!{derivation}
-kalimat ini dari himpunan premis berhingga, yang kembali kita lambangkan
-dengan $\Gamma$.}{}
-Kita melakukan induksi pada jumlah langkah dalam !!{derivation} dari
-$!A$ berdasarkan $\Gamma$ yang dijustifikasi oleh aturan inferensi. Jika
+Dengan induksi pada panjang !!{derivation} dari $!A$ berdasarkan
+$\Gamma$. Jika
 tidak ada langkah yang dijustifikasi oleh inferensi, maka semua
 !!{formula}s dalam !!{derivation} tersebut merupakan instans aksioma atau
 anggota~$\Gamma$. Menurut proposisi sebelumnya, semua aksioma
 \iftag{FOL}{valid}{merupakan tautologi}; jadi, jika $!A$ merupakan
 aksioma, maka $\Gamma \Entails !A$. Jika $!A \in \Gamma$, maka secara
-trivial $\Gamma \Entails !A$. Argumen langsung yang sama berlaku
-setiap kali baris terakhir merupakan aksioma atau premis, terlepas dari
-langkah-langkah inferensi sebelumnya.
+trivial $\Gamma \Entails !A$.
 
 Jika langkah terakhir !!{derivation} dari~$!A$ dijustifikasi oleh modus
 ponens, maka !!{derivation} tersebut memuat !!{formula}s $!B$ dan
@@ -142,12 +128,12 @@ $\lexists[x][!B(x)] \lif !C$, kita tinggalkan sebagai latihan.}{}
 
 \begin{cor}
 \ollabel{cor:weak-soundness}
-Jika $\Proves !A$\iftag{FOL}{ dan $!A$ suatu kalimat}{}, maka $!A$ \iftag{FOL}{valid}{merupakan tautologi}.
+Jika $\Proves !A$, maka $!A$ \iftag{FOL}{valid}{merupakan tautologi}.
 \end{cor}
 
 \begin{cor}
 \ollabel{cor:consistency-soundness}
-Jika $\Gamma$ \iftag{FOL}{merupakan himpunan kalimat yang dapat dipenuhi}{dapat dipenuhi},
+Jika $\Gamma$ dapat dipenuhi,
 maka himpunan tersebut konsisten.
 \end{cor}
 

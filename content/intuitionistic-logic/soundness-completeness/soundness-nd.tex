@@ -35,7 +35,7 @@ himpunan asumsi, maka himpunan asumsi tersebut mengikutkan !!{formula} itu.
       $\Gamma \Proves !B$ dan $\Delta \Proves !C$. Berdasarkan hipotesis
       induksi, kita mempunyai $\Gamma \Entails !B$ dan
       $\Delta \Entails !C$. Kita harus menunjukkan bahwa
-      $\Gamma \cup \Delta \Entails !B \land !C$, karena asumsi yang
+      $\Gamma \cup \Delta \Entails !A \land !B$, karena asumsi yang
       !!{undischarged} dalam seluruh !!{derivation} ialah asumsi dalam
       $\Gamma$ bersama asumsi dalam~$\Delta$. Andaikan
       $\mSat{M}{\Gamma \cup \Delta}[w]$. Maka
@@ -87,7 +87,7 @@ himpunan asumsi, maka himpunan asumsi tersebut mengikutkan !!{formula} itu.
     $\Delta_1 \cup \{!B\} \Entails !D$, berlaku $\mSat{M}{!D}[w]$.
     (b)~$\mSat{M}{!C}[w]$. Maka
     $\mSat{M}{\Delta_2 \cup \{!C\}}[w]$. Karena
-    $\Delta_2 \cup \{!C\} \Entails !D$, berlaku $\mSat{M}{!D}[w]$.
+    $\Delta_2 \cup !C \Entails !D$, berlaku $\mSat{M}{!D}[w]$.
     Jadi, pada kedua kasus, $\mSat{M}{!D}[w]$, sebagaimana hendak
     ditunjukkan.}
 

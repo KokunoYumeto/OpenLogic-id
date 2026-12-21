@@ -51,7 +51,7 @@ ganjil.
 
 Induksi berlaku pada bilangan asli karena setiap bilangan asli dapat dicapai
 dari 0 dengan menerapkan fungsi penerus sebanyak berhingga kali. Hal ini
-mencirikan bentuk induksi yang dibahas di sini.
+mencirikan setiap himpunan tempat kita dapat melakukan induksi.
 \end{explain}
 
 \begin{defn}[Induksi pada $\Nat$]
@@ -59,9 +59,9 @@ Jika 0 memiliki suatu sifat $P$, dan jika $P$ dipertahankan oleh fungsi
 penerus, maka setiap bilangan asli memiliki sifat $P$.
 \end{defn}
 
-\begin{ex} Jumlah bilangan asli dari 0 sampai $n$ ialah $\frac{n(n+1)}{2}$. \\
+\begin{ex} Jumlah $n$ bilangan asli pertama ialah $\frac{n(n+1)}{2}$. \\
 
-\textbf{Kasus dasar.} Untuk $n=0$, jumlah tersebut ialah $0=
+\textbf{Kasus dasar.} Jumlah 0 bilangan asli pertama ialah $0=
 \frac{0\cdot 1}{2}$.\\
 
 \textbf{Langkah induktif.} Misalkan sifat tersebut berlaku bagi $k$. Kita
@@ -73,11 +73,11 @@ Kita akan menunjukkan bahwa $P(k+1)$ berlaku, yakni bahwa
 dengan menggunakan asumsi bahwa $P(k)$ berlaku.
 
 \begin{align*}
-0 + 1 + \ldots + k &= \frac{k(k+1)}{2} \tag{Asumsi} \\
+0 + 1 + \ldots + k &= \frac{k(k+1)}{2} \tag{Assumption} \\
 0 + 1 + \ldots + k + (k+1) &= \frac{k(k+1)}{2} + (k+1)
-\tag{Tambahkan $k+1$ pada kedua ruas} \\
+\tag{Add $k+1$ to both sides} \\
 &= \frac{k(k+1) + 2(k+1)}{2} \\
-&= \frac{k^2 + 3k + 2}{2} \\
+&= \frac{2k + k + 2k +2}{2} \\
 &=\frac{(k+1)(k+2)}{2}
 \end{align*}
 Jadi, langkah induktif berhasil, dan klaim tersebut telah kita buktikan.
@@ -88,13 +88,12 @@ Untuk !!{formula}s, unsur-unsur dasarnya ialah !!{formula}s atomik.
 !!{formula}s yang lebih kompleks diperoleh dengan menggabungkan
 !!{formula}s yang lebih sederhana menggunakan operator. Setiap operator dapat
 dipandang sebagai fungsi pada !!{formula}s yang menghasilkan !!{formula}
-baru dengan menerapkan operator pada argumennya (satu untuk negasi dan
-untuk kuantor dengan variabel tetap, dua untuk konektif biner). Sebagai contoh, fungsi yang menggabungkan dua !!{formula}s
-$!A$ dan $!B$ menjadi suatu konjungsi dapat ditulis sebagai
-$\mathcal E _\land (!A, !B) = !A \land !B$. Kita dapat menyebut fungsi
+baru yang menggabungkan keduanya dengan operator yang dimaksud. Sebagai contoh, fungsi yang menggabungkan dua !!{formula}s
+$!!^a$ dan $!B$ menjadi suatu konjungsi dapat ditulis sebagai
+$\mathcal E _\land (!!^a, !B) = !!^a \land !B$. Kita dapat menyebut fungsi
 semacam itu \emph{fungsi pembentuk formula}. Himpunan !!{formula}s tertutup
-terhadap fungsi-fungsi ini: setiap kali $!A$ dan $!B$ merupakan
-!!{formula}s, demikian pula $\lnot !A$, $!A \land !B$, dan sebagainya.
+terhadap fungsi-fungsi ini: setiap kali $!!^a$ dan $!B$ merupakan
+!!{formula}s, demikian pula $\lnot !!^a$, $!!^a \land !B$, dan sebagainya.
 \end{explain}
 
 \begin{defn}[Induksi pada !!{formula}s]

@@ -124,7 +124,8 @@ menunjukkan bahwa cabang yang telah diperluas, yakni $\Gamma$ bersama
 kesimpulan-kesimpulan aturan tersebut, masih dapat dipenuhi. Jika aturan
 tersebut membelah cabang, kita harus menunjukkan bahwa sekurang-kurangnya
 satu dari kedua cabang yang dihasilkan dapat dipenuhi.
-Pertama, kita membahas aturan-aturan yang tidak bercabang.
+\tagfalse{prvDiamond}
+Pertama, kita membahas inferensi yang mungkin dengan hanya satu premis.
 \begin{enumerate}
 \item Cabang diperluas dengan menerapkan $\TRule{\True}{\lnot}$ pada
   $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$. Cabang yang telah
@@ -145,7 +146,7 @@ Pertama, kita membahas aturan-aturan yang tidak bercabang.
   bahwa $\mModel{M}$ memenuhi $\sFmla{\True}{!B}[\sigma]$ dan
   $\sFmla{\True}{!C}[\sigma]$ sekaligus terhadap~$f$.
 \item Cabang diperluas dengan menerapkan $\TRule{\False}{\lor}$ pada
-  $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$: Latihan.
+  $\sFmla{\False}{!B \lor !C} \in \Gamma$: Latihan.
 \item Cabang diperluas dengan menerapkan $\TRule{\False}{\lif}$ pada
   $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$. Penerapan ini
   menghasilkan dua !!{signed formula} baru pada cabang tersebut:
@@ -171,7 +172,7 @@ Pertama, kita membahas aturan-aturan yang tidak bercabang.
 \item Cabang diperluas dengan menerapkan $\TRule{\False}{\Box}$ pada
   $\sFmla{\False}{\Box !B}[\sigma] \in \Gamma$:
   \iftag{probBox}{Latihan.}{Penerapan ini menghasilkan !!{signed formula}
-    baru~$\sFmla{\False}{!B}[\sigma.n]$, dengan $\sigma.n$ sebagai prefiks
+    baru~$\sFmla{\False}{!A}[\sigma.n]$, dengan $\sigma.n$ sebagai prefiks
     baru pada cabang tersebut, yakni $\sigma.n \notin P(\Gamma)$.
     Karena $\Gamma$ dapat dipenuhi, terdapat $\mModel{M}$ dan
     interpretasi~$f$ atas $P(\Gamma)$ sedemikian sehingga
@@ -198,7 +199,7 @@ Pertama, kita membahas aturan-aturan yang tidak bercabang.
 \item Cabang diperluas dengan menerapkan $\TRule{\True}{\Diamond}$ pada
   $\sFmla{\True}{\Diamond !B}[\sigma] \in \Gamma$:
   \iftag{probDiamond}{Latihan.}{Penerapan ini menghasilkan !!{signed formula}
-    baru~$\sFmla{\True}{!B}[\sigma.n]$, dengan $\sigma.n$ sebagai prefiks
+    baru~$\sFmla{\True}{!A}[\sigma.n]$, dengan $\sigma.n$ sebagai prefiks
     baru pada cabang tersebut, yakni $\sigma.n \notin P(\Gamma)$.
     Karena $\Gamma$ dapat dipenuhi, terdapat $\mModel{M}$ dan
     interpretasi~$f$ atas $P(\Gamma)$ sedemikian sehingga
@@ -232,7 +233,7 @@ Pertama, kita membahas aturan-aturan yang tidak bercabang.
     memenuhi $\sFmla{\False}{!B}[\sigma.n]$.}
   }{}
 \end{enumerate}
-Sekarang mari kita bahas aturan-aturan yang bercabang.
+Sekarang mari kita bahas inferensi yang mungkin dengan dua premis.
 \begin{enumerate}
 \item Cabang diperluas dengan menerapkan $\TRule{\False}{\land}$ pada
   $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$, yang menghasilkan
@@ -273,7 +274,7 @@ Jika $\Gamma \Proves !A$, maka $\Gamma \Entails !A$.
   $P(\Delta)$ dalam~$\mModel{M}$, dan $\mModel{M}$ memenuhi~$\Delta$
   terhadap~$f$. Namun, menurut \olref{thm:tableau-soundness}, $\Delta$
   tidak dapat dipenuhi karena mempunyai !!{tableau} tertutup; ini suatu
-  kontradiksi. Jadi, haruslah $\Gamma \Entails !A$.
+  kontradiksi. Jadi, bagaimanapun juga haruslah $\Gamma \Proves !A$.
 \end{proof}
 
 \begin{cor}

@@ -93,7 +93,7 @@ Perhatikan bahwa implikasi konvers dari \olref{thm:soundschemas} tidak
 berlaku: tidak benar bahwa jika suatu model memverifikasi sebuah skema, maka
 relasi aksesibilitas model itu mempunyai sifat yang bersesuaian. Dalam kasus
 \Ax{T} dan model refleksif, mudah diberikan contoh model tempat \Ax{T} sendiri
-gagal: misalkan $W=\{w\}$, $R = \emptyset$, dan $V(p)=\emptyset$. Maka $R$ tidak refleksif,
+gagal: misalkan $W=\{w\}$ dan $V(p)=\emptyset$. Maka $R$ tidak refleksif,
 tetapi $\mSat{M}{\Box p}[w]$ dan $\mSat/{M}{p}[w]$. Namun, di sini kita hanya
 mempunyai satu instansiasi \Ax{T} yang gagal dalam~$\mModel{M}$;
 instansiasi lain, misalnya $\Box\lnot p\lif\lnot p$, benar. Lebih sulit
@@ -103,7 +103,7 @@ model semacam itu memang ada:
 
 \begin{prop}\ollabel{prop:reflexive}
   Misalkan $\mModel{M}=\tuple{W,R,V}$ merupakan model dengan $W=\{u,v\}$,
-  dan dunia $u$ dan~$v$ saling berelasi melalui~$R$; yakni, $R = \{\tuple{u, v}, \tuple{v, u}\}$.
+  dan dunia $u$ dan~$v$ saling berelasi melalui~$R$; yakni, baik $Ruv$ maupun $Rvu$.
   Andaikan bagi semua $p$ berlaku $u\in V(p)\Leftrightarrow v\in V(p)$.
   Maka:
   \begin{enumerate}
@@ -134,7 +134,7 @@ antara'' $u$ dan~$v$. Jadi, relasi rapat lemah dalam suatu arti merupakan
 kebalikan relasi transitif: dalam relasi transitif, setiap kali $v$ dapat
 dicapai dari~$u$ melalui jalan memutar lewat~$w$, $v$ dapat dicapai langsung
 dari~$u$; dalam relasi rapat lemah, setiap kali $v$ dapat dicapai langsung
-dari~$u$, $v$ juga dapat dicapai melalui jalan memutar lewat suatu~$w$. Suatu
+dari~$u$, dunia itu juga dapat dicapai melalui jalan memutar lewat suatu~$w$. Suatu
 relasi bersifat terarah lemah jika, setiap kali dunia $u$ dan~$v$ dapat
 dicapai dari suatu dunia~$w$, terdapat satu dunia~$t$ yang dapat dicapai baik
 dari $u$ maupun~$v$---sifat ini kadang-kadang disebut ``sifat wajik'' atau

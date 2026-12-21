@@ -56,9 +56,9 @@ dalam !!{derivation}s yang berakhir dengan kedua premis tersebut
 (selain asumsi $!A(a)$). Kita menyebut $a$ sebagai \emph{variabel
 eigen} dari inferensi \Elim{\lexists}.
 
-Pembatasan atas kemunculan variabel eigen dalam inferensi
-\Intro{\lforall} atau \Elim{\lexists} yang baru saja dinyatakan disebut
-\emph{syarat variabel eigen}.
+Syarat bahwa suatu variabel eigen tidak muncul dalam premis maupun dalam
+asumsi mana pun yang !!{undischarged} dalam !!{derivation}s yang menuju
+premis bagi inferensi \Intro{\lforall} atau \Elim{\lexists} disebut \emph{syarat variabel eigen}.
 
 \begin{explain}
 Ingat kembali konvensi bahwa ketika $!A$ adalah !!a{formula} dengan
@@ -83,9 +83,9 @@ $\Atom{\Obj P}{a,a}$ dengan menggunakan~$\Intro\lforall$.
 \end{explain}
 
 \begin{explain}
-Dalam \Intro{\lexists} dan \Elim{\lforall} tidak ada pembatasan variabel
-eigen, dan suku~$t$ dapat berupa sebarang suku tertutup, sehingga tidak
-ada syarat semacam itu yang perlu dikhawatirkan. Sebaliknya, dalam aturan
+Dalam \Intro{\lexists} dan \Elim{\lforall} tidak ada pembatasan, dan
+suku~$t$ dapat berupa apa saja, sehingga kita tidak perlu mengkhawatirkan
+syarat apa pun. Sebaliknya, dalam aturan
 \Elim{\lexists} dan \Intro{\lforall}, syarat variabel eigen mengharuskan
 !!{constant}~$a$ tidak muncul di mana pun dalam kesimpulan atau dalam
 asumsi yang !!{undischarged}. Syarat ini diperlukan untuk memastikan
@@ -97,7 +97,7 @@ hal berikut akan diizinkan:
   \AxiomC{$\Discharge{!A(a)}{1}$}
   \RightLabel{*\Intro{\lforall}}
   \UnaryInfC{$\lforall[x][!A(x)]$}
-  \DischargeRule{\Elim{\lexists}}{1}
+  \RightLabel{\Elim{\lexists}}
   \BinaryInfC{$\lforall[x][!A(x)]$}
 \end{prooftree}
 Padahal, $\lexists[x][!A(x)] \Entails/ \lforall[x][!A(x)]$.

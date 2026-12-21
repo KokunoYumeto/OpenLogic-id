@@ -49,14 +49,13 @@ dan mekanisme berada dalam keadaan awal yang ditetapkan, yakni~$q_0$.
 \begin{defn}[Konfigurasi awal]
 \emph{Konfigurasi awal} $M$ untuk masukan $I \in \Sigma^*$ adalah
 \[
-\tuple{\TMendtape \frown I \frown \TMblank, 1, q_0}.
+\tuple{\TMendtape \frown I, 1, q_0}.
 \]
 \end{defn}
 
 \begin{explain}
 Simbol~$\frown$ menyatakan \emph{konkatenasi}---untai masukan bermula tepat di
-sebelah kanan penanda ujung kiri. Simbol~$\TMblank$ di akhir memastikan
-bahwa petak~$1$ tetap ada meskipun masukannya kosong.
+sebelah kanan penanda ujung kiri.
 \end{explain}
 
 \begin{defn}
@@ -82,10 +81,10 @@ hanya jika
 \end{defn}
 
 \begin{defn}\ollabel{defn:run-output}
-Suatu \emph{operasi $M$ pada masukan~$I$} adalah barisan berhingga atau tak
-berhingga konfigurasi $C_0,C_1,\dots$ dari~$M$, dengan $C_0$ sebagai
+Suatu \emph{operasi $M$ pada masukan~$I$} adalah barisan $C_i$ dari
+konfigurasi~$M$, dengan $C_0$ sebagai
 konfigurasi awal $M$ bagi masukan~$I$, dan setiap $C_i$ menghasilkan
-$C_{i+1}$ dalam satu langkah setiap kali $C_{i+1}$ ada dalam barisan tersebut.
+$C_{i+1}$ dalam satu langkah.
 
 Kita mengatakan bahwa $M$ \emph{berhenti pada masukan $I$ setelah $k$ langkah}
 jika $C_k = \tuple{C, m, q}$, simbol ke-$m$ dari~$C$ adalah~$\sigma$, dan

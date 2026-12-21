@@ -17,7 +17,7 @@ Sebagaimana kita telah mendefinisikan sejumlah gagasan semantik penting
 (\iftag{FOL}{validitas}{tautologi}, perikutan, keterpenuhan), kini kita
 mendefinisikan \emph{gagasan teori-bukti} yang bersesuaian.
 Gagasan-gagasan ini tidak didefinisikan dengan mengacu pada terpenuhinya
-!!{sentence}s di dalam \iftag{FOL}{!!{structure}s}{valuasi},
+!!{sentence}s di dalam !!{structure}s,
 melainkan dengan mengacu pada !!{derivability} atau
 !!{nonderivability} formula-formula tertentu. Penemuan bahwa
 gagasan-gagasan tersebut berimpit merupakan penemuan penting.
@@ -29,11 +29,6 @@ Keberimpitan itu adalah isi \emph{teorema kesahihan} dan
 !!^a{formula}~$!A$
 \emph{!!{derivable}} dari $\Gamma$, ditulis $\Gamma \Proves !A$, jika
 terdapat !!a{derivation} dari~$\Gamma$ yang berakhir dengan~$!A$.
-\iftag{FOL}{Untuk himpunan premis sebarang, $\Gamma \Proves !A$
-berarti terdapat !!{derivation} semacam itu dari suatu himpunan bagian
-berhingga $\Gamma_0 \subseteq \Gamma$. Konstanta baru dapat dipilih dalam
-perluasan berhingga bahasa, dan syarat kebaruan pada aturan kuantor
-mengacu pada himpunan premis berhingga yang dipilih ini.}{}
 \end{defn}
 
 \begin{defn}[Teorema]
@@ -65,11 +60,8 @@ Jika $\Gamma \subseteq \Delta$ dan $\Gamma \Proves !A$, maka $\Delta
 \end{prop}
 
 \begin{proof}
-\iftag{FOL}{Himpunan berhingga $\Gamma_0 \subseteq \Gamma$ yang menjadi saksi
-$\Gamma \Proves !A$ juga merupakan himpunan bagian berhingga dari~$\Delta$.
-Jadi, !!{derivation} yang sama dari~$\Gamma_0$ menjadi saksi
-$\Delta \Proves !A$.}{Setiap !!{derivation} atas $!A$ dari $\Gamma$ juga merupakan
-!!a{derivation} atas $!A$ dari~$\Delta$.}
+Setiap !!{derivation} atas $!A$ dari $\Gamma$ juga merupakan
+!!a{derivation} atas $!A$ dari~$\Delta$.
 \end{proof}
 
 \begin{prop}[Transitivitas]
@@ -79,14 +71,6 @@ Jika $\Gamma \Proves !A$ dan $\{!A\} \cup \Delta \Proves
 \end{prop}
 
 \begin{proof}
-\iftag{FOL}{Pertama, pilih himpunan premis berhingga untuk kedua
-!!{derivation}. Sebelum menggabungkannya, buat setiap konstanta eigen
-aturan kuantor baru terhadap gabungannya: salin subderivasi menuju premis
-aturan itu dan ganti nama konstanta eigennya di seluruh salinan dengan
-konstanta baru. Kesimpulan aturan dan premis-premis awal tidak memuat
-konstanta eigen tersebut, sehingga tidak berubah. Dengan mengulanginya
-untuk sejumlah berhingga penerapan aturan, kedua !!{derivation} menjadi
-sah atas gabungan himpunan premis tersebut.}{}
   Misalkan $\{!A\} \cup \Delta \Proves !B$. Maka terdapat
   !!a{derivation} $!B_1$, \dots, $!B_l = !B$ dari~$\{!A\} \cup
   \Delta$. Beberapa langkah dalam !!{derivation} tersebut akan benar
@@ -99,7 +83,7 @@ sah atas gabungan himpunan premis tersebut.}{}
   !A_1, \dots, !A_k = !A, !B_1, \dots, !B_l = !B.
   \]
   Urutan ini merupakan !!{derivation} yang benar atas~$!B$ dari
-  $\Gamma \cup \Delta$, sebab setiap $!B_i = !A$ sekarang dibenarkan
+  $\Gamma \cup \Delta$, sebab setiap $B_i = !A$ sekarang dibenarkan
   oleh pembenaran yang sama dengan yang membenarkan~$!A_k = !A$.
 \end{proof}
 
@@ -147,8 +131,8 @@ Buktikan \olref[pl][axd][ptn]{prop:incons}.
       !!{formula}s $!A_1$, \dots,~$!A_n$ sedemikian sehingga
       $!A \ident !A_n$ dan setiap $!A_i$ merupakan suatu aksioma logis,
       !!a{element} dari~$\Gamma$, atau mengikuti !!{formula}s sebelumnya
-      melalui suatu aturan inferensi. Ambil $\Gamma_0$ sebagai himpunan !!{formula}s
-      yang digunakan sebagai langkah premis. Maka !!{derivation} tersebut
+      melalui modus ponens. Ambil $\Gamma_0$ sebagai $!A_i$
+      yang berada dalam~$\Gamma$. Maka !!{derivation} tersebut
       juga merupakan !!a{derivation} dari~$\Gamma_0$, sehingga
       $\Gamma_0 \Proves !A$.
     \item Ini adalah kontraposisi dari~(1) untuk kasus khusus

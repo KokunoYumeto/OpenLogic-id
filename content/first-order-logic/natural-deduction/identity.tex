@@ -53,8 +53,8 @@ yang identik,'' atau Hukum Leibniz.
 \begin{prob}
 Buktikan bahwa $=$ bersifat simetris dan transitif, yakni berikan
 !!{derivation} untuk $\lforall[x][\lforall[y][(\eq[x][y] \lif
-    \eq[y][x])]]$ dan $\lforall[x][\lforall[y][\lforall[z][((\eq[x][y]
-    \land \eq[y][z]) \lif \eq[x][z])]]]$.
+    \eq[y][x])]]$ dan $\lforall[x][\lforall[y][\lforall[z]((\eq[x][y]
+    \land \eq[y][z]) \lif \eq[x][z])]]$.
 \end{prob}
 
 \begin{ex}
@@ -64,9 +64,6 @@ Kita !!{derive} !!{sentence}
 \intertext{dari !!{sentence}}
 & \lexists[x][\lforall[y][(!A(y) \lif \eq[y][x])]]
 \end{align*}
-Misalkan tiga konstanta yang digunakan di bawah ini adalah simbol-simbol
-baru yang berbeda dan tidak muncul dalam formula matriks (dan dengan
-demikian tidak muncul dalam premis).
 Kita mengembangkan !!{derivation} tersebut secara mundur:
 \begin{prooftree}
 \AxiomC{$\lexists[x][\lforall[y][(!A(y) \lif \eq[y][x])]]

@@ -126,8 +126,8 @@ inferensi disebut \emph{sub-!!{proof}s langsung} dari inferensi tersebut.
 
 Sering kali kita perlu mengukur kompleksitas !!{proof}s dengan bilangan asli.
 Kita dapat sekadar menghitung banyaknya sekuen dalam !!a{proof}, tetapi ukuran
-yang sering lebih berguna ialah !!{height} suatu !!a{proof}: banyak langkah inferensi
-maksimum dari sekuen akhir ke suatu sekuen awal. Kita juga dapat memberikan
+yang sering lebih berguna ialah !!{height} suatu !!a{proof}: banyaknya sekuen
+maksimum antara sekuen akhir dan suatu sekuen awal. Kita juga dapat memberikan
 definisi induktif.
 
 \begin{defn}
@@ -153,7 +153,7 @@ contoh aksioma $!C, \Gamma \Sequent \Delta, !C$. Sebagai contoh, jika kita
 mengambil $!C \ident !E$, $\Gamma = \{!D\}$, dan $\Delta = \emptyset$ dalam
 $!C, \Gamma \Sequent \Delta, !C$, kita memperoleh tepat sekuen $!D, !E
 \Sequent !E$. (Ingat bahwa kita berurusan dengan multi\emph{himpunan}, sehingga
-$!D, !E \Sequent !E$ dan $!E, !D \Sequent !E$ merupakan sekuen yang sama.)
+$!D, !E \Sequent !E$ dan $!E, !D \Sequent !D$ merupakan sekuen yang sama.)
 
 Karena $!D, !E \Sequent !D$ merupakan contoh suatu aksioma~\Log{G3c}, sekuen
 itu sendiri diperlakukan sebagai !!a{proof} dalam~\Log{G3c}; demikian pula

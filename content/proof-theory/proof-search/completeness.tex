@@ -10,9 +10,6 @@
 
 \olsection{Kelengkapan}
 
-Sepanjang bagian ini, $\Gamma\Sequent\Delta$ merupakan sekuen berhingga
-kalimat-kalimat orde pertama tanpa identitas.
-
 Sekarang kita menunjukkan bahwa algoritma pencarian bukti tidak mungkin
 gagal: jika algoritma itu batal atau tidak pernah berhenti, tidak ada
 !!{proof} bagi sekuen awal~$\Gamma \Sequent \Delta$. Untuk melakukannya,
@@ -23,20 +20,19 @@ dan semua !!{formula}s dalam~$\Delta$ salah dalam~$\Struct M$, sehingga
 $\Gamma \Sequent \Delta$ tidak valid. Karena \Log{G3c} sahih,
 $\Gamma \Sequent \Delta$ tidak mempunyai !!{proof}.
 
-Kita mendefinisikan $\Struct{M}$ dari pasangan himpunan $\Theta, \Xi$ yang terdiri
-atas !!{formula}s dan suatu himpunan~$C$ dari !!{constant}s. Kita memperoleh
-$\Theta$, $\Xi$, dan~$C$ dari suatu \emph{cabang kegagalan} pada pelaksanaan
+Kita mendefinisikan $\Struct{M}$ dari pasangan $\Theta, \Xi$ berupa
+!!{formula}s dan suatu himpunan~$C$ dari !!{constant}s. Kita memperoleh
+$\Theta, \Xi$ dan~$C$ dari suatu \emph{cabang kegagalan} pada pelaksanaan
 pencarian bukti yang gagal (batal atau tidak berhenti). Cabang kegagalan
-adalah barisan berhingga atau tak hingga dari sekuen $\Pi_n \Sequent \Lambda_n$ dan himpunan
+adalah barisan sekuen $\Pi_n \Sequent \Lambda_n$ dan himpunan
 !!{constant}s~$C_n$ sedemikian sehingga $\Pi_0 \Sequent \Lambda_0$ adalah
-sekuen akhir $\Gamma \Sequent \Delta$, dan, pada setiap posisi yang
-masih mempunyai penerus,
+sekuen akhir $\Gamma \Sequent \Delta$, dan
 $\Pi_{n+1} \Sequent \Lambda_{n+1}$ adalah suatu premis dari
 $\Pi_n \Sequent \Lambda_n$ yang dihasilkan pada tahap~$n+1$ dan yang
 untuknya algoritma tidak menemukan !!a{proof}. Premis seperti itu jelas harus
-ada pada setiap posisi yang masih mempunyai penerus, sebab jika tidak,
-subpohon pencarian itu sudah tertutup. Kita mengambil $C_n$ sebagai himpunan !!{constant}s yang
-dikaitkan dengan~$\Pi_n \Sequent \Lambda_n$.
+ada bagi setiap~$n$, sebab jika tidak, algoritma sudah akan menemukan !!a{proof}.
+Kita mengambil $C_n$ sebagai himpunan !!{constant}s yang
+dikaitkan dengan~$\Pi_n \Sequent \Delta_n$.
 
 Jika algoritma batal pada sekuen paling atas yang hanya terdiri atas
 !!{formula}s atomik, cabang yang berakhir pada sekuen itu merupakan cabang
@@ -63,18 +59,18 @@ dan !!{function}s dalam~$\Gamma \Sequent \Delta$, jika ada, tetapi tanpa
 \item Jika $c \in \Domain{M}$, maka $\Assign{c}{M} = c$.
 \item Jika $f$ adalah !!{function} $m$-tempat dalam
 $\Gamma \Sequent \Delta$, dan $t_1$, \dots, $t_m \in \Domain{M}$, maka
-$\Assign{f}{M}(t_1, \dots, t_m) = f(t_1, \dots, t_m)$.
+$\Assign{f}{M}(t_1, \dots, t_m) = f(t_1, \dots, t_n)$.
 \item Jika $R$ adalah !!{predicate} $m$-tempat dalam
 $\Gamma \Sequent \Delta$, maka
 $\Assign{R}{M} = \Setabs{\tuple{t_1, \dots, t_m} \in
-\Domain{M}^m}{R(t_1, \dots, t_m) \in \Theta}$.
+\Domain{M}^n}{R(t_1, \dots, t_n) \in \Theta}$.
 \end{enumerate}
 $\Struct{M}$ merupakan \emph{model suku}: domainnya adalah himpunan suku,
 dan !!{constant}s serta !!{function}s ditafsirkan sedemikian sehingga
 $\Value{t}{M} = t$. !!^{formula}s atomik dalam~$\Theta$ digunakan untuk
 mendefinisikan $\Assign{R}{M}$ sedemikian sehingga
-$\Sat{M}{R(t_1, \dots, t_m)}$ jika dan hanya jika
-$R(t_1, \dots, t_m) \in \Theta$.
+$\Sat{M}{R(t_1, \dots, t_n)}$ jika dan hanya jika
+$R(t_1, \dots, t_n) \in \Theta$.
 
 \begin{lem}\ollabel{lem:truth}
 Bagi semua $!A \in \Theta \cup \Xi$:
@@ -97,7 +93,7 @@ $\Sat{M}{R(t_1, \dots, t_m)}$ jika dan hanya jika
 $R(t_1, \dots, t_m) \in \Theta$. Secara bersama-sama, kedua hal ini
 memberikan: jika $!A \in \Theta$, maka $\Sat{M}{!A}$.
 
-Pada posisi yang masih mempunyai penerus, jika $!A$ atomik dan $!A \in \Pi_n$, maka $!A \in \Pi_{n+1}$; dan jika
+Jika $!A$ atomik dan $!A \in \Pi_n$, maka $!A \in \Pi_{n+1}$; dan jika
 $!A \in \Lambda_n$, maka $!A \in \Lambda_{n+1}$. (Hal ini mengikuti cara
 algoritma pencarian bukti menghasilkan sekuen penerus.) Jadi, jika
 $!A \in \Theta \cap \Xi$, maka bagi suatu~$n$,
@@ -112,26 +108,23 @@ Untuk langkah induksi, andaikan (1) dan (2) berlaku bagi semua !!{formula}s
 dengan !!{depth} lebih rendah daripada~$!A$. Kita membuktikan (1) dan (2)
 bagi $!A$ dengan membedakan beberapa kasus.
 
-Perhatikan kemunculan nonatomik $!A^i$ pada cabang kegagalan. Sampai
-kemunculan itu dipilih, ia tetap ada dalam setiap sekuen penerus. Algoritma
-memilih indeks terkecil di antara kemunculan nonatomik; kemunculan atomik
-dengan indeks lebih kecil diabaikan. Setiap reduksi menghapus kemunculan
-yang dipilih atau memberikan indeks baru kepada salinannya yang
-dipertahankan, dan semua indeks baru melebihi maksimum saat itu. Jadi,
-hanya ada berhingga banyak kemunculan yang dapat dipilih sebelum~$i$,
-dan tidak ada kemunculan baru yang dapat mendahuluinya. Akibatnya, $!A^i$
-akhirnya direduksi. Cabang kegagalan berhingga tidak dapat berakhir
-selama masih ada kemunculan nonatomik. Khususnya, setiap formula
-nonatomik dalam~$\Theta$ atau~$\Xi$ dipilih pada sisi yang bersesuaian
-pada suatu tahap. Dalam kasus-kasus di bawah, $k$ menyatakan indeks
-maksimal tepat sebelum reduksi tersebut.
+Pertama-tama perhatikan bahwa apabila $!A^i$ muncul dalam
+$\Pi_n \Sequent \Lambda_n$, maka $!A^i$ juga muncul dalam
+$\Pi_{n+1} \Sequent \Lambda_{n+1}$ kecuali jika $i$ adalah indeks terkecil
+dalam $\Pi_n \Sequent \Lambda_n$. Karena indeks terkecil bertambah dalam
+sekuen paling atas yang ditambahkan pada setiap tahap, pada akhirnya kita
+mencapai $\Pi_n \Sequent \Lambda_n$ tempat $!A^i$ muncul dan $i$ adalah
+indeks terkecil. Pada tahap $n+1$, algoritma mereduksi~$!A^i$. Dengan kata
+lain, jika $!A \in \Theta$, maka bagi suatu $n$, $\Pi_n = \Pi_n', !A^i$
+dan $i$ adalah indeks terkecil. Dan jika $!A \in \Xi$, maka bagi suatu $n$,
+$\Lambda_n = \Lambda_n', !A^i$ dan $i$ adalah indeks terkecil.
 
 \begin{enumerate}
   \item $!A \in \Theta$ dan $!A \ident !B \land !C$. Maka bagi suatu
   $n$, $\Pi_n = \Pi_n', (!B \land !C)^i$.
   $\Pi_{n+1} \Sequent \Lambda_{n+1}$ adalah premis bersesuaian dari
   \LeftR{\land}, yakni
-  $\Pi_{n+1} = \Pi_n', !B^{k+1}, !C^{k+2}$. Akibatnya,
+  $\Pi_{n+1} = \Pi_n', !B^k, !C^{k+1}$. Akibatnya,
   $!B, !C \in \Theta$. Berdasarkan hipotesis induksi,
   $\Sat{M}{!B}$ dan $\Sat{M}{!C}$. Berdasarkan definisi $\Sat{M}{}$,
   kita memperoleh $\Sat{M}{!B \land !C}$.
@@ -141,8 +134,8 @@ maksimal tepat sebelum reduksi tersebut.
   $\Pi_{n+1} \Sequent \Lambda_{n+1}$ adalah salah satu dari dua premis
   \RightR{\land} dengan kesimpulan
   $\Pi_n \Sequent \Lambda'_n, !B \land !C$, yakni
-  $\Lambda_{n+1} = \Lambda_n', !B^{k+1}$ atau
-  $\Lambda_{n+1} = \Lambda_n', !C^{k+1}$. Akibatnya,
+  $\Lambda_{n+1} = \Lambda_n', !B^k$ atau
+  $\Lambda_{n+1} = \Lambda_n', !C^k$. Akibatnya,
   $!B \in \Xi$ atau $!C \in \Xi$. Berdasarkan hipotesis induksi,
   $\Sat/{M}{!B}$ atau $\Sat/{M}{!C}$. Berdasarkan definisi $\Sat{M}{}$,
   kita memperoleh $\Sat/{M}{!B \land !C}$.
@@ -153,7 +146,7 @@ maksimal tepat sebelum reduksi tersebut.
   \item $!A \in \Theta$ dan $!A \ident \lexists[x][!B(x)]$. Maka bagi
   suatu $n$, $\Pi_n = \Pi_n', \lexists[x][!B(x)]^i$.
   $\Pi_{n+1} \Sequent \Lambda_{n+1}$ adalah premis bersesuaian dari
-  \LeftR{\lexists}, yakni $\Pi_{n+1} = \Pi_n', !B(c)^{k+1}$ bagi suatu~$c$.
+  \LeftR{\lexists}, yakni $\Pi_{n+1} = \Pi_n', !B(c)^k$ bagi suatu~$c$.
   Akibatnya, $!B(c) \in \Theta$ dan~$c \in C$. Berdasarkan hipotesis
   induksi, $\Sat{M}{!B(c)}$. Berdasarkan definisi $\Sat{M}{}$, kita
   memperoleh $\Sat{M}{\lexists[x][!B(x)]}$.

@@ -39,8 +39,8 @@
   eksplisit yang memenuhi himpunan awal !!{formula}s berprefiks. Jadi, bukan
   hanya benar bahwa jika $\Gamma \Entails !A$, maka terdapat !!{tableau}
   tertutup dan $\Gamma \Proves !A$; jika kita mencari !!{tableau} tertutup
-  dengan cara yang tepat bagi $\Gamma$ berhingga dan memperoleh cabang
-  terbuka yang lengkap, kita bukan
+  dengan cara yang tepat dan berakhir dengan !!{tableau} yang ``lengkap'',
+  kita bukan
   hanya akan mengetahui bahwa $\Gamma \Entails/ !A$, melainkan juga benar-benar
   dapat membangun suatu model tandingan.
 \end{explain}
@@ -75,7 +75,7 @@
   Tentu saja !!{tableau} tersebut belum selesai. Pada langkah berikutnya,
   kita membahas satu-satunya baris tanpa tanda centang, yakni !!{formula}
   berprefiks $\sFmla{\True}{\Box(p \lor q)}[1]$ pada baris~$2$. Konstruksi
-  tableau lengkap memerintahkan kita untuk menerapkan aturan
+  tableau tertutup memerintahkan kita untuk menerapkan aturan
   $\TRule{\True}{\Box}$ bagi setiap prefiks yang sudah digunakan pada cabang,
   yakni bagi $1.1$ dan $1.2$ sekaligus:
   \begin{oltableau}
@@ -206,12 +206,12 @@
   \end{oltableau}
   Tentu saja !!{tableau} tersebut belum selesai. Pada langkah berikutnya,
   kita membahas satu-satunya baris tanpa tanda centang, yakni !!{formula}
-  berprefiks $\sFmla{\False}{\Diamond(p \land q)}[1]$ pada baris~$3$.
-  Konstruksi tableau lengkap memerintahkan kita untuk menerapkan aturan
-  $\TRule{\False}{\Diamond}$ bagi setiap prefiks yang sudah digunakan pada
+  berprefiks $\sFmla{\True}{\Diamond(p \land q)}[1]$ pada baris~$3$.
+  Konstruksi tableau tertutup memerintahkan kita untuk menerapkan aturan
+  $\TRule{\True}{\Diamond}$ bagi setiap prefiks yang sudah digunakan pada
   cabang, yakni bagi $1.1$ dan $1.2$ sekaligus:
   \begin{oltableau}
-    [\pFmla{\False}{(\Diamond p \land \Diamond q) \lif \Diamond(p \land q)}{1},
+    [\pFmla{\False}{\Diamond(p \land q) \lif (\Diamond p \land \Diamond q)}{1},
       just = \TAss, checked
       [\pFmla{\True}{\Diamond p \land \Diamond q}{1},
         just = {\TRule{\False}{\lif}[1]}, checked
@@ -288,7 +288,7 @@
   $R = \{\tuple{1, 1.1}, \tuple{1, 1.2}\}$, serta penetapan
   $V(p) = \{1.1\}$ (karena baris~6 memuat
   $\sFmla{\True}{p}[1.1]$) dan $V(q) = \{1.2\}$ (karena baris~7 memuat
-  $\sFmla{\True}{q}[1.2]$). Model itu digambarkan dalam
+  $\sFmla{\True}{q}[1.1]$). Model itu digambarkan dalam
   \olref{fig:counter-Diamond}, dan anda dapat memeriksa bahwa model itu
   merupakan model tandingan bagi
   $(\Diamond p \land \Diamond q) \lif \Diamond (p \land q)$.

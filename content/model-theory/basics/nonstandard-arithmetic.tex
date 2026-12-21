@@ -46,7 +46,7 @@ Teori tersebut dapat dipenuhi secara berhingga, sehingga menurut kekompakan teor
 itu mempunyai suatu model $\Struct{M}$, yang menurut teorema
 L\"owenheim--Skolem Menurun dapat dipilih !!{enumerable}. Jika
 $\Domain{M}$ adalah ranah $\Struct{M}$, misalkan $\Struct{M}$ menafsirkan
-konstanta-konstanta nonlogis dari $\Lang{L_N}$ sebagai $\mathbf{z} =
+konstanta-konstanta nonlogis dari $\Lang{L}$ sebagai $\mathbf{z} =
 \Assign{\Obj{0}}{M} \in \Domain{M}$, ${\prec} = \Assign{<}{M} \subseteq
 M^2$, $* = \Assign{\prime}{M} \colon \Domain{M} \to \Domain{M}$, serta
 $\oplus = \Assign{+}{M}, \otimes = \Assign{\times}{M} \colon
@@ -55,15 +55,14 @@ menulis $x^*$ bagi unsur $\Domain{M}$ yang diperoleh dari $x$ dengan
 menerapkan~$*$.
 
 Sekarang, seandainya $h$ merupakan suatu isomorfisme antara $\Struct{N}$
-dan reduk $\Lang{L_N}$ dari $\Struct{M}$, akan ada $n \in \Nat$ sedemikian sehingga $h(n) =
+dan $\Struct{M}$, akan ada $n \in \Nat$ sedemikian sehingga $h(n) =
 \Assign{c}{M}$. Jadi, ambil sebarang penetapan $s$ dalam $\Struct{N}$
 sedemikian sehingga $s(x) = n$. Maka $\Sat{N}{\eq[\num{n}][x]}[s]$;
 menurut bukti \olref[iso]{thm:isom}, juga
 $\Sat{M}{\eq[\num{n}][x]}[h \circ s]$, sehingga $\Assign{c}{M} =
 \mathbf{z}^{*\cdots *}$ (dengan $*$ diiterasikan $n$ kali). Namun, hal ini
 mustahil karena menurut asumsi $\Sat{M}{\num{n} < c}$ dan $\prec$
-irefleksif. Jadi, reduk $\Lang{L_N}$ dari $\Struct{M}$ tak standar; selanjutnya
-kita menyatakan reduk ini dengan $\Struct{M}$.
+irefleksif. Jadi, $\Struct{M}$ tak standar.
 \end{proof}
 
 \begin{prob}
@@ -123,17 +122,17 @@ tak standar dari $\Theory{N}$.
 \item Andaikan $x \prec y$ dengan $x \not\approx y$. Karena
   $\Sat{N}{\lforall[x][\lforall[y][(x < y \lif (x' < y \lor x' =
       y))]]}$, berlaku $x^* \prec y$ atau $x^* = y$. Yang terakhir mustahil
-  karena menyiratkan $x \approx y$, sehingga $x^* \prec y$. Serupa dengan
+  karena menyiratkan $x \approx y$, sehingga $x \prec y$. Serupa dengan
   itu, jika $x \prec y$ dan $x \not\approx y$, maka $x \prec {^*y}$.
   Karena itu, jika $x \prec y$ dan $x \not\approx y$, maka setiap
   $w \approx x$ $\prec$-kurang dari setiap $v \approx y$. Dengan demikian,
-  setiap blok tak standar $[x]$ membentuk rantai tak hingga ganda
+  setiap blok $[x]$ membentuk rantai tak hingga ganda
   \[
   \cdots \prec {^{**}x} \prec {^*}x \prec x \prec x^* \prec x^{**}
   \prec \cdots
   \]
   yang disebut rantai-$Z$ karena memiliki tipe urutan bilangan bulat.
-\item Pengurutan $\prec$ dapat diangkat ke blok-blok: jika $x \prec y$ dan $x \not\approx y$,
+\item Pengurutan $\prec$ dapat diangkat ke blok-blok: jika $x \prec y$,
   maka blok $x$ lebih kecil daripada blok $y$. Suatu blok bersifat
   \emph{tak standar} jika memuat unsur tak standar. Blok standar adalah
   blok terkecil.
@@ -141,7 +140,7 @@ tak standar dari $\Theory{N}$.
   $x \prec y$ dengan $x$ juga tak standar dan $x \not\approx y$. Bukti:
   dalam model standar $\Struct{N}$, setiap bilangan habis dibagi dua,
   mungkin dengan sisa satu, yakni
-  $\Sat{N}{\lforall[y][\lexists[x][(y = x + x \lor y = x + x +
+  $\Sat{N}{\lforall[y][\lforall[x][(y = x + x \lor y = x + x +
         \Obj{0}')]]}$. Menurut ekuivalensi elementer, untuk setiap $y \in
   \Domain{M}$ terdapat $x \in \Domain{M}$ sedemikian sehingga berlaku
   $x \oplus x = y$ atau $x \oplus x \oplus \mathbf{z}^*= y$. Jika $x$
@@ -160,7 +159,7 @@ tak standar dari $\Theory{N}$.
   sebelumnya, $x \oplus y$ habis dibagi dua (mungkin dengan sisa), sehingga
   terdapat $u \in \Domain{M}$ sedemikian sehingga berlaku $x \oplus y =
   u \oplus u$ atau $x \oplus y = u \oplus u \oplus \mathbf{z}^*$. Unsur
-  $u$ adalah nilai tengah $x$ dan $y$, dibulatkan ke bawah, sehingga terletak di antara keduanya.
+  $u$ adalah nilai tengah $x$ dan $y$, sehingga terletak di antara keduanya.
   Andaikan $x \oplus y = u \oplus u$ (kasus lain serupa): jika
   $u \approx x$, maka untuk suatu $n$ standar,
   \[

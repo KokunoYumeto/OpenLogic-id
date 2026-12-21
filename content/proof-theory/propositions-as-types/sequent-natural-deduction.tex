@@ -18,10 +18,10 @@ Kita menulis $\Gamma, !A_1, \dots, !A_n$ untuk
 $\Gamma \cup \{!A_1, \dots, !A_n\}$, dan $\Gamma, \Delta$ untuk
 $\Gamma \cup \Delta$.
 
-Perhatikan bahwa jika kita mempunyai $\Gamma \Sequent !A \land !B$, yakni
+Perhatikan bahwa jika kita mempunyai $\Gamma \Sequent !A \land !A$, yakni
 !!a{derivation} dengan $\Gamma$ sebagai asumsi yang !!{undischarged} dan
-$!A \land !B$ sebagai !!{formula} akhir, maka dengan menerapkan
-\Elim{\land} di bagian bawah kita memperoleh !!a{derivation} dengan asumsi
+$!A \land !A$ sebagai !!{formula} akhir, maka dengan menerapkan
+$\Elim{\land}$ di bagian bawah kita memperoleh !!a{derivation} dengan asumsi
 yang !!{undischarged} sama dan $!A$ sebagai kesimpulan. Dengan kata lain,
 jika $\Gamma \Sequent !A \land !B$, maka $\Gamma \Sequent !A$.
 \begin{prooftree}
@@ -38,7 +38,7 @@ dalam deduksi alami.
 
 Demikian pula, andaikan kita mempunyai $\Gamma, !A \Sequent !B$, yakni
 !!a{derivation} dengan asumsi yang !!{undischarged} $\Gamma, !A$ dan
-!!{formula} akhir~$!B$. Jika kita menerapkan aturan \Intro{\lif}, kita
+!!{formula} akhir~$!B$. Jika kita menerapkan aturan $\Intro{\lif}$, kita
 mempunyai !!a{derivation} dengan $\Gamma$ sebagai asumsi yang
 !!{undischarged} dan $!A \lif !B$ sebagai !!{formula} akhir, yakni
 $\Gamma \Sequent !A \lif !B$. Perhatikan bahwa dengan notasi ini, kita
@@ -113,24 +113,17 @@ dapat dipandang sebagai varian notasi deduksi alami, tempat setiap langkah
 mencatat bukan hanya !!{formula} yang kita !!{derive}, melainkan juga asumsi
 yang !!{undischarged} dan yang kita gunakan untuk !!{derive} formula tersebut.
 
-Sebagai contoh, dengan $!B$ sebagai singkatan bagi
-$(!A \lor (!A \lif \lfalse))\lif \lfalse$, kita memperoleh:
 \begin{prooftree}
-  \Axiom$!B \fCenter !B$
-  \Axiom$!B \fCenter !B$
   \Axiom$!A \fCenter !A$
-  \RightLabel{$\Intro{\lor}[1]$}
-  \UnaryInf$!A \fCenter !A \lor (!A \lif \lfalse)$
-  \RightLabel{$\Elim{\lif}$}
-  \BinaryInf$!A, !B \fCenter \lfalse$
-  \RightLabel{$\Intro{\lif}$}
-  \UnaryInf$!B \fCenter !A \lif \lfalse$
-  \RightLabel{$\Intro{\lor}[2]$}
-  \UnaryInf$!B \fCenter !A \lor (!A \lif \lfalse)$
-  \RightLabel{$\Elim{\lif}$}
-  \BinaryInf$!B \fCenter \lfalse$
-  \RightLabel{$\Intro{\lif}$}
+  \UnaryInf $!A \fCenter !A \lor (!A \lif \lfalse)$
+  \Axiom $!B \fCenter !B$
+  \BinaryInf$!A, !B\lif \fCenter \lfalse$
+  \UnaryInf$(!B \fCenter !A \lif \lfalse$
+  \UnaryInf$( !B \fCenter !A \lor (!A \lif \lfalse)$
+  \Axiom$(!B \fCenter !B$
+  \BinaryInf$(!B \fCenter \lfalse$
   \UnaryInf$\fCenter !B \lif \lfalse$
 \end{prooftree}
+dengan $!B$ merupakan singkatan bagi $(!A \lor (!A \lif \lfalse))\lif \lfalse$.
 
 \end{document}

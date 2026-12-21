@@ -24,7 +24,7 @@ secara komputabel, tetapi tidak dapat dihitung.
 Untuk melihat bahwa $K_0$ terenumerasi secara komputabel, perhatikan bahwa
 himpunan itu merupakan domain fungsi~$f$ yang didefinisikan oleh
 \[
-f(z) = \umin{y}{(z = \tuple{(z)_0, (z)_1} \land T((z)_0, (z)_1, y))}.
+f(z) = \umin{y}{(\len{z} = 2 \land T((z)_0, (z)_1, y))}.
 \]
 Sebab, jika $\cfind{e}(x)$ terdefinisi, $f(\tuple{e, x})$ menemukan suatu
 urutan komputasi yang berhenti; jika $\cfind{e}(x)$ tidak terdefinisi,
@@ -37,7 +37,7 @@ masalah penghentian, \olref[hlt]{thm:halting-problem}.
 
 Himpunan $K_0$ adalah himpunan pasangan $\tuple{e,x}$ sedemikian sehingga
 $\cfind{e}(x) \fdefined$, yakni $\tuple{e,x} \in K_0$ jika dan hanya jika
-$\cfind{e}$ terdefinisi (berhenti) pada masukan~$x$. Karena itu, $K_0$ juga
+$\cfind{e}$ terdefinisi (berhenti) pada masukan~$x$. Karena itu, himpunan itu juga
 disebut ``himpunan penghentian.'' Himpunan
 $K = \Setabs{e}{\cfind{e}(e) \fdefined}$ adalah ``himpunan penghentian-diri.''
 Himpunan ini sering digunakan sebagai himpunan kanonik yang tidak dapat

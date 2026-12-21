@@ -10,19 +10,6 @@
 
 \olsection{Menerjemahkan dari \Log{G2i} ke \Log{N2i}}
 
-Di sini \Log{G2i} adalah varian intuisionistik dari \Log{G2c}:
-semua sekuen memiliki paling banyak satu formula di sebelah kanan.
-Selain itu, ganti aturan \LeftR{\lor}-nya dengan aturan bersukseden sama
-\[
-\Axiom$!A,\Gamma_1 \fCenter \Delta$
-\Axiom$!B,\Gamma_2 \fCenter \Delta$
-\RightLabel{\LeftR{\lor}}
-\BinaryInf$!A\lor !B,\Gamma_1,\Gamma_2 \fCenter \Delta$
-\DisplayProof
-\]
-dengan $\Delta$ kosong atau himpunan satu anggota. Semua aksioma dan
-aturan lainnya sama dengan \Log{G2c}, dengan pembatasan sukseden yang sama.
-
 Anteseden sekuen dalam \Log{G2i} adalah multihimpunan~$\Gamma$ dari
 !!{formula}, sedangkan anteseden sekuen dalam \Log{N2i} adalah
 himpunan~$\Gamma'$ dari formula berlabel dengan sifat bahwa setiap label
@@ -36,18 +23,18 @@ multiplisitas~$!A$ (yakni banyaknya salinan~$!A$) dalam~$\Gamma$.
 Jika $\Log{G2i}+\Cut \Proves \Gamma \Sequent \Delta$, maka
 $\Log{N2i} \Proves \Gamma' \Sequent !C$, dengan
 $!C\ident\lfalse$ jika $\Delta$ kosong dan
-$\Delta=\{!C\}$ jika tidak, serta $\Gamma'$ bersesuaian
+$\Delta=\{!A\}$ jika tidak, serta $\Gamma'$ bersesuaian
 dengan~$\Gamma$.
 \end{prop}
 
 \begin{proof}
   Kita menunjukkan bahwa jika $\pi$ adalah !!a{proof} atas
-  $\Gamma \Sequent \Delta$ dalam $\Log{G2i}+\Cut$, maka terdapat
+  $\Gamma \Sequent \Delta$ dalam \Log{G2ci}, maka terdapat
   suatu~$\Gamma'$ yang bersesuaian dengan~$\Gamma$ dan
   !!a{proof}~$\delta$ atas~$\Gamma'\Sequent !C$ dalam~\Log{N2i}.
   Kita melakukannya melalui induksi pada $n=\pheight{\pi}$.
 
-  Jika $n=0$, maka $\pi$ merupakan aksioma. Jika $\pi$ adalah aksioma
+  Jika $n=0$, maka $\pi$ merupakan aksioma. Jika bukti itu adalah aksioma
   $\lfalse\Sequent\quad$, maka $\delta$ adalah aksioma
   $x:\lfalse\Sequent\lfalse$; yakni,
   $\Gamma'=\{x:\lfalse\}$ dan $!C\ident\lfalse$. Jika $\pi$ merupakan
@@ -56,7 +43,7 @@ dengan~$\Gamma$.
 
   Jika $n>0$, $\pi$ berakhir pada suatu aturan~$R$. Hipotesis induksi
   menjamin adanya !!{proof} atas sekuen-sekuen yang bersesuaian dengan
-  premis aturan tersebut dalam~\Log{N2i}. Kita dapat mengasumsikan bahwa
+  premis aturan tersebut dalam~\Log{N2c}. Kita dapat mengasumsikan bahwa
   semua label pelepasan dalam bukti-bukti itu berbeda, dan bahwa suatu
   label $x$ hanya muncul di atas inferensi yang melepaskannya, jika
   label itu dilepaskan sama sekali (dengan mengganti label bila perlu).
@@ -84,14 +71,14 @@ dengan~$\Gamma$.
     \AxiomC{}
     \RightLabel{$\pi_1$}
     \Deduce$\Gamma \fCenter \Delta$
-    \RightLabel{\LeftR{\Weakening}}
+    \RightLabel{\RightR{\Weakening}}
     \UnaryInf$!A, \Gamma \fCenter \Delta$
     \DisplayProof
     \]
     Hipotesis induksi yang diterapkan pada $\pi_1$ menghasilkan
     !!a{proof} atas~$\Gamma'\Sequent !C$, yang kita ambil
     sebagai~$\delta$. Perhatikan bahwa jika $\Gamma'$ bersesuaian
-    dengan~$\Gamma$, maka $\Gamma'$ juga bersesuaian dengan
+    dengan~$\Gamma$, maka himpunan itu juga bersesuaian dengan
     $!A,\Gamma$: banyaknya $x:!A$ dalam $\Gamma'$ tidak melebihi
     banyaknya salinan~$!A$ dalam~$\Gamma$, sehingga juga tidak melebihi
     banyaknya salinan $!A$ dalam $\Gamma\cup\{!A\}$.
@@ -106,14 +93,14 @@ dengan~$\Gamma$.
     \DisplayProof
     \]
     Hipotesis induksi yang diterapkan pada $\pi_1$ menghasilkan
-    !!a{proof}~$\delta_1$ atas~$\Pi,\Gamma'\Sequent !C$, dengan
+    !!a{proof} atas~$\Pi,\Gamma'\Sequent !C$, dengan
     $\Pi\subseteq\{x:!A,y:!A\}$. Jika
     $\Pi=\{x:!A,y:!A\}$, ganti semua !!{formula} berlabel $y:!A$
-    dalam~$\delta_1$ dengan $x:!A$. Karena $x$ muncul dalam konteks
-    sekuen akhir~$\delta_1$, kita dapat mengasumsikan bahwa tidak ada
-    inferensi dalam~$\delta_1$ yang melepaskan !!a{formula} berbentuk
+    dalam~$\pi_1$ dengan $x:!A$. Karena $x$ muncul dalam konteks
+    sekuen akhir~$\pi_1$, kita dapat mengasumsikan bahwa tidak ada
+    inferensi dalam~$\pi_1$ yang melepaskan !!a{formula} berbentuk
     $x:!B$; yakni, tidak ada $x:!B$ di sebelah kiri sekuen
-    dalam~$\delta_1$ yang aktif. Akibatnya, hasilnya tetap merupakan
+    dalam~$\pi_1$ yang aktif. Akibatnya, hasilnya tetap merupakan
     !!a{proof} dalam~\Log{N2i}.
 
     \item Jika $R$ adalah $\RightR{\lif}$, $\pi$ berakhir pada
@@ -128,7 +115,7 @@ dengan~$\Gamma$.
     Berdasarkan hipotesis induksi, terdapat !!a{proof}~$\delta_1$
     atas $x:!A,\Gamma'\Sequent !B$ atau
     $\Gamma'\Sequent !B$, dengan $\Gamma'$ bersesuaian
-    dengan~$\Gamma$. Kita mengambil $\delta$ sebagai $\delta_1$ yang
+    dengan~$\Gamma$. Kita dapat mengambil $\delta_1$ sebagai $\delta$ yang
     diikuti satu penerapan \Intro{\lif}.
 
     \item Jika $R$ adalah \LeftR{\lif}, $\pi$ berakhir pada
@@ -148,7 +135,7 @@ dengan~$\Gamma$.
     $x:!B,\Gamma_2'\Sequent !C$ atau atas
     $\Gamma_2'\Sequent !C$. Jika $\delta_2$ berbentuk yang terakhir,
     $\delta_2$ dapat berperan sebagai~$\delta$. Jika tidak, kita dapat
-    mengganti semua formula dan label pelepasan dalam~$\delta_1$
+    mengganti semua formula dan label pelepasan dalam~$\pi_1$
     untuk memastikan bahwa tidak ada label yang muncul sekaligus dalam
     $\delta_1$ dan~$\delta_2$. Maka
     $\Gamma_1'\cup\Gamma_2'$ bersesuaian dengan
@@ -162,15 +149,11 @@ dengan~$\Gamma$.
     \RightLabel{$\delta_1$}
     \Deduce$\Gamma_1' \fCenter !A$
     \RightLabel{\Elim{\lif}}
-    \BinaryInf$x: !A \lif !B, \Gamma_1' \fCenter !B$
+    \BinaryInf$x: !A \lif !B \fCenter !B$
     \DisplayProof
     \]
-    dan ganti $x:!B$ dalam setiap konteks terkait dari~$\delta_2$ dengan
-    $x:!A\lif !B,\Gamma_1'$, sesuai definisi pencangkokan. Sebelum
-    mencangkokkan, ganti nama variabel eigen dari~$\delta_2$ agar tidak
-    muncul dalam asumsi terbuka yang disisipkan; ganti label internal
-    yang dilepas dan variabel eigen dalam salinan yang disisipkan
-    dengan nama baru, sambil mempertahankan label asumsi terbukanya. Hasil
+    dan setiap kemunculan $x:!B$ dalam~$\delta_2$ dengan
+    $x:!A\lif !B$. Hasil
     $\Subst{\delta_2}{\delta_3}{x:!B}$ merupakan !!a{proof} atas
     $x:!A\lif !B,\Gamma_1',\Gamma_2'\Sequent !C$.
 
@@ -188,8 +171,8 @@ dengan~$\Gamma$.
     \]
     Hipotesis induksi menghasilkan bukti~$\delta_1$ atas
     $\Gamma_1'\Sequent !A$ dan $\delta_2$ atas
-    $\Gamma_2'\Sequent !B$. Dengan mengganti semua formula dan label
-    pelepasan dalam~$\delta_2$, kita dapat memastikan bahwa tidak ada
+    $\Gamma_2'\Sequent !A$. Dengan mengganti semua formula dan label
+    pelepasan dalam~$\pi_2$, kita dapat memastikan bahwa tidak ada
     label yang muncul sekaligus dalam $\delta_1$ dan $\delta_2$.
     Maka $\Gamma_1'\cup\Gamma_2'$ bersesuaian dengan
     $\Gamma_1\cup\Gamma_2$. Kita memperoleh !!a{proof}~$\delta$
@@ -247,15 +230,6 @@ dengan~$\Gamma$.
     $\Subst{\delta_2}{\delta_1}{x:!A}$ atas
     $\Gamma_1',\Gamma_2'\Sequent !C$.
   \end{enumerate}
-Aturan logis kanan yang tersisa diterjemahkan dengan aturan introduksi
-yang bersesuaian. Untuk setiap aturan kiri yang tersisa, gabungkan hasil
-induksi dengan eliminasi yang bersesuaian dari asumsi baru atas formula
-utamanya, dengan mencangkokkan pada asumsi aktif yang dipakai dan
-mempertahankan bukti tanpa perubahan bila asumsi itu tidak dipakai.
-Pelepasan boleh kosong. Syarat variabel eigen semula tetap berlaku bagi
-konteks terjemahan yang lebih kecil. Sebelum setiap pencangkokan, ganti
-nama variabel eigen internal agar tidak muncul dalam asumsi yang
-disisipkan, dan gunakan konvensi label yang telah dinyatakan.
 \end{proof}
 
 \end{document}

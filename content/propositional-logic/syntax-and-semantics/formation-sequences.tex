@@ -33,7 +33,6 @@ berikut berlaku:
 \end{enumerate}
 \end{defn}
 
-\iftag{notprvNot,notprvAnd,notprvIf}{}{%
 \begin{ex}
 \[
 \tuple{
@@ -59,7 +58,6 @@ $\lnot (\Obj p_1 \land \Obj p_0)$, demikian pula
 Sebagaimana tampak dari contoh kedua, barisan pembentukan dapat memuat
 `sampah': formula yang mubazir atau tidak turut membangun hasil akhirnya.
 \end{ex}
-}
 
 \begin{prop}
 \ollabel{prop:formed}
@@ -124,9 +122,9 @@ memiliki barisan pembentukan. Kita telah melihat dalam
 sekarang kita membuktikan arah sebaliknya.
 
 Andaikan $!A$ memiliki barisan pembentukan $\tuple{!A_0,\dotsc,!A_n}$. Kita
-membuktikan bahwa $!A \in \Frm[L_0]$ melalui induksi kuat pada~$n$, yaitu
-indeks terakhir barisan tersebut. Hipotesis induksi kita menyatakan bahwa
-setiap untai simbol dengan barisan pembentukan berindeks terakhir $m < n$
+membuktikan bahwa $!A \in \Frm[L_0]$ melalui induksi kuat pada~$n$.
+Hipotesis induksi kita menyatakan bahwa
+setiap untai simbol dengan barisan pembentukan berpanjang $m < n$
 berada dalam $\Frm[L_0]$. Menurut definisi barisan pembentukan, $!A_n$
 merupakan formula atomik atau harus terdapat $j,k < n$ sedemikian sehingga
 salah satu dari hal berikut berlaku:
@@ -138,12 +136,12 @@ salah satu dari hal berikut berlaku:
     \tagitem{prvIff}{$!A_n \ident (!A_j \liff !A_k)$.}{}%
 \end{enumerate}
 Sekarang kita bernalar menurut kasus. Jika $!A_n$ atomik, maka
-$!A_n \in \Frm[L_0]$. Sebaliknya, andaikan $!A \ident
+$!A_n \in \Frm[L_0]$. Sebaliknya, andaikan $!A \equiv
 (!A_j \land !A_k)$. Menurut \olref[pl][syn][fseq]{lem:fseq-init},
 $\tuple{!A_0,\dotsc,!A_j}$ dan $\tuple{!A_0,\dotsc,!A_k}$ masing-masing
 merupakan barisan pembentukan untuk $!A_j$ dan~$!A_k$. Karena keduanya
-merupakan subbarisan awal sejati dari barisan pembentukan untuk~$!A$, indeks
-terakhir keduanya lebih kecil daripada~$n$. Oleh karena itu, menurut
+merupakan subbarisan awal sejati dari barisan pembentukan untuk~$!A$, panjang
+keduanya lebih kecil daripada~$n$. Oleh karena itu, menurut
 hipotesis induksi, $!A_j$ dan~$!A_k$ berada dalam~$\Frm[L_0]$, sehingga
 menurut definisi !!a{formula}, $(!A_j \land !A_k)$ juga berada di dalamnya.
 Kasus-kasus lain mengikuti penalaran yang sejajar.

@@ -26,15 +26,13 @@ maka $\Gamma \Proves \lforall[x][!A(x)]$.
 
 \begin{proof}
 Menurut teorema deduksi, $\Gamma \Proves \ltrue \lif !A(c)$. Karena
-$c$ tidak muncul dalam $\Gamma$, $\top$, ataupun~$!A(x)$, kita memperoleh
-$\Gamma \Proves \ltrue \lif \lforall[x][!A(x)]$. Karena $\Proves \ltrue$ menurut \olref[prp]{ax:ltrue},
-\olref[ded]{prop:mp} selanjutnya memberikan
+$c$ tidak muncul dalam $\Gamma$ ataupun~$\top$, kita memperoleh
+$\Gamma \Proves \ltrue \lif \lforall[x][!A(x)]$. Menurut teorema deduksi lagi,
 $\Gamma \Proves \lforall[x][!A(x)]$.
 \end{proof}
 
 \begin{prop}
 \ollabel{prop:provability-quantifiers}
-Untuk setiap suku tertutup~$t$:
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{$!A(t) \Proves \lexists[x][!A(x)]$.}{}
 

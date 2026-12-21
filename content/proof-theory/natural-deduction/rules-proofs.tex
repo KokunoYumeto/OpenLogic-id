@@ -66,7 +66,7 @@ berikut adalah konstruksi yang benar, meskipun \Intro{\lif} pertama tidak
 melepaskan asumsi apa pun:
 \[
 \AxiomC{$\Discharge{!A}{y}$}
-\RightLabel{\Intro{\lif}}
+\DischargeRule{\Intro{\lif}}{x}
 \UnaryInfC{$!B \lif !A$}
 \DischargeRule{\Intro{\lif}}{y}
 \UnaryInfC{$!A \lif (!B \lif !A)$}
@@ -130,13 +130,13 @@ dalam asumsi terbuka selain $!A(c)$ yang dilepaskan, tidak muncul
 dalam~$!B$, dan tidak muncul dalam~$!A$. Ketentuan ini disebut
 \emph{syarat variabel eigen}.
 
-!!^{proof} dalam \Log{N1c} dan~\Log{N1i} adalah pohon berhingga kemunculan !!{formula}
-yang dibentuk secara induktif dari asumsi dengan menggunakan
+!!^{proof} dalam \Log{N1c} dan~\Log{N1i} adalah pohon berhingga sekuen
+yang dibentuk secara induktif dari aksioma dengan menggunakan
 aturan inferensi. Setiap daun merupakan asumsi, yang mungkin diberi label
 pelepasan, dan setiap !!{formula} lainnya mengikuti dari
 semua !!{formula} tepat di atasnya melalui salah satu aturan
 inferensi sistem. Jika suatu kemunculan !!{formula} sebagai asumsi dalam
-pohon di atas suatu inferensi belum dilepaskan oleh inferensi di bawahnya,
+pohon di atas suatu inferensi belum dilepaskan oleh inferensi di atasnya,
 kemunculan itu disebut \emph{terbuka} (pada inferensi tersebut).
 
 \begin{defn}\ollabel{defn:proof}
@@ -179,7 +179,7 @@ kemunculan itu disebut \emph{terbuka} (pada inferensi tersebut).
   \DeduceC{$!A_2$}
   \AxiomC{}
   \RightLabel{$\delta_3$}
-  \DeduceC{$!A_3$}
+  \DeduceC{$!A_2$}
   \RightLabel{$R$}
   \TrinaryInfC{$!A$}
   \DisplayProof
@@ -193,7 +193,7 @@ kemunculan itu disebut \emph{terbuka} (pada inferensi tersebut).
   itu merupakan asumsi terbuka dari $\delta_1$, $\delta_2$,
   atau~$\delta_3$, kecuali kemunculan yang dilepaskan oleh aturan.
   Jika aturan diberi label~$x$ (atau $x\,y$), maka untuk
-  \Intro{\lif}, \Intro{\lnot}, dan (dalam \Log{N1c}) \FalseCl,
+  \Intro{\lif} dan~\Intro{\lnot},
   kemunculan yang dilepaskan ialah
   semua asumsi terbuka dalam~$\delta_1$ berlabel~$x$; untuk
   \Elim{\lexists}, semua asumsi terbuka berlabel~$x$
@@ -206,7 +206,7 @@ kemunculan itu disebut \emph{terbuka} (pada inferensi tersebut).
 !!{proof} yang digunakan dalam konstruksi induktif suatu !!a{proof}
 disebut \emph{sub-!!{proof}}-nya. Sub-!!{proof} yang berakhir pada premis
 suatu inferensi disebut \emph{sub-!!{proof} langsung} dari inferensi
-tersebut. Aturan \Log{N1c} dan \Log{N1i} diberikan dalam
+tersebut. Aturan \Log{N2c} dan \Log{N2i} diberikan dalam
 \olref{tab:N1}.
 
 \subfile{rules-N1}
@@ -229,7 +229,7 @@ didefinisikan secara induktif sebagai berikut.
   $\pheight{\delta}=
   \max(\pheight{\delta_1},\pheight{\delta_2},\pheight{\delta_3})+1$.
 \end{enumerate}
-Jika suatu !!{formula}~$S$ memiliki !!a{proof} dengan tinggi $\le n$, kita
+Jika suatu sekuen~$S$ memiliki !!a{proof} dengan tinggi $\le n$, kita
 menulis $\Proves[n] S$.
 \end{defn}
 
@@ -257,7 +257,7 @@ dan~$\delta_3$ dengan menerapkan salah satu dari dua versi
 Sub-!!{proof} langsung dari inferensi terakhir dalam~$\delta_2$ dan
 dalam~$\delta_3$ sama, yaitu $!A \land !B$. Kedua !!{proof} tersebut
 memiliki kemunculan $!A\land !B$ sebagai asumsi terbuka. Kita memperoleh
-$\pheight{\delta_2}=\pheight{\delta_3}=1$.
+$\pheight{\delta_1}=\pheight{\delta_2}=1$.
 
 Aturan \Intro{\land} memerlukan dua premis berbentuk $!B$ dan $!A$
 untuk membenarkan kesimpulan berbentuk~$!B \land !A$. Karena itu,

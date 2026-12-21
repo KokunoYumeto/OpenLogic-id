@@ -54,14 +54,11 @@ bersifat \emph{normal} jika memenuhi sifat-sifat berikut:
   $L(\Lang{L}) \subseteq L(\Lang{L'})$.
 \item (\emph{Sifat Ekspansi}) Bagi setiap $!E \in L(\Lang{L})$, terdapat
   himpunan bagian \emph{hingga} $\Lang{L'}$ dari $\Lang{L}$ sedemikian
-  sehingga $!E \in L(\Lang{L'})$ dan relasi $\Struct{M} \models_L !E$
+  sehingga relasi $\Struct{M} \models_L !E$
   hanya bergantung pada reduk
   $\Struct{M}$ ke $\Lang{L'}$; yakni, jika $\Struct{M}$ dan $\Struct{N}$
   mempunyai reduk yang sama ke $\Lang{L'}$, maka $\Struct{M} \models_L !E$
   jika dan hanya jika $\Struct{N} \models_L !E$.
-  Lebih umum, jika $!E \in L(\Lang{L'})$ dan $\Lang{L'} \subseteq \Lang{L}$,
-  suatu $\Lang{L}$-!!{structure} memenuhi~$!E$ jika dan hanya jika
-  reduknya ke $\Lang{L'}$ memenuhi~$!E$.
 \item (\emph{Sifat Isomorfisme}) Jika $\Struct{M} \models_L !E$ dan
   $\Struct{M} \simeq \Struct{N}$, maka $\Struct{N} \models_L !E$ juga.
 \item (\emph{Sifat Penamaan Ulang}) Relasi $\models_L$ dipertahankan di
@@ -71,7 +68,7 @@ bersifat \emph{normal} jika memenuhi sifat-sifat berikut:
   maka bagi setiap !!{structure}~$\Struct{M}$ dan !!{sentence}~$!E$,
   $\Struct{M} \models_L !E$ jika dan hanya jika $\Struct{M}' \models_L
   !E'$, dengan $\Struct{M}'$ sebagai $\Lang{L}'$-!!{structure} yang
-  bersesuaian dengan $\Struct{M}$ di bawah penamaan ulang tersebut dan
+  bersesuaian dengan $\Lang{L}$ dan
   $!E' \in L(\Lang{L}')$.
 \item (\emph{Sifat Boolean}) Logika abstrak $\tuple{L, \models_L}$ tertutup
   terhadap penghubung Boolean dalam arti bahwa bagi setiap $!E \in
@@ -79,9 +76,9 @@ bersifat \emph{normal} jika memenuhi sifat-sifat berikut:
   $\Struct{M} \models_L !F$ jika dan hanya jika $\Struct{M} \not\models_L
   !E$, dan bagi setiap $!E$ dan $!F$ terdapat $!G$ sedemikian sehingga
   $\Mod(L){!G} = \Mod(L){!E} \cap \Mod(L){!F}$. Demikian pula bagi
-  disjungsi dan penghubung lainnya.
+  !!{formula}s atomik dan penghubung lainnya.
 \item (\emph{Sifat Kuantor}) Bagi setiap konstanta $c$ dalam $\Lang{L}$ dan
-  $!E \in L(\Lang{L})$, terdapat $!F \in L(\Lang{L}')$ sedemikian sehingga
+  $!E \in L(\Lang{L})$, terdapat $!F \in L(\Lang{L})$ sedemikian sehingga
   \[
   \Mod[L'](L){!F} = \Setabs{\Struct{M}}{\Expan{M}{a} \in
   \Mod[L](L){!E} \text{ bagi suatu } a \in \Domain{M}},
@@ -99,10 +96,9 @@ bersifat \emph{normal} jika memenuhi sifat-sifat berikut:
   \Expan{M}{X, b_1, \ldots, b_n} \models_L !F \text{ jika dan
     hanya jika } \Struct{N} \models_L !E,
   \]
-  asalkan domain berikut tidak kosong dan memuat interpretasi semua
-  konstanta dari~$\Lang{L}$. Di sini $\Struct{N}$ adalah substruktur dari $\Struct{M}$ yang mempunyai
-  !!{domain} $\Domain{N} = \Setabs{a\in \Domain{M}}{\tuple{a, b_1,
-  \dots, b_n} \in X}$ (lihat \olref[bas][sub]{rem:substructure}), dan
+  dengan $\Struct{N}$ sebagai substruktur dari $\Struct{M}$ yang mempunyai
+  !!{domain} $\Domain{N} = \Setabs{a\in \Domain{M}}{\Assign{R}{M}(a, b_1, \dots, b_n)}$
+  (lihat \olref[bas][sub]{rem:substructure}), dan
   $\Expan{M}{X, b_1, \ldots, b_n}$ sebagai ekspansi $\Struct{M}$ yang
   menafsirkan $R$, $c_1$, \dots, $c_n$ masing-masing dengan $X$, $b_1,$
   \dots, $b_n$ (dengan $X \subseteq M^{n+1}$).
@@ -127,8 +123,7 @@ $\tuple{L_2, \models_{L_2}} \leq \tuple{L_1, \models_{L_1}}$.
   normal. Sebenarnya, sifat-sifat di atas sebagian besar langsung berlaku
   bagi logika orde pertama. Kita hanya mencatat bahwa sifat ekspansi merupakan
   akibat ekstensionalitas, dan bahwa relativisasi !!a{sentence} $!E$ ke
-  $\Atom{R}{x, c_1, \dots, c_n}$ diperoleh dengan terlebih dahulu menulis ulang kuantor eksistensial
-  menggunakan negasi dan kuantor universal, kemudian secara rekursif
+  $\Atom{R}{x, c_1, \dots, c_n}$ diperoleh dengan
   mengganti setiap !!{subformula} $\lforall[x][!F]$ dengan
   $\lforall[x][(\Atom{R}{x, c_1, \dots, c_n} \lif \ !F)]$. Selain itu,
   jika $\tuple{L, \models_L}$ normal, maka $\tuple{F, \models} \leq

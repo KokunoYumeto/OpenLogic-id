@@ -1,0 +1,34 @@
+\emph{Sistem bukti} menyediakan metode yang sepenuhnya sintaktis untuk
+mencirikan konsekuensi dan kompatibilitas di antara kalimat-kalimat.
+\emph{Deduksi alami} adalah salah satu sistem bukti semacam itu. Suatu
+\emph{derivasi} di dalamnya terdiri atas pohon formula. Formula-formula
+paling atas dalam suatu !!a{derivation} adalah \emph{asumsi}. Semua
+formula lainnya, agar !!{derivation} itu benar, harus dibenarkan secara
+tepat oleh salah satu dari sejumlah \emph{aturan inferensi}.
+Aturan-aturan ini hadir berpasangan: satu aturan introduksi dan satu
+aturan eliminasi bagi setiap penghubung dan kuantor. Misalnya, jika
+suatu formula~$!A$ dibenarkan oleh aturan $\Elim{\lif}$, formula-formula
+sebelumnya (\emph{premis-premisnya}) harus berupa $!B \lif !A$ dan $!B$
+(untuk suatu~$!B$). Beberapa aturan inferensi juga memungkinkan asumsi
+untuk \emph{dilepaskan}. Misalnya, jika $!A \lif !B$ disimpulkan dari
+$!B$ menggunakan $\Intro{\lif}$, setiap kemunculan~$!A$ sebagai asumsi
+dalam !!{derivation} yang menuju premis~$!B$ dapat dilepaskan, dan
+diberi label yang juga dicatat pada inferensi tersebut.
+
+Jika terdapat !!a{derivation} dengan formula akhir~$!A$ dan semua asumsi
+dilepaskan, kita mengatakan bahwa $!A$ adalah \emph{teorema} dan
+menulis~$\Proves !A$. Jika semua asumsi yang belum dilepaskan berada
+dalam suatu himpunan~$\Gamma$, kita mengatakan bahwa $!A$ \emph{dapat
+diturunkan dari}~$\Gamma$ dan menulis $\Gamma \Proves !A$. Jika
+$\Gamma \Proves \lfalse$, kita mengatakan bahwa $\Gamma$ \emph{tak
+konsisten}, sedangkan jika tidak, \emph{konsisten}. Gagasan-gagasan ini
+saling berhubungan, misalnya $\Gamma \Proves !A$ jika dan hanya jika
+$\Gamma \cup \{\lnot !A\}$ tak konsisten. Gagasan-gagasan ini juga
+berhubungan dengan gagasan semantis yang bersesuaian, misalnya jika
+$\Gamma \Proves !A$, maka $\Gamma \Entails !A$. Sifat sistem bukti
+ini---apa yang dapat diturunkan dari $\Gamma$ dijamin diakibatkan
+oleh~$\Gamma$---disebut \emph{kesahihan}. \emph{Teorema kesahihan}
+dibuktikan melalui induksi pada panjang !!{derivation}s, dengan
+menunjukkan bahwa setiap inferensi tunggal mempertahankan perikutan
+kesimpulannya dari asumsi-asumsi terbuka asalkan premis-premisnya
+diakibatkan oleh asumsi-asumsinya yang belum dilepaskan.

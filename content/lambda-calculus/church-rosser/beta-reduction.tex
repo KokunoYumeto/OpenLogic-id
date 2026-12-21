@@ -13,16 +13,12 @@
 \begin{lem}\ollabel{lem:one-par}
   Jika $M \bredone M'$, maka $M \bredpar M'$.
 \end{lem}
-\begin{proof} Gunakan induksi pada derivasi kontraksi satu-langkah yang kompatibel. Dalam kasus redex pada akar, untuk suatu $x$, $N$, dan~$Q$,
-    $M=(\lambd[x][N])Q$ dan $M'=\Subst{N}{Q}{x}$. Karena
+\begin{proof} Jika $M \bredone M'$, maka $M$ adalah
+    $(\lambd[x][N])Q$, dan $M'$ adalah $\Subst{N}{Q}{x}$, untuk suatu $x$, $N$, dan~$Q$. Karena
     $N\bredpar N$ dan $Q\bredpar Q$ berdasarkan \olref[pb]{thm:refl},
     kita langsung memperoleh $(\lambd[x][N])Q
     \bredpar\Subst{N}{Q}{x}$ berdasarkan
     \olref[pb]{defn:bredpar}\olref[pb]{defn:bredpar4}.
-  Untuk kontraksi di dalam abstraksi, angkat hipotesis induksi dengan
-    \olref[pb]{defn:bredpar2}. Untuk kontraksi pada salah satu anak suatu
-    aplikasi, gabungkan hipotesis induksi dengan \olref[pb]{thm:refl} pada
-    anak yang tidak berubah, lalu gunakan \olref[pb]{defn:bredpar3}.
 \end{proof}
 
 \begin{lem}\ollabel{lem:par-red}
@@ -33,19 +29,19 @@
   \begin{enumerate}
   \item Aturan terakhir adalah \olref[pb]{defn:bredpar1}: Maka $M$ dan $M'$
     keduanya adalah $x$, dan $x \bred x$.
-  \item Aturan terakhir adalah \olref[pb]{defn:bredpar2}: Untuk suatu $x$,
-    $N$, dan~$N'$, $M=\lambd[x][N]$, $M'=\lambd[x][N']$, dan
+  \item Aturan terakhir adalah \olref[pb]{defn:bredpar2}: $M$ adalah
+    $\lambd[x][N]$ dan $M'$ adalah $\lambd[x][N']$ untuk suatu $x$, $N$, dan~$N'$, dengan
     $N\bredpar N'$. Berdasarkan hipotesis induksi, $N\bred N'$. Maka
     $\lambd[x][N]\bred\lambd[x][N']$ melalui rangkaian kontraksi
     $\bredone$ yang sama seperti dalam $N\bred N'$.
-  \item Aturan terakhir adalah \olref[pb]{defn:bredpar3}: Untuk suatu $P$,
-    $Q$, $P'$, dan~$Q'$, $M=PQ$, $M'=P'Q'$, $P\bredpar P'$, dan
+  \item Aturan terakhir adalah \olref[pb]{defn:bredpar3}: $M$ adalah $PQ$ dan
+    $M'$ adalah $P'Q'$ untuk suatu $P$, $Q$, $P'$, dan~$Q'$, dengan $P\bredpar P'$ dan
     $Q\bredpar Q'$. Berdasarkan hipotesis induksi, $P\bred P'$ dan
     $Q\bred Q'$. Jadi $PQ\bred P'Q'$ dengan terlebih dahulu mereduksi
     $P\bred P'$, kemudian $Q\bred Q'$.
-  \item Aturan terakhir adalah \olref[pb]{defn:bredpar4}: Untuk suatu $x$,
-    $N$, $N'$, $Q$, dan~$Q'$, $M=(\lambd[x][N])Q$,
-    $M'=\Subst{N'}{Q'}{x}$, $N\bredpar N'$, dan $Q\bredpar Q'$.
+  \item Aturan terakhir adalah \olref[pb]{defn:bredpar4}: $M$ adalah
+    $(\lambd[x][N])Q$ dan $M'$ adalah $\Subst{N'}{Q'}{x}$ untuk suatu $x$,
+    $N$, $M'$, $Q$, dan~$Q'$, dengan $N\bredpar N'$ dan $Q\bredpar Q'$.
     Berdasarkan hipotesis induksi, $Q\bred Q'$ dan $N\bred N'$. Jadi
     $(\lambd[x][N])Q\bred\Subst{N'}{Q'}{x}$ dengan mereduksi $N\bred N'$,
     kemudian $Q\bred Q'$, dan akhirnya mengontraksi

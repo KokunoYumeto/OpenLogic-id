@@ -67,7 +67,7 @@ menyatakan bahwa $s(x)$ mengodekan dengan~$s(R)$ himpunan $s(Z)$.
   \fn{Pow}(Y, R, X) \ident \\
   \lforall[Z][(Z \subseteq X \lif \lexists[x][(Y(x) \land
     \fn{Codes}(x, R, Z))])] \land {} \\ \lforall[x][(Y(x) \lif
-  \lforall[Z][(\fn{Codes}(x, R, Z) \lif Z \subseteq X)])]
+  \lforall[Z][(\fn{Codes}(x, R, Z) \lif Z \subseteq X)]]
 \end{multline*}
 menyatakan bahwa $s(Y)$ mengodekan dengan~$s(R)$ himpunan kuasa
 dari~$s(X)$, yakni anggota-anggota $s(Y)$ mengodekan dengan~$s(R)$ tepat
@@ -101,8 +101,8 @@ dari kontinuum,'' karena sama dengan ukuran himpunan titik-titik pada garis
 bilangan real,~$\Real$. Jika !!{domain} cukup besar untuk mengodekan himpunan
 kuasa dari suatu himpunan !!a{denumerable}, kita dapat mengungkapkan bahwa suatu
 himpunan berukuran sama dengan kontinuum dengan mengatakan bahwa himpunan itu
-berkardinalitas sama dengan sebarang himpunan~$Y$ yang mengodekan setiap
-himpunan bagian dari suatu himpunan~$X$ berukuran~$\aleph_0$ tepat satu kali. (Jika domain tidak cukup
+berkardinalitas sama dengan sebarang himpunan~$Y$ yang mengodekan himpunan
+kuasa dari himpunan~$X$ berukuran~$\aleph_0$. (Jika domain tidak cukup
 besar, yakni tidak memuat himpunan bagian yang berkardinalitas sama
 dengan~$\Real$, maka tidak mungkin pula ada relasi yang
 mengodekan~$\Pow{X}$.)
@@ -127,15 +127,15 @@ menyatakan bahwa $\cardeq{s(Y)}{\Real}$.
   meskipun mungkin lebih besar (jika beberapa anggota dari $s(Y)$
   mengodekan himpunan bagian yang sama dari~$X$). Kemungkinan ini disingkirkan
   oleh konjung terakhir, yang mensyaratkan bahwa pengaitan antara
-  anggota-anggota $s(Y)$ dan himpunan-himpunan bagian dari $s(X)$ melalui
+  anggota-anggota $s(Y)$ dan himpunan-himpunan bagian dari $s(Z)$ melalui
   $s(R)$ bersifat !!{injective}.
 \end{proof}
 
 \begin{prop}
 $\cardeq{\Domain{M}}{\Real}$ jika dan hanya jika
 \begin{multline*}
-  \Sat{M}{\lexists[Y][(\fn{Cont}(Y) \land {} \\
-          \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]] \land \lforall[x][Y(u(x))])])]}.
+  \Sat{M}{\lexists[X][\lexists[Y][\lexists[R][(\fn{Aleph}_0(X) \land \fn{Pow}(Y, R, X) \land \\
+          \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]] \land {} \\\lforall[y][(Y(y) \lif \lexists[x][\eq[y][u(x)]])])])]]]}.
         \end{multline*}
   \end{prop}
 

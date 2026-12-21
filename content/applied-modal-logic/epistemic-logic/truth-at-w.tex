@@ -59,7 +59,7 @@ dalam logika epistemik selalu \emph{refleksif}. Ini secara kasar
 berkorespondensi dengan gagasan bahwa dunia aktual konsisten dengan informasi
 seorang agen. Logika epistemik pada umumnya menggunakan S5, tetapi logika lain
 dapat menggunakan sistem yang lebih lemah, bergantung pada apa tepatnya yang
-hendak direpresentasikan oleh operator~$\Knows_a$.
+hendak direpresentasikan oleh relasi~$\Knows_a$.
 
 \begin{figure}
   \begin{center}
@@ -102,9 +102,9 @@ Sekarang kita juga dapat memberikan syarat kebenaran bagi operator
 pengetahuan bersama~$\CKnows_G$. Ingat dari \olref[sfr][rel][ops]{sec} bahwa
 \emph{penutupan transitif}~$R^+$ dari suatu relasi~$R$ didefinisikan sebagai
 \begin{align*}
-  R^+ &= \bigcup_{0<n\in\Nat} R^n,
+  R^+ &= \bigcup_{n \in \mathbb{N}} R^n,
 \intertext{dengan}
-  R^1 &= R \text{ dan}\\
+  R^0 &= R \text{ dan}\\
   R^{n+1} &= \Setabs{\tuple{x,z}}{\exists y(R^nxy\land Ryz)}.
 \end{align*}
 Kemudian, jika $G$ merupakan kelompok agen, kita mendefinisikan

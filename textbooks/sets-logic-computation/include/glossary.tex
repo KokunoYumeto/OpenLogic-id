@@ -1,0 +1,519 @@
+\newglossaryentry{dtheorem}{
+  name = {teorema deduksi},
+  description = {Menghubungkan perikutan dan keterbuktian suatu kalimat
+    dari suatu asumsi dengan perikutan dan keterbuktian implikasi yang
+    bersesuaian. Dalam bentuk semantisnya
+    (\olref[fol][syn][sem]{thm:sem-deduction}), teorema ini menyatakan
+    bahwa $\Gamma \cup \{!A\} \Entails !B$ jika dan hanya jika
+    $\Gamma \Entails !A \lif !B$. Dalam bentuk teori-buktinya, teorema
+    ini menyatakan bahwa $\Gamma \cup \{!A\} \Proves !B$ jika dan hanya
+    jika $\Gamma \Proves !A \lif !B$}}
+
+\newglossaryentry{set-extensionality} {
+  name={ekstensionalitas (himpunan)},
+  description={Himpunan $A$ dan~$B$ identik, $A = B$, jika dan hanya
+    jika setiap anggota dari~$A$ juga merupakan anggota dari~$B$, dan
+    sebaliknya (lihat \olref[sfr][set][bas]{sec})}}
+
+\newglossaryentry{sat-extensionality}{
+        name = {ekstensionalitas (keterpenuhan)},
+        description = {Terpenuhi atau tidaknya suatu formula~$!A$ hanya
+        bergantung pada penugasan kepada simbol-simbol nonlogis dan
+        variabel-variabel bebas yang benar-benar muncul dalam~$!A$}}
+
+\newglossaryentry{set} {
+  name=himpunan,
+  description={Kumpulan objek, yang dipandang tanpa bergantung pada cara
+    menentukannya, urutan objek-objek di dalam himpunan, maupun
+    banyaknya kemunculannya (lihat \olref[sfr][set][bas]{sec})} }
+
+\newglossaryentry{symmetric} {
+  name=simetris,
+  description={$R$ simetris jika dan hanya jika, setiap kali $Rxy$,
+    berlaku pula $Ryx$ (lihat \olref[sfr][rel][prp]{sec})} }
+
+\newglossaryentry{cp} {
+  name={hasil kali Kartesius},
+  symbol = {\ensuremath{A \times B}},
+  description={Himpunan semua pasangan anggota dari $A$ dan $B$;
+    $A \times B = \Setabs{\tuple{x, y}}{x \in A \text{ dan } y \in B}$
+    (lihat \olref[sfr][set][pai]{sec})} }
+
+\newglossaryentry{subset} {
+  name={himpunan bagian},
+  plural={himpunan bagian},
+  symbol = {\ensuremath{A \subseteq B}},
+  description = {Suatu himpunan yang setiap anggotanya merupakan anggota
+    dari suatu himpunan yang diberikan~$B$ (lihat
+    \olref[sfr][set][sub]{sec})}  }
+
+\newglossaryentry{finsequence} {
+  name = {barisan (berhingga)},
+  symbol = {\ensuremath{A^*}},
+  description = {Untai berhingga anggota-anggota dari~$A$; suatu anggota
+    dari $A^n$ untuk suatu $n$ (lihat \olref[sfr][set][imp]{sec})}}
+
+\newglossaryentry{infsequence} {
+  name = {barisan (tak hingga)},
+  symbol = {\ensuremath{A^\omega}},
+  description = {Barisan tanpa celah dan tak berujung dari
+    anggota-anggota~$A$; secara formal, suatu fungsi
+    $s\colon \PosInt \to A$ (lihat \olref[sfr][set][imp]{sec})}}
+
+\newglossaryentry{ps} {
+  name={himpunan kuasa},
+  symbol = {\ensuremath{\Pow{A}}},
+  description={Himpunan yang terdiri atas semua \glspl{subset} dari
+    suatu himpunan~$A$, $\Pow{A} = \Setabs{x}{x \subseteq A}$ (lihat
+    \olref[sfr][set][sub]{sec})} }
+
+\newglossaryentry{union} {
+  name=gabungan,
+  symbol = {\ensuremath{A \cup B}},
+  description={Himpunan semua anggota dari $A$ dan $B$ bersama-sama:
+    $A \cup B = \Setabs{x}{x \in A \lor x\in B}$ (lihat
+    \olref[sfr][set][uni]{sec})} }
+
+\newglossaryentry{intersection} {
+  name=irisan,
+  symbol = {\ensuremath{A \cap B}},
+  description={Himpunan semua objek yang merupakan anggota dari $A$
+    sekaligus dari~$B$: $A \cap B = \Setabs{x}{x \in A \land x\in B}$
+    (lihat \olref[sfr][set][uni]{sec})} }
+
+\newglossaryentry{difference} {
+  name=selisih,
+  symbol = {\ensuremath{A \setminus B}},
+  description={himpunan semua anggota dari $A$ yang bukan juga anggota
+    dari~$B$: $A \setminus B = \Setabs{x}{x \in A \text{ dan }
+    x \notin B}$ (lihat \olref[sfr][set][uni]{sec})} }
+
+\newglossaryentry{disjoint}{
+  name={saling asing},
+  description={dua himpunan yang tidak mempunyai anggota bersama (lihat
+    \olref[sfr][set][uni]{sec})}}
+
+\newglossaryentry{composition} {
+  name=komposisi,
+  symbol = {\ensuremath{g \circ f}},
+  description={Fungsi yang dihasilkan dari ``merangkai bersama'' $f$ dan
+    $g$; $(g \circ f)(x) = g(f(x))$ (lihat
+    \olref[sfr][fun][cmp]{sec})} }
+
+\newglossaryentry{function} {
+  name=fungsi,
+  symbol = {\ensuremath{f \colon A \to B}},
+  description={Pemetaan setiap anggota dari suatu \gls{fdomain}~$A$ ke
+    suatu anggota kodomain~$B$ (lihat \olref[sfr][fun][bas]{sec})} }
+
+\newglossaryentry{fdomain} {
+  name = {domain (fungsi)},
+  text = {domain},
+  symbol = {\ensuremath{\dom{f}}},
+  description = {Himpunan objek tempat suatu fungsi (parsial)
+    terdefinisi (lihat \olref[sfr][fun][bas]{sec})}}
+
+\newglossaryentry{range}{
+  name = {daerah hasil},
+  symbol = {\ensuremath{\ran{f}}},
+  description = {himpunan bagian kodomain yang benar-benar dihasilkan
+    sebagai keluaran oleh $f$; $\ran{f} = \Setabs{y \in B}{f(x) = y
+      \text{ untuk suatu $x \in A$}}$ (lihat
+    \olref[sfr][fun][bas]{sec})}}
+
+\newglossaryentry{graph} {
+  name={graf (suatu fungsi)},
+  description={relasi $R_f \subseteq A \times B$ yang didefinisikan oleh
+    $R_f = \Setabs{\tuple{x,y}}{f(x) = y}$, jika $f\colon A \pto B$
+    (lihat \olref[sfr][fun][rel]{sec})} }
+
+\newglossaryentry{inverse} {
+  name={fungsi invers},
+  description={Jika $f\colon A \to B$ adalah suatu \gls{bijection},
+    $f^{-1} \colon B \to A$ adalah fungsi dengan $f^-1(y)$ merupakan
+    satu-satunya $x \in A$ sedemikian sehingga $f(x) = y$ (lihat
+    \olref[sfr][fun][inv]{sec})} }
+
+\newglossaryentry{pf} {
+  name={fungsi parsial},
+    symbol = {\ensuremath{f \colon A \pto B}},
+  description={Suatu fungsi parsial adalah pemetaan yang memasangkan
+    setiap anggota dari~$A$ dengan paling banyak satu anggota dari~$B$.
+    Jika $f$ memasangkan suatu anggota~$B$ dengan $x \in A$, maka $f(x)$
+    terdefinisi, dan jika tidak, tidak terdefinisi (lihat
+    \olref[sfr][fun][par]{sec})} }
+
+\newglossaryentry{tc} {
+  name={penutupan transitif},
+  symbol = {\ensuremath{R^+}},
+  description={relasi \gls{transitive} terkecil yang memuat~$R$ (lihat
+    \olref[sfr][rel][ops]{sec})} }
+
+\newglossaryentry{ir} {
+  name={relasi invers},
+  symbol = {\ensuremath{R^{-1}}},
+  description={Relasi $R$ yang ``dibalik'';
+    $R^{-1} = \Setabs{\tuple{y, x}}{\tuple{x, y} \in R}$ (lihat
+    \olref[sfr][rel][ops]{sec})} }
+
+\newglossaryentry{preorder} {
+  name=praurutan,
+  description={Suatu relasi yang \gls{reflexive} dan \gls{transitive}
+    (lihat \olref[sfr][rel][ord]{sec})} }
+
+\newglossaryentry{po} {
+  name={urutan parsial},
+  description={Suatu relasi yang \gls{reflexive}, \gls{anti-symmetric},
+    dan \gls{transitive} (lihat \olref[sfr][rel][ord]{sec})} }
+
+\newglossaryentry{to} {
+  name={urutan total},
+  description={lihat \gls{lo}}}
+
+\newglossaryentry{irreflexive} {
+  name=irefleksif,
+  description={$R$ irefleksif jika tidak ada $x \in A$ dengan $Rxx$
+    (lihat \olref[sfr][rel][ord]{sec})} }
+
+\newglossaryentry{asymmetric} {
+  name=asimetris,
+  description={$R$ asimetris jika tidak ada pasangan $x,y\in A$ yang
+    memenuhi $Rxy$ dan $Ryx$ (lihat \olref[sfr][rel][ord]{sec})} }
+
+\newglossaryentry{so} {
+  name={urutan ketat},
+  description={Suatu relasi yang \gls{irreflexive}, \gls{asymmetric},
+    dan \gls{transitive} (lihat \olref[sfr][rel][ord]{sec})} }
+
+\newglossaryentry{slo} {
+  name={urutan linear ketat},
+  description={Suatu \gls{so} yang terhubung (lihat
+    \olref[sfr][rel][ord]{sec})} }
+
+\newglossaryentry{lo} {
+  name={urutan linear},
+  description={Suatu \gls{po} yang terhubung (lihat
+    \olref[sfr][rel][ord]{sec})} }
+
+\newglossaryentry{br} {
+  name={relasi biner},
+  description={Suatu himpunan bagian dari~$A^{2}$; kita menulis $Rxy$
+    (atau $xRy$) untuk $\tuple{x, y} \in R$ (lihat
+    \olref[sfr][rel][set]{sec})} }
+
+\newglossaryentry{reflexive} {
+  name=refleksif,
+  description={$R$ refleksif jika dan hanya jika, untuk setiap
+    $x \in A$, $Rxx$ (lihat \olref[sfr][rel][prp]{sec})} }
+
+\newglossaryentry{transitive} {
+  name=transitif,
+  description={$R$ transitif jika dan hanya jika, setiap kali $Rxy$ dan
+    $Ryz$, berlaku pula $Rxz$ (lihat \olref[sfr][rel][prp]{sec})} }
+
+\newglossaryentry{anti-symmetric} {
+  name=antisimetris,
+  description={$R$ antisimetris jika dan hanya jika, setiap kali $Rxy$
+    dan $Ryx$ keduanya berlaku, maka $x=y$; dengan kata lain: jika
+    $x\neq y$, maka tidak $Rxy$ atau tidak $Ryx$ (lihat
+    \olref[sfr][rel][prp]{sec})} }
+
+\newglossaryentry{connected} {
+  name=terhubung,
+  description={$R$ terhubung jika untuk semua $x, y\in A$ dengan
+    $x \neq y$, berlaku $Rxy$ atau~$Ryx$ (lihat
+    \olref[sfr][rel][prp]{sec})} }
+
+\newglossaryentry{er} {
+  name={relasi ekuivalensi},
+  description={suatu relasi yang refleksif, simetris, dan transitif
+    (lihat \olref[sfr][rel][prp]{sec})} }
+
+\newglossaryentry{sf} {
+  name={surjektif},
+  description={$f \colon A \to B$ surjektif jika dan hanya jika daerah
+    hasil dari~$f$ adalah seluruh~$B$, yakni untuk setiap $y \in B$
+    terdapat sekurang-kurangnya satu $x \in A$ sedemikian sehingga
+    $f(x) = y$ (lihat \olref[sfr][fun][kin]{sec})} }
+
+\newglossaryentry{if} {
+  name={injektif},
+  description={$f \colon A \to B$ injektif jika dan hanya jika untuk
+    setiap $y \in B$ terdapat paling banyak satu $x \in A$ sedemikian
+    sehingga~$f(x) = y$; secara ekuivalen, jika setiap kali $x \neq x'$,
+    maka $f(x) \neq f(x')$ (lihat \olref[sfr][fun][kin]{sec})} }
+
+\newglossaryentry{bijection} {
+  name={bijeksi},
+  description={Suatu fungsi yang sekaligus surjektif dan injektif
+    (lihat \olref[sfr][fun][kin]{sec})} }
+
+\newglossaryentry{enumeration} {
+  name=enumerasi,
+  description={Daftar, yang mungkin tak hingga, dari semua anggota
+    suatu himpunan~$A$; secara formal, suatu fungsi surjektif
+    $f\colon \Nat \to A$ (lihat \olref[sfr][siz][enm]{sec})} }
+
+\newglossaryentry{equinumerous} {
+  name={berkardinalitas sama},
+  description={$A$ dan $B$ berkardinalitas sama jika dan hanya jika
+    terdapat bijeksi total dari $A$ ke $B$ (lihat
+    \olref[sfr][siz][equ]{sec})} }
+
+\newglossaryentry{finitely satisfiable} {
+  name={dapat dipenuhi secara berhingga},
+  description={$\Gamma$ dapat dipenuhi secara berhingga jika dan hanya
+    jika setiap $\Gamma_0 \subseteq \Gamma$ yang berhingga dapat
+    dipenuhi (lihat \olref[fol][com][com]{sec})} }
+
+\newglossaryentry{mcs} {
+  name={himpunan lengkap dan konsisten},
+  description={Suatu himpunan kalimat disebut lengkap dan konsisten jika
+    dan hanya jika himpunan itu konsisten, dan untuk setiap kalimat~$!A$,
+    entah $!A$ atau $\lnot !A$ berada dalam himpunan tersebut (lihat
+    \olref[fol][com][ccs]{sec})} }
+
+\newglossaryentry{mos} {
+  name=model,
+  description={Suatu struktur yang di dalamnya setiap kalimat dalam~$\Gamma$
+    benar merupakan model dari~$\Gamma$ (lihat
+    \olref[fol][mat][exs]{sec})} }
+
+\newglossaryentry{closed} {
+  name=tertutup,
+  description={Suatu himpunan kalimat~$\Gamma$ tertutup jika dan hanya
+    jika, setiap kali $\Gamma \Entails !A$, maka $!A \in \Gamma$.
+    Himpunan $\Setabs{!A}{\Gamma \Entails !A}$ adalah penutupan
+    dari~$\Gamma$ (lihat \olref[fol][mat][int]{sec})} }
+
+\newglossaryentry{derivability} {
+  name=keterderivasian,
+  symbol = {\ensuremath{\Gamma \Proves !A}},
+  description={Dalam kalkulus sekuen, $!A$ dapat diturunkan dari~$\Gamma$
+    jika terdapat \gls{derivation} untuk suatu \gls{sequent}
+    $\Gamma_0 \Sequent !A$ dengan $\Gamma_0 \subseteq \Gamma$ merupakan
+    barisan berhingga kalimat dalam~$\Gamma$ (lihat
+    \olref[fol][seq][ptn]{sec}). Dalam deduksi alami, $!A$ dapat
+    diturunkan dari~$\Gamma$ jika terdapat derivasi dengan formula
+    akhir~$!A$ yang setiap asumsinya dilepaskan atau berada dalam~$\Gamma$
+    (lihat \olref[fol][ntd][ptn]{sec})} }
+
+\newglossaryentry{theorem} {
+  name={teorema},
+  symbol = {\ensuremath{\Proves !A}},
+  description={Dalam kalkulus sekuen, suatu formula~$!A$ adalah teorema
+    (logika) jika terdapat derivasi untuk sekuen $\Sequent !A$ (lihat
+    \olref[fol][seq][ptn]{sec}). Dalam deduksi alami, suatu formula~$!A$
+    adalah teorema jika terdapat derivasi untuk $!A$ dengan semua asumsi
+    \gls{discharged} (lihat \olref[fol][ntd][ptn]{sec}). Kita juga
+    mengatakan bahwa $!A$ merupakan teorema dari suatu teori~$\Gamma$
+    jika $\Gamma \Proves !A$} }
+
+\newglossaryentry{consistent} {
+  name=konsisten,
+  description={Dalam kalkulus sekuen, suatu himpunan kalimat~$\Gamma$
+    konsisten jika dan hanya jika tidak terdapat \gls{derivation} untuk
+    suatu \gls{sequent} $\Gamma_0 \Sequent \quad$ dengan
+    $\Gamma_0 \subseteq \Gamma$ (lihat \olref[fol][seq][ptn]{sec}).
+    Dalam deduksi alami, $\Gamma$ konsisten jika dan hanya jika
+    $\Gamma \Proves/ \lfalse$ (lihat \olref[fol][ntd][ptn]{sec}). Jika
+    $\Gamma$ tidak konsisten, himpunan itu tak konsisten.} }
+
+\newglossaryentry{inconsistent} {
+  name={tak konsisten},
+  description = {lihat \gls{consistent}}}
+
+\newglossaryentry{derivation} {
+  name=derivasi,
+  description={Dalam kalkulus sekuen, pohon sekuen yang setiap sekuennya
+    merupakan sekuen awal atau mengikuti dari sekuen-sekuen tepat di
+    atasnya melalui suatu aturan inferensi (lihat
+    \olref[fol][seq][rul]{sec}). Dalam deduksi alami, pohon formula yang
+    setiap formulanya merupakan asumsi atau mengikuti dari
+    formula-formula tepat di atasnya melalui suatu aturan inferensi
+    (lihat \olref[fol][ntd][rul]{sec})} }
+
+\newglossaryentry{eigenvariable}{
+  name = {variabel eigen},
+  description = {Dalam kalkulus sekuen, suatu simbol konstanta khusus
+    dalam premis suatu inferensi $\LeftR{\lexists}$ atau
+    $\RightR{\lforall}$ yang tidak boleh muncul dalam kesimpulan (lihat
+    \olref[fol][seq][rul]{sec}). Dalam deduksi alami, suatu simbol
+    konstanta khusus dalam premis suatu inferensi $\Elim{\lexists}$ atau
+    $\Intro{\lforall}$ yang tidak boleh muncul dalam kesimpulan maupun
+    dalam asumsi mana pun yang \gls{undischarged} (lihat
+    \olref[fol][ntd][rul]{sec})}}
+
+\newglossaryentry{discharged}{
+  name = {dilepaskan},
+  description = {Suatu \gls{assumption} dalam suatu !!a{derivation} dapat
+    dilepaskan oleh suatu aturan inferensi di bawahnya (aturan dan
+    asumsi tersebut kemudian diberi label yang cocok, misalnya
+    $[!A]^2$). Jika tidak dilepaskan, asumsi itu disebut belum
+    dilepaskan (lihat \olref[fol][ntd][rul]{sec})}}
+
+\newglossaryentry{undischarged}{
+  name = {belum dilepaskan},
+  description = {lihat \gls{discharged}}}
+
+\newglossaryentry{assumption}{
+  name = {asumsi},
+  description = {Suatu formula yang berada di posisi teratas dalam suatu
+    !!a{derivation}, yang juga disebut formula awal. Asumsi dapat
+    \gls{discharged} atau belum dilepaskan (lihat
+    \olref[fol][ntd][rul]{sec})}}
+
+\newglossaryentry{soundness} {
+  name=kesahihan,
+  description={Sifat suatu sistem !!a{derivation}: sistem itu sahih jika
+    setiap kali $\Gamma \Proves !A$, maka $\Gamma \Entails !A$ (lihat
+    \olref[fol][seq][sou]{sec} dan \olref[fol][ntd][sou]{sec})} }
+
+\newglossaryentry{sequent}{
+  name=sekuen,
+  description = {Suatu ekspresi berbentuk $\Gamma \Sequent \Delta$
+    dengan $\Gamma$ dan $\Delta$ merupakan barisan berhingga kalimat
+    (lihat \olref[fol][seq][rul]{sec})} }
+
+
+\newglossaryentry{sentence} {
+  name=kalimat,
+  description={Suatu formula tanpa variabel \gls{free}. (lihat
+    \olref[fol][syn][fvs]{sec})} }
+
+\newglossaryentry{variable assignment} {
+  name={penugasan variabel},
+  plural={penugasan variabel},
+  description={Suatu \gls{function} yang memetakan setiap variabel ke
+    suatu anggota dari~$\Domain M$ (lihat \olref[fol][syn][sat]{sec})} }
+
+\newglossaryentry{$x$-variant} {
+  name={varian-$x$},
+  sort={varian-x},
+  description={Dua \glspl{variable assignment} merupakan varian-$x$,
+    $s \sim_x s'$, jika keduanya berbeda paling banyak pada nilai yang
+    ditetapkannya kepada~$x$ (lihat \olref[fol][syn][sat]{sec})} }
+
+\newglossaryentry{valid} {
+  name=valid,
+  symbol = {\ensuremath{\Entails !A}},
+  description={Suatu kalimat $!A$ \emph{valid} jika dan hanya jika
+    $\Sat{M}{!A}$ bagi setiap \gls{structure}~$\Struct M$ (lihat
+    \olref[fol][syn][sem]{sec})} }
+
+\newglossaryentry{entailment} {
+  name=perikutan,
+  symbol = {\ensuremath{\Gamma \Entails !A}},
+  description={Suatu himpunan kalimat~$\Gamma$ mengakibatkan suatu
+    kalimat~$!A$ jika dan hanya jika bagi setiap
+    \gls{structure}~$\Struct M$ dengan $\Sat{M}{\Gamma}$, berlaku
+    $\Sat{M}{!A}$ (lihat \olref[fol][syn][sem]{sec})} }
+
+\newglossaryentry{satisfiable} {
+  name={dapat dipenuhi},
+  description={Suatu himpunan kalimat~$\Gamma$ dapat dipenuhi jika
+    $\Sat{M}{\Gamma}$ bagi suatu \gls{structure}~$\Struct M$, dan jika
+    tidak, himpunan itu tak dapat dipenuhi (lihat
+    \olref[fol][syn][sem]{sec})} }
+
+\newglossaryentry{cs} {
+    name=tercakup,
+    description={Suatu \gls{structure} yang setiap anggota domainnya
+      merupakan nilai dari suatu suku tertutup (lihat
+      \olref[fol][syn][str]{sec})} }
+
+\newglossaryentry{subformula} {
+  name={subformula},
+  description={Bagian dari suatu formula yang dengan sendirinya
+    merupakan formula (lihat \olref[fol][syn][sbf]{sec})} }
+
+\newglossaryentry{free for} {
+  name={bebas disubstitusikan bagi},
+  description={Suatu suku~$t$ bebas disubstitusikan bagi $x$ dalam $!A$
+    jika tidak satu pun kemunculan \gls{free} dari~$x$ dalam $!A$ berada
+    dalam lingkup suatu kuantor yang mengikat variabel dalam~$t$ (lihat
+    \olref[fol][syn][sub]{sec})} }
+
+\newglossaryentry{church-turing thesis} {
+  name={Tesis Church--Turing},
+  description={menyatakan bahwa apa pun yang dapat dihitung melalui
+    prosedur efektif dapat dihitung oleh mesin Turing (lihat
+    \olref[tur][mac][ctt]{sec})} }
+
+\newglossaryentry{completeness} {
+  name=kelengkapan,
+  description={Sifat suatu sistem !!a{derivation}; sistem itu lengkap
+    jika, setiap kali $\Gamma$ mengakibatkan $!A$, terdapat pula
+    derivasi yang menetapkan $\Gamma \Proves !A$; secara ekuivalen, jika
+    dan hanya jika setiap himpunan kalimat yang \gls{consistent}
+    \gls{satisfiable} (lihat \olref[fol][com][int]{sec})} }
+
+\newglossaryentry{formula} {
+  name={formula},
+  description={Ungkapan-ungkapan suatu bahasa orde pertama~$\Lang L$
+    yang mengungkapkan relasi atau sifat, atau yang bernilai benar atau
+    salah (lihat \olref[fol][syn][frm]{sec})} }
+
+\newglossaryentry{structure} {
+  name={struktur},
+  symbol = {\ensuremath{\Struct{M}}},
+  description={Interpretasi suatu bahasa orde pertama, yang terdiri atas
+    suatu \gls{sdomain} dan penetapan bagi simbol-simbol konstanta,
+    predikat, dan fungsi bahasa tersebut (lihat
+    \olref[fol][syn][str]{sec})} }
+
+\newglossaryentry{sdomain} {
+  name = {domain (struktur)},
+  text = {domain},
+  symbol = {\ensuremath{\Domain{M}}},
+  description = {Himpunan tak kosong tempat suatu \gls{structure}
+    mengambil penetapan dan nilai bagi variabel-variabel (lihat
+    \olref[fol][syn][str]{sec})}}
+
+\newglossaryentry{halting problem} {
+  name={masalah penghentian},
+  description={Masalah menentukan (untuk setiap $e$, $n$) apakah mesin
+    Turing~$M_e$ berhenti untuk masukan berupa~$n$ goresan (lihat
+    \olref[tur][und][hal]{sec})} }
+
+\newglossaryentry{bound} {
+  name=terikat,
+  description={Kemunculan suatu variabel di dalam lingkup suatu kuantor
+    yang menggunakan variabel yang sama (lihat
+    \olref[fol][syn][fvs]{sec})}
+}
+
+\newglossaryentry{free} {
+  name=bebas,
+    description={Kemunculan suatu variabel yang tidak \gls{bound}
+    (lihat \olref[fol][syn][fvs]{sec})}
+}
+
+\newglossaryentry{compactness theorem} {
+  name = {teorema kekompakan},
+  description = {Menyatakan bahwa setiap himpunan kalimat yang
+    \gls{finitely satisfiable} dapat dipenuhi (lihat
+    \olref[fol][com][com]{sec})}}
+
+\newglossaryentry{ls}{
+  name = {Teorema L\"owenheim--Skolem},
+  description = {Menyatakan bahwa setiap himpunan kalimat yang dapat
+    dipenuhi mempunyai model yang terhitung (lihat
+    \olref[fol][com][dls]{sec})}}
+
+\newglossaryentry{Church-Turing Theorem}{
+  name = {Teorema Church--Turing},
+  description = {Menyatakan bahwa tidak ada mesin Turing yang memutuskan
+    apakah suatu kalimat logika orde pertama yang diberikan \gls{valid}
+    atau tidak (lihat \olref[tur][und][uns]{sec})}}
+
+\newglossaryentry{decision problem}{
+  name = {masalah keputusan},
+  description = {Masalah memutuskan apakah suatu kalimat logika orde
+    pertama yang diberikan \gls{valid} atau tidak (lihat \gls{Church-Turing
+    Theorem})}}
+
+\newglossaryentry{completeness-theorem}{
+  name = {teorema kelengkapan},
+  description = {Menyatakan bahwa logika orde pertama bersifat lengkap:
+    setiap himpunan kalimat yang \gls{consistent} \gls{satisfiable}}}

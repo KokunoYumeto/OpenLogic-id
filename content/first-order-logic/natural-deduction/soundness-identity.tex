@@ -15,15 +15,12 @@ Deduksi alami dengan aturan untuk $\eq$ bersifat sahih.
 \end{prop}
 
 \begin{proof}
-Kita memperluas pembuktian induktif teorema kesahihan dengan memeriksa
-kasus-kasus untuk dua aturan baru.
-
 Setiap !!{formula} berbentuk $\eq[t][t]$ valid, sebab untuk setiap
 !!{structure}~$\Struct M$, berlaku $\Sat{M}{\eq[t][t]}$. (Perhatikan
 bahwa kita mengandaikan suku $t$ tertutup, yakni tidak memuat variabel,
 sehingga penugasan variabel tidak relevan.)
 
-Untuk varian pertama, andaikan inferensi terakhir dalam !!a{derivation}
+Andaikan inferensi terakhir dalam !!a{derivation}
 adalah \Elim{\eq}. Dengan demikian, !!{derivation} tersebut berbentuk
 sebagai berikut:
 \begin{prooftree}
@@ -48,8 +45,7 @@ variabel dan $m = \Value{t_1}{M} = \Value{t_2}{M}$. Menurut
 \olref[fol][syn][ext]{prop:ext-formulas}, $\Sat{M}{!A(t_1)}[s]$ jika dan
 hanya jika $\Sat{M}{!A(x)}[\Subst{s}{m}{x}]$ jika dan hanya jika
 $\Sat{M}{!A(t_2)}[s]$. Karena $\Sat{M}{!A(t_1)}$, kita memperoleh
-$\Sat{M}{!A(t_2)}$. Varian kedua, dengan arah substitusi sebaliknya,
-ditangani dengan cara yang sama.
+$\Sat{M}{!A(t_2)}$.
 \end{proof}
 
 \end{document}

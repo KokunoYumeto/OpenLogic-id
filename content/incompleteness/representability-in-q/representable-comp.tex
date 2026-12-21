@@ -15,7 +15,7 @@ tentang fungsi-fungsi yang dapat direpresentasikan dalam~$\Th{Q}$.
 
 \begin{lem}\ollabel{lem:rep-q}
   Jika $f(x_0, \dots, x_k)$ dapat direpresentasikan dalam~$\Th{Q}$, terdapat
-  !!a{formula}~$!A_f(x_0, \dots, x_k, y)$ sedemikian sehingga
+  !!a{formula}~$!A(x_0, \dots, x_k, y)$ sedemikian sehingga
   \[
   \Th{Q} \Proves !A_f(\num{n_0}, \dots, \num{n_k}, \num{m})
   \quad\text{jika dan hanya jika}\quad m = f(n_0, \dots, n_k).
@@ -30,8 +30,8 @@ jika'' terlihat sebagai berikut. Andaikan $\Th{Q} \Proves !A_f(\num{n_0},
 $l = f(n_0, \dots, n_k)$. Menurut
 \olref[int]{defn:representable-fn}\olref[int]{defn:rep:a}, $\Th{Q}
 \Proves !A_f(\num{n_0}, \dots, \num{n_k}, \num{l})$. Menurut
-\olref[int]{defn:representable-fn}\olref[int]{defn:rep:b}, $\Th{Q}$
-membuktikan $\lforall[y][(!A_f(\num{n_0}, \dots, \num{n_k}, y) \lif
+\olref[int]{defn:representable-fn}\olref[int]{defn:rep:b},
+$\lforall[y][(!A_f(\num{n_0}, \dots, \num{n_k}, y) \lif
 \num{l} = y)]$. Dengan menggunakan logika dan asumsi bahwa $\Th{Q} \Proves
 !A_f(\num{n_0}, \dots, \num{n_k}, \num{m})$, kita memperoleh bahwa
 $\Th{Q} \Proves \eq[\num{l}][\num{m}]$. Di sisi lain, menurut
@@ -99,7 +99,7 @@ Jika kita dapat menemukan~$s$ sedemikian sehingga $R(n_0, \dots, n_k, s)$
 berlaku, berarti kita telah menemukan pasangan bilangan---$(s)_0$ dan
 $(s)_1$---sedemikian sehingga $(s)_0$ adalah bilangan G\"odel dari
 !!a{derivation} yang membuktikan
-$!A_f(\num{n_0}, \dots, \num{n_k}, \num{(s)_1})$.
+$A_f(\num{n_0}, \dots, \num{n_k}, (s)_1)$.
 Jadi, mencari~$s$ sama seperti mencari pasangan $d$ dan $m$ dalam pembuktian
 informal. Fungsi yang dapat dihitung dan ``mencari'' $s$ semacam itu dapat
 didefinisikan dengan pencarian tak berbatas pada fungsi reguler. Perhatikan

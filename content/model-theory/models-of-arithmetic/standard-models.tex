@@ -87,8 +87,8 @@ Kita juga harus memverifikasi bahwa $g$ merupakan suatu isomorfisme.
   $\Struct{N}$ merupakan fungsi penerus pada~$\Nat$. Selanjutnya, menurut
   definisi~$g$, $g(n+1) = \Value{\num{n+1}}{M}$. Namun, $\num{n+1}$ merupakan
   suku yang sama dengan $\num{n}'$, sehingga $\Value{\num{n+1}}{M} =
-  \Value{\num{n}'}{M}$. Menurut definisi fungsi nilai, ini sama dengan
-  $\Assign{\prime}{M}(\Value{\num{n}}{M})$. Karena
+  \Value{\num{n}'}{M}$. Menurut definisi fungsi nilai, ini
+  $= \Assign{\prime}{M}(\Value{\num{n}}{M})$. Karena
   $\Value{\num{n}}{M} = g(n)$, kita memperoleh
   $g(\Assign{\prime}{N}(n)) = \Assign{\prime}{M}(g(n))$.
 \item $g(\Assign{+}{N}(n,m)) = g(n+m)$, karena $+$ dalam $\Struct{N}$
@@ -96,8 +96,8 @@ Kita juga harus memverifikasi bahwa $g$ merupakan suatu isomorfisme.
   $g(n+m) = \Value{\num{n+m}}{M}$. Namun, $\Th{Q} \Proves
   \num{n+m} = (\num{n} + \num{m})$, sehingga
   $\Value{\num{n+m}}{M} = \Value{\num{n}+\num{m}}{M}$. Menurut definisi
-  fungsi nilai, ini sama dengan
-  $\Assign{+}{M}(\Value{\num{n}}{M},\Value{\num{m}}{M})$. Karena
+  fungsi nilai, ini
+  $= \Assign{+}{M}(\Value{\num{n}}{M},\Value{\num{m}}{M})$. Karena
   $\Value{\num{n}}{M} = g(n)$ dan $\Value{\num{m}}{M} = g(m)$, kita
   memperoleh $g(\Assign{+}{N}(n, m)) = \Assign{+}{M}(g(n), g(m))$.
 \item $g(\Assign{\times}{N}(n, m)) =
@@ -169,8 +169,8 @@ membuatnya benar. Fungsi~$s$ harus !!{injective}, karena fungsi penerus
 $\Assign{\prime}{N}$ dalam~$\Struct{N}$ bersifat demikian, dan fakta bahwa
 $\Assign{\prime}{N}$ !!{injective} dinyatakan oleh !!a{sentence} yang benar
 dalam~$\Struct{N}$. Fungsi tersebut harus !!{surjective} karena jika tidak,
-akan terdapat suatu $x \in M \setminus \{z\}$ yang tidak berada dalam daerah
-hasil~$s$, yakni !!{sentence}
+akan terdapat suatu $x \in M \setminus \{z\}$ yang tidak berada dalam
+domain~$s$, yakni !!{sentence}
 $\lforall[x][(\eq[x][\Obj 0] \lor \lexists[y][\eq[y'][x]])]$ akan salah
 dalam~$\Struct{M}$---padahal kalimat itu benar dalam~$\Struct{N}$.
 \end{explain}

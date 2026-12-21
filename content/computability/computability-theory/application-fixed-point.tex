@@ -33,10 +33,10 @@ karakteristiknya.
 \end{thm}
 
 \begin{proof}
-Andaikan, demi memperoleh kontradiksi, bahwa $f$ merupakan fungsi dapat
-dihitung parsial dengan sifat dalam pernyataan teorema. Dengan menggunakan
-pernyataan pertama teorema titik tetap pada fungsi~$g$ yang didefinisikan di
-bawah, kita dapat menemukan indeks~$e$ sedemikian sehingga
+Misalkan $f$ sembarang fungsi dapat dihitung; kita akan mengonstruksi suatu $e$
+sedemikian sehingga $W_e$ dapat dihitung, tetapi $\cfind{f(e)}$ bukan fungsi
+karakteristiknya. Dengan menggunakan teorema titik tetap, kita dapat menemukan
+indeks~$e$ sedemikian sehingga
 \[
 \cfind{e}(y) \simeq
 \begin{cases}
@@ -44,7 +44,7 @@ bawah, kita dapat menemukan indeks~$e$ sedemikian sehingga
 \text{tidak terdefinisi} & \text{selain itu.}
 \end{cases}
 \]
-Fungsi yang digunakan dalam penerapan teorema titik tetap tersebut ialah
+Yakni, $e$ diperoleh dengan menerapkan teorema titik tetap pada fungsi yang didefinisikan oleh
 \[
 g(x,y) \simeq
 \begin{cases}
@@ -59,15 +59,12 @@ universal untuk menghitung $\cfind{f(x)}(0)$. Jika komputasi terakhir ini
 berhenti dan mengembalikan~$0$, algoritma mengembalikan~$0$; jika tidak,
 algoritma tidak berhenti.
 
-Sekarang, perhatikan bahwa $W_e$ selalu sama dengan $\{0\}$ atau
-$\emptyset$, sehingga $W_e$ dapat dihitung. Sifat yang diandaikan bagi~$f$
-karena itu mengharuskan $f(e)$ terdefinisi dan $\cfind{f(e)}$ menjadi fungsi
-karakteristik~$W_e$. Namun, jika $\cfind{f(e)}(0)$ terdefinisi dan sama
-dengan~$0$, maka $\cfind{e}(y)$ terdefinisi tepat ketika $y=0$, sehingga
-$W_e=\{0\}$ dan $\cfind{f(e)}$ memberikan nilai yang salah pada~$0$. Jika
-$\cfind{f(e)}(0)$ tidak terdefinisi, atau terdefinisi tetapi tidak sama
-dengan~$0$, maka $W_e=\emptyset$ dan sekali lagi $\cfind{f(e)}$ bukan fungsi
-karakteristik~$W_e$. Kedua kemungkinan menghasilkan kontradiksi.
+Namun, sekarang perhatikan bahwa jika $\cfind{f(e)}(0)$ terdefinisi dan sama
+dengan $0$, maka $\cfind{e}(y)$ terdefinisi tepat ketika $y$ sama dengan $0$,
+sehingga $W_e = \{ 0 \}$. Jika $\cfind{f(e)}(0)$ tidak terdefinisi, atau
+terdefinisi tetapi tidak sama dengan $0$, maka $W_e = \emptyset$. Dalam kedua
+kasus, $\cfind{f(e)}$ bukan fungsi karakteristik~$W_e$, karena memberikan
+jawaban yang salah pada masukan $0$.
 \end{proof}
 
 \end{document}

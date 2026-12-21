@@ -1,0 +1,35 @@
+Suatu \emph{mesin Turing} adalah semacam mekanisme komputasi yang
+diidealkan. Mesin ini terdiri atas sebuah \emph{pita} yang tak hingga ke
+satu arah, terbagi atas petak-petak, dan setiap petak dapat memuat
+sebuah \emph{simbol} dari suatu alfabet yang telah ditentukan
+sebelumnya. Mesin beroperasi dengan menggerakkan sebuah \emph{kepala
+baca-tulis} sepanjang pita. Mesin juga dapat berada dalam salah satu
+dari sejumlah \emph{keadaan} yang telah ditentukan sebelumnya. Tindakan
+kepala baca-tulis ditentukan oleh suatu himpunan instruksi; setiap
+instruksi bergantung pada apakah mesin berada dalam keadaan tertentu dan
+membaca simbol tertentu, serta menetapkan simbol mana yang akan ditulis
+mesin pada petak saat ini, apakah kepala baca-tulis akan bergerak satu
+petak ke kiri, ke kanan, atau tetap di tempat, dan ke keadaan mana mesin
+akan berpindah. Jika pita memuat suatu \emph{masukan} tertentu, yang
+direpresentasikan sebagai barisan simbol pada pita, dan mesin ditempatkan
+pada keadaan awal yang ditentukan dengan kepala baca-tulis membaca petak
+paling kiri dari masukan, himpunan instruksi akan menentukan langkah demi
+langkah suatu barisan \emph{konfigurasi} mesin: isi pita, posisi kepala
+baca-tulis, dan keadaan mesin. Apabila mesin menjumpai konfigurasi yang
+himpunan instruksinya tidak memuat instruksi bagi kombinasi simbol yang
+dibaca dan keadaan saat ini, mesin \emph{berhenti}, dan isi pita menjadi
+\emph{keluaran}.
+
+Bilangan dapat direpresentasikan dengan sangat mudah sebagai barisan
+goresan pada pita mesin Turing. Kita mengatakan suatu fungsi
+$\Nat \to \Nat$ \emph{dapat dihitung oleh mesin Turing} jika terdapat
+mesin Turing yang, setiap kali dijalankan pada representasi uner dari~$n$
+sebagai masukan, pada akhirnya berhenti dengan pitanya memuat
+representasi uner dari~$f(n)$ sebagai keluaran. Banyak fungsi aritmetis
+yang dikenal dapat dengan mudah (atau tidak begitu mudah) ditunjukkan
+dapat dihitung oleh mesin Turing. Banyak model komputasi lain selain
+mesin Turing telah diusulkan; dan selalu ternyata bahwa fungsi-fungsi
+aritmetis yang dapat dihitung di sana juga dapat dihitung oleh mesin
+Turing. Hal ini dipandang sebagai dukungan bagi \emph{Tesis
+Church--Turing}, bahwa setiap fungsi aritmetis yang dapat dihitung
+secara efektif dapat dihitung oleh mesin Turing.

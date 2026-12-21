@@ -39,9 +39,9 @@ didefinisikan sebagai berikut:
     \tuple{0, \Gn{\Gamma \Sequent \Delta}}.
   \]
 \item Jika $\pi$ berakhir dengan inferensi yang memiliki satu atau dua premis,
-  sekuen kesimpulannya ialah $\Gamma \Sequent \Delta$, dan $\pi_1$ (serta $\pi_2$ dalam kasus dua premis) adalah
-  subpembuktian langsung yang berakhir dengan masing-masing premis inferensi
-  terakhir, maka $\Gn{\pi}$ masing-masing ialah
+  sekuen kesimpulannya ialah $\Gamma \Sequent \Delta$, dan $\pi_1$ dan $\pi_2$ adalah
+  subpembuktian langsung yang berakhir dengan premis inferensi
+  terakhir, maka $\Gn{\pi}$ ialah
   \begin{align*}
     & \tuple{1, \Gn{\pi_1}, \Gn{\Gamma \Sequent \Delta}, k} \text{ atau}\\
     & \tuple{2, \Gn{\pi_1}, \Gn{\pi_2}, \Gn{\Gamma \Sequent \Delta}, k},
@@ -96,13 +96,12 @@ Setelah menetapkan suatu representasi bagi !!{derivation}s, kita juga harus
 menunjukkan bahwa kita dapat memanipulasi !!{derivation}s tersebut secara
 rekursif primitif serta menyatakan sifat dan relasi pentingnya dengan cara yang
 sama. Beberapa operasi sederhana: misalnya, jika diberikan bilangan
-G\"odel~$p$ dari !!a{derivation}, $\fn{EndSequent}(p) = (p)_{(p)_0+1}$ memberikan
+G\"odel~$p$ dari !!a{derivation}, $\fn{EndSeq}(p) = (p)_{(p)_0+1}$ memberikan
 bilangan G\"odel sekuen akhirnya dan $\fn{LastRule}(p) = (p)_{(p)_0+2}$
 memberikan kode aturan terakhirnya. Sifat $\fn{Sequent}(s)$ yang didefinisikan
 oleh
 \[
-  \fn{Seq}(s) \land \len{s} = 2 \land
-  \fn{SentSeq}((s)_0) \land \fn{SentSeq}((s)_1)
+  \len{s} = 2 \land \bforall{i<\len{(s)_0} + \len{(s)_1}}{\fn{Sent}(((s)_0 \concat (s)_1)_i)}
 \]
 berlaku bagi $s$ jika dan hanya jika $s$ adalah bilangan G\"odel sekuen yang
 terdiri atas !!{sentence}s. Sebagian sifat lain jauh lebih sulit. Setidaknya
@@ -110,18 +109,6 @@ kita akan membuat sketsa cara menanganinya. Tujuan kita ialah menunjukkan
 bahwa relasi ``$\pi$ adalah !!a{derivation} dari~$!A$ berdasarkan~$\Gamma$''
 merupakan relasi rekursif primitif antara bilangan G\"odel $\pi$ dan~$!A$.
 \end{explain}
-
-Di sini $\fn{SentSeq}(u)$ menyingkat
-$\fn{Seq}(u)\land\bforall{i<\len{u}}{\fn{Sent}((u)_i)}$.
-Kita juga menggunakan predikat rekursif primitif $\fn{Node}(p)$:
-\begin{multline*}
-\fn{Seq}(p)\land\fn{Sequent}(\fn{EndSequent}(p))\land{}\\
-[((p)_0=0\land\len{p}=2)\lor
- ((p)_0=1\land\len{p}=4)\lor{}\\
- ((p)_0=2\land\len{p}=5)].
-\end{multline*}
-Predikat ini menguji bentuk tupel yang ditentukan dan sekuen akhir; kebenaran
-inferensi serta subderivasinya diuji secara terpisah.
 
 \begin{prop}\ollabel{prop:followsby}
   Sifat $\fn{Correct}(p)$, yang berlaku jika dan hanya jika inferensi terakhir
@@ -132,20 +119,16 @@ inferensi serta subderivasinya diuji secara terpisah.
 \begin{proof}
   $\Gamma \Sequent \Delta$ adalah sekuen awal jika terdapat
   !!a{sentence}~$!A$ sedemikian rupa sehingga $\Gamma \Sequent \Delta$ adalah
-  $!A \Sequent !A$, atau terdapat suku tertutup~$t$ sedemikian rupa sehingga
+  $!A \Sequent !A$, atau terdapat suku~$t$ sedemikian rupa sehingga
   $\Gamma \Sequent \Delta$ adalah $\emptyset \Sequent \eq[t][t]$. Dalam
   bilangan G\"odel, $\fn{InitSeq}(s)$ berlaku jika dan hanya jika
   \begin{align*}
   \bexists{x < s}{} (\fn{Sent}(x) & \land
   s = \tuple{\tuple{x},\tuple{x}})
   \lor {}\\
-  \bexists{t<s}{} (\fn{ClTerm}(t) & \land
-  s = \tuple{0, \tuple{\Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)}}})
-  \iftag{prvTrue}{\\ {}\lor s &= \tuple{0,\tuple{\Gn{\ltrue}}}}{}
-  \iftag{prvFalse}{\\ {}\lor s &= \tuple{\tuple{\Gn{\lfalse}},0}}{}.
+  \bexists{t<s}{} (\fn{Term}(t) & \land
+  s = \tuple{0, \tuple{\Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)}}}).
   \end{align*}
-\iftag{prvTrue}{Sekuen awal untuk $\ltrue$ juga disertakan.}{}
-\iftag{prvFalse}{Sekuen awal untuk $\lfalse$ juga disertakan.}{}
 
   Kita juga harus menunjukkan bahwa bagi setiap aturan inferensi~$R$, relasi
   $\fn{FollowsBy}_R(p)$ bersifat rekursif primitif, dengan
@@ -178,10 +161,7 @@ inferensi serta subderivasinya diuji secara terpisah.
   $(s)_0 = \Gn{\Gamma}$ dan $(s)_1 = \Gn{\Delta}$. Jadi,
   $\fn{FollowsBy}_{\RightR{\land}}(p)$ berlaku jika dan hanya jika
 \begin{align*}
-& \fn{Node}(p)\land\fn{Node}((p)_1)\land\fn{Node}((p)_2)\land{}\\
 & \bexists{g < p}{\bexists{d < p}{\bexists{a < p}{\bexists{b < p}{\quad}}}} \\
-& \qquad \fn{SentSeq}(g)\land\fn{SentSeq}(d)\land
-  \fn{Sent}(a)\land\fn{Sent}(b)\land{}\\
 & \qquad \fn{EndSequent}(p) =
   \tuple{g, d \concat
     \tuple{\Gn{(} \concat a \concat \Gn{\land} \concat b \concat \Gn{)}}} \land {} \\
@@ -201,15 +181,12 @@ bilangan~$10$).''
 
 Inferensi terakhir dalam~$\pi$ merupakan penerapan $\RightR\lexists$ yang
 benar jika dan hanya jika terdapat barisan $\Gamma$ dan $\Delta$,
-!!a{formula}~$!A$, variabel~$x$, dan suku tertutup~$t$, sedemikian rupa sehingga sekuen
+!!a{formula}~$!A$, variabel~$x$, dan suku~$t$, sedemikian rupa sehingga sekuen
 akhir $\pi$ ialah $\Gamma \Sequent \Delta, \lexists[x][!A]$ dan sekuen akhir
 $\pi_1$ ialah $\Gamma \Sequent \Delta, \Subst{!A}{t}{x}$. Jadi, dalam bilangan
 G\"odel, $\fn{FollowsBy}_{\RightR\lexists}(p)$ berlaku jika dan hanya jika
 \begin{align*}
-  & \fn{Node}(p)\land\fn{Node}((p)_1)\land{}\\
   & \bexists{g<p}{\bexists{d<p}{\bexists{a<p}{\bexists{x<p}{\bexists{t<p}{\quad}}}}}\\
-  & \qquad \fn{SentSeq}(g)\land\fn{SentSeq}(d)\land
-  \fn{Frm}(a)\land\fn{Var}(x)\land\fn{ClTerm}(t)\land{}\\
   & \qquad \fn{EndSequent}(p) =
   \tuple{
     g,
@@ -224,13 +201,13 @@ G\"odel, $\fn{FollowsBy}_{\RightR\lexists}(p)$ berlaku jika dan hanya jika
 \end{align*}
 Kemudian kita mendefinisikan $\fn{Correct}(p)$ sebagai
 \begin{multline*}
-  \fn{Node}(p) \land {}\\
+  \fn{Sequent}(\fn{EndSequent}(p)) \land {}\\
   [(\fn{LastRule}(p) = 1 \land
   \fn{FollowsBy}_{\LeftR\Weakening}(p)) \lor \dots \lor {}\\
   (\fn{LastRule}(p) = 20 \land \fn{FollowsBy}_{\eq}(p)) \lor {}\\
   (p)_0 = 0 \land \fn{InitSeq}(\fn{EndSequent}(p))]
 \end{multline*}
-Baris pertama memastikan bahwa sekuen akhir derivasi berkode~$p$ benar-benar merupakan sekuen
+Baris pertama memastikan bahwa sekuen akhir dari~$d$ benar-benar merupakan sekuen
 yang terdiri atas !!{sentence}s. Baris terakhir mencakup kasus ketika $p$
 hanyalah sekuen awal.
 \end{proof}
@@ -259,7 +236,7 @@ hanyalah sekuen awal.
 \begin{proof}
   !!^a{derivation}~$\pi$ benar jika setiap inferensinya merupakan penerapan
   aturan yang benar, yakni jika setiap sub-!!{derivation}s berakhir dengan
-  inferensi yang benar. Jadi, $\fn{Deriv}(p)$ jika dan hanya jika
+  inferensi yang benar. Jadi, $\fn{Deriv}(d)$ jika dan hanya jika
   \[
   \bforall{i<\len{\fn{SubtreeSeq}(p)}}{\fn{Correct}((\fn{SubtreeSeq}(p))_i)}.
   \]
@@ -288,7 +265,7 @@ $\fn{EndSequent}(x)$ adalah kode sekuen akhir~$\pi$, sehingga
 $(\fn{EndSequent}(x))_0$ adalah kode sisi kiri sekuen akhir dan
 $(\fn{EndSequent}(x))_1$ adalah kode sisi kanannya. Jadi, kita dapat menyatakan
 ``sisi kanan sekuen akhir~$\pi$ ialah~$!A$'' sebagai
-$\len{(\fn{EndSequent}(x))_1} = 1 \land ((\fn{EndSequent}(x))_1)_0 = y$.
+$\len{(\fn{EndSequent}(x))_1} = 1 \land ((\fn{EndSequent}(x))_1)_0 = x$.
 Sisi kiri sekuen akhir $\pi$ tentu secara otomatis berhingga; kita hanya perlu
 menyatakan bahwa setiap kalimat di dalamnya termasuk dalam~$\Gamma$. Dengan
 demikian, kita dapat mendefinisikan $\Prf[\Gamma](x, y)$ melalui

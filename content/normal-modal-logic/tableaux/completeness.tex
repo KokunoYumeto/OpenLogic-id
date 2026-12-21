@@ -49,25 +49,25 @@
 \begin{explain}
 Sebagai contoh, suatu cabang lengkap memuat
 $\sFmla{\True}{!B}[\sigma]$ dan $\sFmla{\True}{!C}[\sigma]$ setiap kali
-cabang itu memuat $\sFmla{\True}{!B \land !C}[\sigma]$. Jika cabang itu
+cabang itu memuat $\sFmla{\True}{!B \land !C}$. Jika cabang itu
 memuat $\sFmla{\True}{!B \lor !C}[\sigma]$, cabang itu memuat sekurang-kurangnya
-salah satu dari $\sFmla{\True}{!B}[\sigma]$ dan
+salah satu dari $\sFmla{\False}{!B}[\sigma]$ dan
 $\sFmla{\True}{!C}[\sigma]$. Jika cabang itu memuat \iftag{prvBox}
-{$\sFmla{\False}{\Box !B}[\sigma]$}
-{$\sFmla{\True}{\Diamond !B}[\sigma]$}, cabang itu juga memuat
-\iftag{prvBox}{$\sFmla{\False}{!B}[\sigma.n]$}
-{$\sFmla{\True}{!B}[\sigma.n]$} untuk sekurang-kurangnya satu~$n$. Dan
+{$\sFmla{\False}{\Box}[\sigma]$}
+{$\sFmla{\True}{\Diamond}[\sigma]$}, cabang itu juga memuat
+\iftag{prvBox}{$\sFmla{\False}{\Box}[\sigma.n]$}
+{$\sFmla{\True}{\Diamond}[\sigma.n]$} untuk sekurang-kurangnya satu~$n$. Dan
 setiap kali cabang itu memuat \iftag{prvBox}
-{$\sFmla{\True}{\Box !B}[\sigma]$}
-{$\sFmla{\False}{\Diamond !B}[\sigma]$}, cabang itu juga memuat
-\iftag{prvBox}{$\sFmla{\True}{!B}[\sigma.n]$}
-{$\sFmla{\False}{!B}[\sigma.n]$} untuk setiap~$n$ sedemikian sehingga
+{$\sFmla{\True}{\Box}[\sigma]$}
+{$\sFmla{\False}{\Diamond}[\sigma]$}, cabang itu juga memuat
+\iftag{prvBox}{$\sFmla{\True}{\Box}[\sigma.n]$}
+{$\sFmla{\False}{\Diamond}[\sigma.n]$} untuk setiap~$n$ sedemikian sehingga
 $\sigma.n$ sudah digunakan pada cabang tersebut.
 \end{explain}
 
 \begin{prop}\ollabel{prop:complete-tableau}
   Setiap $\Gamma$ berhingga mempunyai !!a{tableau} yang setiap cabangnya
-  tertutup atau lengkap.
+  lengkap.
 \end{prop}
 
 \begin{proof}
@@ -82,15 +82,9 @@ $\sigma.n$ sudah digunakan pada cabang tersebut.
   berprefiks berhingga, dan banyaknya prefiks yang sudah digunakan pada
   cabang itu juga berhingga, prosedur ini akhirnya menghasilkan (mungkin
   banyak) cabang yang memperluas cabang semula. Terapkan prosedur tersebut
-  pada masing-masing cabang dan ulangi. Berdasarkan konstruksi, setiap cabang
-  yang tetap terbuka adalah lengkap.
+  pada masing-masing cabang dan ulangi. Namun, berdasarkan konstruksi, setiap cabang
+  tertutup.
 \end{proof}
-
-Seperti dalam \olref[rul]{sec}, semua asumsi awal mempunyai prefiks $1$.
-Untuk sebarang himpunan $\Gamma$ dari asumsi demikian, tableau tertutup
-berarti tableau berhingga yang tertutup dari suatu himpunan bagian
-berhingga dari $\Gamma$; syarat prefiks baru diperiksa pada cabang
-berhingga yang benar-benar digunakan.
 
 \begin{thm}[Kelengkapan]
   \ollabel{thm:tableau-completeness}
@@ -99,11 +93,9 @@ berhingga yang benar-benar digunakan.
 \end{thm}
 
 \begin{proof}
-Mula-mula andaikan $\Gamma$ berhingga. Jika himpunan itu kosong,
-sebarang model berdunia tunggal, dengan interpretasi prefiks kosong,
-memenuhinya. Jika tidak, menurut proposisi tersebut, $\Gamma$ mempunyai
-!!a{tableau} yang setiap cabangnya tertutup atau lengkap. Karena tidak
-ada !!{tableau} tertutup, sekurang-kurangnya satu cabangnya terbuka
+Menurut proposisi tersebut, $\Gamma$ mempunyai !!a{tableau} yang setiap
+cabangnya lengkap. Karena ia tidak mempunyai !!{tableau} tertutup, ia
+mempunyai !!a{tableau} yang sekurang-kurangnya satu cabangnya terbuka
 dan lengkap. Misalkan $\Delta$ adalah himpunan
 !!{formula} berprefiks pada cabang
 itu, dan $P(\Delta)$ adalah himpunan prefiks yang muncul di dalamnya.
@@ -160,7 +152,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       $\sFmla{\False}{!C}[\sigma] \in \Delta$ karena cabang tersebut
       lengkap. Menurut hipotesis induksi, entah
       $\mSat/{M(\Delta)}{!B}[\sigma]$ atau
-      $\mSat/{M(\Delta)}{!C}[\sigma]$. Jadi,
+      $\mSat/{M(\Delta)}{!B}[\sigma]$. Jadi,
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{!B \lor !C}{\iftag{probOr}{Latihan.}{Jika
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, maka entah
@@ -176,7 +168,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       $\sFmla{\False}{!C}[\sigma] \in \Delta$ karena cabang tersebut
       lengkap. Menurut hipotesis induksi, sekaligus
       $\mSat/{M(\Delta)}{!B}[\sigma]$ dan
-      $\mSat/{M(\Delta)}{!C}[\sigma]$. Jadi,
+      $\mSat/{M(\Delta)}{!B}[\sigma]$. Jadi,
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{!B \lif !C}{\iftag{probIf}{Latihan.}{Jika
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, maka entah
@@ -192,7 +184,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       $\sFmla{\False}{!C}[\sigma] \in \Delta$ karena cabang tersebut
       lengkap. Menurut hipotesis induksi, sekaligus
       $\mSat{M(\Delta)}{!B}[\sigma]$ dan
-      $\mSat/{M(\Delta)}{!C}[\sigma]$. Jadi,
+      $\mSat/{M(\Delta)}{!B}[\sigma]$. Jadi,
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{\Box !B}{\iftag{probBox}{Latihan.}{Jika
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, maka, karena cabang
@@ -230,15 +222,6 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
 \end{enumerate}
 Karena $\Gamma \subseteq \Delta$, berlaku $\mSat{M(\Delta)}{\Gamma}$.
-Untuk sebarang $\Gamma$, setiap himpunan bagiannya yang berhingga dapat
-dipenuhi menurut kasus berhingga. Ganti setiap formula awal bertanda
-benar dengan formulanya dan setiap formula bertanda salah dengan
-negasinya. Teori biasa yang dihasilkan konsisten terhadap $\Log{K}$
-menurut kesahihan dan definisi keterderivasian dengan berhingga banyak
-premis. Menurut \olref[com][lin]{thm:lindenbaum} dan
-\olref[com][tru]{prop:truthlemma}, teori itu dipenuhi pada suatu dunia
-kanonis; menafsirkan prefiks awal bersama $1$ sebagai dunia tersebut
-memenuhi seluruh $\Gamma$.
 \end{proof}
 
 \begin{prob}

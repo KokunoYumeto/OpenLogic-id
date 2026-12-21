@@ -36,8 +36,8 @@ berhingganya sudah mengakibatkan hal tersebut.
 
 \begin{thm}[Teorema Kekompakan]
 \ollabel{thm:compactness}
-Pernyataan-pernyataan berikut berlaku bagi setiap himpunan kalimat
-$\Gamma$ dan setiap kalimat~$!A$:
+Pernyataan-pernyataan berikut berlaku bagi setiap kalimat
+$\Gamma$ dan~$!A$:
 \begin{enumerate}
   \item $\Gamma \Entails !A$ jika dan hanya jika terdapat $\Gamma_0
     \subseteq \Gamma$ yang berhingga sedemikian sehingga
@@ -97,19 +97,19 @@ Buktikan (1) dari \olref[pl][com][com]{thm:compactness}.
 
 \iftag{FOL}{%
 \begin{ex}
-Dalam setiap model~$\Struct{M}$ dari suatu teori~$\Gamma$, setiap suku
-tertutup~$t$ tentu menunjuk !!a{element} dari~$\Domain{M}$. Dapatkah kita
+Dalam setiap model~$\Struct{M}$ dari suatu teori~$\Gamma$, setiap suku~$t$
+tentu menunjuk !!a{element} dari~$\Domain{M}$. Dapatkah kita
 menjamin bahwa sebaliknya juga benar, yakni bahwa setiap !!{element}
-dari~$\Domain{M}$ ditunjuk oleh suatu suku tertutup? Dengan kata lain,
+dari~$\Domain{M}$ ditunjuk oleh suatu suku atau lainnya? Dengan kata lain,
 adakah teori~$\Gamma$ yang semua modelnya tercakup? Teorema kekompakan
 menunjukkan bahwa jawabannya negatif jika $\Gamma$ mempunyai model tak
 hingga. Berikut penjelasannya. Misalkan $\Struct{M}$ adalah suatu model
 tak hingga dari~$\Gamma$, dan misalkan $c$ adalah !!a{constant} yang
 tidak terdapat dalam bahasa~$\Gamma$. Misalkan $\Delta$ adalah himpunan
-semua kalimat $\eq/[c][t]$ untuk $t$ suatu suku tertutup dalam bahasa
+semua kalimat $\eq/[c][t]$ untuk $t$ suatu suku dalam bahasa
 $\Lang{L}$ dari~$\Gamma$, yakni
   \[
-  \Delta = \Setabs{\eq/[c][t]}{t \in \Trm[L],\ t \text{ tertutup}}.
+  \Delta = \Setabs{\eq/[c][t]}{t \in \Trm[L]}.
   \]
 Suatu himpunan bagian berhingga dari $\Gamma \cup \Delta$ dapat ditulis
 sebagai $\Gamma' \cup \Delta'$, dengan $\Gamma' \subseteq \Gamma$ dan
@@ -127,9 +127,9 @@ $\Gamma' \cup \Delta'$ dari $\Gamma \cup \Delta$. Jadi, setiap
 himpunan bagian berhingga dari $\Gamma \cup \Delta$ dapat dipenuhi.
 Berdasarkan kekompakan, $\Gamma \cup \Delta$ sendiri dapat dipenuhi.
 Dengan demikian, untuk suatu model berlaku
-$\Sat{M}{\Gamma \cup \Delta}$. Reduk setiap $\Struct{M}$ semacam itu ke $\Lang{L}$ merupakan
+$\Sat{M}{\Gamma \cup \Delta}$. Setiap $\Struct{M}$ semacam itu merupakan
 model dari~$\Gamma$, tetapi tidak tercakup, sebab $\Value{c}{M} \neq
-\Value{t}{M}$ untuk setiap suku tertutup~$t$ dari~$\Lang{L}$.
+\Value{t}{M}$ untuk setiap suku~$t$ dari~$\Lang{L}$.
 \end{ex}
 
 \begin{ex}
@@ -157,7 +157,7 @@ adalah
 \]
 (dengan $\num{k} = (\Obj{1} + (\Obj{1} + \dots + (\Obj{1} +
 \Obj{1})\dots))$ yang memuat $k$ buah~$\Obj{1}$). Untuk setiap himpunan
-bagian berhingga~$\Delta_0$ dari~$\Delta$, terdapat bilangan bulat positif~$K$ sedemikian
+bagian berhingga~$\Delta_0$ dari~$\Delta$, terdapat suatu~$K$ sedemikian
 sehingga setiap !!{sentence} $c \times \num{k} < \Obj{1}$ dalam
 $\Delta_0$ mempunyai $k < K$. Jika kita memperluas $\Struct{Q}$ menjadi
 $\Struct{Q'}$ dengan $\Assign{c}{Q'} = 1/K$, maka
@@ -204,9 +204,8 @@ keberhinggaan. Andaikan, sebaliknya, suatu himpunan kalimat $\Lambda$
 dipenuhi dalam tepat semua !!{structure} berhingga. Maka $\Delta \cup
 \Lambda$ dapat dipenuhi secara berhingga. Mengapa? Andaikan $\Delta'
 \cup \Lambda' \subseteq \Delta \cup \Lambda$ berhingga dengan $\Delta'
-\subseteq \Delta$ dan $\Lambda' \subseteq \Lambda$. Definisikan $n$
-sebagai 1 jika komponen pertama itu kosong, dan selain itu sebagai bilangan
-terbesar sedemikian sehingga $!A_{\ge n} \in \Delta'$. Karena dipenuhi dalam
+\subseteq \Delta$ dan $\Lambda' \subseteq \Lambda$. Misalkan $n$
+adalah bilangan terbesar sedemikian sehingga $!A_{\ge n} \in \Delta'$. Karena dipenuhi dalam
 setiap struktur berhingga, $\Lambda$ mempunyai model~$\Struct{M}$ yang
 memiliki berhingga banyak !!{element}, tetapi jumlahnya $\ge n$. Dengan
 demikian, $\Sat{M}{\Delta' \cup \Lambda'}$. Berdasarkan

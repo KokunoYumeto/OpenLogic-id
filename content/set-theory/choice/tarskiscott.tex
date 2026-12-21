@@ -27,9 +27,8 @@ Anda mungkin ingin membandingkannya dengan definisi Frege tentang $\# x Fx$
 yang diuraikan secara ringkas pada bagian paling akhir
 \olref[cardinals][hp]{sec}. Karena alasan yang telah kita singgung di sana,
 definisi ini gagal. Setiap himpunan singleton sama banyak dengan
-$\{\emptyset\}$. Namun, di atas setiap tahap hierarki terdapat himpunan singleton baru:
-singleton dari $V_\alpha$ mempunyai peringkat $\alpha+1$ dan pertama kali
-menjadi anggota $V_{\alpha+2}$. Jadi, ketika $A = \{\emptyset\}$,
+$\{\emptyset\}$. Namun, himpunan singleton baru dibentuk pada setiap tahap
+penerus hierarki (tinjau saja singleton dari tahap sebelumnya). Jadi,
 $\Setabs{x}{\cardeq{A}{x}}$ tidak ada karena ia tidak
 dapat mempunyai peringkat.
 
@@ -40,7 +39,7 @@ Tarski dan Scott:\footnote{Pengingat: semua formula dapat mempunyai parameter
 \begin{defn}[Tarski--Scott]
 Untuk sebarang formula $\phi(x)$, misalkan $[ x : \phi(x)] $ himpunan semua
 $x$ yang berperingkat serendah mungkin dan memenuhi $\phi(x)$ (atau
-$\emptyset$ jika tidak ada $x$ yang memenuhi~$\phi$).
+$\emptyset$ jika tidak ada yang memenuhi~$\phi$).
 \end{defn}
 
 Kita perlu memeriksa bahwa definisi ini sah. Dengan bekerja dalam $\ZF$,

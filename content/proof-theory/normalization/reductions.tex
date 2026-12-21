@@ -13,8 +13,8 @@
 Jika suatu potongan dalam !!a{proof} di \Log{N1i} mempunyai panjang~$1$,
 potongan itu merupakan segmen yang terdiri atas satu kemunculan !!{formula},
 dan !!{formula} tersebut sekaligus merupakan kesimpulan suatu inferensi
-!!{introduction} atau \FalseInt, dan premis utama suatu inferensi
-!!{elimination}. Mula-mula kita membahas kasus introduksi. Dalam bukti normalisasi, potongan seperti
+!!{introduction} dan premis utama suatu inferensi
+!!{elimination}. Dalam bukti normalisasi, potongan seperti
 itu ``direduksi'' dengan mengganti sub-!!{proof} yang berakhir dengan
 pasangan !!{introduction}/!!{elimination} tersebut dengan !!{proof} baru
 yang menghapus pasangan inferensi itu. Penggantian tersebut dapat
@@ -52,30 +52,26 @@ $\delta$ dengan yang berikut:
 \DisplayProof
 \]
 Dengan $\Subst{\delta_2}{\delta_3}{!B^x}$ kita maksudkan !!{proof} yang
-diperoleh dari~$\delta_2$ dengan mengganti setiap asumsi terbuka~$!B^x$
-yang dilepas oleh introduksi yang ditampilkan dengan seluruh
-!!{proof}~$\delta_3$. Mula-mula ganti nama label asumsi yang dilepas
-dalam bukti penerima agar tidak menangkap label terbuka dari~$\delta_3$,
-dan ganti nama variabel eigennya agar tidak muncul dalam asumsi terbuka
-itu. Beri nama baru pada label terikat internal dan variabel eigen
-secara mandiri dalam setiap salinan yang disisipkan, sambil
-mempertahankan label asumsi terbukanya. !!{proof} baru mempunyai
-kesimpulan yang sama dengan~$\delta_1$ dan hanya asumsi terbuka yang
-sudah ada dalam~$\delta_1$. Himpunan asumsi terbukanya dapat lebih kecil:
-jika introduksi yang ditampilkan tidak melepaskan asumsi apa pun, tidak
-ada salinan~$\delta_3$ yang disisipkan. Dengan penggantian nama baru
-tersebut, inferensi pelepasan yang tersisa menutup tepat asumsi yang
-dimaksudkan. Khususnya, asumsi dari bukti yang disisipkan tidak
-terlepas tanpa sengaja hanya karena suatu label dipakai ulang.
+diperoleh dari~$\delta_2$ dengan mengganti setiap asumsi~$!B$ yang
+berlabel~$x$ dengan seluruh !!{proof}~$\delta_3$. !!{proof} ini tidak lagi
+mempunyai asumsi terbuka berbentuk~$!B$ berlabel~$x$. Ia tidak mempunyai
+asumsi lain berlabel~$x$, sebab kita mengandaikan, seperti biasa, bahwa
+tidak ada dua !!{formula}s yang muncul sebagai asumsi dengan label yang
+sama. Jadi, !!{proof} baru mempunyai asumsi terbuka yang sama
+dengan~$\delta_1$, setiap inferensi dalam~$\delta_2$ yang melepaskan asumsi
+melepaskan asumsi yang sama dalam~$\Subst{\delta_2}{\delta_3}{!B^x}$, dan
+setiap inferensi dalam~$\delta_3$ yang melepaskan asumsi menghasilkan
+mungkin banyak salinan, yang melepaskan asumsi bersesuaian
+dalam~$\Subst{\delta_2}{\delta_3}{!B^x}$.
 
-Salinan potongan yang bertahan, yang seluruhnya berada dalam
-$\delta_2$ atau $\delta_3$ dan tidak menyentuh batas pencangkokan,
-mempunyai peringkat dan panjang yang sama dengan aslinya. Potongan
-yang seluruhnya di luar~$\delta_1$ tidak berubah. Namun, salinan dapat
-digandakan atau dibuang, dan segmen yang menyentuh batas pencangkokan
-dapat berubah. Jadi, penghapusan potongan maksimal yang dipilih
-memberikan penurunan yang diperlukan hanya setelah pemeriksaan
-penggandaan dan batas berikut.
+Setiap potongan yang seluruhnya berada dalam $\delta_2$, $\delta_3$, atau
+$\delta_4$, maupun seluruhnya di luar~$\delta_1$ dalam~$\delta$, tidak
+berubah: potongan itu masih melibatkan !!{formula}s yang sama dan melewati
+inferensi yang sama, sehingga khususnya mempunyai peringkat dan panjang yang
+sama dengan potongan bersesuaian dalam~$\delta$. Kita telah menghapus satu
+potongan maksimal berpanjang~$1$, sehingga kita telah mengurangi panjang
+potongan, atau mengurangi peringkat potongan (jika panjang potongan~$\delta$
+tadinya~$1$ dan ini satu-satunya potongan maksimal).
 
 Namun, dua hal dapat terjadi:
 \begin{enumerate}
@@ -83,24 +79,21 @@ Namun, dua hal dapat terjadi:
   menggandakan semua potongan dalam~$\delta_3$. Jika beberapa di antaranya
   merupakan potongan maksimal, panjang potongan !!{proof} baru dapat lebih
   besar daripada panjang potongan !!{proof} lama. Kita harus menjamin agar
-  hal itu tidak terjadi. Gunakan urutan pemilihan yang sama seperti untuk permutasi: di antara
-  potongan maksimal, pilih yang kemunculan pertamanya paling awal dalam
-  penelusuran postorder, dengan mengunjungi sub-!!{proof} premis minor
-  sebelum sub-!!{proof} premis mayor pada setiap eliminasi. Dalam contoh
-  implikasi ini, seluruh~$\delta_3$ dikunjungi sebelum kesimpulan
-  introduksi yang dipilih. Secara lebih umum, setiap sub-!!{proof}
-  yang disalin oleh reduksi berada di atas kesimpulan introduksi itu
-  atau dalam premis minor yang dikunjungi lebih dahulu. Jadi, tidak
-  ada potongan maksimal yang bermula dalam sub-!!{proof} yang disalin,
-  meskipun berakhir di luarnya. Ini meniadakan penggandaan potongan
-  maksimal secara seragam bagi semua bentuk aturan; potongan baru pada
-  batas yang dibahas berikut berperingkat lebih rendah.
+  hal itu tidak terjadi. Kita melakukannya dengan menerapkan konversi
+  reduksi hanya pada potongan maksimal \emph{paling kanan}, yakni potongan
+  sedemikian sehingga tidak ada potongan maksimal yang terletak pada suatu
+  cabang melalui~$\delta$ di sebelah kanan potongan yang direduksi. Jika
+  ada potongan dalam~$\delta_3$, potongan itu akan berada di sebelah kanan
+  potongan yang sedang direduksi di sini, sehingga kita tidak sedang bekerja
+  pada potongan paling kanan. Dengan selalu memilih potongan paling kanan,
+  kita menjamin bahwa kita mengurangi panjang potongan !!{proof}, atau bahkan
+  mengurangi peringkat potongannya.
   \item Jika suatu asumsi $!B^x$ dalam $\delta_2$ merupakan premis utama
   !!a{elimination}, dan inferensi terakhir~$\delta_3$ adalah \Elim{\lor},
-  \Elim{\lexists}, suatu inferensi !!{introduction}, atau \FalseInt, kita telah menghasilkan potongan
+  \Elim{\lexists}, atau suatu inferensi !!{introduction}, kita telah menghasilkan potongan
   baru dengan mencangkokkan~$\delta_3$ pada $\delta_2$ di asumsi tersebut.
   Hal yang tadinya sekadar asumsi dalam~$\delta_2$ kini merupakan potongan
-  berpanjang~$1$ (kesimpulan suatu inferensi !!{introduction} atau~\FalseInt, dan premis utama
+  berpanjang~$1$ (kesimpulan suatu inferensi !!{introduction} dan premis utama
   !!a{elimination}) atau kemunculan !!{formula} terakhir suatu segmen
   potongan (premis utama !!a{elimination} dan kesimpulan \Elim{\lor} atau
   \Elim{\lexists}). Jika $!B^x$ merupakan premis minor \Elim{\lor} atau
@@ -120,11 +113,6 @@ Proses mereduksi potongan berpanjang~$1$ disebut \emph{konversi reduksi}
 (atau \emph{konversi jalan memutar}). Pola bagi beberapa pasangan aturan
 diberikan dalam \olref{tab:reduction-conversions}. (Pola lainnya dibiarkan
 sebagai latihan.)
-
-Sebelum substitusi kuantor yang ditampilkan, ganti nama semua variabel
-eigen internal agar tidak muncul dalam suku saksi tertutup~$t$.
-Terapkan konvensi pencangkokan tanpa penangkapan di atas pada bukti
-hasilnya dan pada setiap salinan yang disisipkan.
 
 \begin{table}
 \begin{multline*}
@@ -286,7 +274,6 @@ dengan cara yang serupa dengan kasus ketika $!A$ merupakan kesimpulan
 \AxiomC{}
 \RightLabel{$\delta_2$}
 \DeduceC{$\lfalse$}
-\RightLabel{\FalseInt}
 \UnaryInfC{$!B \lif !C$}
 \AxiomC{}
 \RightLabel{$\delta_3$}
@@ -299,7 +286,6 @@ dengan cara yang serupa dengan kasus ketika $!A$ merupakan kesimpulan
 \AxiomC{}
 \RightLabel{$\delta_2$}
 \DeduceC{$\lfalse$}
-\RightLabel{\FalseInt}
 \UnaryInfC{$!C$}
 \DisplayProof
 \]
@@ -315,10 +301,10 @@ $!A \ident \lexists[x][!B(x)]$. Misalnya, jika kita mengganti
 \AxiomC{$\Discharge{!B}{x}$}
 \RightLabel{$\delta_3$}
 \DeduceC{$!D$}
-\AxiomC{$\Discharge{!C}{y}$}
+\AxiomC{$\Discharge{!C}{x}$}
 \RightLabel{$\delta_4$}
 \DeduceC{$!D$}
-\DischargeRule{\Elim{\lor}}{x\,y}
+\RightLabel{\Elim{\lor}}
 \TrinaryInfC{$!D$}
 \DisplayProof
 \quad\text{dengan}\quad

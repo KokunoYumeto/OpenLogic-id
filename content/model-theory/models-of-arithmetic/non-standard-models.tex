@@ -25,12 +25,10 @@ yang tidak demikian disebut \emph{bilangan nonstandar}.
 
 \begin{explain}
 Menurut \olref[stm]{prop:standard-domain}, setiap !!{structure} standar
-bagi~$\Lang{L_A}$ hanya memuat !!{element}s standar. Bagi model dari~$\Th{Q}$,
-\olref[stm]{prop:thq-standard} juga menunjukkan bahwa suatu !!{structure}
-nonstandar harus memuat setidaknya satu unsur nonstandar. Secara umum,
-keberadaan suatu !!{element} nonstandar menjamin bahwa !!{structure} tersebut
-nonstandar. Namun, kebalikannya tidak berlaku bagi sembarang struktur dari
-$\Lang{L_A}$: suatu struktur nonstandar tidak harus memuat unsur nonstandar.
+bagi~$\Lang{L_A}$ hanya memuat !!{element}s standar. Akibatnya, suatu
+!!{structure} nonstandar harus memuat setidaknya satu unsur nonstandar.
+Bahkan, keberadaan suatu !!{element} nonstandar menjamin bahwa
+!!{structure} tersebut nonstandar.
 \end{explain}
 
 \begin{prop}
@@ -91,35 +89,29 @@ Perluas $\Lang{L_A}$ dengan suatu !!{constant} baru~$c$ dan tinjau himpunan
 \eq/[c][\num{2}], \dots\}.
 \]
 Setiap model~$\Struct{M^c}$ dari~$\Gamma$ akan memuat !!a{element}
-$x = \Assign{c}{M^c}$ yang nonstandar, karena
-$x \neq \Value{\num{n}}{M^c}$ bagi semua $n \in \Nat$. Juga, jelas bahwa
+$x = \Assign{c}{M}$ yang nonstandar, karena
+$x \neq \Value{\num{n}}{M}$ bagi semua $n \in \Nat$. Juga, jelas bahwa
 $\Sat{M^c}{\Th{TA}}$, karena $\Th{TA} \subseteq \Gamma$. Jika kita mengubah
 $\Struct{M^c}$ menjadi !!a{structure}~$\Struct{M}$ bagi $\Lang{L_A}$ hanya
 dengan melupakan~$c$, domainnya masih memuat $x$ yang nonstandar, dan juga
 $\Sat{M}{\Th{TA}}$. Hal terakhir ini terjamin karena $c$ tidak terdapat
 dalam~$\Th{TA}$. Jadi, cukup ditunjukkan bahwa $\Gamma$ mempunyai suatu
-model: karena bahasanya terhitung, teorema L\"owenheim--Skolem menjamin
-bahwa $\Gamma$ juga mempunyai model yang !!{enumerable}.
+model.
 
 Kita menggunakan teorema kekompakan untuk menunjukkan bahwa~$\Gamma$
 mempunyai suatu model. Jika setiap himpunan bagian hingga dari~$\Gamma$ dapat
 dipenuhi, maka~$\Gamma$ juga dapat dipenuhi. Tinjau sembarang himpunan bagian
 hingga $\Gamma_0 \subseteq \Gamma$. $\Gamma_0$ memuat beberapa !!{sentence}s
 dari~$\Th{TA}$ dan beberapa kalimat berbentuk~$\eq/[c][\num{n}]$, tetapi
-hanya berhingga banyak. Perluas~$\Struct{N}$ menjadi~$\Struct{N^c}$ sebagai
-berikut. Jika $\Gamma_0$ tidak memuat kalimat berbentuk
-$\eq/[c][\num{n}]$, tetapkan $\Assign{c}{N^c}=0$. Jika tidak, andaikan $k$
-bilangan terbesar sedemikian sehingga $\eq/[c][\num{k}] \in \Gamma_0$ dan
-tetapkan $\Assign{c}{N^c} = k+1$. Berlaku $\Sat{N^c}{\Gamma_0}$: jika
-$!A \in \Th{TA}$, maka $\Sat{N^c}{!A}$ karena $\Struct{N^c}$ sama saja
-dengan~$\Struct{N}$ dalam segala hal kecuali~$c$, dan $c$ tidak terdapat
-dalam~$!A$. Selain itu, dalam kasus kedua,
-$\Sat{N^c}{\eq/[c][\num{n}]}$, karena $n \le k$, dan
-$\Value{c}{N^c} = k+1$. Jadi, setiap himpunan bagian hingga dari~$\Gamma$
-dapat dipenuhi. Menurut teorema kekompakan, $\Gamma$ mempunyai suatu model.
-Karena $\Gamma$ ditulis dalam bahasa terhitung, teorema L\"owenheim--Skolem
-memberikan model terhitung; reduknya ke~$\Lang{L_A}$ merupakan model
-nonstandar terhitung dari~$\Th{TA}$.
+hanya berhingga banyak. Andaikan $k$ bilangan terbesar sedemikian sehingga
+$\eq/[c][\num{k}] \in \Gamma_0$. Definisikan $\Struct{N_k}$ dengan
+memperluas~$\Struct{N}$ untuk menyertakan interpretasi~$\Assign{c}{N_k} = k+1$.
+Berlaku $\Sat{N_k}{\Gamma_0}$: jika $!A \in \Th{TA}$, maka $\Sat{N_k}{!A}$
+karena $\Struct{N_k}$ sama saja dengan~$\Struct{N}$ dalam segala hal
+kecuali~$c$, dan $c$ tidak terdapat dalam~$!A$. Selain itu,
+$\Sat{N_k}{\eq/[c][\num{n}]}$, karena $n \le k$, dan
+$\Value{c}{N_k} = k+1$. Jadi, setiap himpunan bagian hingga dari~$\Gamma$
+dapat dipenuhi.
 \end{proof}
 
 \end{document}

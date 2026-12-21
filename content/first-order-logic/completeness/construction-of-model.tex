@@ -76,12 +76,12 @@ Kita definisikan
 }
 
 \iftag{FOL}{%
-Sekarang kita akan memeriksa bahwa, bagi setiap suku tertutup, memang
+Sekarang kita akan memeriksa bahwa memang
 berlaku $\Value{t}{M(\Gamma^*)} = t$.
 
 \begin{lem}
 \ollabel{lem:val-in-termmodel} Misalkan $\Struct M(\Gamma^*)$ adalah model
-suku dari \olref{defn:termmodel}. Maka, bagi setiap suku tertutup,
+suku dari \olref{defn:termmodel}, maka
 $\Value{t}{M(\Gamma^*)} = t$.
 \end{lem}
 \begin{proof}
@@ -139,7 +139,7 @@ Misalkan $\Struct M(\Gamma^*)$ adalah model suku dari
     sekurang-kurangnya satu penetapan variabel~$s$,
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$. Karena $\Domain{M(\Gamma^*)}$
     terdiri atas suku-suku tertutup dari~$\Lang{L}$, hal ini berlaku
-    jika dan hanya jika terdapat penetapan variabel~$s$ dan suku tertutup
+    jika dan hanya jika terdapat sekurang-kurangnya satu suku tertutup
     $t$ sedemikian sehingga $s(x) = t$ dan
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$. Berdasarkan
     \olref[fol][syn][ext]{prop:ext-formulas},
@@ -154,8 +154,8 @@ Misalkan $\Struct M(\Gamma^*)$ adalah model suku dari
     $\Sat{M(\Gamma^*)}{\lforall[x][!A(x)]}$ jika dan hanya jika, untuk
     setiap penetapan variabel~$s$, $\Sat{M(\Gamma^*)}{!A(x)}[s]$.
     Ingat bahwa $\Domain{M(\Gamma^*)}$ terdiri atas suku-suku tertutup
-    dari~$\Lang{L}$. Jadi, untuk setiap suku tertutup~$t$, terdapat suatu
-    penetapan variabel yang memenuhi $s(x) = t$; dan bagi sebarang
+    dari~$\Lang{L}$, sehingga untuk setiap suku tertutup~$t$, $s(x) = t$ merupakan
+    penetapan variabel semacam itu, dan bagi sebarang
     penetapan variabel, $s(x)$ merupakan suatu suku tertutup~$t$. Berdasarkan
     \olref[fol][syn][ext]{prop:ext-formulas},
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$ jika dan hanya jika
@@ -251,40 +251,26 @@ Kita membuktikan kedua arah sekaligus dengan induksi pada~$!A$.
     Hal ini berlaku jika dan hanya jika $(!B \lif !C) \in \Gamma^*$
     (berdasarkan \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if}).}}}{}
 
-\tagitem{prvIff}{%
-\iftag{probIff}{%
-  \indcase!{!A}{!B \liff !C}{}}{%
-  \indcase{!A}{!B \liff !C}
-    {Menurut aturan proposisional dan
-    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-prov-in}, bersama
-    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if} untuk kedua implikasi,
-    $(!B\liff !C)\in\Gamma^*$ jika dan hanya jika $!B$ dan $!C$
-    keduanya berada dalam~$\Gamma^*$ atau keduanya tidak berada di
-    dalamnya. Menurut hipotesis induksi, hal ini berlaku jika dan hanya
-    jika $!B$ dan $!C$ mempunyai nilai kebenaran yang sama dalam
-    \iftag{FOL}{$\Struct{M(\Gamma^*)}$}{$\pAssign{v(\Gamma^*)}$},
-    yang tepat merupakan syarat keterpenuhan bagi $!B\liff !C$.}}}{}
-
 \iftag{FOL}{%
 \tagitem{prvAll}{%
   \iftag{probAll}{%
     \indcase!{!A}{\lforall[x][!B(x)]}{}}{%
     \indcase{!A}{\lforall[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ jika dan
-      hanya jika $\Sat{M(\Gamma^*)}{!B(t)}$ untuk semua suku tertutup~$t$
+      hanya jika $\Sat{M(\Gamma^*)}{!B(t)}$ untuk semua suku~$t$
       (\olref{prop:quant-termmodel}). Berdasarkan hipotesis induksi, hal
       ini berlaku jika dan hanya jika $!B(t) \in \Gamma^*$ untuk semua
-      suku tertutup~$t$; menurut \olref[hen]{prop:saturated-instances},
+      suku~$t$; menurut \olref[hen]{prop:saturated-instances},
       pada gilirannya hal ini berlaku jika dan hanya jika
-      $\lforall[x][!B(x)] \in \Gamma^*$.}}}{}
+      $\lforall[x][!A(x)] \in \Gamma^*$.}}}{}
 
 \tagitem{prvEx}{%
   \iftag{probEx}{%
     \indcase!{!A}{\lexists[x][!B(x)]}{}}{%
     \indcase{!A}{\lexists[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ jika dan
       hanya jika $\Sat{M(\Gamma^*)}{!B(t)}$ untuk sekurang-kurangnya satu
-      suku tertutup~$t$ (\olref{prop:quant-termmodel}). Berdasarkan
+      suku~$t$ (\olref{prop:quant-termmodel}). Berdasarkan
       hipotesis induksi, hal ini berlaku jika dan hanya jika $!B(t) \in
-      \Gamma^*$ untuk sekurang-kurangnya satu suku tertutup~$t$.
+      \Gamma^*$ untuk sekurang-kurangnya satu suku~$t$.
       Menurut \olref[hen]{prop:saturated-instances}, pada gilirannya hal
       ini berlaku jika dan hanya jika $\lexists[x][!B(x)] \in
       \Gamma^*$.}}}{}

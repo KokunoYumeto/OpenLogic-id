@@ -29,7 +29,7 @@ Untuk memperjelasnya sepenuhnya, andaikan kita memiliki (1) dan~(2). Maka
 khususnya mengetahui bahwa jika $P(0)$ maka $P(0+1)$, yakni $P(1)$. Hal ini
 mengikuti pernyataan umum ``untuk sebarang~$k$, jika $P(k)$ maka $P(k+1)$''
 dengan mengganti~$k$ dengan~$0$. Jadi, melalui modus ponens, kita memperoleh
-$P(1)$. Dari (2) lagi, sekarang dengan mengganti~$k$ dengan~$1$, kita
+$P(1)$. Dari (2) lagi, sekarang dengan mengganti~$n$ dengan~$1$, kita
 memperoleh: jika $P(1)$ maka~$P(2)$. Karena kita baru saja menetapkan
 $P(1)$, melalui modus ponens kita memperoleh~$P(2)$. Demikian seterusnya.
 Untuk sebarang bilangan~$n$, setelah melakukan langkah ini sebanyak
@@ -60,20 +60,22 @@ dan $6n$, nilai tertinggi yang dapat dihasilkan (semuanya menunjukkan $6$).
 Misalkan $P(n)$ adalah klaim: ``Dengan $n$~dadu, setiap bilangan di antara
 $n$ dan~$6n$ dapat dihasilkan.'' Untuk menggunakan induksi, kita buktikan:
 \begin{enumerate}
-\item \emph{dasar induksi} $P(0)$, yakni dengan tanpa dadu, kita dapat
-  menghasilkan satu-satunya bilangan di antara $0$ dan $0$;
+\item \emph{dasar induksi} $P(1)$, yakni dengan satu dadu saja, Anda dapat
+  menghasilkan setiap bilangan di antara $1$ dan $6$;
 \item \emph{langkah induksi}: untuk semua $k$, jika $P(k)$ maka~$P(k+1)$.
 \end{enumerate}
 
-(1) benar karena tanpa dadu tidak ada mata dadu yang dijumlahkan, sehingga
-satu-satunya jumlah yang dihasilkan adalah~$0$.
+(1) dibuktikan dengan memeriksa sebuah dadu bersisi~$6$. Dadu itu memiliki
+semua 6 sisi, dan setiap bilangan di antara $1$ dan~$6$ muncul pada salah
+satu sisinya. Jadi, mungkin untuk menghasilkan setiap bilangan di antara
+$1$ dan~$6$ menggunakan satu dadu.
 
 Untuk membuktikan (2), kita mengasumsikan anteseden kondisional tersebut,
 yakni $P(k)$. Asumsi ini disebut \emph{hipotesis induksi}. Kita
 menggunakannya untuk membuktikan~$P(k+1)$. Bagian yang sulit ialah menemukan
 cara memikirkan nilai-nilai yang mungkin dari lemparan $k+1$ dadu berdasarkan
 nilai-nilai yang mungkin dari lemparan $k$~dadu ditambah lemparan dadu
-tambahan yang ke-$(k+1)$---tetapi inilah yang harus dilakukan jika kita
+tambahan yang ke-$k+1$---tetapi inilah yang harus dilakukan jika kita
 hendak menggunakan hipotesis induksi.
 
 Hipotesis induksi menyatakan bahwa kita dapat memperoleh setiap bilangan di
@@ -122,9 +124,9 @@ Sekarang kita dapat membuktikan dengan induksi bahwa $s_n = n(n+1)/2$.
   hipotesis induksi, $s_k = k(k+1)/2$. Kita dapat menyubstitusikannya ke
   persamaan sebelumnya, lalu hanya memerlukan sedikit aritmetika pecahan:
   \begin{align*}
-    s_{k+1} & = \frac{k(k+1)}{2} + (k+1) \\
-    & = \frac{k(k+1)}{2} + \frac{2(k+1)}{2} \\
-    & = \frac{k(k+1) + 2(k+1)}{2} \\
+    s_{k+1} & = \frac{k(k+1)}{2} + (k+1) = {}\\
+    & = \frac{k(k+1)}{2} + \frac{2(k+1)}{2} = {}\\
+    & = \frac{k(k+1) + 2(k+1)}{2} = {}\\
     & = \frac{(k+2)(k+1)}{2}.
   \end{align*}
 \end{proof}

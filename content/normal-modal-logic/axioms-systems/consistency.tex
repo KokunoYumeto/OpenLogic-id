@@ -13,10 +13,8 @@
 Konsistensi merupakan sifat penting dari himpunan !!{formula}s. Suatu
 himpunan !!{formula}s tidak konsisten jika suatu kontradiksi, seperti
 $\lfalse$, !!{derivable} darinya; jika tidak, himpunan itu konsisten. Jika
-suatu himpunan tidak konsisten relatif terhadap suatu sistem, semua
-!!{formula}s dalam himpunan itu tidak mungkin sekaligus benar pada suatu
-dunia dalam model yang setiap instansiasi substitusi dari setiap aksioma
-sistem tersebut benar secara global. Bagi teorema
+suatu himpunan tidak konsisten, semua !!{formula}s dalam himpunan itu tidak
+mungkin sekaligus benar dalam suatu model pada suatu dunia. Bagi teorema
 kelengkapan, kita membuktikan konversnya: setiap himpunan konsisten benar pada
 suatu dunia dalam suatu model, yakni dalam ``model kanonik.''
 
@@ -52,10 +50,10 @@ $\{\Diamond p,\Box\Diamond p\lif q,\lnot q\}$ tidak
   klasik. Kita memberikan argumen bagi \olref{prop:consistencyfacts-c}.
   Berargumenlah secara kontrapositif dan andaikan baik
   $\Gamma\cup\{!A\}$ maupun $\Gamma\cup\{\lnot!A\}$ tidak
-  $\Sigma$-konsisten. Maka menurut definisi ketakkonsistenan, berlaku
+  $\Sigma$-konsisten. Maka menurut \olref{prop:consistencyfacts-b}, berlaku
   $\Gamma,!A\Proves[\Sigma]\lfalse$ dan
   $\Gamma,\lnot!A\Proves[\Sigma]\lfalse$. Menurut teorema deduksi,
-  $\Gamma\Proves[\Sigma]!A\lif\lfalse$ dan
+  $\Gamma\Proves[\Sigma]!A\to\lfalse$ dan
   $\Gamma\Proves[\Sigma]\lnot!A\lif\lfalse$. Akan tetapi,
   $(!A\lif\lfalse)\lif((\lnot!A\lif\lfalse)\lif\lfalse)$ merupakan
   instansiasi tautologis; karena itu, menurut

@@ -57,12 +57,10 @@ membuktikan $\eq[(a' + \num{n}')][(a + \num{n}')']$. Kita mempunyai:
 \begin{align}
   \Th{Q} & \Proves \eq[(a' + \num n')][(a' + \num n)'] \quad
   \text{menurut aksioma $!Q_5$} \ollabel{step5}\\
-  \Th{Q} & \Proves \eq[(a' + \num n)'][(a + \num n)''] \quad
-  \text{menurut hipotesis induksi} \ollabel{step6}\\
-  \Th{Q} & \Proves \eq[(a + \num n')'][(a + \num n)''] \quad
-  \text{menurut aksioma $!Q_5$} \ollabel{step7}\\
   \Th{Q} & \Proves \eq[(a' + \num n')][(a + \num n')'] \quad
-  \text{menurut \olref{step5}, \olref{step6}, dan \olref{step7}.} \notag
+  \text{hipotesis induksi} \ollabel{step6}\\
+  \Th{Q} & \Proves \eq[(a' + \num n)'][(a + \num n')'] \quad
+  \text{menurut \olref{step5} dan \olref{step6}.} \notag
 \end{align}
 \end{proof}
 
@@ -190,7 +188,7 @@ $\eq[(c' + b)'][\num{m}']$. Menurut $!Q_5$,
 $\eq[(c' + b)'][(c' + b')]$. Dengan demikian,
 $\eq[(c' + b')][\num{m}']$. Kita memperoleh
 $\lexists[u][\eq[(u' + b')][\num{m+1}]]$ dengan menggeneralisasi secara
-eksistensial atas~$c$ dan mengingat bahwa
+eksistensial atas~$c'$ dan mengingat bahwa
 $\num{m}' \ident \num{m+1}$. Jadi, jika $b < \num{m}$, maka
 $b' < \num{m+1}$ dan dengan demikian $a < \num{m+1}$.
 

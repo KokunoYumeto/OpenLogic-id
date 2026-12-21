@@ -22,7 +22,7 @@ muncul di ruas kanan. Definisi rekursif semacam itu, yang melibatkan acuan
 diri, bukan bagian dari kalkulus lambda. Mendefinisikan suatu suku, misalnya,
 dengan
 \[
-\fn{Mult} \ident \lambd[ab][a (\fn{Add}\, b) \num{0}]
+\fn{Mult} \ident \lambd[ab][a (\fn{Add}\, b) 0]
 \]
 hanya melibatkan suku-suku yang telah didefinisikan sebelumnya di ruas kanan,
 seperti $\fn{Add}$. Kita selalu dapat menyingkirkan $\fn{Add}$ dengan
@@ -35,10 +35,10 @@ Namun, hal ini tidak berlaku bagi definisi rekursif seperti definisi
 $\fn{Fac}$ di atas. Jika kemunculan $\fn{Fac}$ di ruas kanan kita ganti dengan
 definisi $\fn{Fac}$ itu sendiri, kita memperoleh:
 \begin{align*}
-  \fn{Fac} & \ident \lambd[n][\fn{IsZero}\, n\, \num{1}\,
-    (\fn{Mult}\, n
+  \fn{Fac} & \ident \lambd[n][\fn{IsZero}\, n\, \num{1}] \\
+    & \qquad (\fn{Mult}\, n
   ((\lambd[n][\fn{IsZero} \, n \, \num 1\, (\fn{Mult}\, n\, (\fn{Fac}
-    (\fn{Pred}\, n)))]) (\fn{Pred}\, n)))]
+    (\fn{Pred}\, n)))]) (\fn{Pred}\, n)))
 \end{align*}
 dan $\fn{Fac}$ masih belum tersingkir dari ruas kanan. Jelas bahwa, jika kita
 mengulangi proses ini, definisinya terus bertambah panjang dan proses tersebut
@@ -52,14 +52,10 @@ jika $f$ adalah suku yang merepresentasikan fungsi faktorial, maka suku
 \]
 yang diterapkan pada suku $f$, yakni $\fn{Fac}'\,f$, juga merepresentasikan
 fungsi faktorial. Artinya, jika kita memandang $\fn{Fac}'$ sebagai fungsi yang
-menerima suatu wakil fungsi numerik dan mengembalikan wakil lainnya,
-$\fn{Fac'}\,f$ memberikan hasil yang sama dengan $f$ pada masukan numeral
-Church apabila $f$ merepresentasikan faktorial. Kesamaan hasil numerik ini
-sendiri tidak mengimplikasikan ekuivalensi-$\beta$ antara suku-sukunya.
-Suatu suku~$f$ yang memenuhi persamaan yang lebih kuat
+menerima fungsi dan mengembalikan fungsi, nilai $\fn{Fac'}\,f$
+hanyalah~$f$, asalkan $f$ adalah faktorial. Suatu fungsi~$f$ dengan sifat
 $\fn{Fac}'\,f\equal[\beta]f$ disebut \emph{titik tetap} dari $\fn{Fac}'$.
-Konstruksi di bawah menghasilkan titik tetap semacam itu dan membuktikan
-bahwa titik tetap tersebut merepresentasikan faktorial.
+Jadi, faktorial merupakan titik tetap dari $\fn{Fac}'$.
 
 Dalam kalkulus lambda terdapat suku-suku yang menghitung titik tetap dari suatu
 suku yang diberikan, dan suku-suku tersebut kemudian dapat digunakan untuk
@@ -91,7 +87,7 @@ mengubah suku seperti $\fn{Fac}'$ menjadi definisi fungsi faktorial.
   $g(Yg) \equal[\beta] Yg$, sehingga $Yg$ merupakan titik tetap dari~$g$.
 \end{proof}
 
-Tentu saja, karena $Yg$ memuat suatu redex, reduksi dapat berlanjut tanpa
+Tentu saja, karena $Yg$ adalah suatu redex, reduksi dapat berlanjut tanpa
 batas:
 \begin{align*}
   Y g &\red g (Y g) \\
@@ -99,8 +95,8 @@ batas:
     &\red g(g (g (Y g)))\\
     &\ldots
 \end{align*}
-Jadi, kita dapat memandang $Yg$ sebagai penerapan-penerapan $g$ yang terus disarangkan
-tanpa batas. Jika kita menerapkan~$g$ satu kali lagi, maka,
+Jadi, kita dapat memandang $Yg$ sebagai $g$ yang diterapkan pada dirinya
+sendiri tak berhingga kali. Jika kita menerapkan~$g$ satu kali lagi, maka,
 boleh dikatakan, kita tidak melakukan hal tambahan apa pun; $g$ yang
 diterapkan pada~$g$ yang diterapkan tak berhingga kali pada~$Yg$ tetaplah
 $g$ yang diterapkan pada~$Yg$ tak berhingga kali.
@@ -151,7 +147,7 @@ terdapat suatu suku~$G \ident (Y \lambd[g][\lambd[x_1\dots x_n][N]])$
 sedemikian sehingga}
 G\,x_1 \dots x_n & \equal[\beta] \Subst{N}{G}{g}.
 \intertext{Sebab, berdasarkan teorema titik tetap,}
-G \ident (Y \lambd[g][\lambd[x_1\dots x_n][N]]) & \red (\lambd[g][\lambd[x_1\dots x_n][N]])(Y \lambd[g][\lambd[x_1\dots x_n][N]])\\
+G \ident (Y \lambd[g][\lambd[x_1\dots x_n][N]]) & \red \lambd[g][\lambd[x_1\dots x_n][N]](Y \lambd[g][\lambd[x_1\dots x_n][N]])\\
 & \ident (\lambd[g][\lambd[x_1\dots x_n][N]])\,G
 \intertext{dan akibatnya}
 G\,x_1 \dots x_n
@@ -160,12 +156,12 @@ G\,x_1 \dots x_n
   & \red \Subst{N}{G}{g}.
 \end{align*}
 
-Kombinator $Y$ pada \olref{defn:Turing-Y} dikemukakan oleh Alan Turing. Kombinator paradoksal Curry merupakan
+Kombinator $Y$ pada \olref{defn:Turing-Y} dikemukakan oleh Alan Turing. Alonzo Church telah mengusulkan
 versi lain yang akan kita sebut~$Y_C$:
 \[
 Y_C \ident \lambd[g][(\lambd[x][g(xx)])(\lambd[x][g(xx)])].
 \]
-Kombinator Curry sedikit lebih lemah daripada kombinator Turing, dalam arti
+Kombinator Church sedikit lebih lemah daripada kombinator Turing, dalam arti
 bahwa $Y_Cg \equal[\beta] g(Y_Cg)$, tetapi $Y_Cg \bred g(Y_Cg)$ tidak berlaku. Misalkan $V$ adalah suku $\lambd[x][g(xx)]$, sehingga
 $Y_C \ident \lambd[g][VV]$. Maka
 \begin{align*}

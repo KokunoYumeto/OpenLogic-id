@@ -14,8 +14,8 @@ Karena model temporal kita tidak mengenakan syarat apa pun pada
 relasi~$\prec$, satu-satunya aksioma yang telah kita kenal dan berlaku dalam
 semua model ialah~$K$, atau analognya $K_{\Gtemp}$ dan~$K_{\Htemp}$:
 \begin{align*}
-\tag{$K_{\Gtemp}$}  \Gtemp (p \lif q) & \lif (\Gtemp p \lif \Gtemp q)\\
-\tag{$K_{\Htemp}$}  \Htemp (p \lif q) & \lif (\Htemp p \lif \Htemp q)
+\tag{$K_{\Gtemp}$}  \Gtemp (p \to q) & \to (\Gtemp p \to \Gtemp q)\\
+\tag{$K_{\Htemp}$}  \Htemp (p \to q) & \to (\Htemp p \to \Htemp q)
 \end{align*}
 
 Namun, jika kita ingin model kita mengenakan syarat yang lebih ketat pada
@@ -38,16 +38,16 @@ merupakan urutan linear, model kita akan mempunyai validitas lain.
     (\Ptemp p \lor p \lor \Ftemp p)$\\
     \hline
     \emph{rapat}: \newline
-    $\forall w \forall v (w \prec v \lif \exists u(w \prec u \land u \prec v))$ &
+    $\forall w \forall v (w \prec v \to \exists u(w \prec u \land u \prec v))$ &
     $\Ftemp p \lif \Ftemp \Ftemp p$ \\
     \hline
     \emph{tak berbatas (masa lampau)}: \newline
     $\forall w \exists v( v \prec w)$ &
-    $\Htemp p \lif \Ptemp p$ \\
+    $\Htemp p \to \Ptemp p$ \\
     \hline
     \emph{tak berbatas (masa depan)}: \newline
     $\forall w \exists v( w \prec v)$ &
-    $\Gtemp p \lif \Ftemp p$ \\
+    $\Gtemp p \to \Ftemp p$ \\
     \hline
   \end{tabular}
   \caption{Beberapa sifat korespondensi kerangka temporal.}

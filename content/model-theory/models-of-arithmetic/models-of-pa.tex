@@ -62,7 +62,7 @@ $\Th{PA}$ membuktikan:
 $\Domain{M}$ dalam urutan-$\nsless$. Bagi setiap $x$, berlaku
 $x \nsless x^\nssucc$, dan $x^\nssucc$ merupakan !!{element} terkecil
 menurut~$\nsless$ yang mempunyai sifat tersebut. Bagi setiap
-$x \neq \nszero$, terdapat tepat satu $y$ sedemikian sehingga
+$x$, terdapat tepat satu $y$ sedemikian sehingga
 $y^\nssucc = x$. (Kita menyebut $y$ ``pendahulu'' dari~$x$ dalam
 $\Struct{M}$ dan melambangkannya dengan~$^\nssucc x$.)
 \end{prop}
@@ -112,13 +112,12 @@ $x \nsplus n = y$ atau $y \nsplus n = x$.
 \end{prop}
 
 \begin{proof}
-Jelas bahwa himpunan~$[x]$ semacam itu selalu ada. Setiap !!{element}~$y$
-dalam $[x]$ nonstandar, dan karenanya bukan~$\nszero$; jadi $y$ mempunyai
-penerus unik~$y^\nssucc$ dan pendahulu unik~$^\nssucc y$, keduanya juga
-nonstandar. Bagi
+Jelas bahwa himpunan~$[x]$ semacam itu selalu ada karena setiap !!{element}~$y$
+dari $\Domain{M}$ mempunyai penerus unik~$y^\nssucc$ dan pendahulu
+unik~$^\nssucc y$. Bagi
 !!{element}s berurutan $y$, $y^\nssucc$, kita mempunyai
 $y \nsless y^\nssucc$, dan $y^\nssucc$ merupakan !!{element} terkecil dari
-$\Domain{M}$ menurut~$\nsless$ yang lebih besar daripada~$y$. Karena selalu
+$\Domain{M}$ menurut~$\nsless$ sehingga $y$ lebih kecil daripadanya menurut~$\nsless$. Karena selalu
 $^\nssucc y \nsless y$ dan $y \nsless y^\nssucc$, $[x]$ tidak mempunyai
 !!{element} terkecil maupun terbesar. Jika $y \in [x]$, maka $x \in [y]$,
 sebab $y^{\nssucc\dots\nssucc} = x$ atau
@@ -171,7 +170,7 @@ Demikian pula jika $y \nsless x$.
 
 \begin{explain}
 Ini berarti bahwa blok-blok itu sendiri dapat diurutkan dengan cara yang
-menghormati~$\nsless$: bagi blok-blok berbeda, $[x] \nsless [y]$ jika dan
+menghormati~$\nsless$: $[x] \nsless [y]$ jika dan
 hanya jika $x \nsless y$, atau, secara ekuivalen, jika
 $u \nsless v$ bagi setiap $u \in [x]$ dan $v \in [y]$. Jelas bahwa blok
 standar $[0]$ merupakan blok terkecil. Blok tersebut tidak beririsan dengan
@@ -211,7 +210,7 @@ $y \nsless x$ dan $y \notin [x]$.
 \end{proof}
 
 \begin{prop}
-Dalam suatu model nonstandar dari~$\Th{PA}$, tidak ada blok terbesar.
+Tidak ada blok terbesar.
 \end{prop}
 
 \begin{proof}
@@ -233,8 +232,8 @@ berada di antara keduanya.
 \begin{proof}
 Andaikan $x \nsless y$. Seperti sebelumnya, $x \nsplus y$ dapat dibagi dua
 (mungkin bersisa): terdapat $z \in \Domain{M}$ sedemikian sehingga
-$x \nsplus y = z \nsplus z$ atau
-$x \nsplus y = (z \nsplus z)^\nssucc$. Unsur $z$ merupakan ``rata-rata''
+$x \oplus y = z \oplus z$ atau
+$x \oplus y = (z \oplus z)^\nssucc$. Unsur $z$ merupakan ``rata-rata''
 dari $x$ dan~$y$, dan $x \nsless z$ serta $z \nsless y$.
 \end{proof}
 
@@ -247,21 +246,20 @@ $[z] \neq [y]$?
 \end{prob}
 
 \begin{explain}
-Jika $\Struct{M}$ nonstandar, blok-blok nonstandarnya membentuk urutan linear
-rapat tanpa titik ujung. Jika $\Struct{M}$ juga !!{enumerable}, urutan ini
-!!{denumerable} dan karena itu terurut seperti bilangan rasional. Kita dapat menunjukkan bahwa sembarang dua
+Oleh karena itu, blok-blok nonstandar terurut seperti bilangan rasional:
+semuanya membentuk urutan linear rapat tanpa titik ujung yang !!{denumerable}. Kita dapat menunjukkan bahwa sembarang dua
 urutan yang !!{denumerable} semacam itu isomorfik. Dari sini mengikuti bahwa
 bagi sembarang dua model nonstandar !!{enumerable} $\Struct{M}_1$ dan
-$\Struct{M}_2$ dari aritmetika sejati, reduknya ke bahasa yang hanya memuat
+$\Struct{M_2}$ dari aritmetika sejati, reduknya ke bahasa yang hanya memuat
 $<$ dan $=$ saling isomorfik. Memang, suatu isomorfisme $h$ dapat didefinisikan
-sebagai berikut: bagian standar dari $\Struct{M}_1$ dan $\Struct{M}_2$
+sebagai berikut: bagian standar dari $\Struct{M_1}$ dan $\Struct{M_2}$
 isomorfik dengan model standar $\Struct{N}$, dan karenanya saling isomorfik.
 Blok-blok yang membentuk bagian nonstandar sendiri terurut seperti bilangan
 rasional dan oleh karena itu saling isomorfik; suatu isomorfisme antarblok
 dapat diperluas menjadi suatu isomorfisme \emph{di dalam} blok-blok dengan
 memasangkan unsur-unsur sembarang di masing-masing blok, lalu mengambil
-bayangan penerus $x$ dalam $\Struct{M}_1$ sebagai penerus bayangan $x$ dalam
-$\Struct{M}_2$. Perhatikan bahwa hal ini \emph{tidak} menyiratkan bahwa
+bayangan penerus $x$ dalam $\Struct{M_1}$ sebagai penerus bayangan $x$ dalam
+$\Struct{M_2}$. Perhatikan bahwa hal ini \emph{tidak} menyiratkan bahwa
 $\mathfrak{M}_1$ dan $\mathfrak{M}_2$ isomorfik dalam bahasa lengkap
 aritmetika (memang, isomorfisme selalu relatif terhadap !!a{language}), karena
 terdapat cara-cara yang tidak isomorfik untuk mendefinisikan penjumlahan dan

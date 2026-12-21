@@ -60,14 +60,14 @@ $\Sigma(P)$.
 \end{defn}
 
 Dengan kata lain, bagi setiap model $\Struct{M}$ dan $R, R' \subseteq
-\Domain{M}^n$, jika $\Expan{M}{R} \models \Sigma(P)$ dan
-$\Expan{M}{R'} \models \Sigma(P')$, maka $R=R'$; di sini
+\Domain{M}^n$, jika $\Expan{M}{R} \Entails \Sigma(P)$ dan
+$\Expan{M}{R'} \Entails \Sigma(P')$, maka $R=R'$; di sini
 $\Expan{M}{R}$ adalah !!{structure}~$\Struct{M'}$ bagi ekspansi
 $\Lang{L}$ menjadi $\Lang{L} \cup \{P\}$ sedemikian sehingga
 $\Assign{P}{M'} = R$, dan demikian pula bagi $\Expan{M}{R'}$.
 
 \begin{thm}[Teorema Keterdefinisian Beth] Suatu himpunan $\Sigma(P)$ dari
-  $\Lang{L} \cup\{P\}$-!!{sentence}s mendefinisikan $P$ secara implisit
+  $\Lang{L} \cup\{P\}$-!!{formula}s mendefinisikan $P$ secara implisit
   jika dan hanya jika $\Sigma(P)$ mendefinisikan $P$ secara eksplisit.
 \end{thm}
 
@@ -97,7 +97,7 @@ sehingga $!A(P) \in \Delta_0$ atau $!A(P') \in \Delta_1$, dan misalkan
 $!D(P')$ adalah konjungsi semua !!{sentence}s $!A(P')$ sedemikian sehingga
 $!A(P) \in \Delta_0$ atau $!A(P') \in \Delta_1$. Maka $!D(P) \land
 !D(P') \Entails \Atom{P}{c_1, \dots, c_n} \to
-\Atom{P'}{c_1,\dots,c_n}$. Kita dapat menyusun ulang ini sehingga masing-masing dari !!{predicate}s $P$ dan~$P'$ terdapat pada satu sisi $\Entails$:
+P'c_1\dots c_n$. Kita dapat menyusun ulang ini sehingga masing-masing !!{predicate} terdapat pada satu sisi $\Entails$:
 \[
 !D(P) \land \Atom{P}{c_1, \dots, c_n} \Entails
 !D(P') \to \Atom{P'}{c_1, \dots, c_n}.
@@ -110,7 +110,7 @@ $!C(c_1,\dots, c_n)$ yang tidak memuat $P$ ataupun $P'$ sedemikian sehingga:
 \end{align*}
 Dari perikutan yang pertama, kita memperoleh $!D(P) \Entails
 \Atom{P}{c_1,\dots, c_n} \lif !C(c_1,\dots, c_n)$. Dari yang kedua,
-karena $\Expan{M}{R} \models !A(P)$ dalam bahasa $\Lang{L} \cup \{P\}$
+karena $\Expan{M}{R} \Entails !A(P)$ dalam bahasa $\Lang{L} \cup \{P\}$
 jika dan hanya jika $\Expan{M}{R} \models !A(P')$ dalam bahasa
 $\Lang{L} \cup \{P'\}$ yang bersesuaian, kita memperoleh
 $!C(c_1,\dots, c_n) \Entails !D(P) \lif \Atom{P}{c_1,\dots, c_n}$,

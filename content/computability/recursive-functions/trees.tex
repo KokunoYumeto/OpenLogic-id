@@ -39,13 +39,13 @@ oleh $\tuple{2,\tuple{0,l_2},\tuple{0,l_3},l_1}$.
   $\fn{ISubtrees}(t)=\fn{subseq}(t,1,(t)_0)$ bersifat rekursif primitif dan
   mengembalikan kode-kode subpohon langsung dari suatu pohon~$t$. Sekarang
   kita dapat mendefinisikan fungsi pembantu $\fn{hSubtreeSeq}(t,n)$ yang
-  menghitung barisan semua subpohon yang berjarak paling jauh $n$ simpul dari
-  akar. Barisan subpohon dari~$t$ yang berjarak paling jauh $0$ simpul dari
+  menghitung barisan semua subpohon yang berjarak $n$ simpul dari
+  akar. Barisan subpohon dari~$t$ yang berjarak $0$ simpul dari
   akar---dengan kata lain, yang dimulai pada akar~$t$---merupakan barisan yang
-  hanya terdiri atas~$t$. Untuk memperoleh barisan semua subpohon sampai
-  tingkat~$n+1$ dari~$t$, kita menggabungkan subpohon sampai tingkat~$n$
+  hanya terdiri atas~$t$. Untuk memperoleh barisan semua subpohon
+  tingkat~$n+1$ dari~$t$, kita menggabungkan subpohon tingkat~$n$
   dengan barisan yang terdiri atas semua subpohon langsung dari subpohon
-  sampai tingkat~$n$. Untuk memperoleh daftar semua subpohon langsung ini,
+  tingkat~$n$. Untuk memperoleh daftar semua subpohon langsung ini,
   perhatikan bahwa jika $f(x)$ merupakan fungsi rekursif primitif yang
   mengembalikan kode barisan, maka
   $g_f(s,k)=f((s)_0)\concat\dots\concat f((s)_k)$ juga
