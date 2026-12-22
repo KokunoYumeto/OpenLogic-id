@@ -11,14 +11,14 @@
 \olsection{Term Bukti}
 
 Kita memberi asumsi-asumsi dalam \Log{N1i} label variabel (misalnya,
-$!A^x$) sebagai label pengosongan. Dalam \Log{N2i}, setiap sekuen
+$!A^x$) sebagai label pelepasan. Dalam \Log{N2i}, setiap sekuen
 $\Gamma \Sequent !A$ mempunyai suatu daftar pasangan
 variabel--!!{formula} dalam konteks~$\Gamma$ di sebelah kiri. Jadi, dalam
 \Log{N2i}, setiap sekuen dalam !!a{proof} tidak hanya membawa informasi
 tentang apa yang dicapai !!{proof} tersebut sejauh ini (yakni, bahwa
-$!A$ telah di-!!{prove}), tetapi juga asumsi mana yang masih terbuka pada setiap
+$!A$ telah dibuktikan), tetapi juga asumsi mana yang masih terbuka pada setiap
 titik (yakni, $\Gamma$). Bagaimana jika kita juga menyertakan dalam
-setiap sekuen informasi tentang \emph{bagaimana} $!A$ di-!!{prove}? Untuk
+setiap sekuen informasi tentang \emph{bagaimana} $!A$ dibuktikan? Untuk
 itu, kita dapat mendefinisikan sistem \Log{tN2i} \emph{berlabel term},
 yang sekuennya berbentuk $\Gamma \Sequent N : !A$. $\Gamma$ dan $!A$
 sama seperti sebelumnya: yang pertama adalah himpunan pasangan berbentuk
@@ -33,7 +33,7 @@ yang telah dilaksanakan. Kita memerlukan simbol fungsi tersendiri bagi
 setiap aturan inferensi. Simbol fungsi yang bersesuaian dengan aturan
 !!{introduction} disebut ``konstruktor,'' sedangkan yang bersesuaian
 dengan aturan !!{elimination} disebut ``destruktor.'' Setiap simbol
-fungsi menerima sebanyak argumen sebanyak jumlah premis aturannya.
+fungsi menerima argumen sebanyak jumlah premis aturannya.
 Misalnya, simbol fungsi bagi \Intro{\land} dan \Elim{\land}[1] dapat
 berupa $c^\land$ (berargumen dua) dan $d^\land_1$ (berargumen satu). Dalam
 \Log{tN2i}, aturan-aturan ini kemudian menjadi
@@ -49,7 +49,7 @@ berupa $c^\land$ (berargumen dua) dan $d^\land_1$ (berargumen satu). Dalam
 \UnaryInf$\Gamma \fCenter d^\land_1(N) : !A$
 \DisplayProof
 \]
-Jika suatu aturan inferensi mengosongkan asumsi, yakni aturan itu mempunyai
+Jika suatu aturan inferensi melepaskan asumsi, yakni aturan itu mempunyai
 premis yang menunjukkan !!{formula} berlabel~$x:!A$ dalam suatu premis
 tetapi label tersebut tidak ada dalam konteks kesimpulan, kita juga harus
 menunjukkan hal ini dalam term bukti. Simbol fungsi yang terkait dengan
@@ -58,7 +58,7 @@ aturan \Intro{\lif} beralih dari premis $x:!A, \Gamma \Sequent !B$ menuju
 $\Gamma \Sequent !A \lif !B$. Konstruktor $c^{\lif}$ menerima satu
 argumen, tetapi juga harus menunjukkan bahwa variabel $x$ menjadi
 terikat. Inilah cara term bukti menyatakan bahwa asumsi berlabel~$x$
-telah dikosongkan. Misalnya, jika term bukti untuk premis ialah~$N$, kita
+telah dilepaskan. Misalnya, jika term bukti untuk premis ialah~$N$, kita
 dapat menulis term bukti untuk kesimpulan sebagai $c^{\lif}([x]N)$ dan
 aturannya sebagai
 \[

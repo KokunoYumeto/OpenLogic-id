@@ -45,14 +45,12 @@ $\Struct{M}$ \emph{isomorfik dengan}~$\Struct M'$, ditulis $\Struct{M}
   terdapat $x \in \Domain{M}$ sedemikian sehingga $h(x) = y$;
 \item \ollabel{defn:iso-const}bagi setiap !!{constant} $c$:
   $h(\Assign{c}{M}) = \Assign{c}{M'}$;
-\item \ollabel{defn:iso-pred}bagi setiap !!{predicate} beraritas-$n$~$P$
-  dan setiap pilihan argumen dari domain struktur pertama:
+\item \ollabel{defn:iso-pred}bagi setiap !!{predicate} beraritas-$n$~$P$:
   \[
   \tuple{a_1, \dots, a_n}\in \Assign{P}{M} \quad\text{jika dan hanya jika}\quad
   \tuple{h(a_1), \dots, h(a_n)} \in \Assign{P}{M'};
   \]
-\item \ollabel{defn:iso-func}bagi setiap !!{function} beraritas-$n$~$f$
-  dan setiap pilihan argumen dari domain struktur pertama:
+\item \ollabel{defn:iso-func}bagi setiap !!{function} beraritas-$n$~$f$:
   \[
   h(\Assign{f}{M}(a_1, \dots, a_n)) =
   \Assign{f}{M'}(h(a_1), \dots, h(a_n)).
@@ -130,7 +128,7 @@ isomorfisme dari $\Struct{M}$ pada dirinya sendiri.
 
 \begin{prob}
 Tunjukkan bahwa bagi sembarang struktur $\Struct{M}$, jika $X$ merupakan
-himpunan bagian terdefinisi dari $\Struct{M}$ dan $h$ suatu automorfisme dari
+himpunan bagian yang dapat didefinisikan dari $\Struct{M}$ dan $h$ suatu automorfisme dari
 $\Struct{M}$, maka $X = \Setabs{h(x)}{x \in X}$ (yakni, $X$ tetap di bawah
 $h$).
 \end{prob}

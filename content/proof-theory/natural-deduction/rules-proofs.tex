@@ -31,13 +31,13 @@ $!A \lif !B$.
 \BinaryInfC{$!B$}
 \DisplayProof
 \]
-Aturan \Elim{\lif} cukup sederhana. !!{formula} di atas garis disebut
-\emph{premis}. !!{formula} di sebelah kiri adalah !!{formula}
+Aturan \Elim{\lif} cukup sederhana. !!^{formula} di atas garis disebut
+\emph{premis}. !!^{formula} di sebelah kiri adalah !!{formula}
 \emph{utama}~$!A \lif !B$. Semua aturan !!{elimination} memiliki satu
 premis semacam itu, selalu di posisi paling kiri. Premis itu disebut
 \emph{premis mayor} inferensi. Jika ada premis lain, seperti dalam kasus
 ini, premis-premis itu disebut \emph{premis minor}. Premis bagi aturan
-!!{introduction} juga disebut premis mayor. !!{formula} di bawah garis
+!!{introduction} juga disebut premis mayor. !!^{formula} di bawah garis
 disebut \emph{kesimpulan}.
 
 Aturan \Intro{\lif} hanya memiliki satu premis, dan di sini kesimpulannya
@@ -57,7 +57,7 @@ dalam !!{proof} yang mencakup inferensi~\Intro{\lif} tersebut
 \emph{dilepaskan} atau \emph{ditutup}. Aturannya menentukan asumsi mana
 yang dapat dilepaskan. Dalam kasus \Intro{\lif} dengan kesimpulan
 $!A \lif !B$, asumsi itu berbentuk~$!A$, yakni sama dengan anteseden
-kondisional. Kadang-kadang penting untuk menunjukkan asumsi mana yang
+implikasi. Kadang-kadang penting untuk menunjukkan asumsi mana yang
 dilepaskan pada aturan mana, dan hal ini dilakukan dengan label
 pelepasan~$x$. Yang penting, aturan yang melepaskan asumsi tidak
 \emph{harus} melepaskan \emph{semua} asumsi dengan bentuk yang
@@ -203,7 +203,7 @@ kemunculan itu disebut \emph{terbuka} (pada inferensi tersebut).
 \end{enumerate}
 \end{defn}
 
-!!{proof} yang digunakan dalam konstruksi induktif suatu !!a{proof}
+!!^{proof} yang digunakan dalam konstruksi induktif suatu !!a{proof}
 disebut \emph{sub-!!{proof}}-nya. Sub-!!{proof} yang berakhir pada premis
 suatu inferensi disebut \emph{sub-!!{proof} langsung} dari inferensi
 tersebut. Aturan \Log{N2c} dan \Log{N2i} diberikan dalam
@@ -212,7 +212,7 @@ tersebut. Aturan \Log{N2c} dan \Log{N2i} diberikan dalam
 \subfile{rules-N1}
 
 \begin{defn}
-\emph{!!{height}}~$\pheight{\delta}$ dari !!a{proof}~$\delta$
+\emph{!!^{height}}~$\pheight{\delta}$ dari !!a{proof}~$\delta$
 didefinisikan secara induktif sebagai berikut.
 \begin{enumerate}
   \item Jika $\delta$ terdiri atas satu asumsi,

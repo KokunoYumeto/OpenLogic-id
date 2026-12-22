@@ -14,8 +14,8 @@
 
 \begin{explain}
 Sebuah sistem !!{derivation}, seperti deduksi aksiomatik, disebut
-\emph{sahih} jika sistem tersebut tidak dapat !!{derive} kesimpulan yang
-sebenarnya tidak mengikuti premis-premisnya. Dengan demikian, kesahihan
+\emph{sahih} jika sistem tersebut tidak dapat !!{derive} hal-hal yang
+sebenarnya tidak berlaku. Dengan demikian, kesahihan
 merupakan sejenis sifat keselamatan yang dijamin bagi sistem
 !!{derivation}. Bergantung pada sifat teori-bukti yang sedang dibahas,
 kita ingin mengetahui, misalnya, bahwa
@@ -92,7 +92,7 @@ $\Gamma \cup \{!C\} \Entails !B(c)$.
 Perhatikan suatu struktur~$\Struct{M}$ sedemikian sehingga
 $\Sat{M}{\Gamma \cup \{!C\}}$. Kita harus menunjukkan bahwa
 $\Sat{M}{\lforall[x][!B(x)]}$. Karena $\lforall[x][!B(x)]$ merupakan
-!!a{sentence}, ini berarti bahwa untuk setiap penetapan variabel~$s$,
+!!a{sentence}, ini berarti bahwa untuk setiap penugasan variabel~$s$,
 kita harus menunjukkan $\Sat{M}{!B(x)}[s]$
 (\olref[syn][ass]{prop:sat-quant}). Karena $\Gamma \cup \{!C\}$
 seluruhnya terdiri atas kalimat, menurut
@@ -110,7 +110,7 @@ $\Sat{M'}{!B(x)}[s]$ jika dan hanya jika $\Sat{M'}{!B(c)}[s]$
 (ingat bahwa $!B(c)$ hanyalah $\Subst{!B(x)}{c}{x}$). Jadi,
 $\Sat{M'}{!B(x)}[s]$. Karena $c$ tidak muncul dalam~$!B(x)$, menurut
 \olref[syn][ext]{prop:extensionality}, $\Sat{M}{!B(x)}[s]$. Namun,
-$s$ merupakan penetapan variabel sebarang, sehingga
+$s$ merupakan penugasan variabel sebarang, sehingga
 $\Sat{M}{\lforall[x][!B(x)]}$. Jadi,
 $\Gamma \cup \{!C\} \Entails \lforall[x][!B(x)]$. Menurut
 \olref[syn][sem]{thm:sem-deduction},

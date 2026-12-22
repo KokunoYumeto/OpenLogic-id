@@ -42,17 +42,17 @@ dari~$y$.
 
 Relasi leluhur dalam suatu pohon merupakan urutan parsial ketat. Hal ini
 memotivasi definisi berdasarkan teori himpunan. Untuk menyatakannya, kita
-memerlukan dua konsep. Suatu \emph{elemen terkecil} dalam himpunan~$A$ yang
+memerlukan dua konsep. Suatu \emph{anggota terkecil} dalam himpunan~$A$ yang
 diurutkan secara parsial oleh~$\le$ adalah !!a{element} $x \in A$ sedemikian
 sehingga, untuk semua $y \in A$, berlaku $x \le y$. Suatu himpunan
 \emph{terurut baik}
-oleh~$\le$ jika setiap himpunan bagiannya yang tak kosong mempunyai elemen
+oleh~$\le$ jika setiap himpunan bagiannya yang tak kosong mempunyai anggota
 terkecil.
 
 \begin{defn}[Pohon]
 Suatu \emph{pohon} adalah pasangan $T = \tuple{A, \le}$ sedemikian sehingga
 $A$ merupakan himpunan dan $\le$ merupakan urutan parsial pada~$A$ dengan
-elemen terkecil tunggal $r \in A$ (disebut \emph{akar}), serta untuk semua
+anggota terkecil tunggal $r \in A$ (disebut \emph{akar}), serta untuk semua
 $x \in A$, himpunan $\Setabs{y}{y \le x}$ terurut baik oleh~$\le$.
 \end{defn}
 
@@ -74,7 +74,7 @@ mempunyai paling banyak satu pendahulu.
 \begin{proof}
   Andaikan $y_1 < x$, $y_2 < x$, dan $y_1 \neq y_2$. Maka
   $\{y_1, y_2\} \subseteq \Setabs{z}{z<x}$. Karena $\Setabs{z}{z<x}$ terurut
-  baik oleh~$\le$, himpunan bagiannya $\{y_1, y_2\}$ mempunyai elemen
+  baik oleh~$\le$, himpunan bagiannya $\{y_1, y_2\}$ mempunyai anggota
   terkecil, yang jelas harus berupa $y_1$ atau~$y_2$. Jadi, $y_1 \le y_2$
   atau $y_2 \le y_1$. Kita mengasumsikan $y_1 \neq y_2$, sehingga sebenarnya
   $y_1 < y_2$ atau $y_2 < y_1$. Karena kita juga mengasumsikan $y_1 < x$ dan
@@ -105,7 +105,7 @@ yang terdiri atas barisan hingga dari $0$ dan~$1$, kadang-kadang dinotasikan
 dengan $\{0,1\}^*$ atau~$\Bin^*$, dan diurutkan oleh relasi perluasan
 $\sqsubseteq$ (misalnya, $101 \sqsubseteq 101101$). Karena setiap untai biner
 selalu dapat diperluas dengan menambahkan $0$ atau $1$ di ujungnya, pohon ini
-memuat tak hingga banyak elemen: setiap elemen~$s$ mempunyai tepat dua
+memuat tak hingga banyak anggota: setiap anggota~$s$ mempunyai tepat dua
 penerus, $s0$ dan~$s1$. Akarnya adalah barisan kosong $\emptyseq$.
 \end{ex}
 

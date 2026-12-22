@@ -23,24 +23,24 @@ $\Struct{N}$, maka $\Th{Q} \Proves !A$
 
 \begin{defn}
 \ollabel{defn:bd-quant}
-\emph{!!{formula} eksistensial terbatas} ialah formula berbentuk
+\emph{!!^{formula} eksistensial terbatas} ialah formula berbentuk
 $\lexists[x][(x < t \land !A(x))]$, dengan $t$ sebarang suku, yang secara
 konvensional kita tulis sebagai $\bexists{x < t}{!A(x)}$.
 %
-\emph{!!{formula} universal terbatas} ialah formula berbentuk
+\emph{!!^{formula} universal terbatas} ialah formula berbentuk
 $\lforall[x][(x < t \lif !A(x))]$, dengan $t$ sebarang suku, yang secara
 konvensional kita tulis sebagai $\bforall{x < t}{!A(x)}$.
 \end{defn}
 
 \begin{defn}
 \ollabel{defn:delta0-sigma1-pi1-frm}
-!!{formula} $!B$ merupakan $\Delta_0$ jika dibentuk dari !!{formula}s atomik
+!!^{formula} $!B$ merupakan $\Delta_0$ jika dibentuk dari !!{formula}s atomik
 hanya dengan menggunakan penghubung proposisional dan kuantifikasi terbatas.
 %
-!!{formula} $!A$ merupakan $\Sigma_1$ jika
+!!^{formula} $!A$ merupakan $\Sigma_1$ jika
 $!A \ident \lexists[x][!B(x)]$ dengan $!B$ merupakan $\Delta_0$.
 %
-!!{formula} $!A$ merupakan $\Pi_1$ jika
+!!^{formula} $!A$ merupakan $\Pi_1$ jika
 $!A \ident \lforall[x][!B(x)]$ dengan $!B$ merupakan $\Delta_0$.
 \end{defn}
 
@@ -74,7 +74,7 @@ Untuk penjumlahan, kita mempunyai
 Menurut hipotesis induksi dan aturan identitas,
 $\Th{Q} \Proves \eq[t_1 + t_2][\num{n_1} + t_2]$, lalu
 $\Th{Q} \Proves \eq[t_1 + t_2][\num{n_1} + \num{n_2}]$
-berdasarkan penerapan kedua aturan identitas. Menurut
+berdasarkan penerapan aturan identitas untuk kedua kalinya. Menurut
 \olref[inc][req][bre]{lem:q-proves-add},
 $\Th{Q} \Proves \eq[\num{n_1} + \num{n_2}][\num{n_1 + n_2}]$, sehingga
 $\Th{Q} \Proves \eq[t_1 + t_2][\num{n_1 + n_2}]$.
@@ -251,13 +251,13 @@ $\Th{Q} \Proves \bforall{x<t}{!A(x)}$.
 kuantor universal terbatas.
 %
 \item Andaikan $\lnot \bforall{x<t}{!A(x)}$ benar dalam~$\Struct{N}$, dengan
-$t$ merupakan suku tertutup. !!{sentence} ini ekuivalen dengan !!{sentence}
+$t$ merupakan suku tertutup. !!^{sentence} ini ekuivalen dengan !!{sentence}
 $\bexists{x<t}{\lnot !A(x)}$, dengan ekuivalensinya dapat diturunkan dalam
 $\Th{Q}$, sehingga kita dapat menerapkan penalaran bagi kuantor eksistensial
 terbatas.
 %
 \item Demikian pula, andaikan $\lnot \bexists{x<t}!A(x)$ benar dalam
-$\Struct{N}$, dengan $t$ merupakan suku tertutup. !!{sentence} ini ekuivalen
+$\Struct{N}$, dengan $t$ merupakan suku tertutup. !!^{sentence} ini ekuivalen
 dalam $\Th{Q}$ dengan $\bforall{x<t}{\lnot!A(x)}$, sehingga kita dapat
 menerapkan penalaran bagi kuantor universal terbatas.
 %
@@ -286,9 +286,9 @@ maka $\Th{Q} \Proves !A$.
 
 \begin{proof}
 Jika $\lexists{x}!A(x)$ adalah !!{sentence} $\Sigma_1$ yang benar
-dalam~$\Struct{N}$, maka terdapat bilangan asli~$n$ dan penetapan
+dalam~$\Struct{N}$, maka terdapat bilangan asli~$n$ dan penugasan
 variabel~$s$ sedemikian sehingga $s(x) = n$ dan $\Sat{N}{!A(x)}[s]$.
-Menurut fakta-fakta standar tentang relasi kepuasan, diperoleh
+Menurut fakta-fakta standar tentang relasi keterpenuhan, diperoleh
 $\Sat{N}{!A(\num n)}$. Namun, $!A(\num n)$ merupakan !!{formula} $\Delta_0$,
 sehingga menurut \olref{lem:delta0-completeness} kita mempunyai
 $\Th{Q} \Proves !A(\num n)$, dan berdasarkan logika kita juga mempunyai

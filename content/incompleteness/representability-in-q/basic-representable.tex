@@ -130,7 +130,7 @@ $!A_=(\num{n}, \num{m}, y)$, yakni
 (\eq[\num{n}][\num{n}] \land \eq[y][\num{1}]) \lor
 (\eq/[\num{n}][\num{n}] \land \eq[y][\num{0}])
 \]
-Disjungsi kiri menyiratkan $\eq[y][\num{1}]$ berdasarkan logika; disjungsi
+Disjung kiri menyiratkan $\eq[y][\num{1}]$ berdasarkan logika; disjung
 kanan bertentangan dengan $\eq[\num{n}][\num{n}]$, yang dapat dibuktikan
 berdasarkan logika.
 
@@ -139,8 +139,8 @@ Sebaliknya, andaikan $n \neq m$. Maka $!A_=(\num{n}, \num{m}, y)$ ialah
 (\eq[\num{n}][\num{m}] \land \eq[y][\num{1}]) \lor
 (\eq/[\num{n}][\num{m}] \land \eq[y][\num{0}])
 \]
-Di sini, disjungsi kiri bertentangan dengan $\eq/[\num{n}][\num{m}]$, yang
-dapat dibuktikan dalam $\Th{Q}$ menurut \olref{lem:q-proves-neq}; disjungsi
+Di sini, disjung kiri bertentangan dengan $\eq/[\num{n}][\num{m}]$, yang
+dapat dibuktikan dalam $\Th{Q}$ menurut \olref{lem:q-proves-neq}; disjung
 kanan menyiratkan $\eq[y][\num{0}]$.
 \end{proof}
 
@@ -173,7 +173,7 @@ $\Th{Q} \Proves \eq[(\num{n} + \num{m}')][\num{n+m}']$.
 \end{proof}
 
 \begin{proof}[Pembuktian \olref{prop:rep-add}]
-!!{formula}~$!A_\Add(x_0, x_1, y)$ yang merepresentasikan $\Add$ ialah
+!!^{formula}~$!A_\Add(x_0, x_1, y)$ yang merepresentasikan $\Add$ ialah
 $\eq[y][(x_0 + x_1)]$. Pertama, kita menunjukkan bahwa jika
 $\Add(n, m) = k$, maka
 $\Th{Q} \Proves !A_\Add(\num{n}, \num{m}, \num{k})$, yakni

@@ -21,7 +21,7 @@ kita harus menunjukkan bahwa !!a{sentence} logika orde pertama (yaitu
 $!T(M, w) \lif !E(M, w)$) valid. Cara termudah untuk melakukannya ialah
 memberikan !!a{derivation}. Namun, bukti kita harus berlaku bagi semua $M$
 dan~$w$, sehingga sebenarnya bukan hanya ada satu !!{sentence} yang perlu kita
-beri !!a{derivation}, melainkan tak berhingga banyaknya. Karena itu, yang dapat
+beri !!a{derivation}, melainkan tak berhingga banyaknya. Karena itu, yang terbaik yang dapat
 kita lakukan ialah membuktikan dengan induksi bahwa bagaimana pun bentuk $M$
 dan~$w$, dan berapa pun banyak langkah yang diperlukan $M$ untuk berhenti pada
 masukan~$w$, akan ada !!a{derivation} bagi $!T(M, w) \lif !E(M, w)$.
@@ -115,8 +115,8 @@ $!T(M, w) \Entails !C(M, w, n)$.
 \end{lem}
 
 \begin{proof}
-Basis induksi: Jika $n = 0$, maka konjungsi-konjungsi dari $!C(M, w, 0)$
-juga merupakan konjungsi-konjungsi dari $!T(M, w)$, sehingga diperikutkan olehnya.
+Basis induksi: Jika $n = 0$, maka konjung-konjung dari $!C(M, w, 0)$
+juga merupakan konjung-konjung dari $!T(M, w)$, sehingga diperikutkan olehnya.
 
 Hipotesis induksi: jika $M$ belum berhenti sebelum
 langkah ke-$n$, maka $!T(M,w) \Entails !C(M, w, n)$. Kita harus menunjukkan
@@ -146,7 +146,7 @@ Ketiga kasus ini akan kita bahas satu per satu.
   y) \land \Obj S_\sigma(x, y)) \lif {}]]\\
 & \qquad (\Obj Q_{q'}(x',
   y') \land \Obj S_{\sigma'}(x, y') \land !A(x, y)))
-\intertext{merupakan konjungsi $!T(M,w)$. Ini memperikutkan !!{sentence}
+\intertext{merupakan konjung $!T(M,w)$. Ini memperikutkan !!{sentence}
   berikut (instansiasi universal, $\num{m}$ untuk~$x$ dan
   $\num{n}$ untuk~$y$):}
 & (\Obj Q_{q}(\num{m}, \num{n}) \land \Obj S_{\sigma}(\num{m},
@@ -159,20 +159,20 @@ Ketiga kasus ini akan kita bahas satu per satu.
 \land \dots \land \Obj S_{\sigma_k}(\num{k}, \num{n}) \land \\
 & \qquad\lforall[x][(\num{k} < x \lif \Obj S_\TMblank(x, \num{n}))]\\
 \intertext{Karena setelah $n$ langkah petak pita~$m$ memuat~$\sigma$,
-  konjungsi yang bersesuaian adalah~$\Obj S_\sigma(\num{m}, \num{n})$,
+  konjung yang bersesuaian adalah~$\Obj S_\sigma(\num{m}, \num{n})$,
   sehingga ini memperikutkan:}
 & \Obj Q_{q}(\num{m}, \num{n}) \land \Obj S_{\sigma}(\num{m},
-   \num{n}).
+   \num{n})
 \intertext{Sekarang kita memperoleh}
 & \Obj Q_{q'}(\num{m}', \num{n}') \land \Obj S_{\sigma'}(\num{m},
   \num{n}') \land {}\\
 & \qquad \Obj S_{\sigma_0}(\num{0}, \num{n}') \land \dots \land
   \Obj S_{\sigma_k}(\num{k}, \num{n}') \land {}\\
-& \qquad \lforall[x][(\num{k} < x \lif \Obj S_\TMblank(x, \num{n}'))].
+& \qquad \lforall[x][(\num{k} < x \lif \Obj S_\TMblank(x, \num{n}'))]
 \end{align*}
 Baris pertama diperoleh langsung dari konsekuen implikasi sebelumnya melalui
-modus ponens. Setiap konjungsi di baris tengah---yang tidak mencakup
-$\Obj S_{\sigma_m}(\num{m},\num{n}')$---diperoleh dari konjungsi yang
+modus ponens. Setiap konjung di baris tengah---yang tidak mencakup
+$\Obj S_{\sigma_m}(\num{m},\num{n}')$---diperoleh dari konjung yang
 bersesuaian dalam~$!C(M, w, n)$ bersama dengan
 $!A(\num{m},\num{n})$.
 
@@ -180,14 +180,14 @@ Jika $m < k$, maka $!T(M,w) \Proves \num{m} < \num{k}$
 (\olref[rep]{prop:mlessk}); berdasarkan transitivitas~$<$, kita memperoleh
 $\lforall[x][(\num{k} < x \lif \num{m} < x)]$. Jika $m = k$, maka
 $\lforall[x][(\num{k} < x \lif \num{m} < x)]$ berdasarkan logika saja.
-Baris terakhir kemudian diperoleh dari konjungsi terakhir dalam
+Baris terakhir kemudian diperoleh dari konjung terakhir dalam
 $!C(M,w,n)$, $\lforall[x][(\num{k} < x \lif \num{m} < x)]$, dan $!A(\num{m},\num{n})$.
 Jika $m<k$, hasil ini sudah merupakan $!C(M, w, n+1)$.
 
 Sekarang andaikan $m=k$. Dalam kasus ini, setelah $n+1$ langkah kepala pita
 juga telah mengunjungi petak~$k+1$, yang kini merupakan petak paling kanan
-yang pernah dikunjungi. Karena itu, $!C(M, w, n+1)$ memiliki konjungsi baru
-$\Obj S_\TMblank(\num{k}',\num{n}')$, dan konjungsi terakhirnya adalah
+yang pernah dikunjungi. Karena itu, $!C(M, w, n+1)$ memiliki konjung baru
+$\Obj S_\TMblank(\num{k}',\num{n}')$, dan konjung terakhirnya adalah
 $\lforall[x][(\num{k}' < x \lif \Obj S_\TMblank(x, \num{n}'))]$.
 Kita harus memverifikasi bahwa kedua !!{sentence} ini juga diperikutkan.
 
@@ -213,24 +213,24 @@ $\lforall[x][(\num{k}' < x \lif \Obj S_\TMblank(x, \num{n}'))]$.
     y)) \lif {}]\\
 & \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
   \land !A(\num{0}, y)))
-\intertext{merupakan konjungsi $!T(M,w)$. Jika $m>0$, misalkan $l=m-1$
-  (yakni $m=l+1$). Konjungsi pertama !!{sentence} di atas memperikutkan:}
+\intertext{merupakan konjung $!T(M,w)$. Jika $m>0$, misalkan $l=m-1$
+  (yakni $m=l+1$). Konjung pertama !!{sentence} di atas memperikutkan:}
 & (\Obj Q_{q}(\num{l}', \num{n}) \land \Obj S_{\sigma}(\num{l}', \num{n}))
 \lif {} \\
 & \qquad (\Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{l}',
 \num{n}') \land !A(\num{l}, \num{n}))
 \intertext{Jika tidak, misalkan $l=m=0$ dan perhatikan !!{sentence} berikut
-  yang diperikutkan oleh konjungsi kedua:}
+  yang diperikutkan oleh konjung kedua:}
 & ((\Obj Q_{q_i}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
 & \qquad (\Obj Q_{q_j}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
-!A(\num{0}, \num{n}))).
-\intertext{Kedua kalimat itu memperikutkan}
+!A(\num{0}, \num{n})))
+\intertext{Masing-masing kalimat itu memperikutkan}
 & \Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{m},
   \num{n}') \land {}\\
 &\qquad \Obj S_{\sigma_0}(\num{0}, \num{n}') \land \dots \land
   \Obj S_{\sigma_k}(\num{k}, \num{n}') \land {} \\
 & \qquad \lforall[x][(\num{k} < x
-  \lif \Obj S_\TMblank(x, \num{n}'))].
+  \lif \Obj S_\TMblank(x, \num{n}'))]
 \end{align*}
 seperti sebelumnya. (Perhatikan bahwa dalam kasus pertama,
 $\num{l}' \ident \num{l+1} \ident \num{m}$, dan dalam kasus kedua
@@ -276,7 +276,7 @@ deskripsi~$!C(M, w, n)$ atas konfigurasi $M$ pada saat~$n$
 diperikutkan oleh~$!T(M, w)$. Andaikan $M$ berhenti setelah $k$ langkah.
 Pada saat itu mesin memindai suatu petak~$m$, dengan $m \in \Nat$.
 Maka $!C(M, w, k)$ mendeskripsikan konfigurasi penghentian~$M$, yakni memuat
-sebagai konjungsi baik $\Obj Q_q(\num{m}, \num{k})$ maupun
+sebagai konjung baik $\Obj Q_q(\num{m}, \num{k})$ maupun
 $\Obj S_\sigma(\num{m}, \num{k})$, dengan $\delta(q,\sigma)$ tidak
 terdefinisi. Jadi, menurut \olref{lem:halt-config-implies-halt},
 $!C(M, w, k) \Entails !E(M,w)$. Namun, karena
@@ -308,7 +308,7 @@ dan~$\Obj S_\sigma$ sebagai berikut:
   dan memindai petak~$m$}\end{array}} \\
 \Assign{\Obj S_\sigma}{M} & = \Setabs{\tuple{m, n}}{\begin{array}{ll}
 \text{setelah dijalankan pada~$w$ selama $n$ langkah,}\\ \text{petak~$m$ pada $M$ memuat
-  simbol~$\sigma$}\end{array}}.
+  simbol~$\sigma$}\end{array}}
 \end{align*}
 Dengan kata lain, kita mengonstruksi !!{structure}~$\Struct{M}$ agar
 mendeskripsikan, langkah demi langkah, apa yang sebenarnya dilakukan $M$

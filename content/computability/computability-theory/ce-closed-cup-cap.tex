@@ -36,8 +36,8 @@ domain~$j$.
 \begin{explain}
 Dalam istilah komputasional, yang terjadi adalah sebagai berikut: jika
 diberikan prosedur yang mengenumerasi $A$ dan $B$, kita dapat memutuskan-sebagian
-apakah suatu unsur $x$ berada dalam $A \cup B$ dengan mencari $x$ dalam salah
-satu enumerasi; dan kita dapat memutuskan-sebagian apakah suatu unsur $x$
+apakah suatu anggota $x$ berada dalam $A \cup B$ dengan mencari $x$ dalam salah
+satu enumerasi; dan kita dapat memutuskan-sebagian apakah suatu anggota $x$
 berada dalam $A \cap B$ dengan mencari $x$ dalam kedua enumerasi secara
 bersamaan.
 \end{explain}
@@ -53,7 +53,7 @@ g((x-1)/2) & \text{jika $x$ ganjil.}
 Maka $k$ mengenumerasi $A \cup B$; gagasannya ialah $k$ sekadar berselang-seling
 antara enumerasi yang diberikan oleh $f$ dan~$g$. Mengenumerasi $A \cap B$
 lebih rumit. Jika $A \cap B$ kosong, himpunan itu secara trivial terenumerasi
-secara komputabel. Jika tidak, misalkan $c$ sembarang unsur $A \cap B$, dan
+secara komputabel. Jika tidak, misalkan $c$ sembarang anggota $A \cap B$, dan
 definisikan $l$ dengan
 \[
 l(x) = \begin{cases}
@@ -61,7 +61,7 @@ f((x)_0) & \text{jika $f((x)_0) = g((x)_1)$} \\
 c & \text{selain itu.}
 \end{cases}
 \]
-Dalam istilah komputasional, $l$ menelusuri pasangan unsur dalam enumerasi
+Dalam istilah komputasional, $l$ menelusuri pasangan anggota dalam enumerasi
 $f$ dan $g$, lalu mengeluarkan setiap kecocokan yang ditemukan; jika tidak
 menemukan kecocokan, fungsi itu mengulur waktu dengan mengeluarkan $c$.
 

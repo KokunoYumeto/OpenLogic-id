@@ -43,7 +43,7 @@ konsisten, dan jenuh dalam suatu bahasa~$\Lang L$. \emph{Model
   suku}~$\Struct M(\Gamma^*)$ dari $\Gamma^*$ ialah !!{structure} yang
 didefinisikan sebagai berikut:
 \begin{enumerate}
-\item !!{domain}~$\Domain{M(\Gamma^*)}$ ialah himpunan semua suku
+\item !!^{domain}~$\Domain{M(\Gamma^*)}$ ialah himpunan semua suku
   tertutup dari~$\Lang L$.
 \item Interpretasi !!a{constant} $c$ ialah $c$ itu sendiri:
   $\Assign{c}{M(\Gamma^*)} = c$.
@@ -113,7 +113,7 @@ tertutup~$t$.
     benar.}{} Hal ini terjadi karena, pada umumnya, tidak setiap
   !!{element} dari~$\Domain{M}$ merupakan nilai suatu suku tertutup
   ($\Struct{M}$ mungkin tidak tercakup). Karena alasan inilah relasi
-  keterpenuhan didefinisikan melalui penetapan variabel. Akan tetapi,
+  keterpenuhan didefinisikan melalui penugasan variabel. Akan tetapi,
   bagi model suku kita~$\Struct{M(\Gamma^*)}$ hal itu tidak diperlukan---
   sebab model tersebut tercakup. Inilah isi hasil berikutnya.
 \end{explain}
@@ -136,7 +136,7 @@ Misalkan $\Struct M(\Gamma^*)$ adalah model suku dari
 \tagitem{prvEx}{%
   \iftag{probEx}{Latihan.}{Berdasarkan \olref[syn][ass]{prop:sat-quant},
     $\Sat{M(\Gamma^*)}{\lexists[x][!A(x)]}$ jika dan hanya jika, untuk
-    sekurang-kurangnya satu penetapan variabel~$s$,
+    sekurang-kurangnya satu penugasan variabel~$s$,
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$. Karena $\Domain{M(\Gamma^*)}$
     terdiri atas suku-suku tertutup dari~$\Lang{L}$, hal ini berlaku
     jika dan hanya jika terdapat sekurang-kurangnya satu suku tertutup
@@ -152,11 +152,11 @@ Misalkan $\Struct M(\Gamma^*)$ adalah model suku dari
 \tagitem{prvAll}{%
   \iftag{probAll}{Latihan.}{Berdasarkan \olref[syn][ass]{prop:sat-quant},
     $\Sat{M(\Gamma^*)}{\lforall[x][!A(x)]}$ jika dan hanya jika, untuk
-    setiap penetapan variabel~$s$, $\Sat{M(\Gamma^*)}{!A(x)}[s]$.
+    setiap penugasan variabel~$s$, $\Sat{M(\Gamma^*)}{!A(x)}[s]$.
     Ingat bahwa $\Domain{M(\Gamma^*)}$ terdiri atas suku-suku tertutup
     dari~$\Lang{L}$, sehingga untuk setiap suku tertutup~$t$, $s(x) = t$ merupakan
-    penetapan variabel semacam itu, dan bagi sebarang
-    penetapan variabel, $s(x)$ merupakan suatu suku tertutup~$t$. Berdasarkan
+    penugasan variabel semacam itu, dan bagi sebarang
+    penugasan variabel, $s(x)$ merupakan suatu suku tertutup~$t$. Berdasarkan
     \olref[fol][syn][ext]{prop:ext-formulas},
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$ jika dan hanya jika
     $\Sat{M(\Gamma^*)}{!A(t)}[s]$, dengan $s(x) = t$. Berdasarkan

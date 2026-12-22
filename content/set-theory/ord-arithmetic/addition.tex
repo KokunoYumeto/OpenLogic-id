@@ -33,7 +33,7 @@ Untuk sebarang ordinal $\alpha_1,\alpha_2,\beta_1,\beta_2$, tetapkan bahwa:
 \begin{align*}
 	\tuple{\alpha_1, \alpha_2} \rlexless \tuple{\beta_1, \beta_2}\text{ jika dan hanya jika }& 
 	\text{$\alpha_2 \in \beta_2$, atau}\\
-	& \text{$\alpha_2 = \beta_2$ dan $\alpha_1 \in \beta_1$.}
+	& \text{$\alpha_2 = \beta_2$ dan $\alpha_1 \in \beta_1$}
 \end{align*}
 \end{defn}
 
@@ -95,7 +95,7 @@ Untuk sebarang ordinal $\alpha,\beta$, berlaku:
 \begin{align*}
 	\alpha\ordplus 0 &= \alpha\\
 	\alpha \ordplus  (\beta\ordplus 1) &= (\alpha \ordplus  \beta) \ordplus  1\\
-	\alpha  \ordplus  \beta &= \supstrict_{\delta < \beta}(\alpha \ordplus  \delta) && \text{jika $\beta$ ordinal limit.}
+	\alpha  \ordplus  \beta &= \supstrict_{\delta < \beta}(\alpha \ordplus  \delta) && \text{jika $\beta$ ordinal limit}
 \end{align*}
 \end{lem}
 
@@ -110,7 +110,7 @@ Kita memeriksa setiap kasus; pertama:
 	%&= \ordtype{(\alpha\times \{0\}) \cup (\ordtype{\beta \ordplus  1}\times \{1\}), \rlexless} \\
 	&= \ordtype{(\alpha\times \{0\}) \cup (\ordsucc{\beta}\times \{1\}), \rlexless} \\
 	&= \ordtype{(\alpha\times \{0\}) \cup (\beta \times \{1\}), \rlexless} \ordplus 1\\
-	&= (\alpha \ordplus  \beta) \ordplus  1.
+	&= (\alpha \ordplus  \beta) \ordplus  1
 \end{align*}
 Sekarang misalkan $\beta\neq\emptyset$ suatu limit. Jika $\delta<\beta$,
 maka $\delta\ordplus1<\beta$, sehingga $\alpha\ordplus\delta$ merupakan
@@ -170,7 +170,7 @@ $(\alpha\ordplus\beta)\ordplus\delta
 	(\alpha \ordplus  \beta) \ordplus  (\delta \ordplus  1) & = ((\alpha \ordplus  \beta) \ordplus  \delta)\ordplus 1\\
 	& = (\alpha \ordplus  (\beta \ordplus  \delta)) \ordplus  1\\
 	& = \alpha \ordplus  ((\beta \ordplus  \delta)\ordplus 1)\\
-	& = \alpha \ordplus  (\beta \ordplus  (\delta\ordplus 1)).
+	& = \alpha \ordplus  (\beta \ordplus  (\delta\ordplus 1))
 \end{align*}
 Jika $\gamma$ ordinal limit, andaikan sebagai hipotesis induksi bahwa jika
 $\delta\in\gamma$, maka
@@ -180,7 +180,7 @@ $(\alpha\ordplus\beta)\ordplus\delta
 	(\alpha \ordplus  \beta) \ordplus  \gamma & = \supstrict_{\delta < \gamma}((\alpha \ordplus  \beta) \ordplus  \delta) \\
 	&= \supstrict_{\delta < \gamma}(\alpha \ordplus  (\beta \ordplus  \delta))\\
 	&= \alpha \ordplus  \supstrict_{\delta < \gamma}(\beta \ordplus  \delta)\\
-	& = \alpha \ordplus  (\beta \ordplus  \gamma).
+	& = \alpha \ordplus  (\beta \ordplus  \gamma)
 \end{align*}
 \end{proof}
 
@@ -194,7 +194,7 @@ Namun, ada satu perbedaan penting: penjumlahan ordinal \emph{tidak} seperti
 penjumlahan bilangan asli.
 
 \begin{prop}\ollabel{ordsumnotcommute}
-Penjumlahan ordinal \emph{tidak} komutatif;
+Penjumlahan ordinal {tidak} komutatif;
 $1\ordplus\omega=\omega<\omega\ordplus1$.
 \end{prop}
 

@@ -21,13 +21,13 @@ tersebut. Lihat \citet[pp.\ 8--9]{Heck2012} untuk perinciannya.} Dengan
 menggunakan notasi yang diilhami Frege, kita akan menulis
 $\fregeext{x}{F(x)}$ untuk \emph{ekstensi konsep~$F$}. Perangkat ini mengambil
 sebuah \emph{predikat}, ``$F$'', dan mengubahnya menjadi sebuah
-\emph{term} (orde pertama), ``$\fregeext{x}{F(x)}$''. Dengan perangkat ini,
+\emph{suku} (orde pertama), ``$\fregeext{x}{F(x)}$''. Dengan perangkat ini,
 Frege memberikan \emph{definisi} keanggotaan berikut:
 \[
 	a \in b =_\text{df} \exists G(b = \fregeext{x}{G(x)} \land Ga)
 \]
 secara kasar: $a \in b$ jika dan hanya jika $a$ berada di bawah suatu konsep
-yang ekstensinya adalah $b$. (Perhatikan bahwa penguantifikasi ``$\exists G$'' bersifat orde
+yang ekstensinya adalah $b$. (Perhatikan bahwa kuantor ``$\exists G$'' bersifat orde
 kedua.) Frege juga mempertahankan prinsip berikut, yang dikenal sebagai
 \emph{Hukum Dasar V}:
 $$\fregeext{x}{F(x)} = \fregeext{x}{G(x)} \liff \forall x (Fx \liff Gx)$$
@@ -59,10 +59,10 @@ $\forall F \exists s \forall a (a \in s \liff Fa)$
 Tetapkan $F$; sekarang \olref{lem:Fregeextensions} memberikan
 $\forall a (a \in \fregeext{x}{F(x)} \liff Fa)$; jadi
 $\exists s\forall a(a \in s \liff Fa)$ berdasarkan generalisasi
-eksistensial. Hasilnya mengikuti karena $F$ dipilih secara sembarang.
+eksistensial. Hasilnya diperoleh karena $F$ dipilih secara sembarang.
 \end{proof}
 
-Paradoks Russell mengikuti dengan mengambil $F$ sebagaimana diberikan oleh
+Paradoks Russell diperoleh dengan mengambil $F$ sebagaimana diberikan oleh
 $\forall x(Fx \liff x \notin x)$.
 
 \end{document}

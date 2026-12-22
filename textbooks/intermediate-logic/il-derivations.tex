@@ -16,7 +16,7 @@ bahwa, untuk semua $n$ dan $m \in \Nat$, $\Th{Q} \Proves (\num{n} +
 Kasus dasar: $m = 0$. Maka yang harus dibuktikan adalah bahwa, untuk semua $n$,
 $\Th{Q} \Proves \num{n} + \num{0} = \num{n+0}$. Karena $\num{0}$
 tidak lain adalah $\Obj 0$ dan $\num{n+0}$ adalah $\num{n}$, hal ini sama dengan menunjukkan
-bahwa $\Th{Q} \Proves (\num{n} + \Obj 0) = \num{n}$. !!{derivation}
+bahwa $\Th{Q} \Proves (\num{n} + \Obj 0) = \num{n}$. !!^{derivation}
 \begin{prooftree}
   \AxiomC{$\lforall[x][(x + \Obj 0) = x]$}
   \RightLabel{\Elim\lforall}
@@ -32,7 +32,7 @@ menunjukkan bahwa juga $\Th{Q} \Proves (\num{n} + \num{m+1}) =
 \num{n+m+1}$. Perhatikan bahwa $\num{m+1} \ident \num{m}'$, dan bahwa
 $\num{n+m+1} \ident \num{n+m}'$. Jadi, kita mencari !!a{derivation} atas
 $(\num{n} + \num{m}') = \num{n+m}'$ dari aksioma-aksioma~$\Th{Q}$.
-!!{derivation} kita boleh menggunakan !!{derivation} $\delta_{n,m}$ yang ada menurut hipotesis
+!!^{derivation} kita boleh menggunakan !!{derivation} $\delta_{n,m}$ yang ada menurut hipotesis
 induksi.
 \begin{prooftree}
   \AxiomC{}
@@ -405,7 +405,7 @@ dan $\lambda_2$ adalah
   \DischargeRule{$\Elim\lor^2$}{3}
   \QuaternaryInfC{$a = \num{0} \lor \dots \lor a = \num{m} \lor \num{m} < a$}
 \end{prooftree}
-(!!{derivation} $\lambda_3$ ada menurut
+(!!^{derivation} $\lambda_3$ ada menurut
 \olref[inc][req][min]{lem:trichotomy}. Kita menyingkat penggunaan berulang
 $\Intro\lor$ dengan $\Intro\lor^*$ dan penggunaan ganda $\Elim\lor$ untuk
 menurunkan $a = \num{0} \lor \dots \lor a = \num{m} \lor \num{m} < a$ dari

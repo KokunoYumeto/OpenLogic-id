@@ -15,7 +15,7 @@ kalkulus sekuen dan sangat sesuai untuk pencarian bukti, baik dengan
 tangan maupun melalui implementasi perangkat lunak. Alih-alih membangun
 pohon sekuen, dalam tableau !!a{proof} merupakan pohon !!{formula}s.
 Namun, tidak seperti deduksi alami, aturan-aturannya mencerminkan aturan
-kalkulus sekuen. !!{proof} tableau pada dasarnya merupakan pencarian
+kalkulus sekuen. !!^{proof} tableau pada dasarnya merupakan pencarian
 eksplisit atas suatu model. Karena itu, sistem ini kadang-kadang disebut
 tableau \emph{semantik} atau juga \emph{pohon kebenaran}.
 
@@ -26,7 +26,7 @@ kita !!{prove}. Misalnya, untuk !!{prove} sekuen $!A, !B \Sequent !C,
 !D$, tableau dimulai dengan $\sFmla{\True}{!A}, \sFmla{\True}{!B},
 \sFmla{\False}{!C}, \sFmla{\False}{!D}$. !!^a{structure} yang membuat
 $!A$ dan $!B$ benar serta $!C$ dan $!D$ salah adalah !!a{structure} yang
-menunjukkan bahwa $!A, !B \Sequent !C, !D$ tidak sahih.
+menunjukkan bahwa $!A, !B \Sequent !C, !D$ tidak valid.
 
 Simpul daun (paling bawah) suatu tableau dapat diperluas dengan aturan
 perluasan cabang, yang menambahkan simpul lain pada cabang yang sama atau
@@ -128,7 +128,7 @@ tersebut. Setelah aturan diterapkan pada setiap cabang yang memuat formula
 bertanda itu, beri tanda centang padanya. (Contoh di atas dihasilkan dengan
 algoritma ini.)
 
-!!{formula}s bertanda yang berbentuk $\sFmla{\True}{\lforall}$ dan
+!!^{formula}s bertanda yang berbentuk $\sFmla{\True}{\lforall}$ dan
 $\sFmla{\False}{\lexists}$ tidak pernah dicentang, sehingga harus
 diperlakukan secara khusus. Jika formula-formula itu ada, kita harus
 memastikan bahwa aturan $\TRule{\True}{\forall}$ dan
@@ -147,7 +147,7 @@ Jika pencarian bukti ini tidak menghasilkan tableau tertutup, tableau itu
 memuat cabang terbuka berhingga tempat semua !!{formula} nonatomiknya telah
 dicentang, kecuali yang berbentuk $\sFmla{\True}{\lforall}$ dan
 $\sFmla{\False}{\lexists}$, yang aturannya telah diterapkan pada setiap suku
-yang tersedia, atau pencarian menghasilkan pohon takhingga bercabang hingga,
+yang tersedia, atau pencarian menghasilkan pohon takhingga bercabang berhingga,
 yang harus memuat suatu cabang takhingga. Sama seperti dalam
 \olref[cpl]{sec}, kita dapat mendefinisikan !!a{structure}~$\Struct{M}$
 sedemikian rupa sehingga jika $\sFmla{\True}{!A}$ muncul pada cabang,

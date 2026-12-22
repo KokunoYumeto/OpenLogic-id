@@ -37,7 +37,7 @@ atas sekuen akhir yang sama dalam~\Log{G3c}.
 
 \begin{proof}
 Bukti berjalan melalui induksi ganda pada !!{height} dan peringkat potongan.
-!!{proof}~$\pi$ berakhir dengan:
+!!^{proof}~$\pi$ berakhir dengan:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1$}
@@ -128,7 +128,7 @@ Sekarang andaikan baik kasus~A maupun kasus~B tidak berlaku. Dalam
 kasus-kasus yang tersisa, $\cheight{\pi} > 0$, yakni setidaknya satu premis
 merupakan kesimpulan suatu inferensi.
 
-\paragraph{Kasus C dan D: Memutasikan potongan.}
+\paragraph{Kasus C dan D: Mempermutasikan potongan.}
 Kemungkinan-kemungkinan dalam kasus~C dan~D semuanya mempunyai pola umum.
 Kita mulai dengan !!a{proof} yang berakhir dengan~\CutCS{}, dengan salah
 satu premis diperoleh melalui aturan~$R$ tempat !!{formula} potongan~$!A$
@@ -153,7 +153,7 @@ Ini hanya mencakup kasus ketika $R$ merupakan aturan kanan dengan satu
 premis, $A$ bukan !!{formula} prinsipal dari~$R$, dan !!{formula}~$!D$ yang
 \emph{prinsipal} muncul dalam sukseden premis kanan dari~\CutCS. Jika $!D$
 muncul dalam anteseden (yakni $R$ merupakan aturan kiri) atau dalam premis
-kiri~\CutCS, gambarnya tentu berbeda. !!{formula}s dalam $\Pi$ dan~$\Lambda$
+kiri~\CutCS, gambarnya tentu berbeda. !!^{formula}s dalam $\Pi$ dan~$\Lambda$
 mewakili !!{formula}s aktif aturan~$R$.
 
 Kita membalik urutan ini dan memperhatikan !!a{proof} tempat $R$
@@ -175,7 +175,7 @@ Kita menggunakan pelemahan yang mempertahankan !!{height} untuk memperoleh
 $\pi_1'$ dan $\pi_3'$ masing-masing dari $\pi_1$ dan $\pi_3$.
 
 Karena kita menukar urutan \CutCS{} dan~$R$, langkah ini disebut
-``memutasikan suatu potongan ke atas melewati~$R$.'' Langkah tersebut
+``mempermutasikan suatu potongan ke atas melewati~$R$.'' Langkah tersebut
 mengurangi tinggi !!{proof} yang berakhir pada premis kanan~\CutCS, dan
 karena itu mengurangi !!{height} potongan. Artinya, sub-!!{proof}s yang
 berakhir pada \CutCS{} baru dapat diasumsikan mempunyai !!{height} tidak
@@ -278,7 +278,7 @@ Kita kembali menerapkan hipotesis induksi pada
 \UnaryInf$\lexists[x][!B(x)], \lexists[x][!B(x)], \Gamma' \fCenter \Delta$
 \DisplayProof
 \]
-Perhatikan bahwa syarat eigenvariabel terpenuhi, sebab syarat eigenvariabel
+Perhatikan bahwa syarat variabel eigen terpenuhi, sebab syarat variabel eigen
 pada~\LeftR{\lexists} dalam~$\pi_2$ menjamin bahwa $c$ tidak muncul dalam
 $\lexists[x][!B(x)]$, $\Gamma'$, ataupun~$\Delta$. Terakhir, terapkan
 \olref[seq][inv]{prop:G3c-cont-adm}.
@@ -335,7 +335,7 @@ dan
 Di sini, !!{proof}s \Log{G3c} $\pi_1'$ dan $\pi_1''$ diperoleh dari~$\pi_1$
 melalui pelemahan yang mempertahankan !!{height}
 (\olref[seq][adm]{prop:weak-G3c-adm}), sekali dengan pelemahan di kanan
-  memakai $!B$, dan sekali memakai $!C$. !!{proof}s $\pi_3'$ dan~$\pi_4'$
+  memakai $!B$, dan sekali memakai $!C$. !!^{proof}s $\pi_3'$ dan~$\pi_4'$
   diperoleh dari $\pi_3$ dan~$\pi_4$, juga melalui pelemahan yang
   mempertahankan !!{height} dari $\pi_3$ dan~$\pi_4$, masing-masing (dengan
   melemahkan memakai $!B \land !C$ di kanan).
@@ -440,7 +440,7 @@ dengan $\pi_2'''$ diperoleh dari $\pi_2''$ melalui pelemahan yang
 mempertahankan !!{height}. Bukti itu mempunyai peringkat potongan
 $< \cutr{\pi}$ karena $\depth{!C} < \depth{!B \lor !C}$, sehingga
 hipotesis induksi menghasilkan !!a{proof} $\pi_1''$ dalam \Log{G3c} dari
-$\Gamma \fCenter \Delta, !B$. !!{proof} yang berakhir dengan \CutCS,
+$\Gamma \fCenter \Delta, !B$. !!^{proof} yang berakhir dengan \CutCS,
 \[
 \AxiomC{}
 \RightLabel{$\pi_1''$}
@@ -479,7 +479,7 @@ $\Gamma \fCenter \Delta$.
 \BinaryInf$\Gamma \fCenter \Delta$
 \DisplayProof
 \]
-!!{proof} yang berakhir dengan \CutCS,
+!!^{proof} yang berakhir dengan \CutCS,
 \[
 \AxiomC{}
 \RightLabel{$\pi_1'$}
@@ -539,16 +539,16 @@ Menurut hipotesis induksi, \CutCS{} dapat dieliminasi dari
 \DisplayProof
 \]
 dengan $\pi_1''$ diperoleh dari $\pi_1$ (bukan~$\pi_1'$!) melalui pelemahan
-yang mempertahankan !!{height}. (!!{proof} tersebut mempunyai peringkat
+yang mempertahankan !!{height}. (!!^{proof} tersebut mempunyai peringkat
 potongan yang sama, tetapi !!{height} potongan lebih rendah.) Ini memberi
 kita !!a{proof}~$\pi_2''$ dari $!B(t), \Gamma \fCenter \Delta$.
 
-!!{proof}~$\pi_1'$ mempunyai sekuen akhir $\Gamma \Sequent \Delta, !B(c)$,
-dengan $c$ sebagai eigenvariabel inferensi~$\RightR{\lforall}$. Jadi, $c$
+!!^{proof}~$\pi_1'$ mempunyai sekuen akhir $\Gamma \Sequent \Delta, !B(c)$,
+dengan $c$ sebagai variabel eigen inferensi~$\RightR{\lforall}$. Jadi, $c$
 tidak muncul dalam~$!B(x)$, $\Gamma$, atau~$\Delta$. Kita mengasumsikan
-!!{proof}~$\pi$ reguler, sehingga $c$ menjadi eigenvariabel hanya bagi
+!!{proof}~$\pi$ reguler, sehingga $c$ menjadi variabel eigen hanya bagi
 inferensi~$\RightR{\lforall}$ berikut ini dan hanya muncul di atasnya,
-yakni hanya muncul dalam~$\pi_1'$ dan bukan eigenvariabel suatu inferensi
+yakni hanya muncul dalam~$\pi_1'$ dan bukan variabel eigen suatu inferensi
 dalam~$\pi_1'$. Karena $c$ tidak muncul dalam~$\pi_2$, ia tidak dapat muncul
 dalam~$t$. Menurut \olref[seq][qua]{lem:subst-regular},
 !!{proof}~$\Subst{\pi_1'}{t}{c}$ adalah !!a{proof} dari $\Gamma \Sequent

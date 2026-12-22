@@ -12,8 +12,8 @@
 
 Deduksi alami adalah keluarga sistem !!{proof} yang di dalamnya setiap
 penghubung logis atau kuantor memiliki sepasang inferensi: satu yang
-``mengintroduksi'' operator tersebut (disebut !!a{introduction}) dan satu
-yang ``mengeliminasi'' operator tersebut (disebut !!a{elimination}).
+``mengintroduksi'' operator tersebut (disebut aturan !!{introduction}) dan satu
+yang ``mengeliminasi'' operator tersebut (disebut aturan !!{elimination}).
 Misalnya, \Intro{\lif} memiliki !!{formula} berbentuk~$!A \lif !B$ sebagai
 kesimpulan, sedangkan \Elim{\lif} memiliki !!{formula} berbentuk~$!A \lif
 !B$ sebagai premis.
@@ -23,7 +23,7 @@ Gerhard Gentzen dan Stanisław Jaśkowski. Sistem Gentzen merupakan sistem
 yang paling sering dibahas oleh para teoretikus bukti, sedangkan sistem
 Jaśkowski melahirkan sistem-sistem yang paling luas digunakan dalam
 pengajaran. Dalam kedua sistem itu, kita dapat memulai dengan
-\emph{asumsi}---!!{formula} yang tidak perlu di-!!{prove}, tetapi dapat
+\emph{asumsi}---!!{formula} yang tidak perlu dibuktikan, tetapi dapat
 digunakan dalam !!{proving} !!{formula} lain. Seluruh !!{proof} dapat
 bergantung pada asumsi-asumsi semacam itu. Karena asumsi-asumsi tersebut
 belum dibuktikan, !!{proof} itu tidak menetapkan kesimpulannya
@@ -34,7 +34,7 @@ Sebagian aturan inferensi mempunyai kesimpulan yang tidak lagi bergantung
 pada asumsi tertentu: aturan-aturan itu ``melepaskan'' asumsi.
 Misalnya, aturan \Intro{\lif} mengambil !!a{proof} atas kesimpulan~$!B$
 dari asumsi~$!A$, dan mempunyai $!A \lif !B$ sebagai kesimpulannya.
-!!{proof} yang berakhir pada $!A \lif !B$ tidak lagi bergantung
+!!^{proof} yang berakhir pada $!A \lif !B$ tidak lagi bergantung
 pada~$!A$; asumsi $!A$ telah dilepaskan. Dalam sistem Gentzen,
 !!{proof} merupakan pohon !!{formula}; asumsi-asumsinya adalah
 !!{formula} paling atas; dan aturan seperti~\Intro{\lif} membawa label
@@ -42,14 +42,14 @@ yang menunjukkan asumsi mana yang dilepaskan. Dalam sistem Jaśkowski,
 bagian !!{proof} yang bergantung pada suatu asumsi dipisahkan dengan cara
 tertentu, misalnya diberi inden di belakang garis vertikal atau ditempatkan
 dalam kotak. Asumsi~$!A$ yang dilepaskan dan konsekuen $!B$ dari
-kondisional menjadi baris pertama dan terakhir di dalam kotak, sedangkan
+implikasi menjadi baris pertama dan terakhir di dalam kotak, sedangkan
 kesimpulan~$!A \lif !B$ dari \Intro{\lif} berada di luar kotak.
 
 Sistem-sistem tersebut bersifat ``alami'' karena aturan inferensinya
 mencerminkan cara kita (atau setidaknya matematikawan) bernalar secara
-alami. Untuk menetapkan hasil hipotetis (suatu kondisional), kita
+alami. Untuk menetapkan hasil hipotetis (suatu implikasi), kita
 mengasumsikan antesedennya dan menggunakannya untuk membuktikan
-konsekuennya. Itulah~\Intro{\lif}. Ketika kita mengetahui kondisional
+konsekuennya. Itulah~\Intro{\lif}. Ketika kita mengetahui implikasi
 $!A \lif !B$ dan antesedennya~$!A$, kita menyimpulkan~$!B$.
 Itulah~\Elim{\lif}. Kita menggunakan bukti dengan kasus untuk menunjukkan
 bahwa, dengan mengasumsikan disjungsi~$!A \lor !B$, suatu kesimpulan
@@ -77,7 +77,7 @@ dengan pohon !!{formula}, meskipun salah satu variannya juga penting dalam
 teori bukti. !!^a{proof} atas~$!A$ dari asumsi-asumsi~$\Gamma$ menunjukkan
 bahwa $!A$ mengikuti dari~$\Gamma$, yakni $\Gamma \Entails !A$. Aturan
 inferensi deduksi alami dapat dibaca secara alami sebagai aturan yang
-memberi tahu kita sesuatu tentang relasi konsekuensi semacam itu. Misalnya,
+memberi tahu kita sesuatu tentang perikutan semacam itu. Misalnya,
 \Intro{\lif} mengatakan bahwa jika $\Gamma + !A \Entails !B$, maka
 $\Gamma \Entails !A \lif !B$. Wajar pula jika aturan-aturan tersebut
 dirumuskan langsung agar bekerja sekaligus pada asumsi dan kesimpulan yang

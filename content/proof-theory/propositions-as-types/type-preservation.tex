@@ -33,7 +33,7 @@ $N'$ bertipe~$!A$ relatif terhadap~$\Gamma$.
   $\Gamma' \Sequent M:!B$. Jika $M$ merupakan redex, suatu konversi dapat
   diterapkan pada~$\delta_1$. Dengan menerapkan reduksi pada~$\delta_1$, kita memperoleh
   !!a{proof}~$\delta_1'$ bagi $\Gamma' \Sequent M':!B$. Dari pemeriksaan
-  konversi-konversi \Log{tN3i}, $M'$ adalah kontraktum dari~$M$. Mengganti
+  konversi-konversi \Log{tN3i}, $M'$ adalah reduktum dari~$M$. Mengganti
   $\delta_1$ dalam~$\delta$ dengan $\delta_1'$ menghasilkan
   !!a{proof}~$\delta'$ bagi $\Gamma \Sequent N':!A$, dengan $N'$ diperoleh
   dari~$N$ dengan mengganti subterm~$M$ oleh~$M'$.
@@ -101,7 +101,7 @@ konteks~$\Gamma$ dan memuat redex~$M$ (yakni, term itu tidak berada dalam bentuk
 normal), maka bukti \Log{tN3i}~$\delta$ yang bersesuaian bagi
 $\Gamma \Sequent N:!A$ memuat sub-!!{proof} (yang berakhir dengan
 $\Gamma' \Sequent M:!B$) tempat suatu konversi dapat diterapkan. Jika
-$N \redone N'$ dengan mengganti $M$ oleh kontraktumnya, hasil yang
+$N \redone N'$ dengan mengganti $M$ oleh reduktumnya, hasil yang
 bersesuaian dari penerapan reduksi pada~$\delta$ adalah !!a{proof} bagi
 $\Gamma \Sequent N':!A$. Jadi, setiap term-$\lambd$ yang tidak berada dalam
 bentuk normal tereduksi-$\beta$ ke term lain. Sifat ini disebut

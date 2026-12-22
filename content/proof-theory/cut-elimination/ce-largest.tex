@@ -103,7 +103,7 @@ terdapat bukti~$\pi'$ atas sekuen akhir yang sama dalam~$\Log{G3c} +
 \end{lem}
 
 \begin{proof}
-!!{proof}~$\pi$ berakhir dengan:
+!!^{proof}~$\pi$ berakhir dengan:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1$}
@@ -148,11 +148,11 @@ operator} dari~$!A$. Dalam setiap kasus, kita menerapkan
 kiri dan kanan dengan $!A$ sebagai formula prinsipal. Lalu kita melanjutkan
 seperti dalam kasus~E pada bukti \olref[top]{lem:cut-adm-G3c}.
 \begin{enumerate}
-  \item $!A \ident \lnot !B$. !!{proof}s $\pi_1$ dan $\pi_2$ berakhir
+  \item $!A \ident \lnot !B$. !!^{proof}s $\pi_1$ dan $\pi_2$ berakhir
   dengan $\Gamma \Sequent \Delta, \lnot !B$ dan $\lnot !B, \Gamma \Sequent
   \Delta$. Menurut \olref{lem:inv-G3c-cut}, terdapat !!{proof}s $\pi_1'$
   dan $\pi_2'$ dari $!B, \Gamma \Sequent \Delta$ dan $\Gamma \Sequent
-  \Delta, !B$. !!{proof}~$\pi'$ ialah:
+  \Delta, !B$. !!^{proof}~$\pi'$ ialah:
   \[
   \AxiomC{}
   \RightLabel{$\pi_2'$}
@@ -164,7 +164,7 @@ seperti dalam kasus~E pada bukti \olref[top]{lem:cut-adm-G3c}.
   \BinaryInf$\Gamma \fCenter \Delta$
   \DisplayProof
   \]
-  \item $!A \ident (!B \lor !C)$. !!{proof}s $\pi_1$ dan $\pi_2$
+  \item $!A \ident (!B \lor !C)$. !!^{proof}s $\pi_1$ dan $\pi_2$
   berakhir dengan $\Gamma \Sequent \Delta, !B \lor !C$ dan $!B \lor !C,
   \Gamma \Sequent \Delta$. Menurut \olref{lem:inv-G3c-cut} (keterbalikan
   untuk \RightR{\lor} yang diterapkan pada~$\pi_1$), terdapat !!a{proof}
@@ -174,7 +174,7 @@ seperti dalam kasus~E pada bukti \olref[top]{lem:cut-adm-G3c}.
   \Delta$ dan !!a{proof} $\pi_2''$ dari $!C, \Gamma \Sequent \Delta$.
   Dengan menerapkan \olref[seq][adm]{prop:weak-G3c-adm} pada $\pi_2''$,
   kita juga memperoleh !!a{proof}~$\pi_2'''$ dari $!C, \Gamma \Sequent
-  \Delta, !B$. !!{proof}~$\pi'$ ialah:
+  \Delta, !B$. !!^{proof}~$\pi'$ ialah:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1'$}
@@ -192,7 +192,7 @@ seperti dalam kasus~E pada bukti \olref[top]{lem:cut-adm-G3c}.
   \DisplayProof
   \]
   \item $!A \ident (!B \land !C)$. Latihan.
-  \item $!A \ident (!B \lif !C)$. !!{proof}s $\pi_1$ dan $\pi_2$
+  \item $!A \ident (!B \lif !C)$. !!^{proof}s $\pi_1$ dan $\pi_2$
   berakhir dengan $\Gamma \Sequent \Delta, !B \lif !C$ dan $!B \lif !C,
   \Gamma \Sequent \Delta$. Menurut \olref{lem:inv-G3c-cut} (keterbalikan
   untuk \RightR{\lif} yang diterapkan pada~$\pi_1$), terdapat !!a{proof}
@@ -202,7 +202,7 @@ seperti dalam kasus~E pada bukti \olref[top]{lem:cut-adm-G3c}.
   \Delta, !B$ dan !!a{proof} $\pi_2''$ dari $!C, \Gamma \Sequent \Delta$.
   Dengan menerapkan \olref[seq][adm]{prop:weak-G3c-adm} pada $\pi_2''$,
   kita juga memperoleh !!a{proof}~$\pi_2'''$ dari $!C, !B, \Gamma \Sequent
-  \Delta$. !!{proof}~$\pi'$ ialah:
+  \Delta$. !!^{proof}~$\pi'$ ialah:
   \[
   \AxiomC{}
   \RightLabel{$\pi_2'$}
@@ -219,7 +219,7 @@ seperti dalam kasus~E pada bukti \olref[top]{lem:cut-adm-G3c}.
   \BinaryInf$\Gamma \fCenter \Delta$
   \DisplayProof
   \]
-  \item $!A \ident \lforall[x][!B(x)]$. !!{proof}s $\pi_1$ dan
+  \item $!A \ident \lforall[x][!B(x)]$. !!^{proof}s $\pi_1$ dan
   $\pi_2$ berakhir dengan $\Gamma \Sequent \Delta,
   \lforall[x][!B(x)]$ dan $\lforall[x][!B(x)], \Gamma \Sequent \Delta$.
   Menurut \olref{lem:inv-G3c-cut}, terdapat !!a{proof}~$\pi_1'$ dari
@@ -243,7 +243,7 @@ seperti dalam kasus~E pada bukti \olref[top]{lem:cut-adm-G3c}.
   semua kemunculan $\lforall[x][!B(x)]$ yang ditandai dalam $\pi_2$. Jika
   hasilnya merupakan !!{proof} yang benar, semua kemunculan $\lforall[x][!B(x)]$
   yang ditandai tidak pernah aktif; semuanya berasal langsung dari aksioma.
-  !!{proof} tersebut berakhir dengan~$\Gamma \Sequent \Delta$, sehingga kita
+  !!^{proof} tersebut berakhir dengan~$\Gamma \Sequent \Delta$, sehingga kita
   dapat mengganti $\pi$ dengannya. Kita telah menghapus suatu potongan
   berperingkat maksimal.
 
@@ -336,7 +336,7 @@ menjadi bukti dalam~\Log{G3c}.
   $\pi_1'$ dalam~$\pi$. Hasilnya ialah !!a{proof} yang memuat $n-1$
   potongan berperingkat~$d$, sehingga hipotesis induksi berlaku.
 
-  Sekarang hasilnya mengikuti melalui induksi pada~$d$. Jika $d=0$, semua
+  Sekarang hasilnya diperoleh melalui induksi pada~$d$. Jika $d=0$, semua
   potongan atomik, dan menurut hasil sebelumnya semuanya dapat dihapus. Jika
   $d>0$, hasil sebelumnya memberikan suatu bukti tempat semua potongan
   berperingkat $d$ telah diganti oleh potongan berperingkat~$<d$. Karena $d$

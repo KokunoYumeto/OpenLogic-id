@@ -25,7 +25,7 @@ Salah satu konsekuensi penting teorema sekuen tengah adalah teorema
 Herbrand. Kasus umumnya agak sulit diuraikan, tetapi secara sangat umum
 bentuknya adalah sebagai berikut: untuk setiap !!{sentence}~$!A$
 logika orde pertama yang !!{provable}, terdapat tautologi
-proposisional~$!A'$ yang darinya $!A$ dapat di-!!{prove}. Berikut versi
+proposisional~$!A'$ yang darinya $!A$ !!{provable}. Berikut versi
 untuk !!{sentence} berbentuk~$\lexists[x][!B(x)]$, dengan $!B$ bebas
 kuantor:
 
@@ -36,7 +36,7 @@ $\Proves\lexists[x][!B(x)]$. Maka terdapat suku-suku~$t_1$,
 $\Proves !B(t_1)\lor\dots\lor !B(t_n)$.
 \end{thm}
 
-!!{formula}~$!B(t_1)\lor\dots\lor !B(t_n)$ disebut
+!!^{formula}~$!B(t_1)\lor\dots\lor !B(t_n)$ disebut
 \emph{disjungsi Herbrand} dari~$\lexists[x][!B(x)]$. Karena $!B$
 bebas kuantor, disjungsi ini juga bebas kuantor. Jadi, jika disjungsi
 tersebut !!{provable}, ia !!{provable} melalui bukti bebas potongan,
@@ -189,7 +189,7 @@ di bawahnya yang sama dengan inferensi pasangannya dalam~$\pi_1$---kecuali
 \RightR{\lforall} terakhir. Dalam~$\pi$, inferensi itu memiliki
 \LeftR{\lif} di bawahnya, sedangkan dalam~$\pi_1''$ kita telah
 memindahkan \LeftR{\lif} ke atasnya. Ganti $\pi_1$ dalam $\pi$ dengan
-$\pi_1''$. !!{proof} yang dihasilkan memiliki orde lebih rendah, karena
+$\pi_1''$. !!^{proof} yang dihasilkan memiliki orde lebih rendah, karena
 setidaknya orde inferensi $\RightR{\lforall}$ telah berkurang
 sekurang-kurangnya~$1$. Sekarang terapkan hipotesis induksi.
 
@@ -249,7 +249,7 @@ Karena semua inferensi di atas $S$ bersifat proposisional,
 $\lexists[x][!A(x)]$ tidak dapat menjadi formula utama inferensi di
 atas~$S$. Karena formula itu tidak atomik, ia tidak dapat menjadi
 formula utama dalam aksioma. Karena $\lexists[x][!A(x)]$ tidak dapat
-menjadi subformula wajar dari $!A(t_1)$ (ingat bahwa $!A(x)$ bebas
+menjadi subformula sejati dari $!A(t_1)$ (ingat bahwa $!A(x)$ bebas
 kuantor), formula itu juga tidak dapat aktif di atas~$S$. Oleh sebab
 itu, menghapus $\lexists[x][!A(x)]$ dari sub-!!{proof} yang berakhir
 pada~$S$ menghasilkan !!{proof} yang benar atas

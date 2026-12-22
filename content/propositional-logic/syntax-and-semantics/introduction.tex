@@ -52,7 +52,7 @@ unik} memungkinkan kita memberikan makna kepada ungkapan tersebut dengan
 metode yang sama---definisi induktif.
 
 Pemberian makna kepada ungkapan merupakan ranah semantik. Konsep utama dalam
-semantik logika proposisi ialah pemuasan dalam !!a{valuation}.
+semantik logika proposisi ialah keterpenuhan dalam !!a{valuation}.
 !!^a{valuation}~$\pAssign{v}$ memberikan nilai kebenaran $\True$, $\False$
 kepada !!{propositional variable}s. Setiap !!{valuation} menentukan nilai
 kebenaran $\pValue{v}(!A)$ bagi setiap !!{formula}~$!A$.
@@ -60,10 +60,10 @@ kebenaran $\pValue{v}(!A)$ bagi setiap !!{formula}~$!A$.
 $\pValue{v}(!A) = \True$---kita menuliskannya sebagai $\pSat{v}{!A}$.
 Relasi ini juga dapat didefinisikan melalui induksi pada struktur~$!A$,
 dengan menggunakan fungsi kebenaran bagi penghubung logis untuk
-mendefinisikan, misalnya, pemuasan $!A \land !B$ berdasarkan dipenuhi atau
+mendefinisikan, misalnya, keterpenuhan $!A \land !B$ berdasarkan dipenuhi atau
 tidaknya $!A$ dan~$!B$.
 
-Berdasarkan relasi pemuasan $\pSat{v}{!A}$ untuk kalimat, selanjutnya kita
+Berdasarkan relasi keterpenuhan $\pSat{v}{!A}$ untuk kalimat, selanjutnya kita
 dapat mendefinisikan gagasan semantis dasar berupa tautologi, perikutan, dan
 keterpenuhan. !!^a{formula} merupakan tautologi, $\Entails !A$, jika setiap
 !!{valuation} memenuhinya, yakni jika $\pValue{v}(!A) = \True$ untuk setiap
@@ -72,7 +72,7 @@ $\pAssign{v}$. Formula itu merupakan konsekuensi semantis dari suatu himpunan
 semua !!{formula}s dalam~$\Gamma$ juga memenuhi~$!A$. Suatu himpunan
 !!{formula}s dapat dipenuhi jika terdapat !!{valuation} yang memenuhi semua
 !!{formula}s di dalamnya secara bersamaan. Karena !!{formula}s didefinisikan
-secara induktif dan pemuasan selanjutnya didefinisikan melalui induksi pada
+secara induktif dan keterpenuhan selanjutnya didefinisikan melalui induksi pada
 struktur !!{formula}s, kita dapat menggunakan induksi untuk membuktikan
 sifat-sifat semantik kita serta menghubungkan gagasan-gagasan semantis yang
 telah didefinisikan.

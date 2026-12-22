@@ -53,8 +53,8 @@ yang ditetapkan kepada !!{predicate}s satu-tempat~$P_i$. Dengan kata lain,
 komponen-komponen !!a{structure} semacam itu tepat merupakan komponen suatu
 model bagi~$!A$: domainnya ialah himpunan dunia, relasi dua-tempat yang
 ditetapkan kepada~$Q$ ialah relasi aksesibilitas, dan himpunan bagian yang
-ditetapkan kepada~$P_i$ tidak lain dari penetapan~$V(\Obj p_i)$. Karena itu,
-tidak mengherankan jika pemenuhan~$!A$ dalam suatu model modal bertepatan
+ditetapkan kepada~$P_i$ tidak lain dari penetapan~$V(\Obj p_i)$.
+Tidak mengherankan jika pemenuhan~$!A$ dalam suatu model modal bertepatan
 dengan pemenuhan~$\ST_x(!A)$ dalam !!{structure} yang bersesuaian.
 
 \begin{prop}\ollabel{prop:st}
@@ -63,7 +63,7 @@ dengan pemenuhan~$\ST_x(!A)$ dalam !!{structure} yang bersesuaian.
   $\Assign{Q}{M'}=R$, dan $\Assign{P_i}{M'}=V(\Obj p_i)$, serta misalkan
   $s(x)=w$. Maka
   \[
-  \mSat{M}{!A}[w] \text{ jika dan hanya jika } \Sat{M'}{\ST_x(!A)}[s].
+  \mSat{M}{!A}[w] \text{ jika dan hanya jika } \Sat{M'}{\ST_x(!A)}[s]
   \]
 \end{prop}
 
@@ -84,7 +84,7 @@ dengan pemenuhan~$\ST_x(!A)$ dalam !!{structure} yang bersesuaian.
   dengan $P_1$, \dots, $P_n$ semua !!{predicate}s satu-tempat
   dalam~$\ST_x(!A)$. Maka
   \[
-  \mModel{F}\Entails !A \text{ jika dan hanya jika } \Sat{F'}{!A'}.
+  \mModel{F}\Entails !A \text{ jika dan hanya jika } \Sat{F'}{!A'}
   \]
 \end{prop}
 
@@ -144,7 +144,7 @@ $\Sat{M}{\lforall[x][\Atom{Q}{x,x}]}$.
 
 Sekarang andaikan $\Sat{M}{\lforall[x][\Atom{Q}{x,x}]}$, dan tunjukkan bahwa
 $\Sat{M}{\lforall[X][\lforall[x][(\lforall[y][(\Atom{Q}{x,y}\lif
-        \Atom{X}{y})]\lif\Atom{X}{x})]]}$. Pilih sebarang penetapan~$s$ dan
+        \Atom{X}{y})]\lif\Atom{X}{x})]]}$. Pilih sebarang penugasan~$s$ dan
 andaikan $\Sat{M}{\lforall[y][(\Atom{Q}{x,y}\lif\Atom{X}{y})]}[s]$.
 Misalkan $s'$ merupakan varian-$y$ dari~$s$ dengan $s'(y)=s(x)$; kita
 mempunyai $\Sat{M}{\Atom{Q}{x,y}\lif\Atom{X}{y}}[s']$, yakni

@@ -19,7 +19,7 @@ telah kita simpulkan melalui inferensi sebelumnya. Agar jelas, kita
 dapat memberi label pada hal-hal tersebut, lalu dalam inferensi kita
 menunjukkan pernyataan lain mana yang sedang digunakan. Inferensi juga
 sering memuat penjelasan tentang \emph{mengapa} kesimpulan baru kita
-mengikuti hal-hal yang mendahuluinya. Ada beberapa pola inferensi umum
+mengikuti dari hal-hal yang mendahuluinya. Ada beberapa pola inferensi umum
 yang sangat sering digunakan dalam bukti; beberapa di antaranya akan
 kita bahas di bawah. Pola inferensi tertentu, seperti pembuktian dengan
 induksi, lebih rumit (dan akan dibahas kemudian).
@@ -61,7 +61,7 @@ dari~$E$, dan sebaliknya.
 \subsection{Menggunakan Konjungsi}
 
 Pola inferensi yang mungkin paling sederhana ialah menarik salah satu
-konjungsi dari suatu konjungsi sebagai kesimpulan. Dengan kata lain:
+konjung dari suatu konjungsi sebagai kesimpulan. Dengan kata lain:
 jika kita telah mengasumsikan atau membuktikan bahwa $p$ dan~$q$, kita
 berhak menyimpulkan bahwa~$p$ (dan juga bahwa~$q$). Inferensi ini begitu
 mendasar sehingga sering tidak disebutkan. Misalnya, setelah
@@ -91,32 +91,32 @@ dari~$E$ merupakan !!a{element} dari~$D$.)
 Ketika apa yang Anda buktikan berbentuk disjungsi (yaitu, pernyataan
 berbentuk ``$p$ atau $q$''), cukup ditunjukkan bahwa salah satu
 disjungnya benar. Namun, pada dasarnya hampir tidak pernah terjadi
-bahwa salah satu disjung langsung mengikuti asumsi teorema Anda. Yang
+bahwa salah satu disjung langsung mengikuti dari asumsi teorema Anda. Yang
 lebih sering terjadi, asumsi-asumsi teorema itu sendiri berbentuk
 disjungsi, atau Anda sedang menunjukkan bahwa semua objek dari suatu
 jenis memiliki salah satu dari dua sifat, tetapi sebagian objek
 memiliki sifat pertama dan yang lain memiliki sifat kedua. Di sinilah
 pembuktian dengan kasus berguna (lihat di bawah).
 
-\subsection{Bukti Kondisional}
+\subsection{Bukti Implikasi}
 
-Banyak teorema yang akan Anda jumpai berbentuk kondisional (yaitu,
+Banyak teorema yang akan Anda jumpai berbentuk implikasi (yaitu,
 menunjukkan bahwa jika $p$ berlaku, maka $q$ juga benar). Kasus-kasus
-ini mudah disiapkan---cukup asumsikan anteseden kondisional (dalam
+ini mudah disiapkan---cukup asumsikan anteseden implikasi (dalam
 kasus ini, $p$), kemudian buktikan kesimpulan~$q$ darinya. Jadi, jika
 teorema Anda berbunyi ``Jika $p$, maka $q$'', mulailah bukti dengan
 ``asumsikan $p$'', dan pada akhirnya Anda seharusnya telah membuktikan
 ~$q$.
 
-Kondisional dapat dinyatakan dengan berbagai cara. Jadi, sebagai ganti
+Implikasi dapat dinyatakan dengan berbagai cara. Jadi, sebagai ganti
 ``Jika $p$, maka $q$'', sebuah teorema dapat menyatakan bahwa ``$p$
 hanya jika $q$'', ``$q$ jika $p$'', atau ``$q$, asalkan $p$.'' Semua
 ini bermakna sama dan mengharuskan kita mengasumsikan $p$ lalu
-membuktikan~$q$ dari asumsi tersebut. Ingat bahwa bikondisional (``$p$
-jika dan hanya jika $q$'') sebenarnya merupakan dua kondisional yang
+membuktikan~$q$ dari asumsi tersebut. Ingat bahwa biimplikasi (``$p$
+jika dan hanya jika $q$'') sebenarnya merupakan dua implikasi yang
 digabungkan: jika $p$, maka $q$, dan jika $q$, maka~$p$. Jadi, yang
-perlu Anda lakukan adalah dua kali menjalankan bukti kondisional: satu
-untuk kondisional pertama dan satu lagi untuk kondisional kedua.
+perlu Anda lakukan adalah dua kali menjalankan bukti implikasi: satu
+untuk implikasi pertama dan satu lagi untuk implikasi kedua.
 Namun, kadang-kadang pernyataan ``jika dan hanya jika'' dapat
 dibuktikan dengan merangkai sejumlah pernyataan ``jika dan hanya jika''
 lain sehingga Anda berawal dari ``$p$'' dan berakhir pada ``$q$''---
@@ -224,7 +224,7 @@ D \cup E$.
   \begin{quote}
   Sejauh ini kita baru menguraikan definisi!{} Kita telah merumuskan
   kembali proposisi tanpa $\subseteq$ dan $\cup$, dan kini tinggal
-  mencoba membuktikan suatu klaim kondisional universal. Berdasarkan
+  mencoba membuktikan suatu klaim implikasi universal. Berdasarkan
   pembahasan di atas, hal ini dilakukan dengan mengasumsikan bahwa $x$
   adalah suatu objek yang bagian ``jika'' diasumsikan benar untuknya,
   lalu kita akan menunjukkan bahwa bagian ``maka'' juga benar. Dengan
@@ -315,7 +315,7 @@ ini dengan beralih dari ``untuk suatu $x$, $x \in A$'' menjadi
 menggunakan hipotesis lain, dan seterusnya, sampai memperoleh
 kesimpulan~$p$. Jika $p$ tidak lagi menyebut~$a$, maka $p$ tidak
 bergantung pada asumsi bahwa $a \in A$, dan Anda telah menunjukkan
-bahwa kesimpulan itu hanya mengikuti asumsi ``untuk suatu $x$, $x \in A$.''
+bahwa kesimpulan itu hanya mengikuti dari asumsi ``untuk suatu $x$, $x \in A$.''
 
 \begin{prop}
 Jika $A \neq \emptyset$, maka $A \cup B \neq \emptyset$.
@@ -355,7 +355,7 @@ Jika $A \neq \emptyset$, maka $A \cup B \neq \emptyset$.
     Pada langkah terakhir itu, kita beralih dari ``$a \in A \cup B$''
     ke ``untuk suatu $x$, $x \in A \cup B$.'' Pernyataan terakhir tidak
     lagi menyebut $a$, sehingga kita tahu bahwa ``untuk suatu $x$, $x
-    \in A \cup B$'' mengikuti ``untuk suatu $x$, $x \in A$'' saja.
+    \in A \cup B$'' mengikuti dari ``untuk suatu $x$, $x \in A$'' saja.
     Namun, itu berarti bahwa $A \cup B \neq \emptyset$.
   \end{quote}
 \end{proof}

@@ -68,7 +68,7 @@ yang diberikan dalam \olref{tab:tN3ip}.
 
 Term bukti merupakan term dalam suatu versi kalkulus-$\lambd$, yaitu
 \emph{kalkulus-$\lambd$ bertipe dengan hasil kali, jumlah, dan tipe kosong}.
-Kalkulus-$\lambd$ tak bertipe hanya mempunyai term yang dibentuk dari
+Kalkulus-$\lambd$ klasik hanya mempunyai term yang dibentuk dari
 variabel, \emph{abstraksi-$\lambd$}~$\lambd[x][N]$, dan aplikasi $(MN)$;
 kalkulus itu tidak memiliki anotasi~$!A$ pada abstraksi-$\lambd$ bertipe
 $\lambd[\typeof{x}{!A}][N]$. Kalkulus-$\lambd$ merupakan model komputasi
@@ -78,7 +78,7 @@ diberikan oleh term bukti dan aturan penetapan tipe merupakan model komputasi
 terbatas, tetapi gagasan dasarnya sama. Model ini dibatasi oleh penetapan
 tipe: hanya term yang \emph{bertipe baik}, yakni term bukti yang mempunyai
 tipe (relatif terhadap konteks~$\Gamma$), yang merupakan term sah. Misalnya,
-$\lambd[x][(xx)]$ merupakan term sah dalam kalkulus-$\lambd$ tak bertipe,
+$\lambd[x][(xx)]$ merupakan term sah dalam kalkulus-$\lambd$ klasik tak bertipe,
 tetapi $\lambd[\typeof{x}{!A}][(xx)]$ tidak bertipe baik bagi $!A$ mana pun.
 Sebab, agar $(xx)$ mempunyai tipe, aturan penetapan tipe mensyaratkan bahwa
 $x$ pertama bertipe $!A \lif !B$ dan $x$ kedua bertipe~$!A$; hal itu mustahil
