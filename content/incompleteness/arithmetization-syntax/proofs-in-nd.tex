@@ -128,10 +128,10 @@ G\"odel $\delta$ dan~$!A$.
     \fn{Assum}(x, d, n) \defiff \bexists{i<d}{(\fn{SubtreeSeq}(d))_i =
       \tuple{0, x, n}}.
     \]
-  \item Kita ingin menunjukkan bahwa $\fn{Discharge}(x, d, n)$ bersifat
-    rekursif primitif, dengan relasi ini berlaku jika semua asumsi berlabel~$n$
+  \item Kita ingin menunjukkan bahwa $\fn{Discharge}(x, d, n)$, yang
+    berlaku jika semua asumsi berlabel~$n$
     dalam !!{derivation} dengan bilangan G\"odel~$d$ merupakan !!{formula}
-    dengan bilangan G\"odel~$x$. Relasi ini berlaku jika dan hanya jika
+    dengan bilangan G\"odel~$x$. Namun, relasi ini berlaku jika dan hanya jika
     $\bforall{y<d}{(\fn{Assum}(y, d, n) \lif y = x)}$.
   \end{enumerate}
 \end{proof}
