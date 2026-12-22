@@ -1,0 +1,790 @@
+file	paragraphs	fixed	his	note	utc
+content/applied-modal-logic/applied-modal-logic.tex	5	0	0	matches his text	2026-12-22T13:55Z
+content/applied-modal-logic/epistemic-logic/bisimulations.tex	13	0	0	matches his text	2026-12-22T13:56Z
+content/applied-modal-logic/epistemic-logic/epistemic-logic.tex	4	0	0	matches his text	2026-12-22T13:56Z
+content/applied-modal-logic/epistemic-logic/introduction.tex	4	1	0	one fix: "what we take ... to represent"	2026-12-22T13:56Z
+content/applied-modal-logic/epistemic-logic/language-epistemic-logic.tex	17	2	0	two fixes: glossary term, "even stronger"	2026-12-22T13:56Z
+content/applied-modal-logic/epistemic-logic/properties-accessibility.tex	9	1	0	one fix: "suggest" not "show"	2026-12-22T13:56Z
+content/applied-modal-logic/epistemic-logic/public-announcement-logic-lang.tex	17	2	0	two fixes: glossary term, "useful" not "need"	2026-12-22T13:56Z
+content/applied-modal-logic/epistemic-logic/public-announcement-logic-semantics.tex	16	3	0	three fixes: glossary term, "then", "trivially"	2026-12-22T13:56Z
+content/applied-modal-logic/epistemic-logic/relational-models.tex	6	1	0	one fix: "something about their informational states"	2026-12-22T13:57Z
+content/applied-modal-logic/epistemic-logic/truth-at-w.tex	11	3	0	three fixes: dropped "though", "After all", "In fact"	2026-12-22T13:57Z
+content/applied-modal-logic/temporal-logic/extra-temporal-operators.tex	7	0	0	matches his text	2026-12-22T13:57Z
+content/applied-modal-logic/temporal-logic/introduction.tex	6	1	0	one fix: added English gloss removed	2026-12-22T13:57Z
+content/applied-modal-logic/temporal-logic/possible-histories.tex	7	0	0	matches his text	2026-12-22T13:57Z
+content/applied-modal-logic/temporal-logic/properties-accessibility.tex	6	0	0	matches his text	2026-12-22T13:57Z
+content/applied-modal-logic/temporal-logic/temporal-logic-semantics.tex	20	2	1	two fixes: glossary term, "might be able to see"; his stray plural token kept	2026-12-22T13:58Z
+content/applied-modal-logic/temporal-logic/temporal-logic.tex	4	0	0	matches his text	2026-12-22T13:58Z
+content/computability/computability-theory/application-fixed-point.tex	6	0	0	matches his text	2026-12-22T13:58Z
+content/computability/computability-theory/ce-closed-cup-cap.tex	11	4	0	four fixes: glossary term "anggota" for "element"	2026-12-22T13:58Z
+content/computability/computability-theory/ce-sets.tex	5	2	0	two fixes: glossary term "anggota" for "element"	2026-12-22T13:58Z
+content/computability/computability-theory/coding-computations.tex	4	0	0	matches his text	2026-12-22T13:58Z
+content/computability/computability-theory/complement-ce.tex	8	0	1	matches his text; his index slip kept	2026-12-22T13:58Z
+content/computability/computability-theory/complete-ce-sets.tex	9	0	0	matches his text	2026-12-22T13:58Z
+content/computability/computability-theory/computability-theory.tex	26	1	0	one fix: added "at all"	2026-12-22T13:58Z
+content/computability/computability-theory/computable-sets.tex	5	0	0	matches his text	2026-12-22T13:58Z
+content/computability/computability-theory/def-functions-self-reference.tex	4	0	0	matches his text	2026-12-22T13:58Z
+content/computability/computability-theory/equiv-ce-defs.tex	15	8	1	eight fixes: glossary terms "anggota" and "dapat dihitung parsial"; esid his slips kept (id-0016)	2026-12-22T13:59Z
+content/computability/computability-theory/fixed-point-thm.tex	17	1	0	one fix: "should" not "must"	2026-12-22T13:59Z
+content/computability/computability-theory/halting-problem.tex	6	1	0	one fix: glossary term "dapat dihitung parsial"	2026-12-22T13:59Z
+content/computability/computability-theory/introduction.tex	6	3	0	three fixes: added "at least"; "unlikely ... and"; proofs that definitions could be obtained	2026-12-22T13:59Z
+content/computability/computability-theory/k-1.tex	9	0	0	matches his text	2026-12-22T13:59Z
+content/computability/computability-theory/no-universal-function.tex	6	1	1	one fix: glossary term; his "total" for "universal" kept	2026-12-22T13:59Z
+content/computability/computability-theory/non-comp-set.tex	9	0	0	matches his text	2026-12-22T13:59Z
+content/computability/computability-theory/normal-form.tex	11	0	0	matches his text	2026-12-22T14:00Z
+content/computability/computability-theory/prop-reduce.tex	12	2	0	two fixes: "suggests"; clause (2) is a requirement	2026-12-22T14:00Z
+content/computability/computability-theory/reducibility.tex	7	1	0	one fix: "should be clear"	2026-12-22T14:00Z
+content/computability/computability-theory/rice-theorem.tex	14	0	0	matches his text	2026-12-22T14:00Z
+content/computability/computability-theory/russells-paradox.tex	8	0	0	matches his text	2026-12-22T14:00Z
+content/computability/computability-theory/s-m-n.tex	4	0	2	matches his text; his slips kept	2026-12-22T14:00Z
+content/computability/computability-theory/total.tex	6	1	0	one fix: "should not be hard"	2026-12-22T14:00Z
+content/computability/computability-theory/universal-part-function.tex	4	0	0	matches his text	2026-12-22T14:00Z
+content/computability/computability.tex	5	0	0	matches his text	2026-12-22T14:00Z
+content/computability/recursive-functions/bounded-minimization.tex	6	1	1	one fix: "Note that"; his formula slips kept	2026-12-22T14:00Z
+content/computability/recursive-functions/composition.tex	7	0	1	matches his text; his index slip kept	2026-12-22T14:01Z
+content/computability/recursive-functions/examples.tex	21	1	1	one fix: added "always"; his missing word noted	2026-12-22T14:01Z
+content/computability/recursive-functions/general-recursive-functions.tex	4	0	0	matches his text	2026-12-22T14:01Z
+content/computability/recursive-functions/halting-problem.tex	5	0	0	matches his text	2026-12-22T14:01Z
+content/computability/recursive-functions/introduction.tex	4	0	0	matches his text	2026-12-22T14:01Z
+content/computability/recursive-functions/non-pr-functions.tex	8	3	0	three fixes: "should be"; "with some work"; "appeals to intuition"	2026-12-22T14:01Z
+content/computability/recursive-functions/normal-form.tex	4	1	0	one fix: added "unary" removed	2026-12-22T14:01Z
+content/computability/recursive-functions/notation-pr-functions.tex	5	0	0	matches his text	2026-12-22T14:01Z
+content/computability/recursive-functions/other-recursions.tex	4	0	0	matches his text	2026-12-22T14:02Z
+content/computability/recursive-functions/partial-functions.tex	12	0	0	matches his text	2026-12-22T14:02Z
+content/computability/recursive-functions/pr-functions-computable.tex	4	0	0	matches his text	2026-12-22T14:02Z
+content/computability/recursive-functions/pr-functions.tex	15	1	0	one fix: our correction put back to his text	2026-12-22T14:02Z
+content/computability/recursive-functions/pr-relations.tex	12	1	1	one fix: "should be clear"; his "less-than" kept	2026-12-22T14:02Z
+content/computability/recursive-functions/primes.tex	7	0	1	matches his text; his slip kept	2026-12-22T14:02Z
+content/computability/recursive-functions/primitive-recursion.tex	7	0	1	matches his text; his slip kept	2026-12-22T14:02Z
+content/computability/recursive-functions/recursive-functions.tex	21	0	0	matches his text	2026-12-22T14:02Z
+content/computability/recursive-functions/sequences.tex	21	0	1	matches his text; "elemen" kept for entries of a sequence (the glossary's "anggota" is for set membership); his "symbols" noted	2026-12-22T14:02Z
+content/computability/recursive-functions/trees.tex	6	0	0	matches his text	2026-12-22T14:03Z
+content/content.tex	23	0	0	matches his text	2026-12-22T14:03Z
+content/counterfactuals/counterfactuals.tex	4	0	0	matches his text	2026-12-22T14:03Z
+content/counterfactuals/introduction/counterfactuals.tex	7	2	0	two fixes: added glosses removed	2026-12-22T14:03Z
+content/counterfactuals/introduction/introduction.tex	6	0	0	matches his text	2026-12-22T14:03Z
+content/counterfactuals/introduction/material-conditional.tex	6	2	0	two fixes: "English" put back	2026-12-22T14:03Z
+content/counterfactuals/introduction/paradoxes-material.tex	7	2	0	two fixes: "English" put back	2026-12-22T14:03Z
+content/counterfactuals/introduction/strict-conditional.tex	9	0	1	matches his text; his formula slip kept	2026-12-22T14:03Z
+content/counterfactuals/minimal-change-semantics/antecedent-strengthening.tex	7	0	2	matches his text; esid his slips kept (id-0046, id-0047)	2026-12-22T14:04Z
+content/counterfactuals/minimal-change-semantics/contraposition.tex	5	0	0	matches his text	2026-12-22T14:04Z
+content/counterfactuals/minimal-change-semantics/introduction.tex	5	0	0	matches his text	2026-12-22T14:04Z
+content/counterfactuals/minimal-change-semantics/minimal-change-semantics.tex	8	0	0	matches his text	2026-12-22T14:04Z
+content/counterfactuals/minimal-change-semantics/sphere-models.tex	11	0	0	matches his text	2026-12-22T14:04Z
+content/counterfactuals/minimal-change-semantics/transitivity.tex	9	0	1	matches his text; his formula slip kept	2026-12-22T14:04Z
+content/counterfactuals/minimal-change-semantics/true-false.tex	5	0	0	matches his text	2026-12-22T14:04Z
+content/first-order-logic/axiomatic-deduction/axiomatic-deduction.tex	16	0	0	matches his text	2026-12-22T14:04Z
+content/first-order-logic/axiomatic-deduction/axioms-rules-propositional.tex	5	0	0	matches his text	2026-12-22T14:04Z
+content/first-order-logic/axiomatic-deduction/axioms-rules-quantifiers.tex	5	0	0	matches his text	2026-12-22T14:04Z
+content/first-order-logic/axiomatic-deduction/deduction-theorem-quantifiers.tex	8	0	0	matches his text	2026-12-22T14:04Z
+content/first-order-logic/axiomatic-deduction/deduction-theorem.tex	16	0	0	matches his text	2026-12-22T14:04Z
+content/first-order-logic/axiomatic-deduction/identity.tex	10	0	0	matches his text	2026-12-22T14:04Z
+content/first-order-logic/axiomatic-deduction/proof-theoretic-notions.tex	19	2	0	two fixes: added "directly"; "follows from"	2026-12-22T14:05Z
+content/first-order-logic/axiomatic-deduction/provability-consistency.tex	15	0	0	matches his text	2026-12-22T14:05Z
+content/first-order-logic/axiomatic-deduction/provability-propositional.tex	10	0	0	matches his text	2026-12-22T14:05Z
+content/first-order-logic/axiomatic-deduction/provability-quantifiers.tex	8	0	0	matches his text	2026-12-22T14:05Z
+content/first-order-logic/axiomatic-deduction/provability.tex	54	3	4	three fixes: glossary terms "himpunan bagian", "bebas disubstitusikan bagi"; his garbled "starting" kept; esid his slips kept (id-0067, id-0068, id-0071, id-0072)	2026-12-22T14:05Z
+content/first-order-logic/axiomatic-deduction/proving-things-quant.tex	4	0	0	matches his text	2026-12-22T14:05Z
+content/first-order-logic/axiomatic-deduction/proving-things.tex	9	0	0	matches his text	2026-12-22T14:05Z
+content/first-order-logic/axiomatic-deduction/rules-and-proofs.tex	9	2	0	two fixes: "follow from"; "trivially"	2026-12-22T14:06Z
+content/first-order-logic/axiomatic-deduction/soundness.tex	15	1	0	one fix: "things that do not actually hold"	2026-12-22T14:06Z
+content/first-order-logic/beyond/beyond.tex	10	1	0	one fix: glossary term "Proyek Logika Terbuka"	2026-12-22T14:06Z
+content/first-order-logic/beyond/higher-order-logic.tex	8	2	1	two fixes: glossary terms "himpunan bagian", "anggota"; esid his slips kept (id-0078)	2026-12-22T14:06Z
+content/first-order-logic/beyond/introduction.tex	5	0	0	matches his text	2026-12-22T14:06Z
+content/first-order-logic/beyond/intuitionistic-logic.tex	24	1	0	one fix: glossary term "anggota"	2026-12-22T14:07Z
+content/first-order-logic/beyond/many-sorted-logic.tex	6	2	0	two fixes: "wurst" rendered "sosis" without the added "bratwurst"	2026-12-22T14:07Z
+content/first-order-logic/beyond/modal-logics.tex	7	0	1	his token slip "to !!{structure}" (for "to model") kept in meaning; nothing else to fix	2026-12-22T14:07Z
+content/first-order-logic/beyond/other-logics.tex	5	0	0	matches his text	2026-12-22T14:07Z
+content/first-order-logic/beyond/second-order-logic.tex	14	6	0	six fixes: "a little bit careful"; glossary terms "himpunan bagian (sejati)", "anggota"; his quoted readings of the turnstiles	2026-12-22T14:07Z
+content/first-order-logic/completeness/compactness-direct.tex	21	0	0	matches his text	2026-12-22T14:08Z
+content/first-order-logic/completeness/compactness.tex	14	1	0	one fix: "at first glance at least"	2026-12-22T14:08Z
+content/first-order-logic/completeness/complete-consistent-sets.tex	22	4	0	four fixes: three capital tokens standing mid-sentence; glossary term "dapat diputuskan"	2026-12-22T14:08Z
+content/first-order-logic/completeness/completeness-thm.tex	12	0	0	matches his text	2026-12-22T14:08Z
+content/first-order-logic/completeness/completeness.tex	13	0	0	matches his text	2026-12-22T14:08Z
+content/first-order-logic/completeness/construction-of-model.tex	26	1	1	one fix: capital token at the start of an item; his slip $!A(x)$ for $!B(x)$ kept	2026-12-22T14:08Z
+content/first-order-logic/completeness/downward-ls.tex	7	1	0	one fix: added "keberadaannya" removed	2026-12-22T14:09Z
+content/first-order-logic/completeness/henkin-expansions.tex	19	0	0	matches his text	2026-12-22T14:09Z
+content/first-order-logic/completeness/identity.tex	17	0	0	matches his text	2026-12-22T14:09Z
+content/first-order-logic/completeness/introduction.tex	6	0	1	his stray plural on !!{denumerable}s kept; nothing else to fix	2026-12-22T14:09Z
+content/first-order-logic/completeness/lindenbaums-lemma.tex	9	0	0	matches his text	2026-12-22T14:09Z
+content/first-order-logic/completeness/maximally-consistent-sets.tex	24	0	0	matches his text	2026-12-22T14:09Z
+content/first-order-logic/completeness/outline.tex	12	2	0	two fixes: "simply add"; capital token at the start of a sentence	2026-12-22T14:09Z
+content/first-order-logic/first-order-logic.tex	15	0	0	matches his text	2026-12-22T14:09Z
+content/first-order-logic/introduction/first-order-logic.tex	6	1	0	one fix: "will have made you practice"	2026-12-22T14:10Z
+content/first-order-logic/introduction/formulas.tex	11	1	0	one fix: "clauses" of the definition	2026-12-22T14:10Z
+content/first-order-logic/introduction/introduction.tex	11	0	0	matches his text	2026-12-22T14:10Z
+content/first-order-logic/introduction/models-theories.tex	5	1	0	one fix: "do they have to be"	2026-12-22T14:10Z
+content/first-order-logic/introduction/satisfaction.tex	7	1	2	one fix: "clause"; his slips "the !!{constant}s can have more than one place" and "$1$, $2$, or~$3$" kept	2026-12-22T14:10Z
+content/first-order-logic/introduction/semantic-notions.tex	5	0	0	matches his text	2026-12-22T14:10Z
+content/first-order-logic/introduction/sentences.tex	6	0	0	matches his text	2026-12-22T14:10Z
+content/first-order-logic/introduction/soundness-completeness.tex	7	0	0	matches his text	2026-12-22T14:10Z
+content/first-order-logic/introduction/substitution.tex	4	0	0	matches his text	2026-12-22T14:10Z
+content/first-order-logic/introduction/syntax.tex	4	0	0	matches his text	2026-12-22T14:10Z
+content/first-order-logic/models-theories/expressing-props-of-structures.tex	5	1	0	one fix: "perhaps" back on "can express"	2026-12-22T14:10Z
+content/first-order-logic/models-theories/expressing-relations.tex	10	0	0	matches his text	2026-12-22T14:10Z
+content/first-order-logic/models-theories/introduction.tex	7	0	0	matches his text	2026-12-22T14:11Z
+content/first-order-logic/models-theories/models-theories.tex	8	0	0	matches his text	2026-12-22T14:11Z
+content/first-order-logic/models-theories/set-theory.tex	11	0	0	matches his text	2026-12-22T14:11Z
+content/first-order-logic/models-theories/size-of-structures.tex	8	0	0	matches his text	2026-12-22T14:11Z
+content/first-order-logic/models-theories/theories.tex	11	1	1	one fix: "valid principle" with the glossary's "valid", not "sahih"; esid his slips kept (id-0105)	2026-12-22T14:11Z
+content/first-order-logic/natural-deduction/derivations.tex	8	0	0	matches his text	2026-12-22T14:11Z
+content/first-order-logic/natural-deduction/identity.tex	9	0	0	matches his text	2026-12-22T14:11Z
+content/first-order-logic/natural-deduction/natural-deduction.tex	16	0	0	matches his text	2026-12-22T14:11Z
+content/first-order-logic/natural-deduction/proof-theoretic-notions.tex	21	1	0	one fix: "It was an important discovery that these notions coincide"	2026-12-22T14:11Z
+content/first-order-logic/natural-deduction/propositional-rules.tex	14	0	0	matches his text	2026-12-22T14:11Z
+content/first-order-logic/natural-deduction/provability-consistency.tex	13	0	0	matches his text	2026-12-22T14:11Z
+content/first-order-logic/natural-deduction/provability-propositional.tex	10	1	0	one fix: his note on the permission to discharge, without the added explanation	2026-12-22T14:11Z
+content/first-order-logic/natural-deduction/provability-quantifiers.tex	9	0	0	matches his text	2026-12-22T14:11Z
+content/first-order-logic/natural-deduction/proving-things-quant.tex	12	0	1	matches his text; esid his slips kept (id-0111)	2026-12-22T14:12Z
+content/first-order-logic/natural-deduction/proving-things.tex	15	0	2	his slips "end-sequent" and "on the left" kept; nothing else to fix	2026-12-22T14:12Z
+content/first-order-logic/natural-deduction/quantifier-rules.tex	12	0	1	matches his text; esid his slips kept (id-0116)	2026-12-22T14:12Z
+content/first-order-logic/natural-deduction/rules-and-proofs.tex	6	0	1	his slip "sequents" kept; nothing else to fix	2026-12-22T14:12Z
+content/first-order-logic/natural-deduction/soundness-identity.tex	5	0	0	matches his text	2026-12-22T14:12Z
+content/first-order-logic/natural-deduction/soundness.tex	28	1	1	one fix: "things that do not actually follow"; his token slip "structure" for a valuation kept	2026-12-22T14:12Z
+content/first-order-logic/proof-systems/axiomatic-deduction.tex	7	0	0	matches his text	2026-12-22T14:12Z
+content/first-order-logic/proof-systems/introduction.tex	8	0	0	matches his text	2026-12-22T14:12Z
+content/first-order-logic/proof-systems/natural-deduction.tex	7	0	0	matches his text	2026-12-22T14:12Z
+content/first-order-logic/proof-systems/proof-systems.tex	8	0	0	matches his text	2026-12-22T14:12Z
+content/first-order-logic/proof-systems/sequent-calculus.tex	6	0	1	his index slip ($m$ on both sides) kept; nothing else to fix	2026-12-22T14:12Z
+content/first-order-logic/proof-systems/tableaux.tex	7	0	2	his slips in the rule labels kept; nothing else to fix	2026-12-22T14:13Z
+content/first-order-logic/sequent-calculus/derivations.tex	5	0	0	matches his text	2026-12-22T14:13Z
+content/first-order-logic/sequent-calculus/identity.tex	9	0	0	matches his text	2026-12-22T14:13Z
+content/first-order-logic/sequent-calculus/proof-theoretic-notions.tex	20	0	1	his slip "natural deduction" in the editorial note kept; nothing else to fix	2026-12-22T14:13Z
+content/first-order-logic/sequent-calculus/propositional-rules.tex	10	0	0	matches his text	2026-12-22T14:13Z
+content/first-order-logic/sequent-calculus/provability-consistency.tex	14	0	1	his slip ($\Gamma$ for $\Gamma_0$) kept; nothing else to fix	2026-12-22T14:13Z
+content/first-order-logic/sequent-calculus/provability-propositional.tex	9	0	1	matches his text; esid his slips kept (id-0131)	2026-12-22T14:13Z
+content/first-order-logic/sequent-calculus/provability-quantifiers.tex	6	0	0	matches his text	2026-12-22T14:13Z
+content/first-order-logic/sequent-calculus/proving-things-quant.tex	7	0	0	matches his text	2026-12-22T14:13Z
+content/first-order-logic/sequent-calculus/proving-things.tex	18	0	1	his slip in the formulas ($!B$ for $\lnot !B$) kept; nothing else to fix	2026-12-22T14:13Z
+content/first-order-logic/sequent-calculus/quantifier-rules.tex	11	0	0	matches his text	2026-12-22T14:13Z
+content/first-order-logic/sequent-calculus/rules-and-proofs.tex	8	0	0	matches his text	2026-12-22T14:13Z
+content/first-order-logic/sequent-calculus/sequent-calculus.tex	16	0	0	matches his text	2026-12-22T14:13Z
+content/first-order-logic/sequent-calculus/soundness-identity.tex	6	0	0	matches his text	2026-12-22T14:13Z
+content/first-order-logic/sequent-calculus/soundness.tex	21	0	1	matches his text; esid his slips kept (id-0140)	2026-12-22T14:14Z
+content/first-order-logic/sequent-calculus/structural-rules.tex	11	0	0	matches his text	2026-12-22T14:14Z
+content/first-order-logic/syntax-and-semantics/assignments.tex	47	0	2	two slips of his in formulas kept; "sub-!!{formula}s" rendered by the edition's token !!{subformula}s (same word, no hyphen), left; nothing else to fix	2026-12-22T14:14Z
+content/first-order-logic/syntax-and-semantics/covered-structures.tex	7	1	1	one capitalization fix in a definition title; esid his slips kept (id-0146)	2026-12-22T14:14Z
+content/first-order-logic/syntax-and-semantics/extensionality.tex	19	1	1	one fix: "follows from"; esid his slips kept (id-0149)	2026-12-22T14:14Z
+content/first-order-logic/syntax-and-semantics/first-order-languages.tex	17	1	1	capital token at the start of an item; his stray plural "!!{denumerable}s" recorded; "``conditional'' or ``implication''" both "implikasi" in this edition's glossary, so the single name stands	2026-12-22T14:15Z
+content/first-order-logic/syntax-and-semantics/formation-sequences.tex	30	2	1	two fixes ("a more bottom-up" approach; "either A = A_n is atomic"); his slips $\Frm[L_0]$ and $\equiv$ kept	2026-12-22T14:15Z
+content/first-order-logic/syntax-and-semantics/free-vars-sentences.tex	14	0	0	matches his text	2026-12-22T14:15Z
+content/first-order-logic/syntax-and-semantics/intro-semantics.tex	4	1	0	one capitalization fix at a sentence start	2026-12-22T14:15Z
+content/first-order-logic/syntax-and-semantics/intro-syntax.tex	3	1	0	one capitalization fix (capital token mid-sentence)	2026-12-22T14:15Z
+content/first-order-logic/syntax-and-semantics/introduction.tex	5	9	0	"satisfaction" was "kepuasan" throughout, put to the glossary's "keterpenuhan"; "elements" to "anggota"; "one possible one"; two token capitalizations	2026-12-22T14:16Z
+content/first-order-logic/syntax-and-semantics/main-operator.tex	15	3	0	capital token at a sentence start; two table cells put back to his form "universal (formula)", "existential (formula)"	2026-12-22T14:16Z
+content/first-order-logic/syntax-and-semantics/satisfaction.tex	44	2	0	two fixes: glossary term "implikasi" for "conditional"; "e.g." for the witnesses	2026-12-22T14:16Z
+content/first-order-logic/syntax-and-semantics/semantic-notions.tex	20	0	0	matches his text	2026-12-22T14:16Z
+content/first-order-logic/syntax-and-semantics/semantics.tex	9	0	0	matches his text	2026-12-22T14:17Z
+content/first-order-logic/syntax-and-semantics/structures.tex	10	0	0	matches his text	2026-12-22T14:17Z
+content/first-order-logic/syntax-and-semantics/subformulas.tex	19	0	0	matches his text	2026-12-22T14:17Z
+content/first-order-logic/syntax-and-semantics/substitution.tex	23	0	0	matches his text	2026-12-22T14:17Z
+content/first-order-logic/syntax-and-semantics/syntax-and-semantics.tex	17	0	0	matches his text	2026-12-22T14:17Z
+content/first-order-logic/syntax-and-semantics/syntax.tex	11	0	0	matches his text	2026-12-22T14:17Z
+content/first-order-logic/syntax-and-semantics/terms-formulas.tex	39	0	0	matches his text	2026-12-22T14:17Z
+content/first-order-logic/syntax-and-semantics/unique-readability.tex	36	0	0	matches his text	2026-12-22T14:17Z
+content/first-order-logic/tableaux/derivations.tex	7	0	0	matches his text	2026-12-22T14:17Z
+content/first-order-logic/tableaux/identity.tex	8	0	2	two slips of his in formulas kept; nothing else to fix	2026-12-22T14:17Z
+content/first-order-logic/tableaux/proof-theoretic-notions.tex	21	1	1	one fix: "It was an important discovery that these notions coincide"; esid his slips kept (id-0163)	2026-12-22T14:18Z
+content/first-order-logic/tableaux/propositional-rules.tex	13	0	0	matches his text	2026-12-22T14:18Z
+content/first-order-logic/tableaux/provability-consistency.tex	16	0	2	two slips of his kept; his "we can applying" rendered grammatically; nothing else to fix	2026-12-22T14:18Z
+content/first-order-logic/tableaux/provability-propositional.tex	9	0	0	matches his text (his master e96cf52b)	2026-12-22T14:18Z
+content/first-order-logic/tableaux/provability-quantifiers.tex	6	0	0	matches his text	2026-12-22T14:18Z
+content/first-order-logic/tableaux/proving-things-quant.tex	9	0	1	his slip in a line reference of the tableau kept; nothing else to fix	2026-12-22T14:18Z
+content/first-order-logic/tableaux/proving-things.tex	14	0	0	matches his text	2026-12-22T14:18Z
+content/first-order-logic/tableaux/quantifier-rules.tex	11	1	0	one fix: "there are no restrictions on the term t"	2026-12-22T14:18Z
+content/first-order-logic/tableaux/rules-and-proofs.tex	8	0	0	matches his text	2026-12-22T14:19Z
+content/first-order-logic/tableaux/soundness-identity.tex	6	0	1	his slip ($S$ for $\True$) kept; nothing else to fix	2026-12-22T14:19Z
+content/first-order-logic/tableaux/soundness.tex	22	1	1	one fix ("things that do not actually hold"); his $!A$/$!B$ slip in the quantifier cases kept	2026-12-22T14:19Z
+content/first-order-logic/tableaux/tableaux.tex	16	0	1	matches his text; esid his slips kept (id-0182)	2026-12-22T14:19Z
+content/history/biographies/alan-turing.tex	10	0	0	matches his text	2026-12-22T14:19Z
+content/history/biographies/alfred-tarski.tex	7	0	0	matches his text	2026-12-22T14:19Z
+content/history/biographies/alonzo-church.tex	7	1	0	one term fix (formula); "book reviews of the Journal" rendered "for", his intended sense	2026-12-22T14:19Z
+content/history/biographies/bertrand-russell.tex	9	0	0	matches his text	2026-12-22T14:19Z
+content/history/biographies/biographies.tex	13	0	0	matches his text	2026-12-22T14:20Z
+content/history/biographies/emmy-noether.tex	8	0	0	matches his text	2026-12-22T14:20Z
+content/history/biographies/ernst-zermelo.tex	8	1	0	one fix ("by 1951")	2026-12-22T14:20Z
+content/history/biographies/georg-cantor.tex	8	0	0	matches his text	2026-12-22T14:20Z
+content/history/biographies/gerhard-gentzen.tex	8	0	0	matches his text	2026-12-22T14:20Z
+content/history/biographies/julia-robinson.tex	9	1	0	one grammar fix	2026-12-22T14:20Z
+content/history/biographies/kurt-goedel.tex	11	0	0	matches his text	2026-12-22T14:20Z
+content/history/biographies/rozsa-peter.tex	9	1	0	one fix ("affluent")	2026-12-22T14:20Z
+content/history/history.tex	4	0	0	matches his text	2026-12-22T14:20Z
+content/history/set-theory/cantor-plane.tex	10	1	1	one fix ("almost immediately"); esid his slips kept (id-0184)	2026-12-22T14:21Z
+content/history/set-theory/hilbert-curve.tex	11	0	2	matches his text; his two slips kept	2026-12-22T14:21Z
+content/history/set-theory/infinitesimals.tex	10	2	0	two fixes ("would obtain", "ask them")	2026-12-22T14:21Z
+content/history/set-theory/limits.tex	11	0	1	matches his text; esid his slips kept (id-0190)	2026-12-22T14:21Z
+content/history/set-theory/mythology.tex	7	1	0	one fix ("don't believe the hype; or at least")	2026-12-22T14:21Z
+content/history/set-theory/pathologies.tex	7	0	0	matches his text ("Setidaknya" read as his "to say the least")	2026-12-22T14:21Z
+content/history/set-theory/set-theory.tex	3	0	0	matches his text	2026-12-22T14:21Z
+content/incompleteness/arithmetization-syntax/arithmetization-syntax.tex	11	0	0	matches his text	2026-12-22T14:22Z
+content/incompleteness/arithmetization-syntax/coding-formulas.tex	12	1	1	one grammar fix (capital token at sentence start); esid his slips kept (id-0195)	2026-12-22T14:22Z
+content/incompleteness/arithmetization-syntax/coding-symbols.tex	7	0	0	matches his text	2026-12-22T14:22Z
+content/incompleteness/arithmetization-syntax/coding-terms.tex	12	0	2	matches his text; esid his slips kept (id-0197, id-0198)	2026-12-22T14:22Z
+content/incompleteness/arithmetization-syntax/introduction.tex	6	0	0	matches his text	2026-12-22T14:22Z
+content/incompleteness/arithmetization-syntax/proofs-in-ax.tex	13	0	2	matches his text; his two slips kept	2026-12-22T14:22Z
+content/incompleteness/arithmetization-syntax/proofs-in-lk.tex	21	2	3	two fixes ("Some [operations]", his one-way "if"); his three slips kept	2026-12-22T14:22Z
+content/incompleteness/arithmetization-syntax/proofs-in-nd.tex	27	3	1	three fixes (an added gloss, two one-way "if"s); his unfinished sentence kept	2026-12-22T14:23Z
+content/incompleteness/arithmetization-syntax/substitution.tex	7	0	0	matches his text	2026-12-22T14:23Z
+content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex	15	1	0	one grammar fix ("follows from")	2026-12-22T14:23Z
+content/incompleteness/incompleteness-provability/fixed-point-lemma.tex	13	0	0	matches his text	2026-12-22T14:23Z
+content/incompleteness/incompleteness-provability/godels-paper.tex	3	0	0	matches his text	2026-12-22T14:23Z
+content/incompleteness/incompleteness-provability/incompleteness-provability.tex	11	0	0	matches his text	2026-12-22T14:23Z
+content/incompleteness/incompleteness-provability/introduction.tex	9	1	0	one fix ("suggests")	2026-12-22T14:24Z
+content/incompleteness/incompleteness-provability/lob-thm.tex	10	1	0	one fix ("suggests")	2026-12-22T14:24Z
+content/incompleteness/incompleteness-provability/provability-conditions.tex	5	1	0	one fix ("take it on faith")	2026-12-22T14:24Z
+content/incompleteness/incompleteness-provability/rosser-thm.tex	9	0	0	matches his text	2026-12-22T14:24Z
+content/incompleteness/incompleteness-provability/second-incompleteness-thm.tex	13	0	1	matches his text; esid his slips kept (id-0214)	2026-12-22T14:24Z
+content/incompleteness/incompleteness-provability/tarski-thm.tex	16	0	0	matches his text	2026-12-22T14:24Z
+content/incompleteness/incompleteness.tex	8	0	0	matches his text	2026-12-22T14:24Z
+content/incompleteness/introduction/definitions.tex	32	4	0	four grammar fixes (a capital token, three adjectives put after their nouns)	2026-12-22T14:25Z
+content/incompleteness/introduction/historical-background.tex	19	1	0	one fix ("the logic of mathematics")	2026-12-22T14:25Z
+content/incompleteness/introduction/introduction.tex	6	0	0	matches his text	2026-12-22T14:25Z
+content/incompleteness/introduction/overview.tex	9	1	1	one grammar fix (capital token at sentence start); his stray "s" kept	2026-12-22T14:25Z
+content/incompleteness/introduction/undecidability.tex	18	1	4	one grammar fix (capital token mid-sentence); his stray "s" on !!{represents} kept in four places	2026-12-22T14:26Z
+content/incompleteness/representability-in-q/basic-representable.tex	29	4	1	three term fixes (disjunct, "disjung"), one grammar fix (capital token); esid his slips kept (id-0224)	2026-12-22T14:26Z
+content/incompleteness/representability-in-q/beta-function.tex	12	0	0	matches his text; his "minimization" rendered "pencarian tak berbatas" (his own "unbounded search" for the same operator in the computability part) left as the edition has it	2026-12-22T14:27Z
+content/incompleteness/representability-in-q/c-representable.tex	20	0	1	matches his text; esid his slips kept (id-0230)	2026-12-22T14:27Z
+content/incompleteness/representability-in-q/c.tex	3	0	0	matches his text	2026-12-22T14:27Z
+content/incompleteness/representability-in-q/comp-representable.tex	5	2	0	two fixes ("representability", "questions")	2026-12-22T14:27Z
+content/incompleteness/representability-in-q/composition-representable.tex	11	1	0	one fix ("suggests")	2026-12-22T14:27Z
+content/incompleteness/representability-in-q/introduction.tex	10	1	0	one fix ("after Raphael Robinson")	2026-12-22T14:27Z
+content/incompleteness/representability-in-q/minimization-representable.tex	29	3	2	three term fixes (disjunct, "disjung"); his row for the garbled induction-step lines; esid his slips kept (id-0235)	2026-12-22T14:28Z
+content/incompleteness/representability-in-q/prim-rec.tex	5	0	0	matches his text	2026-12-22T14:28Z
+content/incompleteness/representability-in-q/representability-in-q.tex	13	0	0	matches his text ("Representabilitas" for his "Representability"; no glossary term for the noun)	2026-12-22T14:28Z
+content/incompleteness/representability-in-q/representable-comp.tex	9	1	2	one term fix ("representing"); two his rows (notation slips)	2026-12-22T14:28Z
+content/incompleteness/representability-in-q/representing-relations.tex	8	0	0	matches his text	2026-12-22T14:28Z
+content/incompleteness/representability-in-q/sigma1-completeness.tex	28	10	2	seven grammar fixes (capital tokens), one meaning fix ("a second application"), two term fixes (variable assignment, satisfaction); two his rows	2026-12-22T14:29Z
+content/incompleteness/representability-in-q/undecidability.tex	6	0	0	matches his text	2026-12-22T14:30Z
+content/incompleteness/theories-computability/complete-decidable.tex	7	0	0	matches his text	2026-12-22T14:30Z
+content/incompleteness/theories-computability/computably-axiomatizable.tex	6	0	0	matches his text	2026-12-22T14:30Z
+content/incompleteness/theories-computability/consis-with-q.tex	11	0	0	matches his text	2026-12-22T14:30Z
+content/incompleteness/theories-computability/extensions-of-q-not-decidable.tex	10	0	0	matches his text	2026-12-22T14:30Z
+content/incompleteness/theories-computability/first-incompleteness.tex	6	1	0	one fix (added "computably" removed)	2026-12-22T14:30Z
+content/incompleteness/theories-computability/inseparability.tex	6	0	0	matches his text	2026-12-22T14:31Z
+content/incompleteness/theories-computability/interpretability.tex	11	1	1	one fix (added "of arithmetic" removed); esid his slips kept (id-0248)	2026-12-22T14:31Z
+content/incompleteness/theories-computability/introduction.tex	5	1	0	one fix (parentheses round a reference)	2026-12-22T14:31Z
+content/incompleteness/theories-computability/oconsis-ext-of-q-undec.tex	6	0	0	matches his text	2026-12-22T14:31Z
+content/incompleteness/theories-computability/q-is-ce.tex	6	0	1	matches his text; esid his slips kept (id-0249)	2026-12-22T14:31Z
+content/incompleteness/theories-computability/theories-computability.tex	13	0	0	matches his text	2026-12-22T14:31Z
+content/intuitionistic-logic/introduction/axiomatic-derivations.tex	9	1	0	one grammar fix (capital token at sentence start)	2026-12-22T14:31Z
+content/intuitionistic-logic/introduction/bhk-interpretation.tex	17	2	1	two term fixes (validity); esid his slips kept (id-0250)	2026-12-22T14:31Z
+content/intuitionistic-logic/introduction/constructive-reasoning.tex	12	0	0	matches his text	2026-12-22T14:32Z
+content/intuitionistic-logic/introduction/introduction.tex	7	0	0	matches his text	2026-12-22T14:32Z
+content/intuitionistic-logic/introduction/natural-deduction.tex	30	1	1	one term fix (Conditional); one his row	2026-12-22T14:32Z
+content/intuitionistic-logic/introduction/syntax.tex	14	2	0	one grammar fix (word order of "denumerable"), one term fix (conditional)	2026-12-22T14:32Z
+content/intuitionistic-logic/intuitionistic-logic.tex	6	0	0	matches his text	2026-12-22T14:33Z
+content/intuitionistic-logic/semantics/introduction.tex	10	1	0	one term fix (conditional)	2026-12-22T14:33Z
+content/intuitionistic-logic/semantics/propositions.tex	7	0	0	matches his text	2026-12-22T14:33Z
+content/intuitionistic-logic/semantics/relational-models.tex	9	1	0	one term fix (validity)	2026-12-22T14:33Z
+content/intuitionistic-logic/semantics/semantic-notions.tex	10	0	0	matches his text	2026-12-22T14:33Z
+content/intuitionistic-logic/semantics/semantics.tex	4	0	0	matches his text	2026-12-22T14:33Z
+content/intuitionistic-logic/semantics/topological-semantics.tex	11	1	0	one term fix (propositional variable)	2026-12-22T14:33Z
+content/intuitionistic-logic/soundness-completeness/canonical-model.tex	6	2	0	two term fixes (partial order)	2026-12-22T14:33Z
+content/intuitionistic-logic/soundness-completeness/completeness-thm.tex	7	1	0	one term fix (linear order)	2026-12-22T14:33Z
+content/intuitionistic-logic/soundness-completeness/decidability.tex	7	1	0	one term fix (propositional variable)	2026-12-22T14:33Z
+content/intuitionistic-logic/soundness-completeness/lindenbaum.tex	18	1	3	one grammar fix (non-derivability word form); esid his slips kept (id-0258, id-0259, id-0260)	2026-12-22T14:34Z
+content/intuitionistic-logic/soundness-completeness/soundness-axd.tex	8	0	0	matches his text	2026-12-22T14:34Z
+content/intuitionistic-logic/soundness-completeness/soundness-completeness.tex	4	0	0	matches his text	2026-12-22T14:34Z
+content/intuitionistic-logic/soundness-completeness/soundness-nd.tex	19	0	1	matches his text; one his row	2026-12-22T14:34Z
+content/intuitionistic-logic/soundness-completeness/truth-lemma.tex	6	0	0	matches his text	2026-12-22T14:34Z
+content/intuitionistic-logic/tableaux/introduction.tex	6	0	1	matches his text; esid his slips kept (id-0264)	2026-12-22T14:34Z
+content/intuitionistic-logic/tableaux/proofs.tex	4	0	1	matches his text; esid his slips kept (id-0265)	2026-12-22T14:34Z
+content/intuitionistic-logic/tableaux/rules.tex	12	1	1	one term fix (conditional); one his row	2026-12-22T14:34Z
+content/intuitionistic-logic/tableaux/soundness.tex	22	0	4	matches his text; one his row (unfinished sentence); esid his slips kept (id-0268, id-0271, id-0272)	2026-12-22T14:34Z
+content/intuitionistic-logic/tableaux/tableaux.tex	4	0	0	matches his text	2026-12-22T14:34Z
+content/lambda-calculus/church-rosser/beta-eta-reduction.tex	12	0	1	matches his text; esid his slips kept (id-0274)	2026-12-22T14:34Z
+content/lambda-calculus/church-rosser/beta-reduction.tex	11	0	2	matches his text; esid his slips kept (id-0275, id-0276)	2026-12-22T14:34Z
+content/lambda-calculus/church-rosser/church-rosser.tex	3	0	0	matches his text	2026-12-22T14:35Z
+content/lambda-calculus/church-rosser/definitions-and-properties.tex	12	0	0	matches his text	2026-12-22T14:35Z
+content/lambda-calculus/church-rosser/parallel-beta-eta-reduction.tex	16	0	3	matches his text; one his row; esid his slips kept (id-0278, id-0280)	2026-12-22T14:35Z
+content/lambda-calculus/church-rosser/parallel-beta-reduction.tex	18	0	1	matches his text; one his row	2026-12-22T14:35Z
+content/lambda-calculus/introduction/basic-pr-lambda.tex	5	1	1	one fix ("nothing to say"); esid his slips kept (id-0283)	2026-12-22T14:35Z
+content/lambda-calculus/introduction/church-rosser.tex	5	0	0	matches his text	2026-12-22T14:35Z
+content/lambda-calculus/introduction/composition.tex	3	0	0	matches his text	2026-12-22T14:35Z
+content/lambda-calculus/introduction/computable-lambda.tex	4	1	0	one fix (added "also" in the title removed)	2026-12-22T14:35Z
+content/lambda-calculus/introduction/currying.tex	5	0	1	matches his text; esid his slips kept (id-0286)	2026-12-22T14:35Z
+content/lambda-calculus/introduction/fixed-point-combinator.tex	2	0	0	matches his text	2026-12-22T14:35Z
+content/lambda-calculus/introduction/introduction.tex	16	0	0	matches his text	2026-12-22T14:35Z
+content/lambda-calculus/introduction/lambda-computable.tex	4	0	0	matches his text	2026-12-22T14:36Z
+content/lambda-calculus/introduction/lambda-definability.tex	7	1	1	one fix ("rather simple"); esid his slips kept (id-0289)	2026-12-22T14:36Z
+content/lambda-calculus/introduction/minimization.tex	6	0	0	matches his text	2026-12-22T14:36Z
+content/lambda-calculus/introduction/overview.tex	8	0	0	matches his text	2026-12-22T14:36Z
+content/lambda-calculus/introduction/primitive-recursion.tex	11	0	1	matches his text; one his row	2026-12-22T14:36Z
+content/lambda-calculus/introduction/reduction.tex	6	0	0	matches his text	2026-12-22T14:36Z
+content/lambda-calculus/introduction/syntax.tex	7	1	0	one fix ("drive you crazy", register and degree)	2026-12-22T14:36Z
+content/lambda-calculus/lambda-calculus.tex	7	0	0	matches his text	2026-12-22T14:36Z
+content/lambda-calculus/lambda-definability/arithmetical-functions.tex	16	0	2	matches his text; esid his slips kept (id-0294, id-0295)	2026-12-22T14:36Z
+content/lambda-calculus/lambda-definability/fixpoints.tex	14	1	2	one grammar fix ("Let's abbreviate"); esid his slips kept (id-0297, id-0299)	2026-12-22T14:36Z
+content/lambda-calculus/lambda-definability/introduction.tex	9	0	0	matches his text	2026-12-22T14:37Z
+content/lambda-calculus/lambda-definability/lambda-definability.tex	4	0	0	matches his text	2026-12-22T14:37Z
+content/lambda-calculus/lambda-definability/lambda-definable-recursive.tex	5	3	0	three ours rows (added explanations in the proof sketch taken back to his text)	2026-12-22T14:37Z
+content/lambda-calculus/lambda-definability/lists.tex	7	0	0	matches his text	2026-12-22T14:37Z
+content/lambda-calculus/lambda-definability/minimization.tex	7	1	0	one fix (formula restored to his spacing)	2026-12-22T14:37Z
+content/lambda-calculus/lambda-definability/pairs.tex	6	0	0	matches his text	2026-12-22T14:37Z
+content/lambda-calculus/lambda-definability/partial-recursive-functions.tex	5	1	0	one fix (title is a statement)	2026-12-22T14:38Z
+content/lambda-calculus/lambda-definability/primitive-recursive-functions.tex	17	2	1	one meaning fix (title), one fix ("additional argument"); esid his slips kept (id-0305)	2026-12-22T14:38Z
+content/lambda-calculus/lambda-definability/truth-values.tex	8	0	0	matches his text	2026-12-22T14:38Z
+content/lambda-calculus/syntax/abbreviated-syntax.tex	5	0	0	matches his text	2026-12-22T14:38Z
+content/lambda-calculus/syntax/alpha.tex	35	0	3	three his rows (duplicate problem item, "we there is", M'/R' for M''/R'' in the corollary)	2026-12-22T14:39Z
+content/lambda-calculus/syntax/beta.tex	16	0	0	matches his text	2026-12-22T14:39Z
+content/lambda-calculus/syntax/conversion.tex	3	0	1	matches his text; esid his slips kept (id-0311)	2026-12-22T14:39Z
+content/lambda-calculus/syntax/de-bruijn.tex	12	0	0	matches his text	2026-12-22T14:39Z
+content/lambda-calculus/syntax/eta.tex	14	0	0	matches his text	2026-12-22T14:39Z
+content/lambda-calculus/syntax/free-variables.tex	14	0	0	matches his text	2026-12-22T14:39Z
+content/lambda-calculus/syntax/substitution.tex	18	0	4	four his rows (slips in the proofs of thm:notinfv and thm:infv)	2026-12-22T14:39Z
+content/lambda-calculus/syntax/syntax.tex	12	0	0	matches his text	2026-12-22T14:39Z
+content/lambda-calculus/syntax/term-revisited.tex	15	0	1	matches his text; esid his slips kept (id-0317)	2026-12-22T14:39Z
+content/lambda-calculus/syntax/terms.tex	6	0	0	matches his text	2026-12-22T14:39Z
+content/lambda-calculus/syntax/unique-readability.tex	11	0	0	matches his text	2026-12-22T14:39Z
+content/many-valued-logic/infinite-valued-logics/goedel.tex	13	0	0	matches his text	2026-12-22T14:39Z
+content/many-valued-logic/infinite-valued-logics/infinite-valued-logics.tex	5	0	0	matches his text	2026-12-22T14:39Z
+content/many-valued-logic/infinite-valued-logics/introduction.tex	4	0	1	one his row (bound in the definition of V_m)	2026-12-22T14:40Z
+content/many-valued-logic/infinite-valued-logics/lukasiewicz.tex	12	0	0	matches his text	2026-12-22T14:40Z
+content/many-valued-logic/many-valued-logic.tex	7	0	0	matches his text	2026-12-22T14:40Z
+content/many-valued-logic/sequent-calculus/introduction.tex	9	0	2	two his rows (index n/m in the sequent, missing v)	2026-12-22T14:40Z
+content/many-valued-logic/sequent-calculus/proof-theoretic-notions.tex	19	0	0	matches his text	2026-12-22T14:41Z
+content/many-valued-logic/sequent-calculus/propositional-rules.tex	23	0	0	matches his text	2026-12-22T14:41Z
+content/many-valued-logic/sequent-calculus/rules-and-proofs.tex	10	0	2	one his row (Gamma_1 for Gamma_i); esid his slips kept (id-0325)	2026-12-22T14:41Z
+content/many-valued-logic/sequent-calculus/sequent-calculus.tex	6	0	0	matches his text	2026-12-22T14:41Z
+content/many-valued-logic/sequent-calculus/structural-rules.tex	6	0	0	matches his text	2026-12-22T14:41Z
+content/many-valued-logic/syntax-and-semantics/connectives.tex	6	0	0	matches his text	2026-12-22T14:41Z
+content/many-valued-logic/syntax-and-semantics/formulas.tex	5	0	0	matches his text	2026-12-22T14:41Z
+content/many-valued-logic/syntax-and-semantics/introduction.tex	6	0	0	matches his text	2026-12-22T14:41Z
+content/many-valued-logic/syntax-and-semantics/matrices.tex	5	1	0	one term fix (element = anggota)	2026-12-22T14:41Z
+content/many-valued-logic/syntax-and-semantics/semantic-notions.tex	9	0	0	matches his text	2026-12-22T14:41Z
+content/many-valued-logic/syntax-and-semantics/sublogics.tex	7	0	0	matches his text	2026-12-22T14:41Z
+content/many-valued-logic/syntax-and-semantics/syntax-and-semantics.tex	9	0	0	matches his text	2026-12-22T14:42Z
+content/many-valued-logic/syntax-and-semantics/valuations-sat.tex	6	0	0	matches his text	2026-12-22T14:42Z
+content/many-valued-logic/three-valued-logics/goedel.tex	9	0	0	matches his text	2026-12-22T14:42Z
+content/many-valued-logic/three-valued-logics/introduction.tex	4	0	0	matches his text	2026-12-22T14:42Z
+content/many-valued-logic/three-valued-logics/kleene.tex	15	0	0	matches his text	2026-12-22T14:42Z
+content/many-valued-logic/three-valued-logics/lukasiewicz.tex	18	0	2	one his row (repeated argument pair); esid his slips kept (id-0333)	2026-12-22T14:42Z
+content/many-valued-logic/three-valued-logics/multiple-designation.tex	23	0	3	three his rows (base case equation, B for C twice)	2026-12-22T14:42Z
+content/many-valued-logic/three-valued-logics/three-valued-logics.tex	7	0	0	matches his text	2026-12-22T14:42Z
+content/methods/induction/induction-on-N.tex	14	1	1	one his row (n for k), one term fix (conditional = implikasi)	2026-12-22T14:42Z
+content/methods/induction/induction.tex	8	0	0	matches his text	2026-12-22T14:42Z
+content/methods/induction/inductive-definitions.tex	14	3	1	two term fixes (conditional = implikasi), one grammar fix ("the proposition follows"); esid his slips kept (id-0339)	2026-12-22T14:43Z
+content/methods/induction/introduction.tex	6	0	0	matches his text	2026-12-22T14:43Z
+content/methods/induction/relations.tex	19	0	0	matches his text	2026-12-22T14:43Z
+content/methods/induction/strong-induction.tex	6	2	1	two term fixes (conditional = implikasi), one his row (P(0) for P(l))	2026-12-22T14:43Z
+content/methods/induction/structural-induction.tex	11	0	0	matches his text	2026-12-22T14:43Z
+content/methods/methods.tex	5	0	0	matches his text	2026-12-22T14:43Z
+content/methods/proofs/cant-do-it.tex	7	0	0	matches his text	2026-12-22T14:43Z
+content/methods/proofs/example-1.tex	10	0	0	matches his text	2026-12-22T14:43Z
+content/methods/proofs/example-2.tex	5	3	0	two term fixes (conditional = implikasi; excluded middle = tiada jalan tengah), one meaning fix ("followed from")	2026-12-22T14:43Z
+content/methods/proofs/inference-patterns.tex	42	14	1	conditional = implikasi throughout (9 term rows), conjunct = konjung, four "follows from" rows, one his row (x for A)	2026-12-22T14:44Z
+content/methods/proofs/introduction.tex	7	7	0	untranslated "system" (3), valid, formula, conditional (2), "follows from"	2026-12-22T14:44Z
+content/methods/proofs/proof-by-contradiction.tex	18	2	1	one term fix (conditional), one grammar fix ("a contradiction follows"), one his row (C for A cup B)	2026-12-22T14:45Z
+content/methods/proofs/proofs.tex	12	0	0	matches his text	2026-12-22T14:45Z
+content/methods/proofs/reading-proofs.tex	11	1	0	one fix ("follows from")	2026-12-22T14:45Z
+content/methods/proofs/resources.tex	7	0	0	matches his text	2026-12-22T14:45Z
+content/methods/proofs/starting-proofs.tex	6	0	0	matches his text	2026-12-22T14:45Z
+content/methods/proofs/using-definitions.tex	13	1	0	one fix ("follows from"); l.55 "dalam bahasa sumber" kept: his "(we abbreviate this to ``iff'')" is false of the Indonesian text, which writes "jika dan hanya jika"	2026-12-22T14:45Z
+content/model-theory/basics/basics.tex	9	0	0	matches his text	2026-12-22T14:45Z
+content/model-theory/basics/dlo.tex	7	0	0	matches his text	2026-12-22T14:45Z
+content/model-theory/basics/isomorphism.tex	10	3	0	two ours rows (added quantifier over arguments in the isomorphism clauses), one meaning fix (definable)	2026-12-22T14:45Z
+content/model-theory/basics/nonstandard-arithmetic.tex	14	6	1	assignment, linear order (2), formula (2), adjective order, signature; one his row (x for x* in item 9)	2026-12-22T14:46Z
+content/model-theory/basics/overspill.tex	5	0	0	matches his text	2026-12-22T14:46Z
+content/model-theory/basics/partial-iso.tex	23	0	1	matches his text; esid his slips kept (id-0353)	2026-12-22T14:46Z
+content/model-theory/basics/reducts-and-expansions.tex	7	0	0	matches his text	2026-12-22T14:46Z
+content/model-theory/basics/substructures.tex	4	0	1	matches his text; esid his slips kept (id-0357)	2026-12-22T14:46Z
+content/model-theory/basics/theory-of-m.tex	10	1	0	one ours row (added justification in the proof of prop:equiv)	2026-12-22T14:46Z
+content/model-theory/interpolation/definability.tex	8	1	1	one grammar fix ("the conclusion follows"); "an L∪{P}-model ... the corresponding L∪{P'}-model" rendered with "dalam bahasa", kept as a rewording; esid his slips kept (id-0358)	2026-12-22T14:47Z
+content/model-theory/interpolation/interpolation-proof.tex	14	1	2	one grammar fix ("This follows because"); esid his slips kept (id-0360, id-0361)	2026-12-22T14:47Z
+content/model-theory/interpolation/interpolation.tex	6	0	0	matches his text	2026-12-22T14:47Z
+content/model-theory/interpolation/introduction.tex	4	0	0	matches his text	2026-12-22T14:47Z
+content/model-theory/interpolation/separation.tex	9	0	1	matches his text; one his row ($\delta$ for $!H$)	2026-12-22T14:47Z
+content/model-theory/lindstrom/abstract-logics.tex	7	3	1	one ours row (constants), satisfaction term, hedge "perhaps"; one his row (Renaming Property); "comes down to extensionality" as "merupakan akibat ekstensionalitas" kept as a rewording	2026-12-22T14:48Z
+content/model-theory/lindstrom/introduction.tex	2	0	0	matches his text	2026-12-22T14:48Z
+content/model-theory/lindstrom/lindstrom-proof.tex	11	3	2	added "now immediately", extension rendered as expansion, sentence-initial token capital; esid his slips kept (id-0367, id-0368)	2026-12-22T14:48Z
+content/model-theory/lindstrom/lindstrom.tex	6	0	0	matches his text	2026-12-22T14:48Z
+content/model-theory/lindstrom/ls-property.tex	12	2	3	one ours row (constants), emphasis restored; three his rows (id-0371 slips)	2026-12-22T14:49Z
+content/model-theory/model-theory.tex	7	0	0	matches his text	2026-12-22T14:49Z
+content/model-theory/models-of-arithmetic/computable-models.tex	10	0	3	matches his text; three his rows (id-0372, id-0373 slips)	2026-12-22T14:49Z
+content/model-theory/models-of-arithmetic/introduction.tex	4	1	2	sentence-initial token capital; two his rows (missing $x$; operations of M on numbers)	2026-12-22T14:49Z
+content/model-theory/models-of-arithmetic/models-of-arithmetic.tex	8	0	0	matches his text	2026-12-22T14:49Z
+content/model-theory/models-of-arithmetic/models-of-pa.tex	32	2	2	two grammar fixes (derive in the problem; "It follows that"); two his rows (id-0375, id-0376 slips)	2026-12-22T14:50Z
+content/model-theory/models-of-arithmetic/models-of-q.tex	11	0	3	matches his text; his slips of id-0381 and id-0382	2026-12-22T14:50Z
+content/model-theory/models-of-arithmetic/non-standard-models.tex	11	1	3	sentence-initial token capital; his slips of id-0383 and id-0384	2026-12-22T14:50Z
+content/model-theory/models-of-arithmetic/standard-models.tex	15	1	1	sentence-initial token capital; his slip of id-0385	2026-12-22T14:50Z
+content/normal-modal-logic/axioms-systems/axioms-systems.tex	3	0	0	matches his text	2026-12-22T14:51Z
+content/normal-modal-logic/axioms-systems/consistency.tex	7	1	1	added emphasis removed; esid his slips kept (id-0387)	2026-12-22T14:51Z
+content/normal-modal-logic/axioms-systems/derived-rules.tex	22	0	1	matches his text; esid his slips kept (id-0388)	2026-12-22T14:51Z
+content/normal-modal-logic/axioms-systems/duals.tex	5	0	0	matches his text	2026-12-22T14:51Z
+content/normal-modal-logic/axioms-systems/introduction.tex	9	1	0	"so-called" restored	2026-12-22T14:51Z
+content/normal-modal-logic/axioms-systems/logics-proofs.tex	10	2	0	parentheses restored, "may wish to"	2026-12-22T14:51Z
+content/normal-modal-logic/axioms-systems/more-proofs-in-K.tex	12	0	0	matches his text	2026-12-22T14:51Z
+content/normal-modal-logic/axioms-systems/normal-logics.tex	16	0	1	matches his text; esid his slips kept (id-0391)	2026-12-22T14:51Z
+content/normal-modal-logic/axioms-systems/proofs-in-K.tex	12	0	0	matches his text	2026-12-22T14:51Z
+content/normal-modal-logic/axioms-systems/proofs-modal-systems.tex	10	1	0	hedge "should not surprise"	2026-12-22T14:51Z
+content/normal-modal-logic/axioms-systems/provability-from-set.tex	4	0	0	matches his text	2026-12-22T14:51Z
+content/normal-modal-logic/axioms-systems/provability-properties.tex	5	1	0	property name Cut	2026-12-22T14:52Z
+content/normal-modal-logic/axioms-systems/soundness.tex	5	1	1	passive "can be derived"; esid his slips kept (id-0393)	2026-12-22T14:52Z
+content/normal-modal-logic/axioms-systems/systems-distinct.tex	16	0	0	matches his text	2026-12-22T14:52Z
+content/normal-modal-logic/completeness/canonical-models.tex	4	0	0	matches his text	2026-12-22T14:52Z
+content/normal-modal-logic/completeness/complete-consistent-sets.tex	17	0	1	matches his text; his slip in the biconditional case	2026-12-22T14:52Z
+content/normal-modal-logic/completeness/completeness-K.tex	11	0	0	matches his text	2026-12-22T14:52Z
+content/normal-modal-logic/completeness/completeness.tex	3	0	0	matches his text	2026-12-22T14:52Z
+content/normal-modal-logic/completeness/frame-completeness.tex	19	1	0	"will follow if"	2026-12-22T14:52Z
+content/normal-modal-logic/completeness/introduction.tex	7	0	1	matches his text; his formula slip kept	2026-12-22T14:52Z
+content/normal-modal-logic/completeness/lindenbaums-lemma.tex	12	0	1	matches his text; esid his slips kept (id-0400)	2026-12-22T14:53Z
+content/normal-modal-logic/completeness/modalities-ccs.tex	27	0	0	matches his text; "assignment $V^\Sigma$" as "penetapan", the edition's word for the modal valuation assignment	2026-12-22T14:53Z
+content/normal-modal-logic/completeness/truth-lemma.tex	17	0	0	matches his text	2026-12-22T14:53Z
+content/normal-modal-logic/filtrations/S5-decidable.tex	5	0	1	matches his text; esid his slips kept (id-0403)	2026-12-22T14:53Z
+content/normal-modal-logic/filtrations/S5-fmp.tex	12	0	0	matches his text	2026-12-22T14:53Z
+content/normal-modal-logic/filtrations/euclidean-filtrations.tex	9	0	2	matches his text; esid his slips kept (id-0406, id-0407)	2026-12-22T14:53Z
+content/normal-modal-logic/filtrations/examples-of-filtrations.tex	23	0	1	matches his text; esid his slips kept (id-0410)	2026-12-22T14:53Z
+content/normal-modal-logic/filtrations/filtrations-def.tex	19	0	0	matches his text	2026-12-22T14:53Z
+content/normal-modal-logic/filtrations/filtrations.tex	3	0	0	matches his text	2026-12-22T14:53Z
+content/normal-modal-logic/filtrations/finite.tex	5	0	0	matches his text; his garbled clause ("$!A \in \Gamma$ either") rendered with its meaning	2026-12-22T14:53Z
+content/normal-modal-logic/filtrations/introduction.tex	9	1	1	sentence-initial token capital; his slip in the case without accessibility	2026-12-22T14:54Z
+content/normal-modal-logic/filtrations/more-filtrations.tex	8	0	0	matches his text	2026-12-22T14:54Z
+content/normal-modal-logic/filtrations/preliminaries.tex	10	0	1	matches his text; esid his slips kept (id-0414)	2026-12-22T14:54Z
+content/normal-modal-logic/frame-definability/definability.tex	16	1	1	"etc." restored; his formula slip kept	2026-12-22T14:54Z
+content/normal-modal-logic/frame-definability/equivalence-S5.tex	14	0	0	matches his text	2026-12-22T14:54Z
+content/normal-modal-logic/frame-definability/first-order-definability.tex	8	1	1	our added period in the display put back to his text; esid his slips kept (id-0416)	2026-12-22T14:54Z
+content/normal-modal-logic/frame-definability/frame-definability.tex	3	0	0	matches his text	2026-12-22T14:54Z
+content/normal-modal-logic/frame-definability/frames.tex	8	0	0	matches his text	2026-12-22T14:54Z
+content/normal-modal-logic/frame-definability/introduction.tex	7	1	1	"variable assignment" in the edition's term; esid his slips kept (id-0417)	2026-12-22T14:55Z
+content/normal-modal-logic/frame-definability/properties-accessibility.tex	15	0	1	matches his text; esid his slips kept (id-0418)	2026-12-22T14:55Z
+content/normal-modal-logic/frame-definability/second-order-definability.tex	15	4	1	verum case slip kept; added "therefore" removed; added display periods put back; variable assignment in the edition's term	2026-12-22T14:55Z
+content/normal-modal-logic/normal-modal-logic.tex	10	0	0	matches his text	2026-12-22T14:55Z
+content/normal-modal-logic/sequent-calculus/introduction.tex	4	0	0	matches his text	2026-12-22T14:55Z
+content/normal-modal-logic/sequent-calculus/more-rules.tex	13	0	3	matches his text; esid his slips kept (id-0423, id-0424, id-0425)	2026-12-22T14:55Z
+content/normal-modal-logic/sequent-calculus/proofs-in-K.tex	8	0	1	matches his text; esid his slips kept (id-0426)	2026-12-22T14:55Z
+content/normal-modal-logic/sequent-calculus/rules-for-K.tex	6	0	0	matches his text	2026-12-22T14:56Z
+content/normal-modal-logic/sequent-calculus/sequent-calculus.tex	3	0	0	matches his text	2026-12-22T14:56Z
+content/normal-modal-logic/syntax-and-semantics/entailment.tex	9	0	0	matches his text	2026-12-22T14:56Z
+content/normal-modal-logic/syntax-and-semantics/introduction.tex	9	0	0	matches his text; "perangkai uner" for unary connectives left (no glossary entry for connective)	2026-12-22T14:56Z
+content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex	26	0	0	matches his text	2026-12-22T14:56Z
+content/normal-modal-logic/syntax-and-semantics/modal-validity.tex	9	0	0	matches his text	2026-12-22T14:56Z
+content/normal-modal-logic/syntax-and-semantics/normal-modal-logics.tex	7	1	0	our added comma in the display put back to his text	2026-12-22T14:56Z
+content/normal-modal-logic/syntax-and-semantics/relational-models.tex	6	0	0	matches his text	2026-12-22T14:56Z
+content/normal-modal-logic/syntax-and-semantics/schemas.tex	21	1	0	sentence-initial token capital	2026-12-22T14:57Z
+content/normal-modal-logic/syntax-and-semantics/substitution.tex	5	1	2	"the formula" for "a formula" in the closing sentence of the definition; two his rows (substitution applied to half the formula, esid id-0432)	2026-12-22T14:57Z
+content/normal-modal-logic/syntax-and-semantics/syntax-and-semantics.tex	3	0	0	matches his text	2026-12-22T14:57Z
+content/normal-modal-logic/syntax-and-semantics/tautological-instances.tex	8	1	2	excluded middle in the edition's term; two his rows (negation-case justification, lif for liff; esid id-0433)	2026-12-22T14:57Z
+content/normal-modal-logic/syntax-and-semantics/truth-at-w.tex	11	0	1	matches his text; his slip kept	2026-12-22T15:02Z
+content/normal-modal-logic/syntax-and-semantics/truth-in-model.tex	9	1	0	"It does not follow" put in grammatical Indonesian	2026-12-22T15:02Z
+content/normal-modal-logic/tableaux/completeness.tex	21	1	4	our added display comma put back; his slips kept	2026-12-22T15:03Z
+content/normal-modal-logic/tableaux/countermodels.tex	5	3	1	word order of "potentially have to"; pronoun capital; his slips kept	2026-12-22T15:03Z
+content/normal-modal-logic/tableaux/introduction.tex	5	1	0	sentence-initial token capital	2026-12-22T15:03Z
+content/normal-modal-logic/tableaux/more-rules.tex	8	1	1	token capital inside the caption; his slip kept	2026-12-22T15:03Z
+content/normal-modal-logic/tableaux/more-soundness.tex	19	0	1	matches his text; his slip kept	2026-12-22T15:03Z
+content/normal-modal-logic/tableaux/proofs-in-K.tex	6	0	0	matches his text	2026-12-22T15:03Z
+content/normal-modal-logic/tableaux/rules-for-K.tex	13	0	2	matches his text; his slips kept	2026-12-22T15:04Z
+content/normal-modal-logic/tableaux/simple-S5.tex	5	1	0	"valuation" in the glossary term	2026-12-22T15:04Z
+content/normal-modal-logic/tableaux/soundness.tex	24	1	4	pronoun capital; his slips kept	2026-12-22T15:04Z
+content/normal-modal-logic/tableaux/tableaux.tex	4	0	0	matches his text	2026-12-22T15:04Z
+content/open-logic-about.tex	4	0	0	matches his text	2026-12-22T15:04Z
+content/proof-theory/cut-elimination/ce-largest.tex	20	10	2	sentence-initial tokens capitalized; "follows" idiom; his slips kept	2026-12-22T15:05Z
+content/proof-theory/cut-elimination/ce-topmost.tex	37	13	4	sentence-initial tokens capitalized; "permuting" in the edition's word; his slips kept; later: "eigenvariabel" put in the glossary term "variabel eigen"	2026-12-22T15:06Z
+content/proof-theory/cut-elimination/cut-elimination.tex	3	0	0	matches his text	2026-12-22T15:06Z
+content/proof-theory/cut-elimination/interpolation.tex	33	14	1	display punctuation not in his text; sentence-initial token; "for no A" construction; his slip kept; later: "eigenvariabel" put in the glossary term "variabel eigen"	2026-12-22T15:08Z
+content/proof-theory/cut-elimination/introduction.tex	9	1	0	sentence-initial token capitalized	2026-12-22T15:08Z
+content/proof-theory/cut-elimination/intuitionistic.tex	1	3	0	sentence-initial tokens; his unfinished sentence restored	2026-12-22T15:08Z
+content/proof-theory/cut-elimination/midsequent.tex	17	4	2	"proper" term; prove token; sentence-initial tokens; esid his slips kept (id-0469, id-0471)	2026-12-22T15:09Z
+content/proof-theory/natural-deduction/grafting.tex	11	1	2	"grafting onto the assumptions of others"; his slips kept	2026-12-22T15:10Z
+content/proof-theory/natural-deduction/introduction.tex	10	8	0	"rule" restored; glossary terms; prove token; sentence-initial token	2026-12-22T15:10Z
+content/proof-theory/natural-deduction/natural-deduction.tex	3	0	0	matches his text	2026-12-22T15:10Z
+content/proof-theory/natural-deduction/quantifiers.tex	12	1	2	sentence-initial token; his slips kept	2026-12-22T15:11Z
+content/proof-theory/natural-deduction/rules-N1.tex	1	0	0	matches his text	2026-12-22T15:11Z
+content/proof-theory/natural-deduction/rules-N2.tex	1	0	0	matches his text	2026-12-22T15:11Z
+content/proof-theory/natural-deduction/rules-proofs.tex	16	6	4	sentence-initial tokens; glossary term; his slips kept	2026-12-22T15:11Z
+content/proof-theory/natural-deduction/sequents.tex	15	1	2	sentence-initial token; his slips kept	2026-12-22T15:11Z
+content/proof-theory/natural-deduction/translation-G2i.tex	8	2	8	"relabel" restored; his slips kept	2026-12-22T15:12Z
+content/proof-theory/natural-deduction/translation-N2i.tex	6	0	1	matches his text; his slip kept	2026-12-22T15:12Z
+content/proof-theory/normalization/introduction.tex	5	0	2	matches his text; his slips kept	2026-12-22T15:12Z
+content/proof-theory/normalization/normalization-thm.tex	9	0	0	matches his text	2026-12-22T15:12Z
+content/proof-theory/normalization/normalization.tex	3	0	0	matches his text	2026-12-22T15:12Z
+content/proof-theory/normalization/permutations.tex	13	1	1	"regular" in the defined term; his slip kept	2026-12-22T15:13Z
+content/proof-theory/normalization/reductions.tex	10	1	1	sentence-initial token; his slip kept	2026-12-22T15:13Z
+content/proof-theory/normalization/segments.tex	8	1	1	verb restored; his slip kept	2026-12-22T15:13Z
+content/proof-theory/normalization/translations.tex	20	0	8	matches his text; his slips kept	2026-12-22T15:13Z
+content/proof-theory/proof-search/completeness.tex	24	2	1	"follows from"; spelling; his slip kept	2026-12-22T15:13Z
+content/proof-theory/proof-search/introduction.tex	10	1	0	"(i.e., is fool-proof)" restored	2026-12-22T15:14Z
+content/proof-theory/proof-search/proof-search.tex	3	0	0	matches his text	2026-12-22T15:14Z
+content/proof-theory/proof-search/rules-Tc.tex	1	0	0	matches his text	2026-12-22T15:14Z
+content/proof-theory/proof-search/search-algorithm.tex	17	0	0	matches his text	2026-12-22T15:14Z
+content/proof-theory/proof-search/tableaux.tex	14	4	0	"not valid"; "finitely branching"; sentence-initial tokens	2026-12-22T15:14Z
+content/proof-theory/proof-theory.tex	4	0	0	matches his text	2026-12-22T15:14Z
+content/proof-theory/propositions-as-types/introduction.tex	9	3	1	"discharged" in the glossary term; his column spec restored; his slip kept	2026-12-22T15:14Z
+content/proof-theory/propositions-as-types/normalization.tex	19	1	4	"then follows"; his slips kept	2026-12-22T15:15Z
+content/proof-theory/propositions-as-types/proof-terms.tex	10	6	2	"discharge" in the glossary term; prove token; doubled word; his slips kept	2026-12-22T15:15Z
+content/proof-theory/propositions-as-types/proofs-to-terms.tex	6	1	0	sentence-initial token	2026-12-22T15:15Z
+content/proof-theory/propositions-as-types/propositions-as-types.tex	4	0	0	matches his text	2026-12-22T15:15Z
+content/proof-theory/propositions-as-types/reduction.tex	10	1	3	his defined term "reductum"; his slips kept	2026-12-22T15:16Z
+content/proof-theory/propositions-as-types/rules-tN2.tex	1	0	0	matches his text	2026-12-22T15:16Z
+content/proof-theory/propositions-as-types/rules-tN3.tex	1	0	0	matches his text	2026-12-22T15:16Z
+content/proof-theory/propositions-as-types/sequent-natural-deduction.tex	11	1	7	"derived" in the object-focus form; his slips kept	2026-12-22T15:16Z
+content/proof-theory/propositions-as-types/terms-to-proofs.tex	4	0	0	matches his text	2026-12-22T15:16Z
+content/proof-theory/propositions-as-types/type-preservation.tex	9	2	0	his term "reductum"	2026-12-22T15:16Z
+content/proof-theory/propositions-as-types/types.tex	13	2	0	"classical" lambda calculus	2026-12-22T15:17Z
+content/proof-theory/sequent-calculus/admissible-derivable.tex	20	4	2	"can be proved" in the object-focus form; his slips kept	2026-12-22T15:17Z
+content/proof-theory/sequent-calculus/interpretation-rules.tex	10	2	0	"follows from"; "prove" in the object-focus form	2026-12-22T15:17Z
+content/proof-theory/sequent-calculus/introduction.tex	14	1	0	"follow correctly by a rule"	2026-12-22T15:18Z
+content/proof-theory/sequent-calculus/invertibility.tex	25	1	2	"But then"; his slips kept	2026-12-22T15:18Z
+content/proof-theory/sequent-calculus/proof-examples.tex	22	0	8	his slips kept	2026-12-22T15:18Z
+content/proof-theory/sequent-calculus/quantifiers.tex	10	0	0	matches his text	2026-12-22T15:19Z
+content/proof-theory/sequent-calculus/rules-G1c.tex	1	0	0	matches his text	2026-12-22T15:19Z
+content/proof-theory/sequent-calculus/rules-G1i.tex	1	0	1	his slip kept	2026-12-22T15:19Z
+content/proof-theory/sequent-calculus/rules-G2c.tex	1	0	0	matches his text	2026-12-22T15:19Z
+content/proof-theory/sequent-calculus/rules-G3c.tex	1	0	0	matches his text	2026-12-22T15:19Z
+content/proof-theory/sequent-calculus/rules-G3i.tex	1	0	3	his slips kept	2026-12-22T15:19Z
+content/proof-theory/sequent-calculus/rules-LK.tex	1	0	0	matches his text	2026-12-22T15:19Z
+content/proof-theory/sequent-calculus/rules-mG3i.tex	1	0	3	his slips kept	2026-12-22T15:19Z
+content/proof-theory/sequent-calculus/rules-proofs.tex	13	3	0	sentence-initial tokens	2026-12-22T15:19Z
+content/proof-theory/sequent-calculus/sequent-calculus.tex	3	0	0	matches his text	2026-12-22T15:20Z
+content/proof-theory/sequent-calculus/translations.tex	9	0	1	his slip kept	2026-12-22T15:20Z
+content/propositional-logic/propositional-logic.tex	13	0	0	matches his text	2026-12-22T15:20Z
+content/propositional-logic/syntax-and-semantics/completeness.tex	14	0	0	matches his text	2026-12-22T15:20Z
+content/propositional-logic/syntax-and-semantics/formation-sequences.tex	13	0	2	his slips kept	2026-12-22T15:20Z
+content/propositional-logic/syntax-and-semantics/formulas.tex	31	0	0	matches his text	2026-12-22T15:20Z
+content/propositional-logic/syntax-and-semantics/introduction.tex	6	4	0	"satisfaction" in the glossary term	2026-12-22T15:20Z
+content/propositional-logic/syntax-and-semantics/preliminaries.tex	20	0	0	matches his text	2026-12-22T15:20Z
+content/propositional-logic/syntax-and-semantics/semantic-notions.tex	14	0	0	matches his text	2026-12-22T15:21Z
+content/propositional-logic/syntax-and-semantics/soundness.tex	5	0	1	his slip kept	2026-12-22T15:21Z
+content/propositional-logic/syntax-and-semantics/syntax-and-semantics.tex	9	0	0	matches his text	2026-12-22T15:21Z
+content/propositional-logic/syntax-and-semantics/valuations-sat.tex	19	3	0	"satisfaction" in the glossary term	2026-12-22T15:21Z
+content/reference/fraktur-alphabet/fraktur-alphabet.tex	2	0	0	matches his text	2026-12-22T15:21Z
+content/reference/greek-alphabet/greek-alphabet.tex	2	0	0	matches his text (Indonesian spellings of the letter names)	2026-12-22T15:21Z
+content/reference/reference.tex	5	0	0	matches his text	2026-12-22T15:21Z
+content/second-order-logic/metatheory/compactness.tex	7	0	1	his slip kept	2026-12-22T15:21Z
+content/second-order-logic/metatheory/introduction.tex	4	0	0	matches his text	2026-12-22T15:21Z
+content/second-order-logic/metatheory/loewenheim-skolem.tex	7	0	0	matches his text	2026-12-22T15:21Z
+content/second-order-logic/metatheory/metatheory.tex	7	0	0	matches his text	2026-12-22T15:21Z
+content/second-order-logic/metatheory/second-order-arithmetic.tex	15	2	2	"conjunct" in the glossary term; "should be clear"; his slips kept	2026-12-22T15:22Z
+content/second-order-logic/metatheory/undecidability-and-axiomatizability.tex	6	0	1	his slip kept	2026-12-22T15:22Z
+content/second-order-logic/second-order-logic.tex	6	0	0	matches his text	2026-12-22T15:22Z
+content/second-order-logic/sol-and-set-theory/cardinalities.tex	7	0	3	his slips kept	2026-12-22T15:22Z
+content/second-order-logic/sol-and-set-theory/comparing-sets.tex	12	0	0	matches his text	2026-12-22T15:22Z
+content/second-order-logic/sol-and-set-theory/introduction.tex	3	0	0	matches his text	2026-12-22T15:22Z
+content/second-order-logic/sol-and-set-theory/power-of-continuum.tex	17	0	2	his slips kept	2026-12-22T15:22Z
+content/second-order-logic/sol-and-set-theory/sol-and-set-theory.tex	7	0	0	matches his text	2026-12-22T15:22Z
+content/second-order-logic/syntax-and-semantics/expressive-power.tex	7	0	0	matches his text	2026-12-22T15:22Z
+content/second-order-logic/syntax-and-semantics/inf-count.tex	10	2	0	"conditional" in the glossary term; sentence-initial token	2026-12-22T15:23Z
+content/second-order-logic/syntax-and-semantics/introduction.tex	4	0	0	matches his text	2026-12-22T15:23Z
+content/second-order-logic/syntax-and-semantics/language-of-sol.tex	5	2	0	"denumerable" rendered without the plural s	2026-12-22T15:23Z
+content/second-order-logic/syntax-and-semantics/satisfaction.tex	19	2	0	sentence-initial tokens	2026-12-22T15:23Z
+content/second-order-logic/syntax-and-semantics/semantic-notions.tex	5	0	0	matches his text	2026-12-22T15:23Z
+content/second-order-logic/syntax-and-semantics/syntax-and-semantics.tex	9	0	0	matches his text	2026-12-22T15:23Z
+content/second-order-logic/syntax-and-semantics/terms-formulas.tex	14	2	0	"denumerable" rendered without the plural s	2026-12-22T15:23Z
+content/set-theory/card-arithmetic/card-arithmetic.tex	3	0	0	matches his text	2026-12-22T15:23Z
+content/set-theory/card-arithmetic/ch.tex	22	0	1	his slip kept	2026-12-22T15:23Z
+content/set-theory/card-arithmetic/expotough.tex	14	0	0	matches his text	2026-12-22T15:24Z
+content/set-theory/card-arithmetic/fix.tex	19	1	0	"follows"	2026-12-22T15:24Z
+content/set-theory/card-arithmetic/opps.tex	23	0	0	matches his text	2026-12-22T15:24Z
+content/set-theory/card-arithmetic/simp.tex	16	1	0	"by hypothesis"	2026-12-22T15:24Z
+content/set-theory/cardinals/cardinals.tex	3	0	0	matches his text	2026-12-22T15:24Z
+content/set-theory/cardinals/cardsasords.tex	11	0	0	matches his text	2026-12-22T15:24Z
+content/set-theory/cardinals/classing.tex	28	0	0	matches his text	2026-12-22T15:24Z
+content/set-theory/cardinals/cp.tex	4	0	0	matches his text	2026-12-22T15:24Z
+content/set-theory/cardinals/hp.tex	9	0	0	matches his text	2026-12-22T15:24Z
+content/set-theory/cardinals/milestone.tex	4	0	0	matches his text	2026-12-22T15:24Z
+content/set-theory/choice/banach.tex	9	1	0	"fall out from the injunction"	2026-12-22T15:25Z
+content/set-theory/choice/choice.tex	3	0	0	matches his text	2026-12-22T15:25Z
+content/set-theory/choice/countablechoice.tex	19	1	1	his slip kept; "follows"	2026-12-22T15:25Z
+content/set-theory/choice/hartogs.tex	9	0	3	his slips kept	2026-12-22T15:25Z
+content/set-theory/choice/introduction.tex	3	0	0	matches his text	2026-12-22T15:25Z
+content/set-theory/choice/justifications.tex	10	0	0	matches his text	2026-12-22T15:25Z
+content/set-theory/choice/tarskiscott.tex	11	0	0	matches his text	2026-12-22T15:25Z
+content/set-theory/choice/vitali.tex	34	4	2	his slips kept; "follows from"; "`simple'"; "not ... so much as"	2026-12-22T15:26Z
+content/set-theory/choice/wellorderingproblem.tex	15	0	1	his slip kept	2026-12-22T15:26Z
+content/set-theory/ord-arithmetic/addition.tex	23	6	0	display periods not in his text; "{not}" without emphasis	2026-12-22T15:26Z
+content/set-theory/ord-arithmetic/exponentiation.tex	6	0	1	his slip kept	2026-12-22T15:26Z
+content/set-theory/ord-arithmetic/introduction.tex	4	0	0	matches his text	2026-12-22T15:26Z
+content/set-theory/ord-arithmetic/multiplication.tex	16	0	0	matches his text	2026-12-22T15:26Z
+content/set-theory/ord-arithmetic/ord-arithmetic.tex	3	0	0	matches his text	2026-12-22T15:27Z
+content/set-theory/ord-arithmetic/using-addition.tex	17	0	0	matches his text	2026-12-22T15:27Z
+content/set-theory/ordinals/basic.tex	32	1	0	"it will follow"	2026-12-22T15:28Z
+content/set-theory/ordinals/idea.tex	4	0	0	matches his text	2026-12-22T15:28Z
+content/set-theory/ordinals/introduction.tex	4	0	0	matches his text	2026-12-22T15:28Z
+content/set-theory/ordinals/iso.tex	21	1	1	"it will follow"; his slip kept	2026-12-22T15:28Z
+content/set-theory/ordinals/milestone.tex	3	0	0	matches his text	2026-12-22T15:28Z
+content/set-theory/ordinals/opps.tex	12	0	0	matches his text	2026-12-22T15:28Z
+content/set-theory/ordinals/ordinals.tex	3	0	0	matches his text	2026-12-22T15:28Z
+content/set-theory/ordinals/ordtype.tex	11	0	0	matches his text	2026-12-22T15:28Z
+content/set-theory/ordinals/replacement.tex	9	1	0	"formula"	2026-12-22T15:28Z
+content/set-theory/ordinals/vn.tex	6	0	0	matches his text	2026-12-22T15:28Z
+content/set-theory/ordinals/wo.tex	11	1	0	"follows from"	2026-12-22T15:29Z
+content/set-theory/replacement/absinf.tex	12	2	0	"fall out of"; "range"	2026-12-22T15:29Z
+content/set-theory/replacement/extrinsic.tex	12	0	0	matches his text	2026-12-22T15:29Z
+content/set-theory/replacement/finiteaxiomatizability.tex	8	1	1	his slip kept; display period not in his text	2026-12-22T15:29Z
+content/set-theory/replacement/introduction.tex	4	0	0	matches his text	2026-12-22T15:29Z
+content/set-theory/replacement/limofsize.tex	7	2	0	"would have been too big"; ``too big''	2026-12-22T15:29Z
+content/set-theory/replacement/ref.tex	4	2	0	"arbitrarily many initial segments"	2026-12-22T15:30Z
+content/set-theory/replacement/refproofs.tex	16	7	3	his slips kept; display periods not in his text; "follows"	2026-12-22T15:30Z
+content/set-theory/replacement/replacement.tex	3	0	0	matches his text	2026-12-22T15:30Z
+content/set-theory/replacement/strength.tex	6	0	0	matches his text	2026-12-22T15:30Z
+content/set-theory/set-theory.tex	2	0	0	matches his text	2026-12-22T15:30Z
+content/set-theory/spine/foundation.tex	16	0	1	his slip kept	2026-12-22T15:30Z
+content/set-theory/spine/idea.tex	5	0	0	matches his text	2026-12-22T15:30Z
+content/set-theory/spine/rank.tex	16	0	0	matches his text	2026-12-22T15:30Z
+content/set-theory/spine/recursion.tex	20	1	0	"a definition by (transfinite) recursion"	2026-12-22T15:31Z
+content/set-theory/spine/spine.tex	3	0	0	matches his text	2026-12-22T15:31Z
+content/set-theory/spine/stagesbasics.tex	14	0	0	matches his text	2026-12-22T15:31Z
+content/set-theory/spine/zf.tex	8	0	0	matches his text	2026-12-22T15:31Z
+content/set-theory/story/cumulative-approach.tex	6	0	0	matches his text	2026-12-22T15:31Z
+content/set-theory/story/extensionality.tex	6	0	0	matches his text	2026-12-22T15:31Z
+content/set-theory/story/grundgesetze.tex	10	4	0	"term"; "quantifier"; "follows"	2026-12-22T15:31Z
+content/set-theory/story/predicativity.tex	14	1	2	his slips kept; "before one had created it itself"	2026-12-22T15:31Z
+content/set-theory/story/russells-paradox-again.tex	10	0	0	matches his text	2026-12-22T15:31Z
+content/set-theory/story/story.tex	3	0	0	matches his text	2026-12-22T15:32Z
+content/set-theory/story/urelements.tex	6	0	0	matches his text	2026-12-22T15:32Z
+content/set-theory/z/arbintersections.tex	5	0	0	matches his text	2026-12-22T15:32Z
+content/set-theory/z/infinity-again.tex	18	3	0	"Now, \olref{...} showed"; display period not in his text; "follows from"	2026-12-22T15:32Z
+content/set-theory/z/milestone.tex	5	1	0	"for a bit"	2026-12-22T15:32Z
+content/set-theory/z/nat.tex	7	0	0	matches his text	2026-12-22T15:32Z
+content/set-theory/z/pairs.tex	12	0	0	matches his text	2026-12-22T15:32Z
+content/set-theory/z/powerset.tex	10	0	0	matches his text	2026-12-22T15:32Z
+content/set-theory/z/separation.tex	21	0	0	matches his text	2026-12-22T15:33Z
+content/set-theory/z/story.tex	3	0	0	matches his text	2026-12-22T15:33Z
+content/set-theory/z/union.tex	4	0	0	matches his text	2026-12-22T15:33Z
+content/set-theory/z/z.tex	3	0	0	matches his text	2026-12-22T15:33Z
+content/sets-functions-relations/arithmetization/arithmetization.tex	4	0	0	matches his text	2026-12-22T15:33Z
+content/sets-functions-relations/arithmetization/cauchy.tex	20	0	1	his slip kept	2026-12-22T15:33Z
+content/sets-functions-relations/arithmetization/checking-details.tex	26	2	0	"formulas"	2026-12-22T15:33Z
+content/sets-functions-relations/arithmetization/cuts.tex	10	0	2	his slips kept	2026-12-22T15:33Z
+content/sets-functions-relations/arithmetization/integers.tex	12	0	0	matches his text	2026-12-22T15:33Z
+content/sets-functions-relations/arithmetization/rationals.tex	5	0	0	matches his text	2026-12-22T15:33Z
+content/sets-functions-relations/arithmetization/reals.tex	10	2	2	"so that the fraction cannot be reduced"; his slips kept	2026-12-22T15:34Z
+content/sets-functions-relations/arithmetization/reflections.tex	10	1	0	"just not that straightforward"	2026-12-22T15:34Z
+content/sets-functions-relations/functions/composition.tex	8	0	0	matches his text	2026-12-22T15:34Z
+content/sets-functions-relations/functions/function-basics.tex	17	3	2	"The !!{element}s"; "in a class"; "a formula"; his slips kept	2026-12-22T15:34Z
+content/sets-functions-relations/functions/function-kinds.tex	16	7	0	"!!^a{surjective} function" captions; "After all"; "elements"	2026-12-22T15:35Z
+content/sets-functions-relations/functions/functions-relations.tex	13	0	0	matches his text	2026-12-22T15:35Z
+content/sets-functions-relations/functions/functions.tex	8	0	0	matches his text	2026-12-22T15:35Z
+content/sets-functions-relations/functions/inverses.tex	24	2	0	"this is not a definition"; "gloss over"	2026-12-22T15:35Z
+content/sets-functions-relations/functions/isomorphic-functions.tex	4	0	0	matches his text	2026-12-22T15:35Z
+content/sets-functions-relations/functions/partial-functions.tex	10	1	0	"an element of~$B$"	2026-12-22T15:36Z
+content/sets-functions-relations/inductive-defs-proofs/introduction.tex	27	5	6	"elements"; English \tag texts; his slips kept	2026-12-22T15:36Z
+content/sets-functions-relations/infinite/card-sb.tex	15	0	1	his slip kept	2026-12-22T15:36Z
+content/sets-functions-relations/infinite/dedekind-algebra.tex	17	1	5	"an element $o$"; his slips kept	2026-12-22T15:36Z
+content/sets-functions-relations/infinite/dedekind-induction.tex	10	3	0	"formula"	2026-12-22T15:36Z
+content/sets-functions-relations/infinite/dedekinds-proof.tex	12	3	0	"element" in the Dedekind quotation	2026-12-22T15:36Z
+content/sets-functions-relations/infinite/hilberts-hotel.tex	4	0	0	matches his text	2026-12-22T15:37Z
+content/sets-functions-relations/infinite/infinite.tex	3	0	0	matches his text	2026-12-22T15:37Z
+content/sets-functions-relations/relations/equivalence-relations.tex	12	0	0	matches his text	2026-12-22T15:37Z
+content/sets-functions-relations/relations/graphs.tex	6	0	0	matches his text	2026-12-22T15:37Z
+content/sets-functions-relations/relations/operations.tex	17	0	0	matches his text	2026-12-22T15:37Z
+content/sets-functions-relations/relations/orders.tex	26	1	0	"since if $a \neq b$"	2026-12-22T15:37Z
+content/sets-functions-relations/relations/reflections.tex	6	1	0	"singular terms"	2026-12-22T15:37Z
+content/sets-functions-relations/relations/relations-as-sets.tex	9	3	3	"each of these sets"; "pair of elements"; his slips kept	2026-12-22T15:37Z
+content/sets-functions-relations/relations/relations-complete.tex	10	0	0	matches his text	2026-12-22T15:38Z
+content/sets-functions-relations/relations/relations.tex	9	0	0	matches his text	2026-12-22T15:38Z
+content/sets-functions-relations/relations/special-properties.tex	12	1	0	"especially important: orders and equivalence relations"	2026-12-22T15:38Z
+content/sets-functions-relations/relations/trees.tex	17	5	0	"least element"; "elements"	2026-12-22T15:38Z
+content/sets-functions-relations/sets-functions-relations-complete.tex	9	0	0	matches his text	2026-12-22T15:38Z
+content/sets-functions-relations/arithmetization/cuts.tex	10	1	2	his slips kept; "greatest element" (revisit)	2026-12-22T15:38Z
+content/sets-functions-relations/arithmetization/checking-details.tex	26	4	0	"formulas"; "elements" (revisit)	2026-12-22T15:39Z
+content/sets-functions-relations/sets-functions-relations.tex	7	1	0	"probably advisable"	2026-12-22T15:39Z
+content/sets-functions-relations/sets/basics.tex	11	1	0	"\emph{the} set"	2026-12-22T15:39Z
+content/sets-functions-relations/sets/important-sets.tex	6	3	0	"the set of natural numbers"; "first two natural numbers"	2026-12-22T15:40Z
+content/sets-functions-relations/sets/pairs-and-products.tex	16	0	0	matches his text	2026-12-22T15:40Z
+content/sets-functions-relations/sets/proofs-about-sets.tex	12	0	0	matches his text	2026-12-22T15:40Z
+content/sets-functions-relations/sets/russells-paradox.tex	11	4	0	"\emph{the} set"; "conditional"; "comprehension"	2026-12-22T15:40Z
+content/sets-functions-relations/sets/sets.tex	8	0	0	matches his text	2026-12-22T15:40Z
+content/sets-functions-relations/sets/subsets.tex	15	1	0	"extensionality entails"	2026-12-22T15:40Z
+content/sets-functions-relations/sets/unions-and-intersections.tex	26	0	0	matches his text	2026-12-22T15:40Z
+content/sets-functions-relations/size-of-sets/comparing-size.tex	15	0	2	his slips kept	2026-12-22T15:40Z
+content/sets-functions-relations/size-of-sets/enumerability-alt.tex	16	0	0	matches his text	2026-12-22T15:40Z
+content/sets-functions-relations/size-of-sets/enumerability.tex	32	3	0	"follows from"; "The only case"	2026-12-22T15:41Z
+content/sets-functions-relations/size-of-sets/equinumerous-sets.tex	15	0	2	his slips kept	2026-12-22T15:41Z
+content/sets-functions-relations/size-of-sets/introduction.tex	4	0	0	matches his text	2026-12-22T15:41Z
+content/sets-functions-relations/size-of-sets/non-enumerability-alt.tex	15	0	4	his slips kept	2026-12-22T15:41Z
+content/sets-functions-relations/size-of-sets/non-enumerability.tex	23	1	1	"formulas"; his slip kept	2026-12-22T15:41Z
+content/sets-functions-relations/size-of-sets/pairing-alt.tex	7	2	0	"general formula"; "i.e."	2026-12-22T15:41Z
+content/sets-functions-relations/size-of-sets/pairing.tex	15	1	3	"$(n+m)^\text{th}$ triangle number"; his slips kept	2026-12-22T15:42Z
+content/sets-functions-relations/size-of-sets/reduction-alt.tex	18	1	0	"it will follow"	2026-12-22T15:42Z
+content/sets-functions-relations/size-of-sets/reduction.tex	18	0	0	matches his text	2026-12-22T15:42Z
+content/sets-functions-relations/size-of-sets/schroder-bernstein.tex	7	3	0	"between sets"; "into cases"	2026-12-22T15:42Z
+content/sets-functions-relations/size-of-sets/size-of-sets-complete.tex	15	0	0	matches his text	2026-12-22T15:42Z
+content/sets-functions-relations/size-of-sets/size-of-sets.tex	13	0	0	matches his text	2026-12-22T15:42Z
+content/sets-functions-relations/size-of-sets/zig-zag.tex	9	0	0	matches his text	2026-12-22T15:42Z
+content/turing-machines/machines-computations/church-turing-thesis.tex	5	0	0	matches his text	2026-12-22T15:42Z
+content/turing-machines/machines-computations/combining-machines.tex	13	2	0	"halting configuration"; display punctuation	2026-12-22T15:42Z
+content/turing-machines/machines-computations/configuration.tex	10	1	1	"run of $M$"; his garbled phrase kept	2026-12-22T15:43Z
+content/turing-machines/machines-computations/disciplined-machines.tex	10	1	0	"sometimes desirable"	2026-12-22T15:43Z
+content/turing-machines/machines-computations/halting-states.tex	10	0	0	matches his text	2026-12-22T15:43Z
+content/turing-machines/machines-computations/introduction.tex	7	1	4	"halt state"; his slips kept	2026-12-22T15:43Z
+content/turing-machines/machines-computations/machines-computations.tex	12	0	0	matches his text	2026-12-22T15:43Z
+content/turing-machines/machines-computations/representing-tms.tex	27	0	1	his slip kept	2026-12-22T15:43Z
+content/turing-machines/machines-computations/turing-machines.tex	5	0	0	matches his text	2026-12-22T15:43Z
+content/turing-machines/machines-computations/unary-numbers.tex	19	0	0	matches his text	2026-12-22T15:43Z
+content/turing-machines/machines-computations/variants.tex	7	2	0	"either writing or moving"; "instead"	2026-12-22T15:44Z
+content/turing-machines/turing-machines.tex	4	0	0	matches his text	2026-12-22T15:44Z
+content/turing-machines/undecidability/decision-problem.tex	5	0	0	matches his text	2026-12-22T15:44Z
+content/turing-machines/undecidability/enumerating-tms.tex	15	1	0	"follows from the fact"	2026-12-22T15:44Z
+content/turing-machines/undecidability/halting-problem.tex	16	0	0	matches his text	2026-12-22T15:45Z
+content/turing-machines/undecidability/introduction.tex	8	0	0	matches his text	2026-12-22T15:45Z
+content/turing-machines/undecidability/representing-tms.tex	17	0	2	his slips kept	2026-12-22T15:45Z
+content/turing-machines/undecidability/trakhtenbrot.tex	20	0	8	his slips kept	2026-12-22T15:46Z
+content/turing-machines/undecidability/undecidability.tex	11	0	0	matches his text	2026-12-22T15:46Z
+content/turing-machines/undecidability/universal-tm.tex	13	0	0	matches his text	2026-12-22T15:46Z
+content/turing-machines/undecidability/unsolvability-decision-problem.tex	10	1	1	"follows from"; his slip kept	2026-12-22T15:46Z
+content/turing-machines/undecidability/verification.tex	32	20	8	"the best we can do"; conjunct = konjung; "Either sentence"; display periods; his slips kept	2026-12-22T15:47Z
+textbooks/boxes-and-diamonds/bd-metadata.tex	1	0	0	title, subtitle and version match his; source link and translation credit are the edition's own provenance lines	2026-12-22T15:47Z
+textbooks/boxes-and-diamonds/bd.tex	33	0	0	headings match his text	2026-12-22T15:48Z
+textbooks/boxes-and-diamonds/include/introduction.tex	7	2	0	"satisfaction relation"; "powerful"	2026-12-22T15:48Z
+textbooks/boxes-and-diamonds/include/preface.tex	4	0	0	matches his text	2026-12-22T15:48Z
+textbooks/incompleteness-computability/ic-metadata.tex	1	0	0	title, subtitle and version match his; source link and translation credit are the edition's own provenance lines	2026-12-22T15:48Z
+textbooks/incompleteness-computability/ic.tex	96	0	0	matches his text	2026-12-22T15:48Z
+textbooks/incompleteness-computability/include/ce-theories.tex	12	0	0	matches his text	2026-12-22T15:48Z
+textbooks/incompleteness-computability/include/g1-halting-problem.tex	17	0	3	his slips kept	2026-12-22T15:49Z
+textbooks/incompleteness-computability/include/ic-derivations.tex	24	3	1	sentence-initial tokens; his garbled phrase kept	2026-12-22T15:49Z
+textbooks/incompleteness-computability/include/preface.tex	18	1	0	his typo "tests" rendered as meant	2026-12-22T15:49Z
+textbooks/incompleteness-computability/include/summary-1.tex	1	0	0	matches his text	2026-12-22T15:49Z
+textbooks/incompleteness-computability/include/summary-2.tex	3	0	1	his slip kept	2026-12-22T15:50Z
+textbooks/incompleteness-computability/include/summary-3.tex	1	0	0	matches his text	2026-12-22T15:50Z
+textbooks/incompleteness-computability/include/summary-4.tex	1	2	0	word order of "can actually avoid"	2026-12-22T15:50Z
+textbooks/incompleteness-computability/include/summary-5.tex	4	2	1	sentence-initial token; his typo "with"; his garbled sentence kept	2026-12-22T15:50Z
+textbooks/incompleteness-computability/include/summary-6.tex	3	0	0	matches his text	2026-12-22T15:50Z
+textbooks/incompleteness-computability/include/summary-7.tex	5	9	2	element = anggota; his slips kept	2026-12-22T15:51Z
+textbooks/incompleteness-computability/include/summary-8.tex	4	2	0	"variable assignment"; "satisfaction relation"	2026-12-22T15:51Z
+textbooks/incompleteness-computability/include/summary-9.tex	4	15	1	term = suku; his doubled "that" kept	2026-12-22T15:51Z
+textbooks/incompleteness-computability/include/summary-B.tex	4	3	0	"variable assignment"; "satisfaction"	2026-12-22T15:51Z
+textbooks/incompleteness-computability/include/summary-C.tex	2	0	1	his garbled phrase kept	2026-12-22T15:51Z
+textbooks/intermediate-logic/il-metadata.tex	1	0	0	title, subtitle and version match his; source link and translation credit are the edition's own provenance lines	2026-12-22T15:51Z
+textbooks/intermediate-logic/il.tex	50	0	0	headings match his text	2026-12-22T15:52Z
+textbooks/intermediate-logic/include/preface.tex	17	2	0	"good"; his typo "there" rendered as meant	2026-12-22T15:52Z
+textbooks/intermediate-logic/include/summary-15.tex	1	0	1	his slip kept	2026-12-22T15:52Z
+textbooks/intermediate-logic/include/summary-18.tex	4	2	2	sentence-initial token; his typo "with"; his garbled sentences kept	2026-12-22T15:52Z
+textbooks/intermediate-logic/include/tarski-loeb.tex	24	2	0	typos "he" and "like like" rendered as meant	2026-12-22T15:53Z
+textbooks/sequents-proofs-types/include/introduction.tex	2	0	0	matches his text	2026-12-22T15:53Z
+textbooks/sequents-proofs-types/include/preface.tex	4	0	0	matches his text	2026-12-22T15:53Z
+textbooks/sequents-proofs-types/spt-metadata.tex	1	0	0	title, subtitle and version match his; source link and translation credit are the edition's own provenance lines	2026-12-22T15:54Z
+textbooks/sequents-proofs-types/spt.tex	42	0	0	headings match his text	2026-12-22T15:54Z
+textbooks/set-theory/include/preface.tex	4	0	0	matches his text	2026-12-22T15:54Z
+textbooks/set-theory/settheory-metadata.tex	1	0	0	title, subtitle and version match his; source link and translation credit are the edition's own provenance lines	2026-12-22T15:54Z
+textbooks/set-theory/settheory.tex	84	1	0	typo "through through" rendered as meant	2026-12-22T15:54Z
+textbooks/sets-logic-computation/include/glossary.tex	79	0	0	79 entries compared one by one; match his text (added text= and plural= keys only steer how the Indonesian names print)	2026-12-22T15:55Z
+textbooks/sets-logic-computation/include/preface.tex	12	3	0	"good"; "should be entitled"; "does not follow"	2026-12-22T15:55Z
+textbooks/sets-logic-computation/include/summary-1.tex	2	0	1	his slip kept	2026-12-22T15:55Z
+textbooks/sets-logic-computation/include/summary-10.tex	2	0	0	matches his text	2026-12-22T15:55Z
+textbooks/sets-logic-computation/include/summary-11.tex	2	0	1	his slip kept as meant	2026-12-22T15:55Z
+textbooks/sets-logic-computation/include/summary-12.tex	2	0	0	matches his text	2026-12-22T15:55Z
+textbooks/sets-logic-computation/include/summary-14.tex	2	0	0	matches his text	2026-12-22T15:55Z
+textbooks/sets-logic-computation/include/summary-15.tex	3	0	0	matches his text; question marks after his two quoted questions are punctuation convention, left	2026-12-22T15:56Z
+textbooks/sets-logic-computation/include/summary-2.tex	3	0	1	his slip; "busur" is the glossary term for (directed) edge	2026-12-22T15:56Z
+textbooks/sets-logic-computation/include/summary-3.tex	4	0	1	his slip kept as meant	2026-12-22T15:56Z
+textbooks/sets-logic-computation/include/summary-4.tex	3	0	2	two his slips kept as meant	2026-12-22T15:56Z
+textbooks/sets-logic-computation/include/summary-6.tex	2	0	0	matches his text	2026-12-22T15:56Z
+textbooks/sets-logic-computation/include/summary-7.tex	2	0	0	matches his text	2026-12-22T15:56Z
+textbooks/sets-logic-computation/include/summary-8.tex	3	0	1	his slip kept as meant	2026-12-22T15:56Z
+textbooks/sets-logic-computation/slc-metadata.tex	1	0	0	title and subtitle match his; version, source link, remix line and colophon are the edition's own provenance lines	2026-12-22T15:56Z
+textbooks/sets-logic-computation/slc.tex	35	0	0	driver; headings Ringkasan, Lampiran, Gbr., Biografi, Glosarium match his	2026-12-22T15:56Z
+textbooks/what-if/include/introduction.tex	11	2	7	"satisfaction relation"; "powerful"; his spelling slips kept as meant	2026-12-22T15:57Z
+textbooks/what-if/include/preface.tex	3	0	0	matches his text	2026-12-22T15:57Z
+textbooks/what-if/paraconsistent-logic.tex	2	0	0	matches his text (his Hamlet pun rendered with "menjadi")	2026-12-22T15:57Z
+textbooks/what-if/wi-metadata.tex	1	0	0	title, subtitle and version match his; source link, remix line and colophon are the edition's own provenance lines	2026-12-22T15:57Z
+textbooks/what-if/wi.tex	54	0	0	driver; part titles and chapter headings match his	2026-12-22T15:57Z
+textbooks/incompleteness-computability/include/summary-7.tex	5	0	2	his slips kept; revisit: "unsur standar/nonstandar" is the glossary term (TERMS.tsv row "standard/nonstandard model and element"), earlier unsur->anggota rows withdrawn; text now as intermediate-logic summary-19	2026-12-22T15:59Z
+content/model-theory/basics/nonstandard-arithmetic.tex	14	25	1	assignment, linear order (2), formula (2), adjective order, signature; one his row (x for x* in item 9); revisit: "tak standar" -> glossary "nonstandar" (19 rows); "unsur" for (non)standard elements is the glossary term, kept	2026-12-22T16:00Z
+textbooks/incompleteness-computability/include/g1-halting-problem.tex	17	1	2	his slips kept; revisit: his "This" for "Thus" rendered as meant	2026-12-22T16:01Z
+textbooks/incompleteness-computability/include/summary-9.tex	4	16	0	term = suku; revisit: his doubled "that" rendered as meant	2026-12-22T16:01Z
+content/proof-theory/cut-elimination/intuitionistic.tex	1	3	3	sentence-initial tokens; his unfinished sentence restored; revisit: his sequent slips (esid id-0467) recorded	2026-12-22T16:01Z
+content/first-order-logic/axiomatic-deduction/soundness.tex	15	3	0	one fix: "things that do not actually hold"; revisit: variable assignment = "penugasan variabel" (2)	2026-12-22T16:02Z
+content/first-order-logic/completeness/construction-of-model.tex	26	6	1	one fix: capital token at the start of an item; his slip $!A(x)$ for $!B(x)$ kept; revisit: variable assignment = "penugasan variabel" (5)	2026-12-22T16:02Z
+content/first-order-logic/completeness/downward-ls.tex	7	3	0	one fix: added "keberadaannya" removed; revisit: enumerable/denumerable after the noun (2)	2026-12-22T16:02Z
+content/first-order-logic/syntax-and-semantics/introduction.tex	5	11	0	"satisfaction" was "kepuasan" throughout, put to the glossary's "keterpenuhan"; "elements" to "anggota"; "one possible one"; two token capitalizations; revisit: variable assignment = "penugasan variabel" (2)	2026-12-22T16:02Z
+content/methods/induction/strong-induction.tex	6	3	1	two term fixes (conditional = implikasi), one his row (P(0) for P(l)); revisit: "follows already" rendered as meant	2026-12-22T16:02Z
