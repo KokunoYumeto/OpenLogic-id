@@ -69,23 +69,23 @@ atau~$u$.)
   Jika $s$ merupakan penugasan !!a{variable} bagi !!a{structure}~$\Struct M$
   dan $m \in \Domain{M}$, maka penugasan~$\Subst{s}{m}{x}$ ialah penugasan
   !!{variable} yang didefinisikan oleh
-  \[\Subst{s}{m}{y} = \begin{cases}
+  \[\Subst{s}{m}{x}(y) = \begin{cases}
     m & \text{jika } y \ident x\\
     s(y) & \text{jika tidak},
   \end{cases}\]
   Jika $X$ merupakan !!{variable} relasi beraritas~$n$ dan $M \subseteq
   \Domain{M}^n$, maka $\Subst{s}{M}{X}$ ialah penugasan !!{variable} yang
   didefinisikan oleh
-  \[\Subst{s}{M}{y} = \begin{cases}
-    M & \text{jika } y \ident X\\
-    s(y) & \text{jika tidak}.
+  \[\Subst{s}{M}{X}(Y) = \begin{cases}
+    M & \text{jika } Y \ident X\\
+    s(Y) & \text{jika tidak}.
   \end{cases}\]
   Jika $u$ merupakan !!{variable} fungsi beraritas~$n$ dan
   $f\colon \Domain{M}^n \to \Domain{M}$, maka $\Subst{s}{f}{u}$ ialah
   penugasan !!{variable} yang didefinisikan oleh
-  \[\Subst{s}{f}{y} = \begin{cases}
-    f & \text{jika } y \ident u\\
-    s(y) & \text{jika tidak}.
+  \[\Subst{s}{f}{u}(v) = \begin{cases}
+    f & \text{jika } v \ident u\\
+    s(v) & \text{jika tidak}.
   \end{cases}\]
   Dalam setiap kasus, $y$ dapat berupa sebarang !!{variable} orde pertama
   atau orde kedua.
@@ -126,8 +126,8 @@ Bagi !!{formula}s orde kedua~$!A$, definisi keterpenuhan sama seperti
   memuat !!{variable}s orde kedua $X$ dan~$Y$ (di sini dipahami beraritas
   satu). !!^{sentence} orde pertama yang bersesuaian,
   $\lforall[z][(\Atom{P}{z} \liff \lnot \Atom{R}{z})]$, menyatakan bahwa
-  apa pun yang termasuk dalam interpretasi~$P$ tidak termasuk dalam
-  interpretasi~$R$, dan demikian pula sebaliknya. Dalam !!a{structure}, interpretasi
+  setiap objek termasuk dalam interpretasi~$P$ jika dan hanya jika objek itu
+  tidak termasuk dalam interpretasi~$R$. Dalam !!a{structure}, interpretasi
   !!a{predicate}~$P$ diberikan oleh interpretasi~$\Assign{P}{M}$. Namun,
   bagi !!{variable}s orde kedua seperti $X$ dan~$Y$, interpretasinya diberikan
   bukan oleh !!{structure} itu sendiri, melainkan oleh suatu penugasan
@@ -137,8 +137,8 @@ Bagi !!{formula}s orde kedua~$!A$, definisi keterpenuhan sama seperti
   suatu penugasan !!a{variable}~$s$.
 
   $\Sat{M}{\lforall[z][(\Atom{X}{z} \liff \lnot \Atom{Y}{z})]}[s]$
-  setiap kali !!{element}s dari~$s(X)$ bukan !!{element}s dari~$s(Y)$,
-  dan demikian pula sebaliknya, yakni, jika dan hanya jika
+  jika dan hanya jika setiap objek berada dalam tepat satu di antara~$s(X)$
+  dan~$s(Y)$, yakni, jika dan hanya jika
   $s(Y) = \Domain{M} \setminus s(X)$. Misalnya, ambil
   $\Domain{M} = \{1, 2, 3\}$. Karena tidak ada !!{predicate}s,
   !!{function}s, ataupun !!{constant}s yang terlibat, hanya domain
@@ -209,8 +209,9 @@ Bagi !!{formula}s orde kedua~$!A$, definisi keterpenuhan sama seperti
   mendefinisikan penghubung-penghubung lainnya:
   \begin{enumerate}
     \item Buktikan bahwa dalam logika orde kedua $!A \land !B$ ekuivalen
-    dengan $\lforall[X][(!A \lif (!B \lif \lforall[x][X(x)])\lif
-    \lforall[x][X(x)])]$.
+    dengan $\lforall[X][((!A \lif (!B \lif \lforall[x][X(x)])) \lif
+    \lforall[x][X(x)])]$, dengan variabel relasi satu-tempat~$X$ tidak
+    muncul bebas dalam~$!A$ ataupun~$!B$.
     \item Temukan suatu formula orde kedua yang hanya menggunakan $\lforall$
     dan~$\lif$ serta ekuivalen dengan $!A \lor !B$.
   \end{enumerate}

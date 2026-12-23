@@ -111,8 +111,9 @@ formula
 \[
 !B(x, Y) \ident Y(x) \land \lforall[y][(Y(y) \lif Y(y'))]
 \]
-Jelas bahwa $!B(\num n, Y)$ dipenuhi oleh suatu himpunan $Y \subseteq \Nat$
-jika dan hanya jika $\Setabs{m}{n \le m} \subseteq Y$, sehingga kita dapat
+Jika $!B(\num n, Y)$ dipenuhi oleh suatu himpunan $Y \subseteq \Nat$,
+maka $\Setabs{m}{n \le m} \subseteq Y$. Ekor ini sendiri memenuhi
+$!B(\num n, Y)$, sehingga kita dapat
 mengambil $!A_\le(x, y) \ident \lforall[Y][(!B(x, Y) \lif Y(y))]$.
 
 Untuk melihat bahwa penjumlahan dapat didefinisikan, amati bahwa $k+l=m$
@@ -121,9 +122,9 @@ $u(n')=u(n)'$ untuk semua $n$, dan $m = u(l)$. Kita dapat menggunakan
 ekuivalensi ini untuk mendefinisikan penjumlahan dalam
 $\Th{PA^{2\dagger}}$ dengan formula berikut:
 \[
-!A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(x')=u
- (x)'] \land u(y)=z)]
-\] 
+!A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(w')=u
+ (w)'] \land u(y)=z)]
+\]
 Seharusnya jelas bahwa $\Sat{N}{!A_+(\num k, \num l, \num m)}$ jika dan hanya
 jika $k+l=m$.
 \end{proof}

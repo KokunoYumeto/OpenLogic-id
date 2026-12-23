@@ -64,14 +64,14 @@ enumerasi
 m_0, m_1, m_2, \dots
 \]
 atas !!{element}s himpunan tersebut (tanpa pengulangan, tetapi mungkin
-berhingga). Enumerasi
+berhingga). Untuk $M$ yang tak kosong, enumerasi
 semacam itu ada jika dan hanya jika terdapat !!a{element}~$z \in M$ dan suatu
 fungsi $f\colon M \to M$ sedemikian sehingga $z$, $f(z)$, $f(f(z))$, \dots,
 mencakup semua !!{element}s dari~$M$. Sebab, jika enumerasi itu ada, ambil
 $z = m_0$ dan $f(m_k) = m_{k+1}$ (atau $f(m_k) = m_k$ jika $m_k$ merupakan
 !!{element} terakhir dari enumerasi); itulah !!{element} dan fungsi yang
-diperlukan. Sebaliknya, jika $z$ dan $f$ semacam itu ada, maka
-$z$, $f(z)$, $f(f(z))$, \dots, merupakan suatu
+diperlukan. Sebaliknya, jika $z$ dan $f$ semacam itu ada, maka dengan menghapus pengulangan dari
+$z$, $f(z)$, $f(f(z))$, \dots, diperoleh suatu
 enumerasi atas~$M$, dan $M$ bersifat !!{enumerable}. Kita dapat
 mengungkapkan keberadaan $z$ dan~$f$ dalam logika orde kedua untuk menghasilkan
 suatu !!{sentence} yang benar dalam !!a{structure} jika dan hanya jika
@@ -90,7 +90,8 @@ $\Sat{M}{\fn{Count}}$ jika dan hanya jika $\Domain{M}$ !!{enumerable}.
 Andaikan $\Domain{M}$ !!{enumerable}, dan misalkan $m_0$, $m_1$, \dots,
 merupakan suatu enumerasi. Dengan menghapus pengulangan, kita dapat menjamin
 bahwa tidak ada $m_k$ yang muncul dua kali. Definisikan
-$f(m_k) = m_{k+1}$ dan tetapkan $s(z) = m_0$ serta $s(u) = f$. Kita tunjukkan bahwa
+$f(m_k) = m_{k+1}$ (atau $f(m_k) = m_k$ jika $m_k$ merupakan
+!!{element} terakhir dari enumerasi) dan tetapkan $s(z) = m_0$ serta $s(u) = f$. Kita tunjukkan bahwa
 \[
 \Sat{M}{\lforall[X][((X(z) \land \lforall[x][(X(x) \lif X(u(x)))])
     \lif \lforall[x][X(x)])]}[s]
