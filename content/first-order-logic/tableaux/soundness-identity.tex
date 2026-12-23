@@ -11,8 +11,8 @@
 \olsection{Kesahihan dengan \usetoken{S}{identity}}
 
 \begin{prop}
-!!^{tableau}s dengan aturan-aturan untuk identitas bersifat sahih: tidak
-ada !!{tableau} tertutup yang dapat dipenuhi.
+!!^{tableau}s dengan aturan-aturan untuk identitas bersifat sahih: jika suatu himpunan !!{signed formula}s~$\Gamma$
+memiliki !!{tableau} tertutup, maka $\Gamma$ tidak dapat dipenuhi.
 \end{prop}
 
 \begin{proof}
@@ -29,7 +29,7 @@ $\Gamma \cup \{\sFmla{\True}{\eq[t][t]}\}$.
 
 Jika cabang tersebut diperluas dengan menggunakan
 $\TRule{\True}{\eq}$, kita menambahkan !!{signed formula}
-$\sFmla{S}{!A(t_2)}$, sedangkan $\Gamma$ memuat
+$\sFmla{\True}{!A(t_2)}$, sedangkan $\Gamma$ memuat
 $\sFmla{\True}{\eq[t_1][t_2]}$ dan $\sFmla{\True}{!A(t_1)}$ sekaligus.
 Jadi, berlaku $\Sat{M}{\eq[t_1][t_2]}$ dan
 $\Sat{M}{!A(t_1)}$. Misalkan $s$ adalah suatu penugasan variabel dengan

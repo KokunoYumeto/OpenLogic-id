@@ -29,10 +29,13 @@ adalah pohon berhingga dari !!{signed formula}s yang memenuhi syarat-syarat beri
   $\sFmla{S_i}{!A_i}$, disusun satu di bawah yang lain.
 \item Setiap !!{signed formula} dalam pohon yang bukan salah satu asumsi
   dihasilkan melalui penerapan yang benar dari suatu aturan inferensi
-  pada !!a{signed formula} di cabang di atasnya.
+  pada cabang di atasnya; jika aturan itu membelah cabang, pohon tersebut
+  memuat kedua cabang yang dihasilkan.
 \end{enumerate}
 Suatu cabang dari !!a{tableau} \emph{tertutup} jika dan hanya jika
-cabang tersebut memuat $\sFmla{\True}{!A}$ dan~$\sFmla{\False}{!A}$, dan \emph{terbuka} jika tidak demikian. !!^a{tableau} yang setiap
+cabang tersebut memuat $\sFmla{\True}{!A}$ dan~$\sFmla{\False}{!A}$\iftag{prvTrue}{, atau
+memuat $\sFmla{\False}{\ltrue}$}{}\iftag{prvFalse}{, atau memuat
+$\sFmla{\True}{\lfalse}$}{}, dan \emph{terbuka} jika tidak demikian. !!^a{tableau} yang setiap
 cabangnya tertutup adalah \emph{!!{tableau} tertutup} (untuk himpunan
 asumsinya). Jika !!a{tableau} tidak tertutup, yaitu jika memuat
 sekurang-kurangnya satu cabang terbuka, tableau tersebut \emph{terbuka}.
@@ -42,13 +45,15 @@ sekurang-kurangnya satu cabang terbuka, tableau tersebut \emph{terbuka}.
   Setiap himpunan asumsi dengan sendirinya merupakan !!a{tableau}, tetapi
   pada umumnya tidak tertutup. (Jelaslah, tableau itu tertutup hanya jika
   asumsi-asumsinya sudah memuat sepasang !!{signed formula}s
-  $\sFmla{\True}{!A}$ dan~$\sFmla{\False}{!A}$.)
+  $\sFmla{\True}{!A}$ dan~$\sFmla{\False}{!A}$\iftag{prvTrue}{, atau
+  $\sFmla{\False}{\ltrue}$}{}\iftag{prvFalse}{, atau
+  $\sFmla{\True}{\lfalse}$}{}.)
 
   Dari !!a{tableau} (terbuka ataupun tertutup), kita dapat memperoleh
   tableau baru yang lebih besar dengan menerapkan salah satu aturan
   inferensi pada !!a{signed formula}~$\sFmla{S}{!A}$ di dalamnya. Aturan itu akan
   menambahkan satu atau lebih !!{signed formula}s ke ujung setiap cabang
-  yang memuat kemunculan~$!A$ yang dikenai aturan tersebut.
+  yang memuat kemunculan~$\sFmla{S}{!A}$ yang dikenai aturan tersebut.
 
   Sebagai contoh, perhatikan asumsi $\sFmla{\True}{!A \land \lnot
     !A}$. Berikut adalah !!{tableau} (terbuka) yang hanya terdiri atas

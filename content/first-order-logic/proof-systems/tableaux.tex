@@ -31,17 +31,20 @@ terbelah menjadi dua, dengan dua !!{signed
 
 Suatu aturan yang diterapkan pada !!{signed formula} kompleks
 menghasilkan penambahan !!{signed formula}s yang merupakan
-sub-!!{formula}s langsung. Aturan-aturan itu muncul berpasangan,
+sub-!!{formula}s langsung\iftag{FOL}{ (atau, dalam kasus kuantor,
+instansiasi substitusinya)}{}. Aturan-aturan itu muncul berpasangan,
 satu aturan untuk masing-masing dari kedua tanda. Sebagai contoh, aturan
 $\TRule{\True}{\land}$ diterapkan pada $\sFmla{\True}{!A \land !B}$,
 dan memungkinkan penambahan kedua !!{signed formula}s, yaitu
 $\sFmla{\True}{!A}$ dan~$\sFmla{\True}{!B}$, pada ujung setiap cabang
 yang memuat $\sFmla{\True}{!A \land !B}$, sedangkan aturan
-$\TRule{\False}{!A \land !B}$ memungkinkan suatu cabang dibelah dengan
+$\TRule{\False}{\land}$ memungkinkan suatu cabang dibelah dengan
 menambahkan $\sFmla{\False}{!A}$ dan $\sFmla{\False}{!B}$ secara
 berdampingan. !!^a{tableau} tertutup jika setiap cabangnya memuat
 pasangan !!{signed formula}s yang cocok, yakni
-$\sFmla{\True}{!A}$ dan $\sFmla{\False}{!A}$.
+$\sFmla{\True}{!A}$ dan $\sFmla{\False}{!A}$\iftag{prvTrue}{, atau
+$\sFmla{\False}{\ltrue}$}{}\iftag{prvFalse}{, atau
+$\sFmla{\True}{\lfalse}$}{}.
 
 Relasi $\Proves$ berdasarkan !!{tableau}s didefinisikan sebagai
 berikut: $\Gamma \Proves !A$ jika dan hanya jika terdapat suatu
@@ -56,8 +59,8 @@ bahwa $\Proves (!A \land !B) \lif !A$:
   [\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}}, just = \TAss
     [\sFmla{\True}{\formula{A} \land \formula{B}}, just = {\TRule{\False}{\lif}[1]}
       [\sFmla{\False}{\formula{A}}, just = {\TRule{\False}{\lif}[1]}
-        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\lif}[2]}
-          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\lif}[2]}, close]
+        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\land}[2]}
+          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\land}[2]}, close]
         ]
       ]
     ]
@@ -80,10 +83,10 @@ diimplementasikan dengan komputer. Namun, !!a{tableau} sering kali
 sulit dibaca dan kaitannya dengan pembuktian kadang-kadang tidak mudah
 dilihat. Pendekatan ini juga cukup umum, dan banyak logika berbeda yang
 memiliki sistem !!{tableau}. !!^{tableau}s juga membantu kita
-menemukan !!{structure}s yang memenuhi (himpunan) !!{sentence}s
+menemukan \iftag{FOL}{!!{structure}s}{!!{valuation}s} yang memenuhi (himpunan) !!{sentence}s
 tertentu: jika himpunan itu dapat dipenuhi, himpunan itu tidak akan
 memiliki !!{tableau} tertutup, yaitu setiap !!{tableau} akan memiliki
-cabang terbuka. Adapun !!{structure} yang memenuhi dapat ``dibaca'' dari
+cabang terbuka. Adapun \iftag{FOL}{!!{structure}}{!!{valuation}} yang memenuhi dapat ``dibaca'' dari
 cabang terbuka, asalkan setiap aturan yang mungkin diterapkan pada
 cabang itu telah diterapkan. Terdapat pula kaitan yang sangat erat
 dengan kalkulus sekuen: pada dasarnya, suatu !!{tableau} tertutup merupakan

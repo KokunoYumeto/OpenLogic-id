@@ -29,14 +29,13 @@ asumsi-asumsi~$\Gamma$ adalah pohon berhingga yang terdiri atas
 \item !!^{sentence}s paling atas pada pohon itu berada dalam $\Gamma$
   atau !!{discharged} oleh suatu inferensi pada pohon itu.
 \item !!^{sentence} paling bawah pada pohon itu adalah~$!A$.
-\item Setiap !!{sentence} pada pohon itu, kecuali kalimat~$!A$ di
-  bagian paling bawah, merupakan premis dari suatu penerapan aturan
-  inferensi yang benar yang kesimpulannya berada tepat di bawah
-  !!{sentence} tersebut pada pohon itu.
+\item Setiap !!{sentence} pada pohon itu, kecuali !!{sentence}s paling atas, merupakan kesimpulan dari suatu
+  penerapan aturan inferensi yang benar yang premis-premisnya adalah
+  !!{sentence}s yang berada tepat di atasnya pada pohon itu.
 \end{enumerate}
 Kita lalu mengatakan bahwa $!A$ adalah \emph{kesimpulan} dari
-!!{derivation} tersebut dan $\Gamma$ adalah asumsi-asumsinya yang
-!!{undischarged}.
+!!{derivation} tersebut dan bahwa asumsi-asumsinya yang !!{undischarged} berada
+dalam~$\Gamma$.
 
 Jika terdapat !!a{derivation} atas $!A$ dari~$\Gamma$, kita mengatakan
 bahwa $!A$ \emph{!!{derivable}} dari~$\Gamma$, atau dalam simbol:

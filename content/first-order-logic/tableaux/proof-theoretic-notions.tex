@@ -106,12 +106,18 @@ sedemikian sehingga
 \{\sFmla{\False}{!B}, & \sFmla{\True}{!A}, \sFmla{\True}{!C_1},
 \dots, \sFmla{\True}{!C_n}\}
 \intertext{memiliki !!{tableau} tertutup. Jika $\Gamma \Proves !A$,
-  maka terdapat $!D_1$, \dots, $!D_m \subseteq \Gamma$ sedemikian
+  maka terdapat $!D_1$, \dots, $!D_m \in \Gamma$ sedemikian
   sehingga}
 \{\sFmla{\False}{!A}, & \sFmla{\True}{!D_1},
 \dots, \sFmla{\True}{!D_m}\}
 \end{align*}
-memiliki !!{tableau} tertutup.
+memiliki !!{tableau} tertutup. \iftag{FOL}{Kita dapat mengandaikan bahwa
+tidak ada !!{constant} yang digunakan sebagai variabel eigen dalam salah
+satu !!{tableau} ini dan sekaligus muncul dalam asumsi-asumsi !!{tableau}
+yang lain. (Jika ada, gantilah !!{constant} itu di seluruh
+!!{tableau}-nya dengan !!{constant} baru. Asumsi-asumsi !!{tableau} itu
+tidak berubah, karena menurut syarat variabel eigen, asumsi-asumsi
+tersebut tidak memuat !!{constant} itu.)}{}
 
 Sekarang perhatikan !!{tableau} dengan asumsi-asumsi
 \[

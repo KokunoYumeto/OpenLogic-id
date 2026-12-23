@@ -56,9 +56,8 @@ dalam !!{derivation}s yang berakhir dengan kedua premis tersebut
 (selain asumsi $!A(a)$). Kita menyebut $a$ sebagai \emph{variabel
 eigen} dari inferensi \Elim{\lexists}.
 
-Syarat bahwa suatu variabel eigen tidak muncul dalam premis maupun dalam
-asumsi mana pun yang !!{undischarged} dalam !!{derivation}s yang menuju
-premis bagi inferensi \Intro{\lforall} atau \Elim{\lexists} disebut \emph{syarat variabel eigen}.
+Pembatasan-pembatasan pada~$a$ dalam inferensi \Intro{\lforall} dan
+\Elim{\lexists} ini disebut \emph{syarat variabel eigen}.
 
 \begin{explain}
 Ingat kembali konvensi bahwa ketika $!A$ adalah !!a{formula} dengan
@@ -97,7 +96,7 @@ hal berikut akan diizinkan:
   \AxiomC{$\Discharge{!A(a)}{1}$}
   \RightLabel{*\Intro{\lforall}}
   \UnaryInfC{$\lforall[x][!A(x)]$}
-  \RightLabel{\Elim{\lexists}}
+  \DischargeRule{\Elim{\lexists}}{1}
   \BinaryInfC{$\lforall[x][!A(x)]$}
 \end{prooftree}
 Padahal, $\lexists[x][!A(x)] \Entails/ \lforall[x][!A(x)]$.

@@ -37,9 +37,9 @@ Karena tidak ada aturan yang jelas untuk diterapkan pada $\lnot
 \lforall[x][!A(x)]$, kita akan menyiapkan !!{derivation} agar dapat
 menggunakan aturan \Elim{\lexists}. Di sini kita harus memperhatikan
 syarat variabel eigen dan memilih simbol konstanta yang tidak muncul
-dalam $\lexists[x][!A(x)]$ ataupun asumsi apa pun yang menjadi
-sandarannya. (Namun, karena tidak ada !!{constant}s yang muncul,
-pilihan apa pun tidak masalah.)
+dalam $\lexists[x][\lnot !A(x)]$, dalam kesimpulan, ataupun dalam asumsi
+lain apa pun yang !!{undischarged}. (Jadi, !!{constant}~$a$ mana pun yang
+tidak muncul dalam~$!A(x)$ boleh dipilih.)
 \begin{prooftree}
 \AxiomC{$\Discharge{\lexists[x][\lnot !A(x)]}{1}$}
 \AxiomC{$\Discharge{\lnot !A(a)}{2}$}
@@ -91,7 +91,7 @@ Terutama ketika menangani kuantor, pada tahap ini penting untuk
 memeriksa kembali bahwa syarat variabel eigen tidak dilanggar. Karena
 satu-satunya aturan yang kita terapkan dan tunduk pada syarat variabel
 eigen adalah \Elim{\exists}, dan variabel eigen~$a$ tidak muncul
-dalam asumsi apa pun yang menjadi sandarannya, ini merupakan
+dalam kesimpulan ataupun dalam asumsi apa pun yang menjadi sandarannya, ini merupakan
 !!a{derivation} yang benar.
 \end{ex}
 
@@ -113,7 +113,9 @@ Kita memiliki dua asumsi untuk digunakan. Untuk menggunakan yang
 pertama, yakni mencoba menemukan !!a{derivation} atas
 $\lexists[x][!C(x, b)]$ dari $\lexists[x][(!A(x) \land !B(x))]$, kita
 akan memakai aturan \Elim{\lexists}. Karena aturan ini memiliki syarat
-variabel eigen, kita akan menerapkannya terlebih dahulu. Kita memperoleh:
+variabel eigen, kita akan menerapkannya terlebih dahulu. Karena
+asumsi-asumsinya memuat !!{constant}~$b$, kita harus menggunakan
+!!{constant} yang lain, misalnya,~$a$. Kita memperoleh:
 \begin{prooftree}
 \AxiomC{$\lexists[x][(!A(x) \land !B(x))]$}
 \AxiomC{$\Discharge{!A(a) \land !B(a)}{1}$}

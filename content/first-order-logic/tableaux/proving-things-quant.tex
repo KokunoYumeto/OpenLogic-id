@@ -38,9 +38,8 @@ $\TRule{\False}{\lif}$:
 ]
 \end{oltableau}
 Baris berikutnya yang perlu ditangani adalah baris~$2$. Kita menggunakan
-$\TRule{\True}{\lexists}$. Aturan ini memerlukan !!{constant} baru;
-karena belum ada !!{constant}s yang muncul, kita dapat memilih salah
-satunya, misalnya,~$a$.
+$\TRule{\True}{\lexists}$. Aturan ini memerlukan !!{constant} baru; !!{constant} apa pun yang tidak muncul
+dalam~$!A(x)$ dapat dipakai, misalnya,~$a$.
 \begin{oltableau}
 [\sFmla{\False}{\lexists[x][\lnot \formula{A}(x)]\lif \lnot
     \lforall[x][\formula{A}(x)]}, just=\TAss, checked
@@ -285,7 +284,7 @@ variabel eigen, sehingga aturan-aturan ini sebaiknya diterapkan berikutnya:
   ]
 \end{oltableau}
 Untuk menutup cabang-cabang tersebut, kita harus menggunakan
-!!{signed formula}s pada baris $1$ dan~$3$. Aturan-aturan yang
+!!{signed formula}s pada baris $1$ dan~$4$. Aturan-aturan yang
 bersesuaian (\TRule{\True}{\lforall} dan
 \TRule{\False}{\lexists}) tidak memiliki syarat variabel eigen, sehingga
 kita bebas memilih suku yang sesuai. Dalam hal ini, masing-masing suku

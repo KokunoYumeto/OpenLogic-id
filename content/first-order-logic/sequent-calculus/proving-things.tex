@@ -84,7 +84,7 @@ harus terpecah menjadi dua sekuen atas sebagai berikut:
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$ \lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -102,7 +102,7 @@ berjarak satu pelemahan dan satu pertukaran dari sekuen awal, lalu selesai:
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -123,7 +123,7 @@ anteseden, sehingga kita mencari suatu instans aturan \LeftR{\lnot}.
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -145,7 +145,7 @@ pelemahan dan satu pertukaran dari penyelesaian cabang kiri ini.
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -175,8 +175,8 @@ untuk sementara aturan itu menghindarkan pemisahan menjadi dua cabang:
 Sekarang kita dapat memilih antara aturan \LeftR{\land} dan
 \LeftR{\lor}. Mari kita lihat apa yang terjadi jika aturan
 \LeftR{\land} diterapkan: kita dapat memulai dengan sekuen $!A,
-\lnot !A \lor !B \Sequent \quad$ atau sekuen $!B, \lnot !A
-\lor !B \Sequent \quad$. Karena !!{derivation} tersebut simetris terhadap
+\lnot !A \lor \lnot !B \Sequent \quad$ atau sekuen $!B, \lnot !A
+\lor \lnot !B \Sequent \quad$. Karena !!{derivation} tersebut simetris terhadap
 $!A$ dan $!B$, mari kita pilih yang pertama:
 \begin{prooftree}
 \AxiomC{}
@@ -339,6 +339,7 @@ Berikan !!{derivation}s untuk sekuen-sekuen berikut:
 \item $(!A \lif !B) \lif !A \Sequent !A$.
 \item $\Sequent (!A \lif !B) \lor (!B \lif !C)$.
 \end{enumerate}
-(Semua ini memerlukan aturan~$\RightR{\Contraction}$.)
+(Semua, kecuali yang pertama, kedua, dan keempat, memerlukan aturan
+kontraksi.)
 \end{prob}
 \end{document}
