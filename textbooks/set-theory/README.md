@@ -3,7 +3,7 @@
 _Teori Himpunan_ adalah terjemahan bahasa Indonesia dari _[Set Theory: An Open Introduction](https://st.openlogicproject.org/)_, pengantar singkat filsafat teori himpunan karya Tim Button. Buku ini ditulis untuk mahasiswa yang memiliki sedikit latar belakang logika dan sedikit matematika sekolah menengah. Pada akhir buku ini, mahasiswa yang membacanya mungkin memiliki gambaran tentang mengapa teori himpunan muncul, cara mereduksi sebagian besar matematika menjadi teori himpunan + aritmetika, cara menanamkan aritmetika ke dalam teori himpunan, apa sebenarnya konsepsi iteratif kumulatif tentang himpunan, dan bagaimana orang dapat mencoba menjustifikasi aksioma-aksioma ZFC. Sebagian besar materinya berasal dari _Open Set Theory_ karya [Tim Button](http://www.nottub.com/).
 
 Terjemahan ini dikerjakan oleh kecerdasan artifisial dan belum ditinjau
-oleh manusia. Prakata serta pengantar dan bagian yang khusus untuk buku ini diterjemahkan oleh Claude Opus 5.5 (Anthropic) dengan upaya ekstra tinggi (effort xhigh); bab-babnya berasal dari [terjemahan bahasa Indonesia Open Logic Project](../../README.md) (koleksi KokunoYumeto), yang README-nya mencantumkan model-model yang menerjemahkannya.
+oleh manusia. Prakata serta pengantar dan bagian yang khusus untuk buku ini diterjemahkan oleh Claude Opus 5.5 (Anthropic) dengan upaya ekstra tinggi (effort xhigh); bab-babnya berasal dari [terjemahan bahasa Indonesia Open Logic Project](https://github.com/KokunoYumeto/OpenLogic-id) (koleksi KokunoYumeto), yang README-nya mencantumkan model-model yang menerjemahkannya.
 
 Direktori ini hanya memuat berkas-berkas LaTeX dan aset khusus untuk buku ini. Materi
 selebihnya terdapat dalam

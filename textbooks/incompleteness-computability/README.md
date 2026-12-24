@@ -3,7 +3,7 @@
 _Ketaklengkapan dan Komputabilitas_ adalah terjemahan bahasa Indonesia dari _[Incompleteness and Computability](https://ic.openlogicproject.org/)_, buku teks tentang teorema-teorema ketaklengkapan Gödel dan teori komputabilitas karya Richard Zach, yang dikembangkan untuk mata kuliah Logic III di Calgary dan didasarkan pada Open Logic Project. Buku ini mencakup teori fungsi rekursif, aritmetisasi sintaksis, teorema ketaklengkapan pertama dan kedua, model-model aritmetika, logika orde kedua, dan kalkulus lambda.
 
 Terjemahan ini dikerjakan oleh kecerdasan artifisial dan belum ditinjau
-oleh manusia. Prakata, ringkasan bab, serta bab dan bagian yang khusus untuk buku ini diterjemahkan oleh Claude Opus 5.5 (Anthropic) dengan upaya ekstra tinggi (effort xhigh); bab-babnya berasal dari [terjemahan bahasa Indonesia Open Logic Project](../../README.md) (koleksi KokunoYumeto), yang README-nya mencantumkan model-model yang menerjemahkannya.
+oleh manusia. Prakata, ringkasan bab, serta bab dan bagian yang khusus untuk buku ini diterjemahkan oleh Claude Opus 5.5 (Anthropic) dengan upaya ekstra tinggi (effort xhigh); bab-babnya berasal dari [terjemahan bahasa Indonesia Open Logic Project](https://github.com/KokunoYumeto/OpenLogic-id) (koleksi KokunoYumeto), yang README-nya mencantumkan model-model yang menerjemahkannya.
 
 Direktori ini hanya memuat berkas-berkas LaTeX khusus untuk buku ini. Materi
 selebihnya terdapat dalam

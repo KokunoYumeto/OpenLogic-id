@@ -3,7 +3,7 @@
 _Bagaimana Jika?_ adalah terjemahan bahasa Indonesia dari _[What If?](https://builds.openlogicproject.org/textbooks/what-if/)_, buku teks tentang logika nonklasik karya Audrey Yap dan Richard Zach yang didasarkan pada Open Logic Project. Buku ini masih dalam pengerjaan dan belum lengkap.
 
 Terjemahan ini dikerjakan oleh kecerdasan artifisial dan belum ditinjau
-oleh manusia. Prakata, pendahuluan, dan judul-judul bagian buku ini diterjemahkan oleh Claude Opus 5.5 (Anthropic) dengan upaya ekstra tinggi (effort xhigh); bab-babnya berasal dari [terjemahan bahasa Indonesia Open Logic Project](../../README.md) (koleksi KokunoYumeto), yang README-nya mencantumkan model-model yang menerjemahkannya.
+oleh manusia. Prakata, pendahuluan, dan judul-judul bagian buku ini diterjemahkan oleh Claude Opus 5.5 (Anthropic) dengan upaya ekstra tinggi (effort xhigh); bab-babnya berasal dari [terjemahan bahasa Indonesia Open Logic Project](https://github.com/KokunoYumeto/OpenLogic-id) (koleksi KokunoYumeto), yang README-nya mencantumkan model-model yang menerjemahkannya.
 
 Direktori ini hanya memuat berkas-berkas LaTeX khusus untuk buku ini. Materi
 selebihnya terdapat dalam

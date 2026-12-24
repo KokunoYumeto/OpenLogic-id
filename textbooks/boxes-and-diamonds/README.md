@@ -3,7 +3,7 @@
 _Kotak dan Wajik_ adalah terjemahan bahasa Indonesia dari _[Boxes and Diamonds](https://bd.openlogicproject.org/)_, buku teks tentang logika modal dan logika intensional lainnya karya Richard Zach yang didasarkan pada Open Logic Project. Buku ini mencakup logika modal normal, semantik relasional, sistem bukti aksiomatik dan tableau, logika intuisionistik, dan kondisional kontrafaktual.
 
 Terjemahan ini dikerjakan oleh kecerdasan artifisial dan belum ditinjau
-oleh manusia. Prakata dan pendahuluan buku ini diterjemahkan oleh Claude Opus 5.5 (Anthropic) dengan upaya ekstra tinggi (effort xhigh); bab-babnya berasal dari [terjemahan bahasa Indonesia Open Logic Project](../../README.md) (koleksi KokunoYumeto), yang README-nya mencantumkan model-model yang menerjemahkannya.
+oleh manusia. Prakata dan pendahuluan buku ini diterjemahkan oleh Claude Opus 5.5 (Anthropic) dengan upaya ekstra tinggi (effort xhigh); bab-babnya berasal dari [terjemahan bahasa Indonesia Open Logic Project](https://github.com/KokunoYumeto/OpenLogic-id) (koleksi KokunoYumeto), yang README-nya mencantumkan model-model yang menerjemahkannya.
 
 Direktori ini hanya memuat berkas-berkas LaTeX khusus untuk buku ini. Materi
 selebihnya terdapat dalam
