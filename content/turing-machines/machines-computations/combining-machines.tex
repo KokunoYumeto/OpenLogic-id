@@ -38,7 +38,7 @@ lakukan langkah-langkah berikut:
     \item Fungsi transisinya ialah fungsi $\delta''$ yang diberikan oleh:
     \[\delta''(q,\sigma) =
     \begin{cases}
-      \delta(q,\sigma) & \text{jika $q \in Q$}\\
+      \delta(q,\sigma) & \text{jika $q \in Q$ dan $\delta(q,\sigma)$ terdefinisi}\\
       \delta'(q,\sigma) & \text{jika $q \in Q'$}\\
       \tuple{q_0', \sigma, \TMstay} & \text{jika $q \in Q$ dan
       $\delta(q,\sigma)$ tidak terdefinisi}
@@ -154,14 +154,16 @@ dalam \olref{fig:combined}.
 \begin{prop}
     Jika $M$ dan $M'$ bersifat disiplin dan masing-masing menghitung fungsi
     $f\colon \Nat^k \to \Nat$ dan $f'\colon \Nat \to \Nat$, maka
-    $M \frown M'$ bersifat disiplin dan menghitung~$\comp{f}{f'}$.
+    $M \frown M'$ menghitung~$\comp{f}{f'}$. Jika $M$ dan $M'$ memiliki
+    alfabet pita yang sama, $M \frown M'$ juga bersifat disiplin.
 \end{prop}
 
 \begin{proof}
     Karena $M$ bersifat disiplin, ketika mesin itu berhenti dengan keluaran
     $f(n_1,\dots,n_k) = m$, kepalanya sedang memindai petak~$1$. Jika kita
     kemudian memasuki keadaan awal~$M'$, mesin akan berhenti dengan keluaran
-    $f'(m)$ dan kembali memindai petak~$1$. Syarat-syarat lain dalam
+    $f'(m)$ dan kembali memindai petak~$1$. Jika alfabet pita kedua mesin
+    sama, syarat-syarat lain dalam
     \olref[dis]{defn:disciplined} juga terpenuhi.
 \end{proof}
 

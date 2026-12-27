@@ -148,7 +148,10 @@ masing-masing paling besar~$p_{k-1}$ dan, dalam faktorisasi prima~$s$,
 masing-masing dipangkatkan paling tinggi dengan $x+1$. Dengan kata lain, jika
 kita mendefinisikan
 \[
-\fn{sequenceBound}(x,k) = p_{k-1}^{k \cdot (x+1)},
+\fn{sequenceBound}(x,k) = \begin{cases}
+1 & \text{jika $k=0$},\\
+p_{k-1}^{k \cdot (x+1)} & \text{jika $k>0$},
+\end{cases}
 \]
 maka kode numerik
 barisan~$s$ yang dijelaskan di atas paling besar
@@ -164,8 +167,9 @@ harus mencari. Rumus berikut berfungsi:
   \fn{concat}(s,t) = {} & \bmin{v < \fn{sequenceBound}(s+t,\len{s} +
     \len{t})}{} \\
   & \quad(\len{v} = \len{s} + \len{t} \land {}\\
-    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i) \land {} \\
-      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})}
+    & \qquad \bforall{i < \len{v}}{(p_i \mid v)} \land {} \\
+    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i)} \land {} \\
+      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})
 \end{align*}
 
 \begin{prob}
@@ -188,7 +192,8 @@ dengan sifat
 \begin{prop}
   \ollabel{prop:subseq}
   Fungsi $\fn{subseq}(s,i,n)$, yang mengembalikan subbarisan dari~$s$ dengan
-  panjang~$n$ yang dimulai pada elemen ke-$i$, bersifat rekursif primitif.
+  panjang~$n$ yang dimulai pada elemen ke-$i$, atau $0$ jika tidak ada
+  subbarisan semacam itu, bersifat rekursif primitif.
 \end{prop}
 
 \begin{proof}

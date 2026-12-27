@@ -126,10 +126,11 @@ $!B \in \Gamma$.
 
 Untuk kontrapositif arah maju, andaikan bahwa $!A \notin \Gamma$ dan
 $!B \notin \Gamma$. Kita hendak menunjukkan bahwa
-$(!A \lor !B) \notin \Gamma$. Karena $\Gamma$ konsisten maksimal,
-$\Gamma \cup \{!A\} \Proves \lfalse$ dan
-$\Gamma \cup \{!B\} \Proves \lfalse$. Menurut
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-lor-left},prfND/{fol:ntd:prv:prop:provability-lor-left}},
+$(!A \lor !B) \notin \Gamma$. Berdasarkan \olref{prop:mcs-either-or},
+$\lnot !A \in
+\Gamma$ dan
+$\lnot !B \in \Gamma$. Menurut
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor},prfND/{fol:ntd:ppr:prop:provability-lor}},
 $\Gamma \cup \{(!A \lor !B)\}$ tak konsisten. Jadi,
 $(!A \lor !B) \notin \Gamma$, seperti yang diperlukan.
 

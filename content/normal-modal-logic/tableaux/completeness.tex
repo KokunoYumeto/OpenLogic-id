@@ -49,25 +49,26 @@
 \begin{explain}
 Sebagai contoh, suatu cabang lengkap memuat
 $\sFmla{\True}{!B}[\sigma]$ dan $\sFmla{\True}{!C}[\sigma]$ setiap kali
-cabang itu memuat $\sFmla{\True}{!B \land !C}$. Jika cabang itu
+cabang itu memuat $\sFmla{\True}{!B
+  \land !C}[\sigma]$. Jika cabang itu
 memuat $\sFmla{\True}{!B \lor !C}[\sigma]$, cabang itu memuat sekurang-kurangnya
-salah satu dari $\sFmla{\False}{!B}[\sigma]$ dan
+salah satu dari $\sFmla{\True}{!B}[\sigma]$ dan
 $\sFmla{\True}{!C}[\sigma]$. Jika cabang itu memuat \iftag{prvBox}
-{$\sFmla{\False}{\Box}[\sigma]$}
-{$\sFmla{\True}{\Diamond}[\sigma]$}, cabang itu juga memuat
-\iftag{prvBox}{$\sFmla{\False}{\Box}[\sigma.n]$}
-{$\sFmla{\True}{\Diamond}[\sigma.n]$} untuk sekurang-kurangnya satu~$n$. Dan
+{$\sFmla{\False}{\Box !B}[\sigma]$}
+{$\sFmla{\True}{\Diamond !B}[\sigma]$}, cabang itu juga memuat
+\iftag{prvBox}{$\sFmla{\False}{!B}[\sigma.n]$}
+{$\sFmla{\True}{!B}[\sigma.n]$} untuk sekurang-kurangnya satu~$n$. Dan
 setiap kali cabang itu memuat \iftag{prvBox}
-{$\sFmla{\True}{\Box}[\sigma]$}
-{$\sFmla{\False}{\Diamond}[\sigma]$}, cabang itu juga memuat
-\iftag{prvBox}{$\sFmla{\True}{\Box}[\sigma.n]$}
-{$\sFmla{\False}{\Diamond}[\sigma.n]$} untuk setiap~$n$ sedemikian sehingga
+{$\sFmla{\True}{\Box !B}[\sigma]$}
+{$\sFmla{\False}{\Diamond !B}[\sigma]$}, cabang itu juga memuat
+\iftag{prvBox}{$\sFmla{\True}{!B}[\sigma.n]$}
+{$\sFmla{\False}{!B}[\sigma.n]$} untuk setiap~$n$ sedemikian sehingga
 $\sigma.n$ sudah digunakan pada cabang tersebut.
 \end{explain}
 
 \begin{prop}\ollabel{prop:complete-tableau}
   Setiap $\Gamma$ berhingga mempunyai !!a{tableau} yang setiap cabangnya
-  lengkap.
+  tertutup atau lengkap.
 \end{prop}
 
 \begin{proof}
@@ -82,20 +83,20 @@ $\sigma.n$ sudah digunakan pada cabang tersebut.
   berprefiks berhingga, dan banyaknya prefiks yang sudah digunakan pada
   cabang itu juga berhingga, prosedur ini akhirnya menghasilkan (mungkin
   banyak) cabang yang memperluas cabang semula. Terapkan prosedur tersebut
-  pada masing-masing cabang dan ulangi. Namun, berdasarkan konstruksi, setiap cabang
-  tertutup.
+  pada masing-masing cabang dan ulangi. Berdasarkan konstruksi, setiap cabang
+  yang tetap terbuka bersifat lengkap.
 \end{proof}
 
 \begin{thm}[Kelengkapan]
   \ollabel{thm:tableau-completeness}
-  Jika $\Gamma$ tidak mempunyai !!{tableau} tertutup, maka $\Gamma$ dapat
+  Jika $\Gamma$ berhingga dan tidak mempunyai !!{tableau} tertutup, maka $\Gamma$ dapat
   dipenuhi.
 \end{thm}
 
 \begin{proof}
 Menurut proposisi tersebut, $\Gamma$ mempunyai !!a{tableau} yang setiap
-cabangnya lengkap. Karena ia tidak mempunyai !!{tableau} tertutup, ia
-mempunyai !!a{tableau} yang sekurang-kurangnya satu cabangnya terbuka
+cabangnya tertutup atau lengkap. Karena $\Gamma$ tidak mempunyai !!{tableau}
+tertutup, sekurang-kurangnya satu cabang terbuka
 dan lengkap. Misalkan $\Delta$ adalah himpunan
 !!{formula} berprefiks pada cabang
 itu, dan $P(\Delta)$ adalah himpunan prefiks yang muncul di dalamnya.
@@ -118,6 +119,12 @@ $\sFmla{\False}{!A}[\sigma] \in \Delta$, maka
 $\mSat/{M(\Delta)}{!A}[\sigma]$.
 
 \begin{enumerate}
+  \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\sFmla{\True}{\indfrm}[\sigma]
+    \notin \Delta$, sebab jika tidak demikian, cabang itu akan tertutup.
+    Selain itu, $\mSat/{M(\Delta)}{\indfrm}[\sigma]$ menurut definisi.}}{}
+  \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\sFmla{\False}{\indfrm}[\sigma]
+    \notin \Delta$, sebab jika tidak demikian, cabang itu akan tertutup.
+    Selain itu, $\mSat{M(\Delta)}{\indfrm}[\sigma]$ menurut definisi.}}{}
   \item \indcase{!A}{p}{Jika $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$,
     maka $\sigma \in V(p)$ (menurut definisi~$V$), sehingga
     $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
@@ -152,7 +159,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       $\sFmla{\False}{!C}[\sigma] \in \Delta$ karena cabang tersebut
       lengkap. Menurut hipotesis induksi, entah
       $\mSat/{M(\Delta)}{!B}[\sigma]$ atau
-      $\mSat/{M(\Delta)}{!B}[\sigma]$. Jadi,
+      $\mSat/{M(\Delta)}{!C}[\sigma]$. Jadi,
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{!B \lor !C}{\iftag{probOr}{Latihan.}{Jika
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, maka entah
@@ -168,7 +175,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       $\sFmla{\False}{!C}[\sigma] \in \Delta$ karena cabang tersebut
       lengkap. Menurut hipotesis induksi, sekaligus
       $\mSat/{M(\Delta)}{!B}[\sigma]$ dan
-      $\mSat/{M(\Delta)}{!B}[\sigma]$. Jadi,
+      $\mSat/{M(\Delta)}{!C}[\sigma]$. Jadi,
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{!B \lif !C}{\iftag{probIf}{Latihan.}{Jika
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, maka entah
@@ -184,7 +191,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       $\sFmla{\False}{!C}[\sigma] \in \Delta$ karena cabang tersebut
       lengkap. Menurut hipotesis induksi, sekaligus
       $\mSat{M(\Delta)}{!B}[\sigma]$ dan
-      $\mSat/{M(\Delta)}{!B}[\sigma]$. Jadi,
+      $\mSat/{M(\Delta)}{!C}[\sigma]$. Jadi,
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{\Box !B}{\iftag{probBox}{Latihan.}{Jika
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, maka, karena cabang
@@ -230,7 +237,7 @@ Lengkapi pembuktian \olref[nml][tab][cpl]{thm:tableau-completeness}.
 
 \begin{cor}
 \ollabel{cor:entailment-completeness}
-Jika $\Gamma \Entails !A$, maka $\Gamma \Proves !A$.
+Jika $\Gamma$ berhingga dan $\Gamma \Entails !A$, maka $\Gamma \Proves !A$.
 \end{cor}
 
 \begin{cor}

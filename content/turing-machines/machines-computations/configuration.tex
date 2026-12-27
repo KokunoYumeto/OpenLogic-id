@@ -49,13 +49,14 @@ dan mekanisme berada dalam keadaan awal yang ditetapkan, yakni~$q_0$.
 \begin{defn}[Konfigurasi awal]
 \emph{Konfigurasi awal} $M$ untuk masukan $I \in \Sigma^*$ adalah
 \[
-\tuple{\TMendtape \frown I, 1, q_0}.
+\tuple{\TMendtape \frown I \frown \TMblank, 1, q_0}.
 \]
 \end{defn}
 
 \begin{explain}
-Simbol~$\frown$ menyatakan \emph{konkatenasi}---untai masukan bermula tepat ke
-penanda ujung kiri.
+Simbol~$\frown$ menyatakan \emph{konkatenasi}---untai masukan bermula tepat di
+sebelah kanan penanda ujung kiri. Simbol~$\TMblank$ terakhir memastikan bahwa
+petak~$1$ ada meskipun masukannya kosong.
 \end{explain}
 
 \begin{defn}

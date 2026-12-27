@@ -86,11 +86,12 @@ Lengkapilah pembuktian~\olref[fol][com][ide]{prop:approx-equiv}.
 \begin{defn}
 Andaikan $\Gamma^*$ adalah himpunan konsisten dan !!{complete} dalam
 suatu bahasa~$\Lang L$, $t$ adalah suku tertutup, dan $\approx$ adalah
-seperti pada definisi sebelumnya. Maka:
+seperti pada definisi sebelumnya. Misalkan $T_0$ adalah himpunan
+suku-suku tertutup dari~$\Lang L$. Maka:
 \[
-\equivrep{t}{\approx} = \Setabs{t'}{t'\in \Trm[L], t \approx t'}
+\equivrep{t}{\approx} = \Setabs{t'}{t'\in T_0, t \approx t'}
 \]
-dan $\equivclass{\Trm[L]}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in \Trm[L]}$.
+dan $\equivclass{T_0}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in T_0}$.
 \end{defn}
 
 \begin{defn}
@@ -99,7 +100,7 @@ Misalkan $\Struct M = \Struct M(\Gamma^*)$ adalah model suku
 bagi~$\Gamma^*$ dari \olref[mod]{defn:termmodel}. Maka
 $\Struct{\equivclass{M}{\approx}}$ ialah !!{structure} berikut:
 \begin{enumerate}
-\item $\Domain{\equivclass{M}{\approx}} = \equivclass{\Trm[L]}{\approx}$.
+\item $\Domain{\equivclass{M}{\approx}} = \equivclass{T_0}{\approx}$.
 \item $\Assign{c}{\equivclass{M}{\approx}} = \equivrep{c}{\approx}$.
 \item $\Assign{f}{\equivclass{M}{\approx}}(\equivrep{t_1}{\approx}, \dots,
   \equivrep{t_n}{\approx}) = \equivrep{\Atom{f}{t_1,\dots, t_n}}{\approx}$.
@@ -114,7 +115,7 @@ $\Struct{\equivclass{M}{\approx}}$ ialah !!{structure} berikut:
 Perhatikan bahwa kita telah mendefinisikan
 $\Assign{f}{\equivclass{M}{\approx}}$ dan
 $\Assign{R}{\equivclass{M}{\approx}}$ bagi anggota
-$\equivclass{\Trm[L]}{\approx}$
+$\equivclass{T_0}{\approx}$
 dengan menyebutnya sebagai
 $\equivrep{t}{\approx}$, yakni melalui \emph{wakil}~$t \in
 \equivrep{t}{\approx}$. Kita harus memastikan bahwa definisi-definisi

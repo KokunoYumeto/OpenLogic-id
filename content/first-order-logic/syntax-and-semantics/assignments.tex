@@ -88,8 +88,8 @@ Dalam dua kasus terakhir, kita hanya menunjukkan arah maju dari
     \]
     Untuk $i = 1$, \dots,~$k$, $\Value{t_i}{M}[s_1] =
     \Value{t_i}{M}[s_2]$ berdasarkan \olref{prop:valindep}. Jadi, kita juga
-    mempunyai $\langle \Value{t_i}{M}[s_2], \ldots,
-    \Value{t_k}{M}[s_2] \rangle \in \Assign{R}{M}$, dan karenanya
+    mempunyai $\langle \Value{t_1}{M}[s_2], \ldots, \Value{t_k}{M}[s_2] \rangle
+    \in \Assign{R}{M}$, dan karenanya
     $\Sat{M}{\indfrm}[s_2]$.}
 \item
   \indcase{!A}{\eq[t_1][t_2]}{andaikan $\Sat{M}{\indfrm}[s_1]$.
@@ -105,9 +105,10 @@ Dalam dua kasus terakhir, kita hanya menunjukkan arah maju dari
     sehingga $\Sat{M}{\eq[t_1][t_2]}[s_2]$.}
 \end{enumerate}
 
-Sekarang andaikan $\Sat{M}{!B}[s_1]$ jika dan hanya jika
-$\Sat{M}{!B}[s_2]$ bagi semua !!{formula}s $!B$ yang kurang kompleks
-daripada~$!A$. Langkah induksi berjalan menurut kasus-kasus yang ditentukan
+Sekarang andaikan bahwa, bagi semua !!{formula}s $!B$ yang kurang kompleks
+daripada~$!A$ dan semua penugasan variabel $s_1$, $s_2$ yang bersepakat pada
+variabel bebas dari~$!B$, $\Sat{M}{!B}[s_1]$ jika dan hanya jika
+$\Sat{M}{!B}[s_2]$. Langkah induksi berjalan menurut kasus-kasus yang ditentukan
 oleh operator utama dari~$!A$. Dalam setiap kasus, kita hanya menunjukkan
 arah maju dari !!{biconditional}; pembuktian arah sebaliknya simetris. Dalam
 semua kasus selain kasus kuantor, kita menerapkan hipotesis induksi kepada
@@ -184,8 +185,8 @@ dari~$!B$, dan hipotesis induksi berlaku bagi~$!B$.
       setiap $m \in \Domain{M}$, $\Sat{M}{!B}[\Subst{s_1}{m}{x}]$. Kita
       ingin menunjukkan bahwa bagi setiap $m \in \Domain{M}$ juga berlaku
       $\Sat{M}{!B}[\Subst{s_2}{m}{x}]$. Jadi, misalkan $m \in \Domain{M}$
-      sebarang, dan perhatikan $s_1' = \Subst{s}{m}{x}$ serta $s_2' =
-      \Subst{s}{m}{x}$. Kita mempunyai $\Sat{M}{!B}[s_1']$. Variabel bebas
+      sebarang, dan perhatikan $s_1' = \Subst{s_1}{m}{x}$ serta $s_2' =
+      \Subst{s_2}{m}{x}$. Kita mempunyai $\Sat{M}{!B}[s_1']$. Variabel bebas
       dari~$!B$ terdapat di antara $x_1$, \dots, $x_n$, dan $x$.
       $s_1'(x_i) = s_2'(x_i)$, sebab $s_1'$ dan $s_2'$ masing-masing
       merupakan varian-$x$ dari $s_1$ dan~$s_2$, dan berdasarkan hipotesis
@@ -288,7 +289,8 @@ Buktikan \olref[fol][syn][ass]{prop:sat-quant}.
 
 \begin{prob}
 \DeclareRobustCommand{\VDash}{\mathrel{||}\joinrel\Relbar}
-Andaikan $\Lang L$ merupakan bahasa tanpa !!{function}s. Misalkan diberikan
+Andaikan $\Lang L$ merupakan bahasa dengan tak hingga banyak
+!!{constant}s, tetapi tanpa !!{function}s. Misalkan diberikan
 !!{structure}~$\Struct M$, suatu !!a{constant}~$c$, dan
 $a \in \Domain M$. Definisikan $\Struct M[a/c]$ sebagai
 !!{structure} yang sama persis dengan~$\Struct M$, kecuali bahwa
@@ -346,7 +348,8 @@ $\Assign{c}{M[a/c]} = a$. Definisikan $\Struct M \VDash !A$ bagi
   muncul dalam~$!B$.}}{}
 \end{enumerate}
 Misalkan $x_1$, \dots, $x_n$ semua !!{variable}s bebas dalam~$!A$,
-$c_1$, \dots, $c_n$ simbol konstanta yang tidak terdapat dalam~$!A$,
+$c_1$, \dots, $c_n$ simbol konstanta yang saling berlainan dan tidak
+terdapat dalam~$!A$,
 $a_1$, \dots, $a_n \in \Domain M$, dan $s(x_i) = a_i$.
 
 Tunjukkan bahwa $\Sat{M}{!A}[s]$ jika dan hanya jika

@@ -134,6 +134,8 @@ induktif sebagai berikut (pandanglah $!A^N$ sebagai terjemahan
 (!A \land !B)^N & \ident (!A^N \land !B^N) \\
 (!A \lor !B)^N & \ident  \lnot\lnot (!A^N \lor !B^N) \\
 (!A \lif !B)^N & \ident (!A^N \lif !B^N) \\
+(\lnot !A)^N & \ident \lnot !A^N \\
+(!A \liff !B)^N & \ident ((!A^N \lif !B^N) \land (!B^N \lif !A^N)) \\
 (\lforall[x][!A])^N & \ident \lforall[x][!A^N] \\
 (\lexists[x][!A])^N & \ident \lnot\lnot\lexists[x][!A^N]
 \end{align*}
@@ -212,6 +214,9 @@ induktif sebagai berikut:
 \item $\mSat{M}{(!A \lif !B)}[w]$ jika dan hanya jika, setiap kali
   $w' \geq w$ dan $\mSat{M}{!A}[w']$, berlaku $\mSat{M}{!B}[w']$.
 \end{enumerate}
+(Untuk $\lnot !A$, $\ltrue$, dan $!A \liff !B$, bacalah berturut-turut
+$!A \lif \lfalse$, $\lfalse \lif \lfalse$, dan
+$(!A \lif !B) \land (!B \lif !A)$.)
 Merupakan latihan yang baik untuk mencoba menunjukkan bahwa $\lnot (p \land
 q) \lif (\lnot p \lor \lnot q)$ tidak valid secara intuisionistik, dengan
 membangun suatu !!{structure} Kripke yang memberikan contoh penyangkal.

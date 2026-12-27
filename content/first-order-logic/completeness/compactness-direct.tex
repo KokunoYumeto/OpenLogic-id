@@ -147,6 +147,15 @@ Kebenaran (\olref[mod]{lem:truth}) tetap berlaku jika rujukan pada
 \olref[ccs]{prop:ccs}\iftag{FOL}{ dan
 \olref[hen]{prop:saturated-instances}}{} diganti dengan rujukan pada
 \olref{prop:fsat-ccs}\iftag{FOL}{ dan \olref{prop:fsat-instances}, masing-masing}{}.
+\iftag{FOL}{Jika $\Gamma$ memuat~$\eq$, sebagai gantinya kita menggunakan
+!!{structure} $\Struct{\equivclass{M}{\approx}}$ dari
+\olref[ide]{defn:term-model-factor} dan \olref[ide]{lem:truth}.
+\olref[ide]{prop:approx-equiv} juga berlaku bagi~$\Gamma^*$ yang
+!!{complete} dan dapat dipenuhi secara berhingga: jika salah satu sifat yang
+tercantum di sana tidak berlaku, $\Gamma^*$ akan mempunyai himpunan bagian
+berhingga yang tak dapat dipenuhi, misalnya
+$\{\eq[t][t'], \eq[t'][t''], \eq/[t][t'']\}$ jika $\approx$ tidak
+transitif.}{}
 \end{proof}
 
 \tagprob{FOL}

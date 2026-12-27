@@ -16,8 +16,10 @@ ditambahkan. Dalam setiap kasus, aturan yang diterapkan pada !!{formula}
 bertanda $\sFmla{S}{!A}[\sigma]$ menghasilkan !!{formula} baru yang juga
 berprefiks~$\sigma$. Hal ini seharusnya jelas secara intuitif: misalnya, jika
 $!A \land !B$ benar pada (dunia yang dinamai oleh)~$\sigma$, maka $!A$ dan
-$!B$ benar pada~$\sigma$ (dan bukan pada dunia lain mana pun). Kita menghimpun aturan
-proposisional dalam \olref{tab:prop-rules}.
+$!B$ benar pada~$\sigma$ (aturan itu tidak menyatakan apa pun tentang
+dunia-dunia lain). Kita menghimpun aturan
+proposisional dalam \olref{tab:prop-rules}.\iftag{prvIff}{ (Kita menggunakan
+$!A \liff !B$ sebagai singkatan bagi $(!A \lif !B) \land (!B \lif !A)$.)}{}
 
 \begin{table}
   \[\def\arraystretch{3}\begin{array}{|c|c|}
@@ -87,7 +89,9 @@ Jadi, suatu cabang tertutup jika memuat keduanya,
 \sFmla{\True}{!A}[\sigma] \quad\text{dan}\quad
 \sFmla{\False}{!A}[\sigma]
 \]
-untuk suatu prefiks $\sigma$ dan !!{formula}~$!A$.
+untuk suatu prefiks $\sigma$ dan !!{formula}~$!A$\iftag{prvFalse}{, atau
+jika memuat $\sFmla{\True}{\lfalse}[\sigma]$}{}\iftag{prvTrue}{, atau jika
+memuat $\sFmla{\False}{\ltrue}[\sigma]$}{}.
 
 Aturan untuk menetapkan asumsi juga sama seperti aturan bagi !!{tableau}
 biasa, kecuali bahwa untuk asumsi kita selalu menggunakan prefiks~$1$.
@@ -202,7 +206,7 @@ berikut sebagai !!{tableau} tertutup:
             [\pFmla{\False}{\lnot\formula{A}}{1.1},
               just = {\TRule{\False}{\Diamond}[4]}
               [\pFmla{\True}{\formula{A}}{1.1},
-                  just ={\TRule{\True}{\lnot}[5]}, close]
+                  just ={\TRule{\False}{\lnot}[5]}, close]
             ]
           ]
         ]
@@ -232,7 +236,7 @@ yang berikut akan menjadi tableau tertutup:
   \begin{oltableau}
     [\pFmla{\True}{\lnot\Box\lnot \formula{A}}{1}, just = \TAss
       [\pFmla{\False}{\Box \formula{A}}{1}, just = \TAss
-        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\True}{\Box}[2]}
+        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\False}{\Box}[2]}
           [\pFmla{\False}{\Box\lnot\formula{A}}{1},
             just ={\TRule{\True}{\lnot}[1]}
             [\pFmla{\False}{\lnot\formula{A}}{1.1},

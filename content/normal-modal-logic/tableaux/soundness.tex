@@ -77,13 +77,19 @@
 \begin{prop}
   Jika $\Gamma$ memuat sekaligus $\sFmla{\True}{!A}[\sigma]$ dan
   $\sFmla{\False}{!A}[\sigma]$ untuk suatu !!{formula}~$!A$ dan
-  prefiks~$\sigma$, maka $\Gamma$ tidak dapat dipenuhi.
+  prefiks~$\sigma$\iftag{prvFalse}{, atau memuat
+  $\sFmla{\True}{\lfalse}[\sigma]$}{}\iftag{prvTrue}{, atau memuat
+  $\sFmla{\False}{\ltrue}[\sigma]$}{}, maka $\Gamma$ tidak dapat dipenuhi.
 \end{prop}
 
 \begin{proof}
   Tidak mungkin terdapat model~$\mModel{M}$ dan interpretasi~$f$ atas
   $P(\Gamma)$ sedemikian sehingga sekaligus
-  $\mSat{M}{!A}[f(\sigma)]$ dan $\mSat/{M}{!A}[f(\sigma)]$.
+  $\mSat{M}{!A}[f(\sigma)]$ dan $\mSat/{M}{!A}[f(\sigma)]$.\iftag{prvFalse}{
+  Selalu berlaku $\mSat/{M}{\lfalse}[f(\sigma)]$, sehingga $\mModel{M}$ juga
+  tidak dapat memenuhi $\sFmla{\True}{\lfalse}[\sigma]$.}{}\iftag{prvTrue}{
+  Selalu berlaku $\mSat{M}{\ltrue}[f(\sigma)]$, sehingga $\mModel{M}$ juga
+  tidak dapat memenuhi $\sFmla{\False}{\ltrue}[\sigma]$.}{}
 \end{proof}
 
 \begin{thm}[Kesahihan]
@@ -124,8 +130,7 @@ menunjukkan bahwa cabang yang telah diperluas, yakni $\Gamma$ bersama
 kesimpulan-kesimpulan aturan tersebut, masih dapat dipenuhi. Jika aturan
 tersebut membelah cabang, kita harus menunjukkan bahwa sekurang-kurangnya
 satu dari kedua cabang yang dihasilkan dapat dipenuhi.
-\tagfalse{prvDiamond}
-Pertama, kita membahas inferensi yang mungkin dengan hanya satu premis.
+Pertama, kita membahas aturan-aturan yang tidak membelah cabang.
 \begin{enumerate}
 \item Cabang diperluas dengan menerapkan $\TRule{\True}{\lnot}$ pada
   $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$. Cabang yang telah
@@ -146,7 +151,7 @@ Pertama, kita membahas inferensi yang mungkin dengan hanya satu premis.
   bahwa $\mModel{M}$ memenuhi $\sFmla{\True}{!B}[\sigma]$ dan
   $\sFmla{\True}{!C}[\sigma]$ sekaligus terhadap~$f$.
 \item Cabang diperluas dengan menerapkan $\TRule{\False}{\lor}$ pada
-  $\sFmla{\False}{!B \lor !C} \in \Gamma$: Latihan.
+  $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$: Latihan.
 \item Cabang diperluas dengan menerapkan $\TRule{\False}{\lif}$ pada
   $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$. Penerapan ini
   menghasilkan dua !!{signed formula} baru pada cabang tersebut:
@@ -172,7 +177,7 @@ Pertama, kita membahas inferensi yang mungkin dengan hanya satu premis.
 \item Cabang diperluas dengan menerapkan $\TRule{\False}{\Box}$ pada
   $\sFmla{\False}{\Box !B}[\sigma] \in \Gamma$:
   \iftag{probBox}{Latihan.}{Penerapan ini menghasilkan !!{signed formula}
-    baru~$\sFmla{\False}{!A}[\sigma.n]$, dengan $\sigma.n$ sebagai prefiks
+    baru~$\sFmla{\False}{!B}[\sigma.n]$, dengan $\sigma.n$ sebagai prefiks
     baru pada cabang tersebut, yakni $\sigma.n \notin P(\Gamma)$.
     Karena $\Gamma$ dapat dipenuhi, terdapat $\mModel{M}$ dan
     interpretasi~$f$ atas $P(\Gamma)$ sedemikian sehingga
@@ -199,7 +204,7 @@ Pertama, kita membahas inferensi yang mungkin dengan hanya satu premis.
 \item Cabang diperluas dengan menerapkan $\TRule{\True}{\Diamond}$ pada
   $\sFmla{\True}{\Diamond !B}[\sigma] \in \Gamma$:
   \iftag{probDiamond}{Latihan.}{Penerapan ini menghasilkan !!{signed formula}
-    baru~$\sFmla{\True}{!A}[\sigma.n]$, dengan $\sigma.n$ sebagai prefiks
+    baru~$\sFmla{\True}{!B}[\sigma.n]$, dengan $\sigma.n$ sebagai prefiks
     baru pada cabang tersebut, yakni $\sigma.n \notin P(\Gamma)$.
     Karena $\Gamma$ dapat dipenuhi, terdapat $\mModel{M}$ dan
     interpretasi~$f$ atas $P(\Gamma)$ sedemikian sehingga
@@ -233,7 +238,7 @@ Pertama, kita membahas inferensi yang mungkin dengan hanya satu premis.
     memenuhi $\sFmla{\False}{!B}[\sigma.n]$.}
   }{}
 \end{enumerate}
-Sekarang mari kita bahas inferensi yang mungkin dengan dua premis.
+Sekarang mari kita bahas aturan-aturan yang membelah cabang.
 \begin{enumerate}
 \item Cabang diperluas dengan menerapkan $\TRule{\False}{\land}$ pada
   $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$, yang menghasilkan
@@ -274,7 +279,7 @@ Jika $\Gamma \Proves !A$, maka $\Gamma \Entails !A$.
   $P(\Delta)$ dalam~$\mModel{M}$, dan $\mModel{M}$ memenuhi~$\Delta$
   terhadap~$f$. Namun, menurut \olref{thm:tableau-soundness}, $\Delta$
   tidak dapat dipenuhi karena mempunyai !!{tableau} tertutup; ini suatu
-  kontradiksi. Jadi, bagaimanapun juga haruslah $\Gamma \Proves !A$.
+  kontradiksi. Jadi, bagaimanapun juga haruslah $\Gamma \Entails !A$.
 \end{proof}
 
 \begin{cor}

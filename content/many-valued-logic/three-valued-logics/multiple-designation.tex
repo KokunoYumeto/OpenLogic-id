@@ -21,7 +21,7 @@ $V^+=\{\True,\Undef\}$.
 \emph{Logika paradoks}~$\LogLP$ didefinisikan dengan menggunakan matriks
 berikut:
 \begin{enumerate}
-  \item Bahasa proposisional baku $\Lang L_0$ dengan $\lnot$, $\land$,
+  \item Subbahasa dari $\Lang L_0$ yang hanya memuat $\lnot$, $\land$,
   $\lor$, $\lif$.
   \item Himpunan nilai kebenaran~$V=\{\True,\Undef,\False\}$.
   \item $\True$ dan~$\Undef$ ditetapkan, yakni
@@ -34,8 +34,8 @@ berikut:
 \emph{Logika ketakbermaknaan} Halld\'en~$\LogHal$ didefinisikan dengan
 menggunakan matriks berikut:
 \begin{enumerate}
-  \item Bahasa proposisional baku $\Lang L_0$ dengan $\lnot$, $\land$,
-  $\lor$, $\lif$ dan suatu konektif $1$-tempat~$+$.
+  \item Subbahasa dari $\Lang L_0$ yang hanya memuat $\lnot$, $\land$,
+  $\lor$, $\lif$, diperluas dengan suatu konektif $1$-tempat~$+$.
   \item Himpunan nilai kebenaran~$V=\{\True,\Undef,\False\}$.
   \item $\True$ dan~$\Undef$ ditetapkan, yakni
   $V^+=\{\True,\Undef\}$.
@@ -94,7 +94,9 @@ ini, kedua logika ini \emph{memang} mempunyai tautologi.
   \begin{enumerate}
     \item Dasar induksi: $!A\ident p$. Berdasarkan
     \olref[syn][val]{defn:pValue}, $\pValue v(!A)[\LogKs]
-    = \pAssign v(p) = \pValue {v'}(!A)[\LogCL]$, yang menyiratkan baik (a)
+    = \pAssign v(p)$ dan $\pValue {v'}(!A)[\LogCL] = \pAssign {v'}(p)$, serta
+    $\pAssign {v'}(p) = \pAssign v(p)$ jika
+    $\pAssign v(p) \in \{\True, \False\}$, yang menyiratkan baik (a)
     maupun~(b).
 
     Untuk langkah induksi, bahas kasus-kasus berikut:
@@ -116,13 +118,13 @@ ini, kedua logika ini \emph{memang} mempunyai tautologi.
     \begin{enumerate}
       \item Andaikan $\pValue v(!B\land !C)[\LogKs]=\False$. Menurut
       definisi $\tf{\land}[\LogKs]$, $\pValue v(!B)[\LogKs]=\False$ atau
-      $\pValue v(!B)[\LogKs]=\False$. Berdasarkan hipotesis induksi dalam
+      $\pValue v(!C)[\LogKs]  = \False$. Berdasarkan hipotesis induksi dalam
       kasus~(a), kita memperoleh $\pValue{v'}(!B)[\LogCL]=\False$ atau
       $\pValue{v'}(!C)[\LogCL]=\False$, sehingga
       $\pValue{v'}(!B\land !C)[\LogCL]=\False$.
       \item Andaikan $\pValue v(!B\land !C)[\LogKs]=\True$. Menurut definisi
       $\tf{\land}[\LogKs]$, $\pValue v(!B)[\LogKs]=\True$ dan
-      $\pValue v(!B)[\LogKs]=\True$. Berdasarkan hipotesis induksi dalam
+      $\pValue v(!C)[\LogKs]  = \True$. Berdasarkan hipotesis induksi dalam
       kasus~(b), kita memperoleh $\pValue{v'}(!B)[\LogCL]=\True$ dan
       $\pValue{v'}(!C)[\LogCL]=\True$, sehingga
       $\pValue{v'}(!B\land !C)[\LogCL]=\True$.
@@ -166,7 +168,8 @@ beberapa kasus $!A$ dan~$!B$, misalnya jika $!B$ merupakan tautologi.)
   \end{enumerate}
 \end{prob}
 
-Apa yang terjadi jika $\Undef$ ditetapkan dalam~$\LogLuk[3]$?
+Ada logika menarik lainnya dengan $\Undef$ sebagai nilai yang ditetapkan,
+seperti~$\LogRM[3]$.
 
 \begin{defn}
   \emph{R-Mingle bernilai~3}~$\LogRM[3]$ didefinisikan dengan menggunakan
@@ -177,7 +180,18 @@ Apa yang terjadi jika $\Undef$ ditetapkan dalam~$\LogLuk[3]$?
     \item Himpunan nilai kebenaran~$V=\{\True,\Undef,\False\}$.
     \item $\True$ dan~$\Undef$ ditetapkan, yakni
     $V^+=\{\True,\Undef\}$.
-    \item Fungsi kebenaran sama seperti dalam logika \L ukasiewicz~$\LogLuk[3]$.
+    \item Fungsi kebenaran bagi~$\lif$ diberikan oleh
+    \[
+    \begin{array}{c|ccc}
+      \tf{\lif} & \True & \Undef & \False\\
+      \hline
+      \True & \True & \False & \False\\
+      \Undef & \True & \Undef & \False\\
+      \False & \True & \True & \True
+    \end{array}
+    \]
+    dan fungsi kebenaran lainnya sama seperti dalam logika
+    \L ukasiewicz~$\LogLuk[3]$ (dengan $\tf{\lfalse} = \False$).
   \end{enumerate}
 \end{defn}
 

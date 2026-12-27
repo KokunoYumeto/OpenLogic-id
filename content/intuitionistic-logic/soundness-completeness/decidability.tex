@@ -22,30 +22,27 @@ semua model berhingga (yakni model dengan himpunan dunia berhingga).
 
 \begin{proof}
   Andaikan $\mModel{M}=\tuple{W,R,V}$ sedemikian sehingga
-  $\mSat/{M}{!A}$, dan $P$ merupakan himpunan semua
-  !!{propositional variable}s yang muncul dalam~$!A$. Definisikan
+  $\mSat/{M}{!A}$, dan $\Sigma$ merupakan himpunan semua
+  !!{subformula}s dari~$!A$. Definisikan
   $\mModel{M'}=\tuple{W',R',V'}$ dengan menetapkan
   $W'=\Setabs{[w]}{w\in W}$, dengan
-  $[w]=\Setabs{p\in P}{w\in V(p)}$; tetapkan $R'$ sebagai relasi
+  $[w] = \Setabs{!B \in \Sigma}{\mSat{M}{!B}[w]}$; tetapkan $R'$ sebagai relasi
   himpunan bagian; dan tetapkan
   $V'(p)=\Setabs{[w]}{p\in[w]}$. Jelas bahwa $W'$ berhingga dan
   $\mModel{M'}$ merupakan !!a{relational model}.
 
-  Dengan induksi pada~$!A$, dapat ditunjukkan bahwa
+  Dengan induksi pada~$!B$, dapat ditunjukkan bahwa
   \[
-    \mSat{M}{!A}[w] \text{ jika dan hanya jika }
-    \mSat{M'}{!A}[{[w]}]
+    \mSat{M}{!B}[w] \text{ jika dan hanya jika } \mSat{M'}{!B}[{[w]}]
   \]
-  untuk semua !!{formula}s $!A$ yang hanya memuat
-  !!{propositional variable}s dari~$P$. Pembuktiannya diserahkan sebagai
+  untuk semua $!B \in \Sigma$. Pembuktiannya diserahkan sebagai
   latihan kepada pembaca.
 \end{proof}
 
 \begin{prob}
 Selesaikan bukti \olref[int][sc][dec]{thm:decidability} dengan menunjukkan
-bahwa $\mSat{M,w}{!A}$ jika dan hanya jika
-$\mSat{M',[w]}{!A}$ untuk semua !!{formula}s~$!A$ yang hanya memuat variabel
-proposisi dari~$P$.
+bahwa $\mSat{M,w}{!B}$ jika dan hanya jika
+$\mSat{M',[w]}{!B}$ untuk semua $!B \in \Sigma$.
 \end{prob}
 
 Berdasarkan \olref{thm:decidability}, terdapat suatu algoritme untuk

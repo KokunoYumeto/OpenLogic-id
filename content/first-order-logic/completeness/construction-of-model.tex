@@ -139,8 +139,8 @@ Misalkan $\Struct M(\Gamma^*)$ adalah model suku dari
     sekurang-kurangnya satu penugasan variabel~$s$,
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$. Karena $\Domain{M(\Gamma^*)}$
     terdiri atas suku-suku tertutup dari~$\Lang{L}$, hal ini berlaku
-    jika dan hanya jika terdapat sekurang-kurangnya satu suku tertutup
-    $t$ sedemikian sehingga $s(x) = t$ dan
+    jika dan hanya jika terdapat suatu penugasan variabel~$s$ dan suatu
+    suku tertutup~$t$ sedemikian sehingga $s(x) = t$ dan
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$. Berdasarkan
     \olref[fol][syn][ext]{prop:ext-formulas},
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$ jika dan hanya jika
@@ -154,8 +154,8 @@ Misalkan $\Struct M(\Gamma^*)$ adalah model suku dari
     $\Sat{M(\Gamma^*)}{\lforall[x][!A(x)]}$ jika dan hanya jika, untuk
     setiap penugasan variabel~$s$, $\Sat{M(\Gamma^*)}{!A(x)}[s]$.
     Ingat bahwa $\Domain{M(\Gamma^*)}$ terdiri atas suku-suku tertutup
-    dari~$\Lang{L}$, sehingga untuk setiap suku tertutup~$t$, $s(x) = t$ merupakan
-    penugasan variabel semacam itu, dan bagi sebarang
+    dari~$\Lang{L}$, sehingga untuk setiap suku tertutup~$t$ terdapat suatu
+    penugasan variabel~$s$ sedemikian sehingga $s(x) = t$, dan bagi sebarang
     penugasan variabel, $s(x)$ merupakan suatu suku tertutup~$t$. Berdasarkan
     \olref[fol][syn][ext]{prop:ext-formulas},
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$ jika dan hanya jika
@@ -256,21 +256,21 @@ Kita membuktikan kedua arah sekaligus dengan induksi pada~$!A$.
   \iftag{probAll}{%
     \indcase!{!A}{\lforall[x][!B(x)]}{}}{%
     \indcase{!A}{\lforall[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ jika dan
-      hanya jika $\Sat{M(\Gamma^*)}{!B(t)}$ untuk semua suku~$t$
+      hanya jika $\Sat{M(\Gamma^*)}{!B(t)}$ untuk semua suku tertutup~$t$
       (\olref{prop:quant-termmodel}). Berdasarkan hipotesis induksi, hal
       ini berlaku jika dan hanya jika $!B(t) \in \Gamma^*$ untuk semua
-      suku~$t$; menurut \olref[hen]{prop:saturated-instances},
+      suku tertutup~$t$; menurut \olref[hen]{prop:saturated-instances},
       pada gilirannya hal ini berlaku jika dan hanya jika
-      $\lforall[x][!A(x)] \in \Gamma^*$.}}}{}
+      $\lforall[x][!B(x)] \in \Gamma^*$.}}}{}
 
 \tagitem{prvEx}{%
   \iftag{probEx}{%
     \indcase!{!A}{\lexists[x][!B(x)]}{}}{%
     \indcase{!A}{\lexists[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ jika dan
       hanya jika $\Sat{M(\Gamma^*)}{!B(t)}$ untuk sekurang-kurangnya satu
-      suku~$t$ (\olref{prop:quant-termmodel}). Berdasarkan
+      suku tertutup~$t$ (\olref{prop:quant-termmodel}). Berdasarkan
       hipotesis induksi, hal ini berlaku jika dan hanya jika $!B(t) \in
-      \Gamma^*$ untuk sekurang-kurangnya satu suku~$t$.
+      \Gamma^*$ untuk sekurang-kurangnya satu suku tertutup~$t$.
       Menurut \olref[hen]{prop:saturated-instances}, pada gilirannya hal
       ini berlaku jika dan hanya jika $\lexists[x][!B(x)] \in
       \Gamma^*$.}}}{}

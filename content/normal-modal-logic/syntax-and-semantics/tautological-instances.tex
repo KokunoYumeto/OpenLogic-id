@@ -72,7 +72,7 @@ pembuktian.
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{\lnot !B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{menurut definisi $\pSat{v}{}$}.
+        &\qquad \text{menurut definisi $\mSat{M}{}[w]$}.
       \end{align*}}}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{%
       \begin{align*}
@@ -123,7 +123,7 @@ pembuktian.
       \end{align*}}}{}
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{%
       \begin{align*}
-        \pSat{v}{!B \lif !C} \Leftrightarrow {} &
+        \pSat{v}{!B \liff !C} \Leftrightarrow {} &
         \text{entah } \pSat{v}{!B} \text{ dan } \pSat{v}{!C}\\
         & \text{atau } \pSat/{v}{!B} \text{ dan } \pSat/{v}{!C}\\
         &\qquad \text{menurut definisi $\pSat{v}{}$}\\
@@ -131,7 +131,7 @@ pembuktian.
         \text{entah } \mSat{M}{\SSubst{!B}{\subst{!D_1}{p_1}, \dots,
             \subst{!D_n}{p_n}}}[w] \text{ dan }\\
         & \qquad \mSat{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
-          \subst{!D_n}{p_n}}}[w]\\ 
+          \subst{!D_n}{p_n}}}[w]\\
         &  \text{ atau } \mSat/{M}{\SSubst{!B}{\subst{!D_1}{p_1}, \dots,
             \subst{!D_n}{p_n}}}[w] \text{ dan }\\
         & \qquad \mSat/{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,

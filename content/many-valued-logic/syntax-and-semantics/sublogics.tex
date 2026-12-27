@@ -34,8 +34,10 @@ pada $\{\True,\False\}$, persis sama dengan fungsi kebenaran klasik.
     jika $x,y\in\{\True,\False\}$.
   \end{enumerate}
   Maka, bagi setiap valuasi~$\pAssign v$ ke dalam~$V$ sedemikian sehingga
-  $\pAssign v(p)\in\{\True,\False\}$,
-  $\pValue v[\Log L](!A)=\pValue v[\LogCL](!A)$.
+  $\pAssign v(p)\in\{\True,\False\}$ bagi setiap !!{propositional variable}~$p$,
+  berlaku $\pValue v[\Log L](!A)=\pValue v[\LogCL](!A)$ bagi setiap
+  !!{formula}~$!A$ yang dibangun dari !!{propositional variable}s dengan hanya
+  menggunakan konektif-konektif ini.
 \end{prop}
 
 \begin{proof}
@@ -84,7 +86,7 @@ Kasus $!A\ident(!B\lor !C)$ dan $!A\ident(!B\lif !C)$ serupa.
   Berdasarkan \olref{prop:mvl-cl}, $\pValue v[\Log L](!A)=\True$ bagi setiap
   $!A\in\Gamma$ dan $\pValue v[\Log L](!B)=\False$. Karena
   $\True\in V^+$ dan $\False\notin V^+$, berarti
-  $\pAssign v \Entails[\Log L] \Gamma$ dan $\pAssign v \Entails/[\Log L] !B$; dengan kata lain,
+  $\pSat{v}{\Gamma}[\Log L]$ dan $\pSat/{v}{!B}[\Log L]$; dengan kata lain,
   $\Gamma\Entails/[\Log L]!B$.
 \end{proof}
 \end{document}

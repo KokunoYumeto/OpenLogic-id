@@ -60,7 +60,7 @@ Jadi, andaikan $S$ merupakan daerah hasil fungsi dapat dihitung parsial
 $\cfind{e}$. Jika $S$ kosong, kita selesai. Jika tidak, misalkan $a$ sembarang
 anggota~$S$. Berdasarkan teorema bentuk normal Kleene, kita dapat menulis
 \[
-\cfind{e}(x) = U(\umin{s}{T(e, x, s)}).
+\cfind{e}(x) \simeq U(\umin{s}{T(e, x, s)}).
 \]
 Khususnya, $\cfind{e}(x) \fdefined$ dan $= y$ jika dan hanya jika terdapat
 suatu $s$ sedemikian sehingga $T(e, x, s)$ dan $U(s) = y$. Definisikan $f(z)$
@@ -72,8 +72,7 @@ f(z) = \begin{cases}
 \end{cases}
 \]
 Maka $f$ bersifat rekursif primitif karena $T$ dan $U$ bersifat demikian.
-\iftag{TMs}{Dalam bahasa mesin Turing, jika $z$ mengodekan suatu
-  pasangan $\tuple{(z)_0, (z)_1}$ sedemikian sehingga $(z)_1$ merupakan komputasi
+\iftag{TMs}{Dalam bahasa mesin Turing, jika $(z)_1$ merupakan komputasi
   berhenti mesin~$M_e$ pada masukan $(z)_0$, maka $f$ mengembalikan keluaran
   komputasi itu; jika tidak, ia mengembalikan~$a$.}{}\par
 
@@ -84,7 +83,8 @@ hasil $\cfind{e}$, sehingga untuk suatu $x$ dan~$s$, berlaku $T(e,x,s)$ dan
 $U(s) = y$. Namun, dalam hal itu $y = f(\tuple{x,s})$. Sebaliknya, andaikan
 $y$ berada dalam daerah hasil~$f$. Maka $y = a$, atau untuk suatu~$z$ berlaku
 $T(e,(z)_0,(z)_1)$ dan $U((z)_1) = y$. Karena dalam kasus terakhir
-$\cfind{e}(x) \fdefined = y$, dalam kedua kasus $y$ berada dalam~$S$.
+$\cfind{e}((z)_0) \fdefined =
+y$, dalam kedua kasus $y$ berada dalam~$S$.
 
 (Notasi $\cfind{e}(x) \fdefined = y$ berarti ``$\cfind{e}(x)$ terdefinisi dan
 sama dengan $y$.'' Kita juga dapat menggunakan $\cfind{e}(x) = y$, tetapi

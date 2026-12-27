@@ -14,9 +14,9 @@ untuk menunjukkan bahwa fungsi dan relasi alami bersifat rekursif primitif.
 Sebagai contoh, tinjau relasi ``$x$ membagi $y$'', yang ditulis $x \mid y$.
 Relasi $x \mid y$ berlaku jika pembagian $y$ oleh~$x$ dapat dilakukan tanpa
 sisa, yakni jika $y$ merupakan kelipatan bulat dari~$x$. (Jika itu tidak
-berlaku, yakni jika sisa pembagian $x$ oleh~$y$ ialah $>0$, kita menulis
+berlaku, yakni jika sisa pembagian $y$ oleh~$x$ ialah $>0$, kita menulis
 $x \nmid y$.) Dengan kata lain, $x \mid y$ jika dan hanya jika, bagi suatu
-$z$, $x \cdot z = y$. Jelas bahwa setiap $z$ semacam itu, jika ada, pasti
+$z$, $x \cdot z = y$. Jelas bahwa jika ada $z$ semacam itu, ada pula yang
 $\leq y$. Jadi, $x \mid y$ jika dan hanya jika, bagi suatu $z \le y$,
 $x \cdot z = y$. Kita dapat mendefinisikan relasi $x \mid y$ melalui
 kuantifikasi eksistensial berbatas dari $=$ dan perkalian dengan
@@ -64,7 +64,9 @@ $x$ dan $\fact{x}+1$.
 Ini menunjukkan bahwa $\fn{nextPrime}(x)$, dan karenanya $p(x)$, bukan hanya
 dapat dihitung, melainkan juga bersifat rekursif primitif.
 
-(Jika Anda ingin tahu, berikut bukti singkat teorema Euklides. Andaikan $p_n$
+(Jika Anda ingin tahu, berikut bukti singkat teorema Euklides. Untuk $x=0$
+atau $x=1$, bilangan prima $2$ mempunyai sifat yang disyaratkan. Untuk $x$
+lainnya, andaikan $p_n$
 merupakan bilangan prima terbesar yang $\le x$ dan tinjau hasil kali
 $p=p_0\cdot p_1\cdot\dots\cdot p_n$ dari semua bilangan prima~$\le x$.
 Bilangan $p+1$ prima atau terdapat suatu bilangan prima di antara $x$

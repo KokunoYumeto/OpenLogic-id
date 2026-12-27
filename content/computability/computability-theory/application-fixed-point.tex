@@ -33,7 +33,7 @@ karakteristiknya.
 \end{thm}
 
 \begin{proof}
-Misalkan $f$ sembarang fungsi dapat dihitung; kita akan mengonstruksi suatu $e$
+Misalkan $f$ sembarang fungsi dapat dihitung parsial; kita akan mengonstruksi suatu $e$
 sedemikian sehingga $W_e$ dapat dihitung, tetapi $\cfind{f(e)}$ bukan fungsi
 karakteristiknya. Dengan menggunakan teorema titik tetap, kita dapat menemukan
 indeks~$e$ sedemikian sehingga
@@ -63,8 +63,9 @@ Namun, sekarang perhatikan bahwa jika $\cfind{f(e)}(0)$ terdefinisi dan sama
 dengan $0$, maka $\cfind{e}(y)$ terdefinisi tepat ketika $y$ sama dengan $0$,
 sehingga $W_e = \{ 0 \}$. Jika $\cfind{f(e)}(0)$ tidak terdefinisi, atau
 terdefinisi tetapi tidak sama dengan $0$, maka $W_e = \emptyset$. Dalam kedua
-kasus, $\cfind{f(e)}$ bukan fungsi karakteristik~$W_e$, karena memberikan
-jawaban yang salah pada masukan $0$.
+kasus, $W_e$ dapat dihitung, tetapi $f(e)$ tidak terdefinisi atau
+$\cfind{f(e)}$ bukan fungsi karakteristik~$W_e$, karena tidak memberikan
+jawaban atau memberikan jawaban yang salah pada masukan $0$.
 \end{proof}
 
 \end{document}

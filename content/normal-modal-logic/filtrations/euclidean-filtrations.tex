@@ -13,14 +13,14 @@
 Pendekatan dalam \olref[acc]{sec} tidak berhasil bagi model Euklidean ataupun
 model serial dan Euklidean. Tinjau model pada bagian atas
 \olref{fig:ser-eucl}, yang sekaligus Euklidean dan serial. Misalkan
-$\Gamma = \{p, \Box p \}$. Ketika kita mengambil filtrasi melalui $\Gamma$,
+\iftag{prvBox}{$\Gamma = \{p, \Box p \}$}{$\Gamma = \{p, \lnot p, \Diamond\lnot p, \Box p\}$}. Ketika kita mengambil filtrasi melalui $\Gamma$,
 berlaku $[w_1] = [w_3]$ sebab $w_1$ dan $w_3$ merupakan satu-satunya dunia yang
 bersepakat pada~$\Gamma$. Setiap filtrasi juga akan mempunyai panah yang
 diwarisi dari $\mModel{M}$, seperti digambarkan dalam
 \olref{fig:ser-eucl2}. Model itu tidak Euklidean. Selain itu, kita tidak dapat
 menambahkan panah kepada model tersebut untuk membuatnya Euklidean. Kita
 harus menambahkan panah ganda antara $[w_2]$ dan $[w_4]$, lalu juga antara
-$w_2$ dan~$w_5$. Namun, $\Box p$ seharusnya bernilai benar pada~$w_2$,
+$[w_2]$ dan~$[w_5]$. Namun, $\Box p$ seharusnya bernilai benar pada~$w_2$,
 sedangkan $p$ bernilai salah pada~$w_5$.
 
 \begin{figure}[htpb]
@@ -68,6 +68,7 @@ sedangkan $p$ bernilai salah pada~$w_5$.
          [label={right: \mTrue{p}},
            label = {below: $\mSat{{}}{\Box p}$},
            right=of w1, yshift=1.5cm] {$[w_2]$};
+    \draw[reflexive above] (w2) to (w2);
     \draw[->] (w1) to (w2);
     \node[world] (w4)
          [label={right:\mTrue{p}},

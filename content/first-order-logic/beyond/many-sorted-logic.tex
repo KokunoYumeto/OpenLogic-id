@@ -21,7 +21,7 @@ daftar ``sorta''---``sorta'' suatu objek menunjukkan ``!!{domain}'' yang
 seharusnya ditempatinya. Kemudian kita mempunyai !!{variable}s dan kuantor
 untuk setiap sorta, serta (biasanya) !!{identity} untuk setiap sorta. Fungsi
 dan relasi juga ``diberi tipe'' berdasarkan sorta objek yang dapat menjadi
-argumennya. Selain itu, aturan-aturan logika orde pertama yang biasa tetap
+argumennya; setiap fungsi juga mempunyai sorta hasil yang ditentukan. Selain itu, aturan-aturan logika orde pertama yang biasa tetap
 digunakan, dengan versi aturan kuantor yang diulangi untuk setiap sorta.
 
 Misalnya, untuk mengkaji hubungan internasional kita dapat memilih suatu
@@ -57,7 +57,11 @@ Kita perlu menambahkan aksioma yang memastikan bahwa sorta-sorta itu terpisah
 ---misalnya, $\lforall[x][\lnot (\Atom{\Obj{German}}{x} \land
   \Atom{\Obj{French}}{x})]$---serta aksioma yang menjamin bahwa ``minum
 anggur'' hanya berlaku pada objek yang memenuhi predikat
-$\Atom{\Obj{French}}{x}$, dan seterusnya. Dengan konvensi dan aksioma ini,
+$\Atom{\Obj{French}}{x}$, dan seterusnya. Kita juga memerlukan aksioma yang
+menyatakan bahwa setiap sorta tak kosong, misalnya
+$\lexists[x][\Atom{\Obj{German}}{x}]$, bahwa !!{constant}s menunjuk objek dari
+sorta yang tepat, dan bahwa nilai !!{function}s termasuk sorta yang tepat setiap
+kali argumen-argumennya demikian. Dengan konvensi dan aksioma ini,
 tidak sulit untuk menunjukkan bahwa !!{sentence}s banyak-sorta diterjemahkan
 menjadi !!{sentence}s orde pertama, dan !!{derivation}s banyak-sorta
 diterjemahkan menjadi !!{derivation}s orde pertama. Selain itu,
