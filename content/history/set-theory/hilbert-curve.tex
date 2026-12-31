@@ -99,7 +99,7 @@ dihubungkan dengan batas persegi (menggunakan garis !!{colorC}).
 Sekarang kita melihat pola umum untuk mendefinisikan $h_{n+1}$ dari $h_n$.
 Akhirnya kita mendefinisikan kurva $h$ \emph{itu sendiri} dengan
 mempertimbangkan limit titik-demi-titik dari barisan fungsi $h_1$, $h_2$,
-\dots\@ Artinya, untuk setiap $x \in \unitsquare$:
+\dots\@ Artinya, untuk setiap $x \in \unitline$:
 \begin{align*}
 	h(x) &= \lim_{n \rightarrow \infty} h_n(x)
 \end{align*}
@@ -118,9 +118,12 @@ titik dari $h$ diberikan oleh:
 \[
 \lim_{n \rightarrow \infty} 2^{(\frac{1}{2}-n)} = 0.
 \]
-Artinya: setiap titik dalam $\unitsquare$ berjarak $0$ dari~$h$. Dengan
-kata lain, setiap titik pada $\unitsquare$ terletak \emph{pada} kurva
-tersebut. Jadi $h$ mengisi ruang!{}
+Artinya: setiap titik dalam $\unitsquare$ berjarak $0$ dari~$h$. Karena
+$h$ kontinu (seperti yang akan kita tunjukkan sebentar lagi), setiap titik
+pada $\unitsquare$ terletak \emph{pada} kurva tersebut.\footnote{Daerah
+hasil suatu fungsi kontinu pada $\unitline$ merupakan himpunan tertutup,
+dan titik yang berjarak~$0$ dari suatu himpunan tertutup merupakan anggota
+himpunan itu.} Jadi $h$ mengisi ruang!{}
 
 Masih perlu ditunjukkan bahwa $h$ memang merupakan suatu \emph{kurva}. Untuk
 menunjukkannya, kita harus mendefinisikan pengertian tersebut. Definisi
@@ -132,33 +135,34 @@ Suatu kurva ialah pemetaan kontinu dari $\unitline$ ke $\Real^2$.
 \end{defn}
 
 Definisi ini cukup intuitif: suatu kurva, secara intuitif, merupakan pemetaan
-``mulus'' yang membawa suatu garis kanonis ke bidang $\Real^2$. Fungsi
+``tak terputus'' yang membawa suatu garis kanonis ke bidang $\Real^2$. Fungsi
 kita, $h$, memang merupakan pemetaan dari $\unitline$ ke $\Real^2$. Jadi,
 kita hanya perlu menunjukkan bahwa $h$ kontinu. Kita mendefinisikan
 kontinuitas dalam \olref[limits]{sec} dengan menggunakan notasi
 $\epsilon$/$\delta$. Dalam bahasa sehari-hari, kita ingin menetapkan hal
-berikut: \emph{Jika Anda menentukan suatu titik $p$ dalam $\unitsquare$,
+berikut: \emph{Jika Anda menentukan suatu titik $x_0$ dalam $\unitline$,
 beserta sebarang tingkat ketelitian $\epsilon$ yang diinginkan, kita dapat
-menemukan suatu bagian terbuka dari $\unitline$ sedemikian sehingga, untuk
-sebarang $x$ dalam bagian terbuka itu, $h(x)$ berada dalam jarak $\epsilon$
-dari $p$.}
+menemukan suatu bagian terbuka dari $\unitline$ di sekitar~$x_0$ sedemikian sehingga, untuk
+sebarang $x$ dalam bagian terbuka itu, jarak antara $h(x)$ dan $h(x_0)$ kurang dari $\epsilon$.}
 
-Jadi, andaikan Anda telah menentukan $p$ dan $\epsilon$. Pada dasarnya,
+Jadi, andaikan Anda telah menentukan $x_0$ dan $\epsilon$. Misalkan $p = h(x_0)$. Pada dasarnya,
 ini sama dengan menggambar lingkaran berpusat $p$ dan berjari-jari
 $\epsilon$ pada $\unitsquare$. (Lingkaran itu mungkin melampaui tepi
 $\unitsquare$, tetapi hal itu tidak menjadi masalah.) Sekarang, ingat
 bahwa ketika menguraikan fungsi $h_n$, kita menggambar kisi
 $2^n \times 2^n$ pada $\unitsquare$. Jelas bahwa betapa pun kecilnya
-$\epsilon$, terdapat suatu $n$ sedemikian sehingga suatu petak kisi
-tersendiri dari kisi $2^n \times 2^n$ pada $\unitsquare$ terletak seluruhnya
+$\epsilon$, terdapat suatu $n$ sedemikian sehingga dalam kisi $2^n \times 2^n$ pada
+$\unitsquare$, setiap petak yang memuat $p$ terletak seluruhnya
 di dalam lingkaran berpusat $p$ dan berjari-jari $\epsilon$.
 
-Jadi, ambillah $n$ tersebut, dan misalkan $I$ adalah bagian terbuka terbesar
-dari $\unitline$ yang dipetakan seluruhnya oleh $h_n$ ke dalam petak kisi
-yang relevan. (Jelas bahwa $(a,b)$ ada, karena kita telah mencatat bahwa
-$h_n$ melewati setiap petak kisi dalam kisi $2^n\times 2^n$.) Kini cukup
-ditunjukkan bahwa setiap kali $x \in I$, titik $h(x)$ terletak di dalam
-petak kisi yang sama. Dan untuk melakukan \emph{hal ini}, cukup ditunjukkan
+Jadi, ambillah $n$ tersebut, dan misalkan $I$ adalah bagian terbuka dari $\unitline$ di sekitar~$x_0$ sedemikian sehingga
+$h_n$ memetakan seluruh $I$ ke dalam satu petak kisi atau, jika pada~$x_0$
+kurva $h_n$ melintasi batas antara dua petak kisi yang bersebelahan,
+seluruh $I$ ke dalam gabungan kedua petak tersebut. Kini cukup
+ditunjukkan bahwa setiap kali $x \in I$, titik $h(x)$ dan $h_n(x)$ terletak pada
+petak kisi yang sama. (Untuk $x = x_0$, hal ini menunjukkan bahwa satu atau
+dua petak kisi tersebut memuat~$p$, sehingga petak-petak itu berada di dalam
+lingkaran.) Dan untuk melakukan \emph{hal ini}, cukup ditunjukkan
 bahwa $h_m(x)$ terletak di dalam petak kisi yang sama bagi sebarang $m > n$.
 Namun hal ini jelas. Jika kita mempertimbangkan apa yang terjadi pada $h_m$
 untuk $m > n$, kita melihat bahwa tepat ``bagian yang sama'' dari interval
