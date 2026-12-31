@@ -64,9 +64,12 @@ bagaimana hasil-hasil ini mempermudah pembuktian hasil !!{derivability}.
 \end{prop}
 
 \begin{proof}
+  Yang berikut ini secara teknis bukanlah suatu derivasi, sebab
+  menggunakan aturan turunan. Kita menandai hal ini dengan menempatkan
+  $\Log{K} \Proves$ pada awal baris.
   \begin{derivation}
-    1. & $\Log{K} \Proves !A \lif (!B \lif (!A \land !B))$ & \Taut \\
-    2. & $\Log{K} \Proves \Box!A \lif (\Box !B \lif \Box(!A \land !B))$ & \RK, 1\\
+    1. & $\Log{K} \Proves !A \lif (!B \lif (!A \land !B))$ & \Taut \\*
+    2. & $\Log{K} \Proves \Box!A \lif (\Box !B \lif \Box(!A \land !B))$ & \RK, 1\\*
     3. & $\Log{K} \Proves (\Box!A \land \Box!B) \lif \Box(!A \land !B)$ & \PL, 2
   \end{derivation}
 \end{proof}
@@ -94,8 +97,8 @@ Dalam pembahasan berikut, kita akan menandai penerapan
 !!a{formula}~$!C(!B)$ untuk~$!C(!A)$. Dengan kata lain, ``$!B$ untuk~$!A$''
 menyingkat:
   \begin{derivation}
-    & $\Proves !C(!A)$ \\
-    & $\Proves !A \liff !B$\\
+    & $\Proves !C(!A)$ \\*
+    & $\Proves !A \liff !B$\\*
     & $\Proves !C(!B)$ & menurut \olref{prop:rewriting}
   \end{derivation}
 Sebagai contoh:
@@ -105,16 +108,17 @@ Sebagai contoh:
 \end{prop}
 
 \begin{proof}
+  Kita kembali menggunakan aturan turunan:
   \iftag{prvDiamond}{% Diamond is primitive
   \begin{derivation}
     1. & $\Log{K} \Proves \Diamond \lnot p \liff \lnot\Box\lnot\lnot p$ &
-    \Dual\\
-    2. & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot p$ & \PL, 1\\
+    \Dual\\*
+    2. & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot p$ & \PL, 1\\*
     3. & $\Log{K} \Proves \lnot\Box p \lif \Diamond \lnot p$ & $p$ untuk $\lnot\lnot p$\\
   \end{derivation}
   }{% Diamond is defined
   \begin{derivation}
-    1. & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot p$ & \Taut\\
+    1. & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot p$ & \Taut\\*
     2. & $\Log{K} \Proves \lnot\Box p \lif \Diamond \lnot p$ & $p$ untuk $\lnot\lnot p$\\
   \end{derivation}
   Formula pada baris~$1$ merupakan instansiasi $\lnot q\lif\lnot q$, dengan
@@ -126,8 +130,8 @@ Sebagai contoh:
 Dalam !!{derivation} di atas, langkah terakhir ``$p$ untuk $\lnot\lnot p$''
 merupakan singkatan bagi
   \begin{derivation}
-    & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot p$\\
-    & $\Log{K} \Proves \lnot\lnot p \liff p$ & \Taut\\
+    & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot p$\\*
+    & $\Log{K} \Proves \lnot\lnot p \liff p$ & \Taut\\*
     & $\Log{K} \Proves \lnot\Box p \lif \Diamond \lnot p$ & menurut \olref{prop:rewriting}
   \end{derivation}
 Peran $!C(q)$, $!A$, dan~$!B$ dalam \olref{prop:rewriting} di sini dimainkan,

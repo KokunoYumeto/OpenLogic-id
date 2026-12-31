@@ -69,8 +69,8 @@ $\Gamma \Proves !A \lif !B$.}{}
 \item Andaikan $\Gamma_0 \cup \{!A\} \Proves \lfalse$.
 
 \begin{derivation}
-1. & $\Gamma_0 \cup \{!A\} \Proves \lfalse$ & hip. \\
-2. & $\Gamma_1 \Proves !A$ & hip.\\
+1. & $\Gamma_0 \cup \{!A\} \Proves \lfalse$ & hip. \\*
+2. & $\Gamma_1 \Proves !A$ & hip.\\*
 3. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & Cut \\
 \end{derivation}
 
@@ -81,9 +81,9 @@ $\Gamma \Proves \lfalse$.
 \item Andaikan $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$.
 
 \begin{derivation}
-1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & hip. \\
+1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & hip. \\*
 2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & Teorema Deduksi\\
-3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\
+3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\*
 4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\
 \end{derivation}
 
@@ -91,11 +91,11 @@ $\Gamma \Proves \lfalse$.
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$.
 
 \begin{derivation}
-1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & hip. \\
+1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & hip. \\*
 2. & $\Gamma_0 \Proves !A \lif \lfalse$ & Teorema Deduksi \\
 3. & $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ & hip.\\
 4. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0\\
-5. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 4\\
+5. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 4\\*
 6. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & Cut 3, 5 \\
 \end{derivation}
 
@@ -112,8 +112,8 @@ $\Gamma \Proves \lfalse$.
 Andaikan $\Gamma_0 \Proves !A$.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !A$ & hip. \\
-2. & $\Gamma_0 \Proves !A \lif (!A \lor !B)$ & Ax0\\
+1. & $\Gamma_0 \Proves !A$ & hip. \\*
+2. & $\Gamma_0 \Proves !A \lif (!A \lor !B)$ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
 
@@ -125,8 +125,8 @@ $\Gamma \Proves !B$ serupa.}}
 Andaikan $\Gamma_0 \Proves !A \land !B$.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !A \land !B$ & hip. \\
-2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\
+1. & $\Gamma_0 \Proves !A \land !B$ & hip. \\*
+2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
 
@@ -141,8 +141,8 @@ $\Gamma \Proves !B$.}}
 Kita andaikan bahwa $\Gamma_0 \Proves !A$ dan $\Gamma_0 \Proves !A \lif !B $.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !A$ & hip. \\
-2. & $\Gamma_0 \Proves !A \lif !B $ & hip.\\
+1. & $\Gamma_0 \Proves !A$ & hip. \\*
+2. & $\Gamma_0 \Proves !A \lif !B $ & hip.\\*
 3. & $\Gamma_0 \Proves !B$ & MP 1, 2\\
 \end{derivation}
 
@@ -154,16 +154,16 @@ $\Gamma \Proves !B$.}}
 $\Gamma \Proves \lnot !A$.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves \lnot !A$ & hip. \\
-2. & $\Gamma_0 \Proves \lnot !A \lif (!A \lif !B) $ & Ax0\\
+1. & $\Gamma_0 \Proves \lnot !A$ & hip. \\*
+2. & $\Gamma_0 \Proves \lnot !A \lif (!A \lif !B) $ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1, 2\\
 \end{derivation}
 
 Pembuktian untuk $\Gamma \Proves !B$ serupa:
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !B$ & hip. \\
-2. & $\Gamma_0 \Proves !B \lif (!A \lif !B) $ & Ax0\\
+1. & $\Gamma_0 \Proves !B$ & hip. \\*
+2. & $\Gamma_0 \Proves !B \lif (!A \lif !B) $ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1, 2\\
 \end{derivation}}}
 
@@ -322,8 +322,8 @@ $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$.
 \tagitem{prvAll}{Andaikan $\Gamma_0 \Proves \lforall[x][!A(x)]$.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves \lforall[x][!A(x)]$ & hip. \\
-2. & $\Gamma_0 \Proves \lforall[x][!A(x)] \lif \Subst{!A}{t}{x}$ & Ax1 \\
+1. & $\Gamma_0 \Proves \lforall[x][!A(x)]$ & hip. \\*
+2. & $\Gamma_0 \Proves \lforall[x][!A(x)] \lif \Subst{!A}{t}{x}$ & Ax1 \\*
 3. & $\Gamma_0 \Proves \Subst{!A}{t}{x}$ & MP 1, 2 \\
 \end{derivation}}{}
 
